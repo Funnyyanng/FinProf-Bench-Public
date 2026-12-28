@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6,7],\"why\":\"第6句明确给出科创50减红利指数的当日收益差为2.06百分点，第7句明确给出科创50相对沪深300的当日超额收益为1.35百分点。\"}",
+  "answer_sha": "d5e153496dcd93ca0f65fac6659a57b6f9d0b8de413c3f60c16c63790534652a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:05+00:00",
+  "finish": "stop",
+  "hash": "37a425f408fb2cefff2f28781f0395b2a260f59fd1e59bab2ac3c73d584267d3",
+  "key": "be3d33450291",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:03+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 533,
+    "total_tokens": 584
+  }
+}

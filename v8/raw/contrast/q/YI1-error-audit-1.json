@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿的残差计算更准确，指出控制市场后优势消失，更符合归因分析逻辑。\"}",
+  "answer_sha": "ccf44bde3c9f8f79e79d92630f87f21114c2db0615671eb93765100b857bfaf9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:39+00:00",
+  "finish": "stop",
+  "hash": "7f14c7427efd75386b31facf23d025474e02b8d7565a68b1bffa30a669268033",
+  "key": "YI1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:37+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 679,
+    "total_tokens": 714
+  }
+}

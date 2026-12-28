@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过压力检验说明结构变化对均量影响，甲未提供类似分析，更具解释力与专业性。\"}",
+  "answer_sha": "55fd776c2e499d8ec8d620aecdcd7237ded2ae103ba6ada58133de3c2c09b04e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:51:36+00:00",
+  "finish": "stop",
+  "hash": "b2bc01b64a6de6f2a33bc947f4f3a522bfe44a4ecbb678b940eeb59432af6232",
+  "key": "XF2-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:51:34+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 593,
+    "total_tokens": 630
+  }
+}

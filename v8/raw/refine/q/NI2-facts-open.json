@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少第13个月仍在缴费的具体件数，无法计算继续率。\"}",
+  "answer_sha": "1d70cd95ce0b93611201a555fdeace694898d6cdd8596280af459d2070538ec3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:45+00:00",
+  "finish": "stop",
+  "hash": "a1948dc5e088de7555923fb6572f3d740aa021c9b3eff4dc2e2475acc6e613af",
+  "key": "NI2-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:44+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 322,
+    "total_tokens": 346
+  }
+}

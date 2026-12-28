@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出拿掉首月后均值为-0.6%，方向转负，而甲为0.6%，显示乙对数据变化的分析更准确。\"}",
+  "answer_sha": "36065faf2104de3c3dc75d6aa744df1cadf5d3680e274e6cc4ebf14f117377d4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:35+00:00",
+  "finish": "stop",
+  "hash": "eab33acb6280046f9816d42f067c90b2bc2cef03659bd3a4279c4ade4e0824fb",
+  "key": "ZQ1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:34+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 813,
+    "total_tokens": 861
+  }
+}

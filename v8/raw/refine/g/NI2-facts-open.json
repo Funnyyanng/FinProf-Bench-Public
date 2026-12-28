@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"材料未说明1000件是否全部来自主要渠道\"}\n```",
+  "answer_sha": "31603436bbd70fd095e6945ee012c147c2b9ac1fab65b68053407e026e308c5a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:19+00:00",
+  "finish": "stop",
+  "hash": "a1948dc5e088de7555923fb6572f3d740aa021c9b3eff4dc2e2475acc6e613af",
+  "key": "NI2-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:16+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 294,
+    "total_tokens": 318
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出配方保持不变是材料替代的信号，而甲未明确区分各成因的信号差异，无法有效排除解释。\"}",
+  "answer_sha": "34a6e9a3b61dae4e3e455744d3570555c5d11b70a850eca61e75dd4e31997e6c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:41+00:00",
+  "finish": "stop",
+  "hash": "d396b6c39b6d368aafad6dd44205597e824e9f24b22816693b796cf320d3a8e1",
+  "key": "JC-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:39+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 548,
+    "total_tokens": 588
+  }
+}

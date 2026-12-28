@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出假设检验，说明第61天到账仍无法满足第60天还本需求，揭示时间错配风险。\"}",
+  "answer_sha": "dde887b4aafacd398689cfa766766a24bd0720a4cf1ade61a9424f0130c9338b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:20+00:00",
+  "finish": "stop",
+  "hash": "1a5285f88c20a4038d87f892c1bf11df4239e7fd84ff2bdb596492d5775b8240",
+  "key": "PF1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:18+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 742,
+    "total_tokens": 782
+  }
+}

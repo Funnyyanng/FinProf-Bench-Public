@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分期权池扩大与发行加价，乙的检验不能区分期权池扩大与汇率改变。\"}\n```",
+  "answer_sha": "138f1a695d88e55f8d8a8f1710a426c8ed0223c637526b19c2004f98d70c2b79",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:25+00:00",
+  "finish": "stop",
+  "hash": "9f7aaa1c872eaf7762b123eece4171998e14c663d3a1fb5fd8c282295fb56354",
+  "key": "WV-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:12:23+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 530,
+    "total_tokens": 572
+  }
+}

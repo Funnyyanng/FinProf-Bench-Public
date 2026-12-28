@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过样本外均值低于门槛指出结果不可靠，但未说明为何冻结规则后仍需追加新窗口\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "1109929a8c13c996bb8d1e002fe0298836c558b7325c8287dc6afea4bbab7250",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:21+00:00",
+  "finish": "stop",
+  "hash": "35a092ae2f4baab1a05ecfdd941db93e70136c595794e431bba2dca9e0e4429c",
+  "key": "ZQ1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:18+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1069,
+    "total_tokens": 1145
+  }
+}

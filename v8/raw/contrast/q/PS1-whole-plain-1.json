@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":39,\"why\":\"甲明确指出回撤门槛不通过，且强调历史回撤不可更改；乙未明确否决回撤，仅提及条件未满足。\"}",
+  "answer_sha": "56fa4f4916eea4516133368ce7074475852570fa8630d8ecf8d062d5269bb3e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:02+00:00",
+  "finish": "stop",
+  "hash": "3dcacaa72cf15c5265cf0175b5ec433ae2510d8013e59380d2ac4e0abf76283e",
+  "key": "PS1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:00+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 2737,
+    "total_tokens": 2781
+  }
+}

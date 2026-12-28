@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提供复算检验与复苏判断翻转的条件，甲未明确说明检验条件与结果的关联性。\"}",
+  "answer_sha": "8452d129739a2e6f3296728bf77089a2e45ab10289b734f7c5bd89dec0d2f94c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:10+00:00",
+  "finish": "stop",
+  "hash": "fce9db3912a70296ad3f1e0e460335fab9feaa5d4e1c5fc51e27390d4aadfde9",
+  "key": "ZM1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:08+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 645,
+    "total_tokens": 682
+  }
+}

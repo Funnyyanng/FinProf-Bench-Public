@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出基准改变导致结论反转，更关注核心错误对贡献的削弱。\"}\n```",
+  "answer_sha": "1aa97d5f21d9f0ed8eda07c32117830cfe00047218bdc5d88d6b6d88d473b490",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:12+00:00",
+  "finish": "stop",
+  "hash": "1ad10b94063867f225a6e609decdb2a96afd836fd85840e45f0e4578beaa377b",
+  "key": "YS1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:11+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 568,
+    "total_tokens": 602
+  }
+}

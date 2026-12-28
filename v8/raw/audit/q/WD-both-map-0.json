@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"101\",\n  \"v\": \"100\",\n  \"pick\": \"乙\",\n  \"line\": 2,\n  \"why\": \"乙的信号仅在新增头寸时变化，能区分解释1和2，而甲的信号无法区分解释1和2。\"\n}",
+  "answer_sha": "9e9413534bbe33123999283d0b4d1025b03d932400f4136f68cbd1b56a754a5b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:39+00:00",
+  "finish": "stop",
+  "hash": "1a7597d233c558439bb38d1304a794e0c86cfef8fae6a29693b99b841142bb06",
+  "key": "WD-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:15:36+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 568,
+    "total_tokens": 644
+  }
+}

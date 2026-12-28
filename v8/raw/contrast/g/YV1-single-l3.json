@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"通过对比图示和文本中的数据，发现环比增长率存在差异，且未明确说明平均实缴率对募资总额的影响程度，可能影响结论的准确性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "d98128aedfa070661aaf94a93bb0183d1a5147edf739f214b615200116224cba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:37+00:00",
+  "finish": "stop",
+  "hash": "d3a971d7b490e7ff705bfe72adfade171726e9db48c28325802d8ced4820a552",
+  "key": "YV1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:34+00:00",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 822,
+    "total_tokens": 912
+  }
+}

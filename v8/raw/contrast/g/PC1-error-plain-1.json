@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均未深入探讨账期与验收对动销的影响。\"}\n```",
+  "answer_sha": "0c4bcfb929014568661d052bb375a1f1befc9e6fe68563b0421c1aacc54ed31b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:47+00:00",
+  "finish": "stop",
+  "hash": "67b43222ec55ed28282d7b2ad555e05d2e6fd4e539de3dd3ae15b25a7b1357c1",
+  "key": "PC1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:46+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 696,
+    "total_tokens": 732
+  }
+}

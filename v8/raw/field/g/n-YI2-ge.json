@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":15,\"c\":24,\"w\":\"计算依赖单一数据源且未考虑价格变动影响结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "a60fcc40ff65fcceb900dc98f837996289053d8185e052aa0a31744db717effe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:06+00:00",
+  "finish": "stop",
+  "hash": "75a57b01653ae8113c00337a9d4388d6b75ede211ee19ea5aa3909262d3f96c8",
+  "key": "n-YI2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:32:04+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 1669,
+    "total_tokens": 1736
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"疑\",\"why\":\"甲依据收入绝对值和相对值判断提高，乙指出存在折扣和实际均价不确定性。\"}\n```",
+  "answer_sha": "b25a2ab3e1fa1623eb36275122213e774372b083286a03f342bf5e9954c7f07a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:33+00:00",
+  "finish": "stop",
+  "hash": "06a4adb2bf96f573741276989deed472b4ea27009ea5937b280b03b8b84dbe04",
+  "key": "NR2-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:32+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 267,
+    "total_tokens": 304
+  }
+}

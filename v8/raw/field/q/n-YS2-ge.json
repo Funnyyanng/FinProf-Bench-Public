@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":6,\n  \"b\":18,\n  \"c\":23,\n  \"w\":\"稿件通过反推计算得出前周成交金额，但未说明为何选择特定指数作为基准，存在假设性推导。\",\n  \"f\":1,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "46df5f41fd75b8f11c80fe82133221e754ea9790396800a8c2a1f2e9c325fdab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:54+00:00",
+  "finish": "stop",
+  "hash": "8527fca3b77aeadb913d97e56fbf005329b88b55cb0a6a342905b0b4214b9045",
+  "key": "n-YS2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:49+00:00",
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 1928,
+    "total_tokens": 2042
+  }
+}

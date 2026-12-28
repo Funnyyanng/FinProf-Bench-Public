@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出毛超额收益为5%，扣除费用后为3.8%，提供更明确的收益计算依据，而甲未提及此关键数据。\"}",
+  "answer_sha": "5f455048dfbe47b246d13cd350b262a706883bbc7389bea0c55e01ca0dd44e1e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:48+00:00",
+  "finish": "stop",
+  "hash": "8635fa1c4fb8ac2eb7cac3fe81da105407ef4e1274e7bf346f9ce0577c707127",
+  "key": "PU1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:46+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 704,
+    "total_tokens": 748
+  }
+}

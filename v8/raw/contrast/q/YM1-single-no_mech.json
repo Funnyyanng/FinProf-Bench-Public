@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过假设基期数据并外推，说明了判断收支缺口的条件与传导过程。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "5c337c0cbb61a4dda56f15da9b6806b8bca5288d7befc2e9b556d81286ded7b1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:14+00:00",
+  "finish": "stop",
+  "hash": "b9ac7df847de7b5932e6f8767879ae42fd1d220020386946ef43de53937be4d5",
+  "key": "YM1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:11+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 889,
+    "total_tokens": 960
+  }
+}

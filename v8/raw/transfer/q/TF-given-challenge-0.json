@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出5基点差节省5万元，与题设条件直接吻合，乙未明确数值关系。\"}",
+  "answer_sha": "b5bbe09a4a73469a58878d83848a97fb21f55a66c0dad98f54ffbb6b5c577dfc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:43+00:00",
+  "finish": "stop",
+  "hash": "aecd2b3f1af0364c33f6854f5bb77fc258ba4e0d254bd4cd2fad2b7a26249d84",
+  "key": "TF-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:12:42+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 482,
+    "total_tokens": 519
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"101\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅由解释2成立，能区分解释1和2。\"}",
+  "answer_sha": "ee10ccb366f81c7635a288fb4d6843804958be2adc0b558611d4614ce5248542",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:28+00:00",
+  "finish": "stop",
+  "hash": "0bcd1df903076b78b3698759690289b88f2132ad406a97606217d4818975b669",
+  "key": "JQ-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:27:26+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 579,
+    "total_tokens": 623
+  }
+}

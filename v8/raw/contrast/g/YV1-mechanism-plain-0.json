@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲提出稀释均额和平均实缴下降20%的假设检验，更深入\"}",
+  "answer_sha": "082e80884acf44e822df7923c96ba2ae80d49c8827c0bda74d5e0fc35e3a7c40",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:42+00:00",
+  "finish": "stop",
+  "hash": "02801a8ee4cb8cd41b05861300e89b9727e2125803caa632791185169d92013f",
+  "key": "YV1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:41+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 651,
+    "total_tokens": 682
+  }
+}

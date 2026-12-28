@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出毛超额和净超额数值，提供直接判断依据，甲未给出具体计算结果。\"}",
+  "answer_sha": "58c3fd573eb1f9f9c06d9aef2c5fb69ec4761c6e56f1b1030726c89af28a8a6a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:10+00:00",
+  "finish": "stop",
+  "hash": "6e8de0f80cb50f641fe0ac53da2a2cc6650762f8a20e854f2381b39d2e6ec77d",
+  "key": "MS-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:08+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 454,
+    "total_tokens": 488
+  }
+}

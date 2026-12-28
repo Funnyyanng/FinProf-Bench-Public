@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算推导出净赎回额，并基于条件变化进行反推，提出可检验的区分性预测。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":1,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "cb90763274b9ba64f279f18a6371bc9fe23157eb173b4231127a909db4278d9f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:27+00:00",
+  "finish": "stop",
+  "hash": "c0473e1e7b5a117a5d2104ee584622c0d0c46c3841bd03d74f32b80430fb82f8",
+  "key": "ZU1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:25+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 868,
+    "total_tokens": 949
+  }
+}

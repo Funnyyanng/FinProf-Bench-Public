@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在外需回升时出现，能区分剩余解释。\"}",
+  "answer_sha": "9aa61af9ac0dfa182a5240eaacc1cb33a58de66856a6b8a9c24bb804c2b1583d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:36+00:00",
+  "finish": "stop",
+  "hash": "610e6554a07b34f28bf843f130a23672ad6d823306bd2b17c85f50eadf855189",
+  "key": "JM-left-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:59:34+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 563,
+    "total_tokens": 606
+  }
+}

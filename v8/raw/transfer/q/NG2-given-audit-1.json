@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出需对齐实产前别据单位指标断定总量下降，揭示单位强度与绝对排放分解的关键逻辑\"}",
+  "answer_sha": "b5b658a5bab3b028b290a82b855896ff58aa905bbf78d4bee4d9382ac26c6c89",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:22+00:00",
+  "finish": "stop",
+  "hash": "2b61e7a38fc13eb09522e8b3d0ded643b316de8b62f1c892028fa79648035b74",
+  "key": "NG2-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 431,
+    "total_tokens": 469
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出结合多维归因、风险预算与情景矩阵，更全面深入。\"}\n```",
+  "answer_sha": "61b27c3e1b7503f569ec466a6bd7cfc77f172ae04429b9293b4243484bcd3ddb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:50+00:00",
+  "finish": "stop",
+  "hash": "15cd27710840031a02753d8c1a8a9375b32e73236ffb6653b0010332c5591401",
+  "key": "PC1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:49+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 758,
+    "total_tokens": 792
+  }
+}

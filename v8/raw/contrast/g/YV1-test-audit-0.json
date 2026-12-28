@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出用逐支到账流水比值检验总募资判断，甲未涉及\"}\n```",
+  "answer_sha": "c4843e4d3a2f9f37c5b62f9911e95e25658aa4b94592c1b51707d81bdf7d844f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:08+00:00",
+  "finish": "stop",
+  "hash": "99eed0cc224acfe835e564c68338b33e6fae71077b0acce21d6182f3b8fa2f14",
+  "key": "YV1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:07+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 650,
+    "total_tokens": 685
+  }
+}

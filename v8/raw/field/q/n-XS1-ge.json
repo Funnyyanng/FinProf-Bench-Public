@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":2,\"a\":6,\"b\":24,\"c\":28,\"w\":\"稿件通过明确的计算步骤和数据引用支持结论，但未提供直接证据验证跌幅差是否由市场风格或成本因素驱动。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "4a6b0c96427e2652cb0a9277df22c98eaed978896c9db1799a865bdff0f125b3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:12+00:00",
+  "finish": "stop",
+  "hash": "72d749ff1de7552ab089de4355f46e6a87f90a59b730cef6cf4b59f05a33ff3f",
+  "key": "n-XS1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:09+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1864,
+    "total_tokens": 1945
+  }
+}

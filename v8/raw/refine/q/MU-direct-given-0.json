@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算三笔合计与当期持仓总额，得出具体占比结论，甲仅陈述原则未实际计算。\"}",
+  "answer_sha": "890ed7cd8e5ebabba0cb80883c752ad49a7350366317cc98aa8835a0ad818b32",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:32+00:00",
+  "finish": "stop",
+  "hash": "acd4506323aeb33792741fe74fad24d0e5d4b9d231a3a1b51e8b9b1dda44fa7d",
+  "key": "MU-direct-given-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:30+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 475,
+    "total_tokens": 512
+  }
+}

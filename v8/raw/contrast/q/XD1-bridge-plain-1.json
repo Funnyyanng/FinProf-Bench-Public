@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿用持仓差值分析新增敞口，更贴合委托要求的区分周转和新增敞口的分析。\"}",
+  "answer_sha": "5eb3cb12ec3ba3514d17af40b2107dc8309386b02b2bcdb9b1a6b6ec96fc3c96",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:19+00:00",
+  "finish": "stop",
+  "hash": "9c1e729741ba2d10d1a487fa68fb21051145e0c2d5ae55fe5c45f4b0ffd7289f",
+  "key": "XD1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:18+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 725,
+    "total_tokens": 763
+  }
+}

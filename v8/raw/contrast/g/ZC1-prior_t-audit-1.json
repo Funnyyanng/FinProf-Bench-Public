@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出收入预测与实绩差异，引出对订阅经营质量的检验条件。\"}\n```",
+  "answer_sha": "e5a429a294a0be1a529abbc39d82befe36a331bce99235dc6c8d4daf4950615c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:48+00:00",
+  "finish": "stop",
+  "hash": "b9b3e6d3192a0583ab0c582dbefc30b0c27e3b9a489499838b2a8c7969ca5568",
+  "key": "ZC1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:47+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 520,
+    "total_tokens": 555
+  }
+}

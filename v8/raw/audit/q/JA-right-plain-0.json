@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号直接关联减值发生，能有效区分解释，而甲的信号无法排除其他解释影响\"}",
+  "answer_sha": "04d2165772fe0d02882374d734b7f63a4b24d5a0cb36d161091c0762fbf0ec80",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:39+00:00",
+  "finish": "stop",
+  "hash": "2c0adf64aac41bbd5c348a69f501597f0de6141501b291645362aed0f687d26d",
+  "key": "JA-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:26:37+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 569,
+    "total_tokens": 603
+  }
+}

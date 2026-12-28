@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出结构分析与假设检验，甲仅重复已有结论，未提供新机制或相反解释。\"}",
+  "answer_sha": "4b5b55b80d31dd982c78bf2ae58024db67e715da4b1cefff915e377479c5ba45",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:30+00:00",
+  "finish": "stop",
+  "hash": "a768937f86edd181f2afc398cca95ffd4567af271860bb8158b1bb84179d1317",
+  "key": "XF2-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:28+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 541,
+    "total_tokens": 575
+  }
+}

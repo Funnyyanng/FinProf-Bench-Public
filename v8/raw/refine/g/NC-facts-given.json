@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"缺少生益科技2025年Q3实际毛利率数据\"}\n```",
+  "answer_sha": "a596625fa7cce7f4c24221e5d2e69d9c005d89dfbad0e13c79ef74348dbca8b7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:02+00:00",
+  "finish": "stop",
+  "hash": "73e9a113638426ba6315276a0ad2dad5563e00bcea24245d049df10a1fbe7e84",
+  "key": "NC-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:01+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 319,
+    "total_tokens": 344
+  }
+}

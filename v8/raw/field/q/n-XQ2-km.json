@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":14,\"c\":18,\"w\":\"稿件通过多步推理和证据对照，指出IC变化与收益降幅不一致的可能原因，但未明确区分关键假设变化对结论的影响。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "92a52f7c312b917c231c4522bba052be0b8f9314cf657c01eb44c62f34127b58",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:54+00:00",
+  "finish": "stop",
+  "hash": "29bda26c0b7386d985f9003887656c48c0ecfc82436b44ef72f4b03bed1826d2",
+  "key": "n-XQ2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:50+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 1706,
+    "total_tokens": 1790
+  }
+}

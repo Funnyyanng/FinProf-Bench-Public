@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":6,\"w\":\"稿件通过计算和假设指出误用单季数据可能导致半年数据差异被误读\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "6eb64246579607d6afc5c1ad5e543aa01c30f851cee25a78b04a28a11591b12d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:22+00:00",
+  "finish": "stop",
+  "hash": "a78feedb428faef5f7cb4341408fcf573ec4f2598aacfec0489058c867971465",
+  "key": "YC1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:19+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1009,
+    "total_tokens": 1077
+  }
+}

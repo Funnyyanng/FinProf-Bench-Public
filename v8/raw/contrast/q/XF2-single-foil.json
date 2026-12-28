@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":5,\"c\":0,\"w\":\"稿件通过计算规模与只数的比率变化，指出平均规模下降可能源于结构变化而非单只融资能力减弱。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "7fd462a224674b7b08fc7aa4d7107b65a0198c534e82babd74bb92e6efa751b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:47+00:00",
+  "finish": "stop",
+  "hash": "ccb4ddde9fad1ec7b5d0151998f411a5499450d0ee04015e06482df46e6a96b4",
+  "key": "XF2-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:44+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 919,
+    "total_tokens": 995
+  }
+}

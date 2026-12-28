@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出信息提前进入信号会使收益失真，调高费用不能替代更正时点，揭示了核心错误。\"}",
+  "answer_sha": "a479ec47dc83ec6ee5cc7e513d847da086143a9753616e440f4ffd48d33b012b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:38+00:00",
+  "finish": "stop",
+  "hash": "530e2fc8b68045786870c3a1417e964b346a79d4020cbc244757e0c3cf548c26",
+  "key": "PQ1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:36+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 669,
+    "total_tokens": 707
+  }
+}

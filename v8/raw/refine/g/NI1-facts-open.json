@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"未决赔款准备金净增加额未知\"}\n```",
+  "answer_sha": "56a4d0dbc213eeea9a4a7b1a5b965e2c020807d34b03e86bc16ff3e9e6c3cc83",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:10+00:00",
+  "finish": "stop",
+  "hash": "2cfc204f532edf311c21685a731a75953baa84e99e327cde52166c11392b0603",
+  "key": "NI1-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:09+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 279,
+    "total_tokens": 302
+  }
+}

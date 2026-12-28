@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"修订版调整八月数据未触发观察机制，说明修订对政策判断有影响但非决定性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "22ec125dccd4a15877bc80bab899bf5e4949d7868fb05c3a22672b594ef1743b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:16+00:00",
+  "finish": "stop",
+  "hash": "046ed29f3fb67287e8a16c3e2e829ed19123fa5aa7dc69ac43f48539b031211b",
+  "key": "PM1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:13+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 962,
+    "total_tokens": 1034
+  }
+}

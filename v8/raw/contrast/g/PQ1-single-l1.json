@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供交易成本数据，无法区分交易时点和交易成本对收益的影响，限制结论。\",\n\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "22a1d5d44b16d39185ee029eed88a36587694994f60f0140441051a31426411a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:20+00:00",
+  "finish": "stop",
+  "hash": "8f86b92609a1d99d2b2cada81eccf5e388ad44f28b0b53be64bf323e796d33b0",
+  "key": "PQ1-single-l1",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:18+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 788,
+    "total_tokens": 863
+  }
+}

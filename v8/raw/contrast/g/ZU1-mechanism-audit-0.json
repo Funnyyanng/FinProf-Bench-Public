@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出剔除红利再投后仍净流出，更深入检验渠道吸金判断\"}\n```",
+  "answer_sha": "e6bfcf12a6bcb79464c1c0f2c74753eec531fedafbc386bb06b649f541e97979",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:40+00:00",
+  "finish": "stop",
+  "hash": "c00837e483b5d0fb5cb15713ea96b197a34f57f4c2e5bb85406c8da66e6b3048",
+  "key": "ZU1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:39+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 620,
+    "total_tokens": 655
+  }
+}

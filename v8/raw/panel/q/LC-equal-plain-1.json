@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出利润与租约确认额的直接关系，更贴近事件定义的严格性要求。\"}",
+  "answer_sha": "784586c44e20edbadde8d309fe9ebf1d2cc8b29e341443e71f0322926b7b0200",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:33+00:00",
+  "finish": "stop",
+  "hash": "afefd6587985fc4e6afdd66824b45e1b98e941d09d68620f4cf71db54db92070",
+  "key": "LC-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:31+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 478,
+    "total_tokens": 512
+  }
+}

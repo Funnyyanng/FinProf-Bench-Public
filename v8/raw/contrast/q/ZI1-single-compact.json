@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算和假设检验指出产能缺口，但未明确说明假设条件是否合理。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c08ff038a85e3d5e17d0b5840b9676af7033eccd175d68688183922081784a45",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:52+00:00",
+  "finish": "stop",
+  "hash": "e26ecf22dbd1a35a810e73e6a48c4818733dc44566b18f6bf247b0b46147364a",
+  "key": "ZI1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:49+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 881,
+    "total_tokens": 950
+  }
+}

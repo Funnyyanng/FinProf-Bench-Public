@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲更强调用逐笔标记和上日持仓验证净增量，分析更深入\"}\n```",
+  "answer_sha": "58f87da18224582c4860d7659ba39c5b8e52435d79db593c0eea752385cb7ec2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:59+00:00",
+  "finish": "stop",
+  "hash": "07c617e0fcc7ec59818fe965baa459531b43ce1e30fc37bede047e92e474aa8a",
+  "key": "XD1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 665,
+    "total_tokens": 700
+  }
+}

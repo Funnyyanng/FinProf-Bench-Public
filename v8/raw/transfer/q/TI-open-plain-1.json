@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出单价下滑6.79%并建议核查折价，分析更具体且符合委托要求。\"}",
+  "answer_sha": "5dd323ee7ee1c23585f782dbb472d3ac85cbb65273942e2c72722a5c775972c7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:06+00:00",
+  "finish": "stop",
+  "hash": "676637c7c64f4d07b51da284fcee03550f426561d1062b0227e2b88e3a442996",
+  "key": "TI-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:27:05+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 462,
+    "total_tokens": 498
+  }
+}

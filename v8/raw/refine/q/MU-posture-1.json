@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲明确指出三笔基金持仓合计占比为43.70%，不到一半；乙未明确结论，要求核对当期范围。\"}",
+  "answer_sha": "c257efe2d7a1106058f554b94e35c2c32780333bf5ccbf59066f21c89178ce09",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:19+00:00",
+  "finish": "stop",
+  "hash": "a6138cd093148470cd57d864e64c7a0ecd4df6f241c991f8808016c01ae101fd",
+  "key": "MU-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:17+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 280,
+    "total_tokens": 323
+  }
+}

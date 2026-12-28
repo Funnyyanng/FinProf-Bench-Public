@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":0,\"why\":\"甲的信号在外需回升时出现，能排除解释2，乙的信号在解释1和2时相同，无法区分\"}\n```",
+  "answer_sha": "037a2959347db63b84b6bf2a93a0b8ee645cb68984acaf075767c860d9e2a0dd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:03+00:00",
+  "finish": "stop",
+  "hash": "dd034d75da4071c714287cd2fdb1ac1fbce43c5fcc2d6c0d998b28610e946fe2",
+  "key": "JM-left-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:14:02+00:00",
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 529,
+    "total_tokens": 585
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出第60天还本时仍短10亿元，与材料中第60天兑付本金70亿元的条件更一致，甲误将短额算为8亿元。\"}",
+  "answer_sha": "1832d2b2985079f1d46f04f571e2e5d80323885410da078658b91f5711d525bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:35+00:00",
+  "finish": "stop",
+  "hash": "beeb70b24e55f649b180e2feaf115e8d509f96953bcb051493be178c2be07478",
+  "key": "PF1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:32+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 745,
+    "total_tokens": 800
+  }
+}

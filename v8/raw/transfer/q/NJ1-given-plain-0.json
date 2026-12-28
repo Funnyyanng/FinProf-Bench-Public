@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出覆盖倍数虽高但不能保证每个支付日都有余款，更符合项目融资对偿债能力的持续性要求。\"}",
+  "answer_sha": "785bc1d941d8185e6d71d7b1538d15c09bffa07bd03d5d214056fd910b3fb869",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:27+00:00",
+  "finish": "stop",
+  "hash": "fa02841f7aeaf0a6b9ce60f1649ede58d9a17b3be8f4924c8fd24e26b20d3f82",
+  "key": "NJ1-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:28:25+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 436,
+    "total_tokens": 478
+  }
+}

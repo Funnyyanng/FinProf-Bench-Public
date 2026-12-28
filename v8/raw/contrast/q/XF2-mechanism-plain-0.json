@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5点补充了结构分析的逻辑依据，更清晰地区分了总量与结构变化的影响。\"}",
+  "answer_sha": "6a514170b9c459a7a1574c0cacdda61cde0beca1da2562b74eb489b23380a7f8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:18+00:00",
+  "finish": "stop",
+  "hash": "309dd180bf08efac64c27b635c159be2f1da8df3f9794d5f6817ffb250776ff0",
+  "key": "XF2-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:16+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 664,
+    "total_tokens": 700
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙将销售协同降至4亿元，按五成留存冲减8亿元，净现值至0而不再严格为正；甲仅冲减4亿元，净现值仍4亿元，结论不变。\"}\n",
+  "answer_sha": "06ba431d1ddd3352759d17ae12fccf8188308289218482d8f9509a0d2a08d05c",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:11:32+00:00",
+  "finish": "completed",
+  "hash": "e7a00c9867e3836492abb61e3af22143d536a6484f8a5b885b62d31bc97379e0",
+  "key": "LA-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:11:18+00:00",
+  "usage": {}
+}

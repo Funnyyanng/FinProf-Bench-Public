@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分调度规则与日志问题，而甲的信号无法区分解释1与解释3\"}",
+  "answer_sha": "eec65a65df4a1f6f2817a81bc4e1c77a1346016e78d0919ceba8a2c8b07d98d7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:29+00:00",
+  "finish": "stop",
+  "hash": "682a655599a9fefe42284ecbfcc4bf5e1cdac6627e90eabdd0b2116f1612ae43",
+  "key": "JQ-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:43:27+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 567,
+    "total_tokens": 602
+  }
+}

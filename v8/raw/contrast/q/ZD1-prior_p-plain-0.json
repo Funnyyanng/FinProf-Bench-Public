@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出价差同步性影响对冲比率，更符合专业核对点要求，分析更具针对性和可信度。\"}",
+  "answer_sha": "e19782eb5bb49638d75fcf9343ac444beb6f4e0269354d5e04568476cce6051d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:33+00:00",
+  "finish": "stop",
+  "hash": "644261343bd6ea8317abd42885a847fb2a49a167600646995ae49d31388e55d4",
+  "key": "ZD1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:31+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 584,
+    "total_tokens": 622
+  }
+}

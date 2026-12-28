@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"权重细则未明确，无法确定沪深300和中证500的权重分配。\"}",
+  "answer_sha": "a9b44bb008a461b258405bfb7658d550ef61f125175c835015d52838a54f07e9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:55:11+00:00",
+  "finish": "stop",
+  "hash": "112eef993fcd5d6fb5c85d41cf344c0ea8b9ed2d3f8e327448b7ba472c74fef1",
+  "key": "MQ-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:55:09+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 361,
+    "total_tokens": 390
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙假设续贷到账时间未考虑对第60日兑付的影响\"}\n```",
+  "answer_sha": "cb2abdd8a4ca025934cabcdb994cf22a5efda94f595659b5651818cd824748c5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:17+00:00",
+  "finish": "stop",
+  "hash": "98d1110fcad8a2b7895aa5f5ab081c19d664f655925f65486402f5d8626d90b2",
+  "key": "PF1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 681,
+    "total_tokens": 714
+  }
+}

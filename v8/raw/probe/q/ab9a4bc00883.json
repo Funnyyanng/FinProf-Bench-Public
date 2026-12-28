@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[7],\"why\":\"原文明确指出新发占比高于存量25.99个百分点，符合题目要求的'按只数算偏股混合的新发占比高于存量占比多少个百分点'的量化推论。\"}",
+  "answer_sha": "496072422fc25afb366a13e42fc4ba4fcfb8c5d74dbfdba1e9beb441ff8117f0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:33+00:00",
+  "finish": "stop",
+  "hash": "669c7e52b23d704eb780ce54a03ad81ad33c0a6a506416e71ac3e6cad2b620ab",
+  "key": "ab9a4bc00883",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:07:30+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 607,
+    "total_tokens": 656
+  }
+}

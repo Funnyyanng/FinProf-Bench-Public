@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲提出用假设基期反证收支差不能确定方向，乙未提供类似反证\"}\n```",
+  "answer_sha": "74a9d027abf84159a96de0ea5b04a90f8db26cda2d8388f12c5e02e54adc98e1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:29+00:00",
+  "finish": "stop",
+  "hash": "65a78020cdf0a11b36e640038ff313a5d3b8d5a24bea2fce2305532d4fae16a9",
+  "key": "YM1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:28+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 552,
+    "total_tokens": 589
+  }
+}

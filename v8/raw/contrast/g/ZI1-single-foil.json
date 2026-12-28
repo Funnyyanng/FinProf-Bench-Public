@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"计算直接基于S2，但未考虑S1季度均分产能的假设，且未说明为何仅查提速情况\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "51e10f802429c4a1809d1e778db8d43e126290fd2e6124d98b72397b89932afe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:50+00:00",
+  "finish": "stop",
+  "hash": "6abcbc40798de46cdc673d3e34c4f3306a898e542b3d4163521b397697a15904",
+  "key": "ZI1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:48+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 888,
+    "total_tokens": 969
+  }
+}

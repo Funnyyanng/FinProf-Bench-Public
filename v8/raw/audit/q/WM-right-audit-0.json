@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号在不同成因下有不同表现，能有效区分解释，而甲未说明信号与成因的对应关系是否唯一。\"}",
+  "answer_sha": "ba5216108209922eb1dd6205ded3546c254b7f6b07fccb56f808f6e7cd423ad8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:50+00:00",
+  "finish": "stop",
+  "hash": "0e1e3a5169fc309732d7ecd43a92f9013a287a0963a6d805f76caf68cbf34345",
+  "key": "WM-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:14:48+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 550,
+    "total_tokens": 594
+  }
+}

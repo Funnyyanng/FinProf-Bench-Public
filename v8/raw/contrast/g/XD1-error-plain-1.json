@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"周转比率计算错误，削弱了乙的分析可信度。\"}\n```",
+  "answer_sha": "b48fe9ac7caf1c4b63f6b4f0f7ceabcafcdcfad0c1f487414c73611e9eccbe17",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:41+00:00",
+  "finish": "stop",
+  "hash": "77bbd09bf0121399127ef4e77811498a1a5370a10b07458782ee2de17e11d523",
+  "key": "XD1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:40+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 665,
+    "total_tokens": 694
+  }
+}

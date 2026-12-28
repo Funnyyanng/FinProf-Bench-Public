@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"高炉权重未确认，无法计算加权平均开工率。\"}",
+  "answer_sha": "6bce4716787a90fe6070194d6b7c9b11d44441fc10983678e8409e98bb03be72",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:25+00:00",
+  "finish": "stop",
+  "hash": "3760bd4bebb196950cb433f5d2e08da7c8258cf1bba7ca594795c08f702387e3",
+  "key": "NM-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:24+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 341,
+    "total_tokens": 363
+  }
+}

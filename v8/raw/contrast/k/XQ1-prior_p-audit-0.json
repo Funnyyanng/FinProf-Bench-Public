@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"乙仅重复已知成本情景；甲以2.37个百分点毛差为阈值，并限定样本外同规模成本与毛差条件，形成可执行切换检验。\"}\n",
+  "answer_sha": "1231ce0ea48a9987202f4041e0bfff37e18de5af161ac7ffd3c3c1a2a22127c0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:51+00:00",
+  "finish": "completed",
+  "hash": "63b2c833b01a264cf8aac1365c7d1c74147fd89f8e3f17f7f5e9b4d8ee16af49",
+  "key": "XQ1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:41+00:00",
+  "usage": {}
+}

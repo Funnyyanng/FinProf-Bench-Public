@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更深入分析小额发行人占比影响，乙未展开\"}\n```",
+  "answer_sha": "c0ae7844d823d045ac8861d8e7e18142770c9348748974c84fbf17cb20fc10e3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:03+00:00",
+  "finish": "stop",
+  "hash": "2be583af3ec949a26c0779ab1ab4478b31495bfb99ec9b6d9918ce2da0c9ffbd",
+  "key": "XF2-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:02+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 574,
+    "total_tokens": 604
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出以波动率参数上移为信号，能有效区分隐含波动率变化与其他解释，符合题设要求。\"}",
+  "answer_sha": "a277d2497a355c220f6c8c30003450909b3f8f26ff281fc0f120a57f27f7e1cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:18+00:00",
+  "finish": "stop",
+  "hash": "23706e01cdfc091edfc7b07c2ee9f42f3fec3ee95a4d559f2c53a7dbb3f4d6af",
+  "key": "JD-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:33:16+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 575,
+    "total_tokens": 614
+  }
+}

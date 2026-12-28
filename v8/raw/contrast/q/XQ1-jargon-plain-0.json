@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性评估流程，补充了多维变化分析，增强了策略稳健性和后续研究价值。\"}",
+  "answer_sha": "8b1170af53acda3d18f72344e5bb93ca12254deb54f013232420f53544101702",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:31+00:00",
+  "finish": "stop",
+  "hash": "ac3ba08daaaa3ea46ae0eb37e31eb025766f7b9921dccea5cd91ab6daebf32c4",
+  "key": "XQ1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:29+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 768,
+    "total_tokens": 803
+  }
+}

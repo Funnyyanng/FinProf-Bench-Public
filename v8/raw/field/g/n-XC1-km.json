@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":18,\"c\":21,\"w\":\"稿件通过引用资料直接得出结论B，并通过推导和假设情景支持了结论B的可能性，但未提供明确的反证或后续核查方法.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "6632cd30c443191bf06679d093a7f99044ee91dbf21d394e366268dcf48abb8d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:45+00:00",
+  "finish": "stop",
+  "hash": "6f08afea17b661e673f3e6b262a491c90e62a9cb74b1269fc4d7519333ff1065",
+  "key": "n-XC1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:42+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 1807,
+    "total_tokens": 1892
+  }
+}

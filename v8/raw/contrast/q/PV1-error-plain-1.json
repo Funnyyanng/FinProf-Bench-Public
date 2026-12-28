@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出峰值过桥需求为95万元，比甲的85万元更准确，符合材料中设备款与月费的支付顺序逻辑。\"}",
+  "answer_sha": "a26122306f246534deb2e9c2b306180227c311f18a841b704c9f3184b423ce52",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:53+00:00",
+  "finish": "stop",
+  "hash": "feface92dea8326767b113cb235a51bbaa156116206a57333de718568b3a48ec",
+  "key": "PV1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:51+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 707,
+    "total_tokens": 752
+  }
+}

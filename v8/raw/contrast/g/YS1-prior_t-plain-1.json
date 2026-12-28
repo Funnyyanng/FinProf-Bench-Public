@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接计算了基准改变后的超额收益变化，更直接回应委托要求。\"}\n```",
+  "answer_sha": "a16f2bb68e55faf7ab3a3d0d4792f55dd156440c9e3a2fb61afb56894cd9d3ef",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:48+00:00",
+  "finish": "stop",
+  "hash": "d706ff75ffa43038d81345cd7240479733a5b046cf31dec1c354171ecafecc6f",
+  "key": "YS1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:47+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 481,
+    "total_tokens": 515
+  }
+}

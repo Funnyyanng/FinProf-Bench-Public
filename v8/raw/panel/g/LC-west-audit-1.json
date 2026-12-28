@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的冲回成本未改变结论可能性\"}\n```",
+  "answer_sha": "03637d58912d98a7309037945fdcc59f91775c768d7fb7c19fc5e5dfa0b711a2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:09+00:00",
+  "finish": "stop",
+  "hash": "c84a0e72fa0ddb8d1b3b031909fbf94913e4947f31c1b7ddf342a0ce1d20e15b",
+  "key": "LC-west-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:06+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 449,
+    "total_tokens": 475
+  }
+}

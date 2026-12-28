@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接给出超额收益，乙未明确计算结果\"}\n```",
+  "answer_sha": "77f4d09a2af68c8ed6ad06aeb26acd2ec3508b436ffd2842fbfc5c8c3f48fc87",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:31+00:00",
+  "finish": "stop",
+  "hash": "b29a42bd026722b0865610761cb590b5e2248dafcab0a23ab689c2c87ed30379",
+  "key": "MI-direct-open-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:30+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 445,
+    "total_tokens": 473
+  }
+}

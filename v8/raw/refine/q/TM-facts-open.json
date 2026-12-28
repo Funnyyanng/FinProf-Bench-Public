@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"上年各季度份额不详，无法准确加权计算全年增速是否达5%。\"}",
+  "answer_sha": "48d7a99f32789867ce8f2c1c25c33df6e8a4d09e2d6faa67d08a5d58854bef7c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:31+00:00",
+  "finish": "stop",
+  "hash": "83a1f5eedae888f4f69e7ca2fb719cc34777a513a67988f34b9c0691242347d9",
+  "key": "TM-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:29+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 323,
+    "total_tokens": 350
+  }
+}

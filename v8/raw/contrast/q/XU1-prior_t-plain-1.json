@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设条件明确区分资金流向，提供可验证的逻辑框架，更符合专业核对点要求。\"}",
+  "answer_sha": "c32f3213ac1cfefa3667c09e5573f419c91deb388310d22d2ff6a09b2a5b32f0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:34+00:00",
+  "finish": "stop",
+  "hash": "4e7e7bd4e595a5eadc28302a568351f4454b3cb2c535400e0b69ff7f54d75e5d",
+  "key": "XU1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:32+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 532,
+    "total_tokens": 568
+  }
+}

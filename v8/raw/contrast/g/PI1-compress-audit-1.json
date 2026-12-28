@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出早期良率改善和认证提前对当年可交付量的影响不同，更深入分析新线投产条件对全年缺口的影响。\"}\n```",
+  "answer_sha": "696d9a63537a47d513fd3eb9451bf595439e479dd449fbf251a98e4818e248d7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:51+00:00",
+  "finish": "stop",
+  "hash": "cba786bab9b48ad7e2b48768aac0d03d7b7206a741a4105adaed0852be87f054",
+  "key": "PI1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:50+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 638,
+    "total_tokens": 684
+  }
+}

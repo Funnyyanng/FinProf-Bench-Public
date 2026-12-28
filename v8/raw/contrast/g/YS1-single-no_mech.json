@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"结论依赖基准选择，改用不同基准后结论反转，说明基准选择对风格判断有重要影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "d4f01a4f3b250d085ebbdc6af8690ce8527076cc06daf9e4799d3a1e6cf0e5df",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:24+00:00",
+  "finish": "stop",
+  "hash": "58fd65cbf4a262c9a14a93223f1b79c546ac334dc25251222cb43c6b775bf432",
+  "key": "YS1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:22+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 828,
+    "total_tokens": 905
+  }
+}

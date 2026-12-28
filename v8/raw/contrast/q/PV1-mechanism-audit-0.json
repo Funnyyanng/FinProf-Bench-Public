@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出意向融资不能替代确定资金，强调设备款提前耗尽跑道的风险，乙未提及\"}",
+  "answer_sha": "8b9eab5530509e7bbfd34d107ae7c093cc5afaa07901c1b1e95290c19b4c7ea1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:38+00:00",
+  "finish": "stop",
+  "hash": "d7dd82262d602f732d87e659023d8fe5130fb56df59fd6ee89876fd0f5fe7e3b",
+  "key": "PV1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:36+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 686,
+    "total_tokens": 719
+  }
+}

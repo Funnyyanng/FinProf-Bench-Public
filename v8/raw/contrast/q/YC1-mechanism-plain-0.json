@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出误用单季总数扣减累计营业收入会误导经营变化判断，更具专业性和严谨性。\"}",
+  "answer_sha": "0688fd64d368d273dcc1209775467f0f4f39fc44a17177e5c227802009463255",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:28+00:00",
+  "finish": "stop",
+  "hash": "bb90d8253bd23d2fe1dc4c33bc0cb9a91a39e29f31120dbb1e3fdb9b2249cb75",
+  "key": "YC1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:27+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 730,
+    "total_tokens": 765
+  }
+}

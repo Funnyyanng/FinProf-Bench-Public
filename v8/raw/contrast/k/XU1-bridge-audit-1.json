@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕以条件假设推出其余类别内部须净流入140亿元，提供可复算的分化压力检验；乙〔4〕仅复述90亿元差额。\"}\n",
+  "answer_sha": "557ba6e6f1b5f33a3b77dd1f34e8d3b0288c83d4566942eab775755859f91bbf",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:16+00:00",
+  "finish": "completed",
+  "hash": "275cf03202d38d2182a526552305915f1c0526cb165ea770fdd53a43e864f7c6",
+  "key": "XU1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:07+00:00",
+  "usage": {}
+}

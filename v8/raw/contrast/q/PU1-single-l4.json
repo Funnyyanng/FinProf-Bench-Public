@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过假设检验说明风格归因误差可能影响残余贡献，但未明确区分风格与主动收益的计算逻辑\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c73962487481e5c8d4bed4ac4bcfc29a26d99925af23779445e29758948830b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:43+00:00",
+  "finish": "stop",
+  "hash": "67f08db5c861661c0ab9de336df62c1ab258a994c10844cd7a9c96234c06cd40",
+  "key": "PU1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:39+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 904,
+    "total_tokens": 980
+  }
+}

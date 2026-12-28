@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":24,\"c\":27,\"w\":\"正确计算超额收益，但未说明为何非银整体和证券板块的表现不构成多元金融上涨的证据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "b2f1a8b283436c289e3ccc8ac9e8ea9b1d89b846b2ca5cb5e4ae5754efc447d2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:07+00:00",
+  "finish": "stop",
+  "hash": "385cb0bd2c3d54e9ef6e151143bc30925e5237808fc97b6f94438f18273af70f",
+  "key": "n-XI2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:04+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1858,
+    "total_tokens": 1934
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出按只平均并转为同窗实收后，股权类约为创投类的1.53倍，直接回应委托核心问题。\"}",
+  "answer_sha": "1e1760d958727497d913e3a637a1601c0c93b72c7cda69e54c29c178bdec2012",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:25+00:00",
+  "finish": "stop",
+  "hash": "c0954ecc2193e5662841f6d2a696f736e75e6d55925dd8d87b651629bd38c992",
+  "key": "TV-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:30:23+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 495,
+    "total_tokens": 540
+  }
+}

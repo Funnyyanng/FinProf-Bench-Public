@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出提速后仍不足8万吨需外采，更具体地解决了合格品缺口问题。\"}",
+  "answer_sha": "725ca73fb76f5576c83b4c26aad33dcaf51ac2255f719ce68c40323aada5181f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:22+00:00",
+  "finish": "stop",
+  "hash": "cb97374e77b62ad0d8e07efeaff89e1be1107dc3b83224fa88c316289b03228a",
+  "key": "ZI1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:21+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 579,
+    "total_tokens": 613
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲认为修订后等于50不构成高于；乙指出七月修订无法由其他月份调整推出，且需补数据才能判断。\"}",
+  "answer_sha": "8cebc97b172ee8a7cf4015eca289393d68d34554ee8751a98a0bfefe40fd4e9d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:01+00:00",
+  "finish": "stop",
+  "hash": "b2842f522a9ed27a9631d4b1f64da3688679205c88bc0a92ee063c07d7a02e82",
+  "key": "MM-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:59+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 270,
+    "total_tokens": 311
+  }
+}

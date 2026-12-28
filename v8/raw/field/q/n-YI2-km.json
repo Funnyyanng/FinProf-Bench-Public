@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 6,\n  \"b\": 25,\n  \"c\": 21,\n  \"w\": \"稿件通过明确计算逻辑和假设情景验证，支持B选项成立。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "d542e4472da8f13509e5e2891ce49259c945b81401f914d1156b08467348c013",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:22+00:00",
+  "finish": "stop",
+  "hash": "f4575461a01d2fb1bb51d01dbafcba9f386a499d7def55615e212d4deaf679ce",
+  "key": "n-YI2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:16+00:00",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 1788,
+    "total_tokens": 1896
+  }
+}

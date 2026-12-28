@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"十年期修正未定，无法计算收益率差。\"}",
+  "answer_sha": "414c2d9f7a883c00f59e144b0077172d67da712fcbde92601972385abfc1791b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:57+00:00",
+  "finish": "stop",
+  "hash": "b627b86654c99b9b475e638dd0fae8878c6e892c3909deff4ff454920ca48047",
+  "key": "MF-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:56+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 332,
+    "total_tokens": 351
+  }
+}

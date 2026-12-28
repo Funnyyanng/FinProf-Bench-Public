@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿第4句提出按评级匹配同一发行人，明确归因逻辑，甲稿未体现此关键区分点。\"}",
+  "answer_sha": "0de4a88ee7d415e74f66159abf9add6867540aacaf210379f5d5faec29a79b0d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:57+00:00",
+  "finish": "stop",
+  "hash": "7016651142536792ea906243cc3eb4481ed89f5cc858df32e73c742d70642c69",
+  "key": "XF2-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:55+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 667,
+    "total_tokens": 705
+  }
+}

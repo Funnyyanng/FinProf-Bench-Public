@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"北线最少短投6吨，按八成转化库存降至10.2吨，事件反转；南线最少仅减1吨，库存仍为14吨。\"}\n",
+  "answer_sha": "49aceddf1c3d410ba03abd5a7df00caa98eeac845dd19390dc1f5ad160e19f06",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:37+00:00",
+  "finish": "completed",
+  "hash": "a4b88de94846b7fd6ab5a54d7a29e2c404cdfb2902e4e4e0fd4b5fca3bf5a9ef",
+  "key": "LI-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:21+00:00",
+  "usage": {}
+}

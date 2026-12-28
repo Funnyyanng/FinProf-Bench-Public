@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出压力情景假设，更具体地说明了续贷到账时间对偿债日的影响，增强了分析的可信度和实用性。\"}",
+  "answer_sha": "f8de66e3d28712cd6bb8b343eac0383c3228a5d184bf99294f895b783b4f2faf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:01+00:00",
+  "finish": "stop",
+  "hash": "98d1110fcad8a2b7895aa5f5ab081c19d664f655925f65486402f5d8626d90b2",
+  "key": "PF1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:59+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 739,
+    "total_tokens": 780
+  }
+}

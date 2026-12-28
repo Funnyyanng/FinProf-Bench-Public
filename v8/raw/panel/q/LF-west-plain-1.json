@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出提款条款影响分子，直接关联结论变化，而甲未触及关键核查路径。\"}",
+  "answer_sha": "ea286ad9d9c481e898ec6b52606a5cb49028aacc6e4092150f16620041ea6929",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:29+00:00",
+  "finish": "stop",
+  "hash": "aa657aba5376b41cecfb3cfc0f0680a3e2b81ed8f08fc4640321425825c3fd43",
+  "key": "LF-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:27+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 487,
+    "total_tokens": 520
+  }
+}

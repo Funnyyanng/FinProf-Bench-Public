@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲明确区分续费与新客单价变化，乙未具体说明优先复核方向，分析深度不足。\"}",
+  "answer_sha": "77ea14a5d3ccf95e5ca3e1eb4c850059664a69261aa4620b733f6e36851236b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:50+00:00",
+  "finish": "stop",
+  "hash": "e00e9345f797c4e7fe8dabbf1280c988a0619831c59af92b2fd95e02d7289313",
+  "key": "ZC1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:48+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 673,
+    "total_tokens": 709
+  }
+}

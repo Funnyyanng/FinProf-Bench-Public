@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出动态调整对冲比率，更深入分析基差风险对冲效果。\"}\n```",
+  "answer_sha": "5dd87edbddf52909d6ec56327195c40287bad7356cd2933ac4bb93d4d8bd9e98",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:21+00:00",
+  "finish": "stop",
+  "hash": "3a466aac3446bb3decbde66eaad4d95de73dbf338c3efab23a320bd60dca64df",
+  "key": "ZD1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:19+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 542,
+    "total_tokens": 577
+  }
+}

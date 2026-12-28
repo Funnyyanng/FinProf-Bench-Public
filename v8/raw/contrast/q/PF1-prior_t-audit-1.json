@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体到账时间假设，明确揭示第60天兑付风险，符合区分期限与资金权利的核对点。\"}",
+  "answer_sha": "557d1a112beee082597d0d977b3438b525cd290f33a78240f18e239a2eea862d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:39+00:00",
+  "finish": "stop",
+  "hash": "c09d9b00d87ccbaec25d245eae0bb2ff7dd04b27af2f3fffae0dea14aae15b20",
+  "key": "PF1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:37+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 585,
+    "total_tokens": 625
+  }
+}

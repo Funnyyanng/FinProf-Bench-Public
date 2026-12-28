@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":34,\"why\":\"甲明确指出净值上涨掩盖份额流出，乙未强调此点，分析深度与专业性存在差异。\"}",
+  "answer_sha": "9a6afe3a3d00f8cfe8d5ad655af6946274dd600bfb170a8a802ee0dacea0dfe5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:04+00:00",
+  "finish": "stop",
+  "hash": "1b4ffc44ce72e91bb9d71ad0cadd0040d86163c4722b1524739149defdc77624",
+  "key": "ZU1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:51+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2617,
+    "total_tokens": 2653
+  }
+}

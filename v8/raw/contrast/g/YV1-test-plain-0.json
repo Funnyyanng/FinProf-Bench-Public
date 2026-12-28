@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出更具体的验证募资到账条件\"}",
+  "answer_sha": "3e31f76b830fcb0f29e9e5776e668efad3d6123e24e6b8fb41cf3e308814ae7c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:31+00:00",
+  "finish": "stop",
+  "hash": "f2f9c5796aad9c802f2cf1fc71969a71ddfe0cb99695cfe567243cff3984d550",
+  "key": "YV1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:28+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 645,
+    "total_tokens": 668
+  }
+}

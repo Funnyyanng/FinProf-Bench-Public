@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":2,\"c\":0,\"w\":\"增量协同折现值与整合成本折现值的计算未说明具体假设，无法判断其准确性对结论的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "023ec236c1ed72ed7083b1478ed1fbe847fae530945b86e228260c7c625a9d2e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:11+00:00",
+  "finish": "stop",
+  "hash": "a5d4038ab7d21dfcce5ec6f01cf81548f8c7916524f9b54a0d35e1ac87e8e6aa",
+  "key": "ZA1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:09+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 796,
+    "total_tokens": 875
+  }
+}

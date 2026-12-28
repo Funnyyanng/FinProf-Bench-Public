@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算更准确，85%开工率下合格交付量为8.16万吨，与缺口0.8万吨抵消，结论更可信。\"}",
+  "answer_sha": "4711125642c4865fd357156cd140c50e8e64d86113e7d8be1ab0af950802f62b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:59+00:00",
+  "finish": "stop",
+  "hash": "ac7f042b7227795e87855c658ca850d6d258da67dbf8265dbbc734185dd1d798",
+  "key": "ZI1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:57+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 727,
+    "total_tokens": 774
+  }
+}

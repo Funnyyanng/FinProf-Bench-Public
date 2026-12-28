@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出还原上年动销，更深入分析库存上升原因\"}",
+  "answer_sha": "787aa372c4152e99cca24670e6dcf6a88c6515bb2629ee08c622592d69f9ca18",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:38+00:00",
+  "finish": "stop",
+  "hash": "46e8fc1381d090466e753abc207fa33bebecbeef1bd38cebc6ac4df2b8428f2f",
+  "key": "PC1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:36+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 668,
+    "total_tokens": 694
+  }
+}

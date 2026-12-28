@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅一千吨可抵需外购，甲误判上限为两千吨，关键条件推导有误。\"}",
+  "answer_sha": "80bb509cea8b19ae20fb33c6f3bf14a9ceefde59a8a963a89a6acd8ab64780e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:59+00:00",
+  "finish": "stop",
+  "hash": "abd230dc5dfe26f94dea2153285fa1dacb3e3d4b3c8930222710c12b29c4e73e",
+  "key": "NG1-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:15:57+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 442,
+    "total_tokens": 480
+  }
+}

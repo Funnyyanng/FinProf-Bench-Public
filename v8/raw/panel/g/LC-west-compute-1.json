@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0,\"v\":3,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使利润从3万降至0，改变结论\"}",
+  "answer_sha": "8e8bb34077863c538ca164556088b61919fcba42ef9a391e2b6ea39a10aedc97",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:13+00:00",
+  "finish": "stop",
+  "hash": "2603fe06147eb467726597b59cc2cbaf2da1eb9e7a1b8a6552843bffe1cab2d1",
+  "key": "LC-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:20:11+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 440,
+    "total_tokens": 473
+  }
+}

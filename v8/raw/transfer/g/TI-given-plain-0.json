@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接计算得出单价下降6.79%，乙强调需先固定权重再分析\"}",
+  "answer_sha": "66f2a8858d77efa3a900398208c13ae396ba2071a8d60cc2956eb7e4d576a4b8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:58+00:00",
+  "finish": "stop",
+  "hash": "912a83d2046ac8aff551690336d8b0cba6d9ed9c1a994285afc6a87053fbf60e",
+  "key": "TI-given-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:19:57+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 433,
+    "total_tokens": 464
+  }
+}

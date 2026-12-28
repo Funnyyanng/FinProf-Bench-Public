@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[7,8],\"why\":\"候选句7和8明确给出了前周200公斤规格相对标猪的溢价为1.06元/斤，并通过计算得出前周两规格间价差为0.39元/斤，符合题目要求的核对点和表达方式。\"}",
+  "answer_sha": "3f0ff329c01a9ee49ce0f9b5a5c5af5cb3f8b87c918bb3e0fcdc325e59cf317e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:54+00:00",
+  "finish": "stop",
+  "hash": "4d74e6658f036b28131601d9c79c34873d5db1e6aec9e1d30fe80b1521f4eeea",
+  "key": "43573406bf19",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:06:51+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 646,
+    "total_tokens": 714
+  }
+}

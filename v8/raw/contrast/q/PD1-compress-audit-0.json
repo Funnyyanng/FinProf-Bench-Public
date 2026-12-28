@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿更简洁明确，直接指出补款缺口及建仓规模与跌幅的关系，甲稿虽详尽但未明确指出关键差异点。\"}",
+  "answer_sha": "3a8bb24b99e7253ad47a3074ff3ab6e804cb0f1aeacd0b7f2510344410dfac46",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:41+00:00",
+  "finish": "stop",
+  "hash": "cbe3ad9c104430744988cd8491860425d1c51644b25f93587a79e52ab7b19a9f",
+  "key": "PD1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:39+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 682,
+    "total_tokens": 726
+  }
+}

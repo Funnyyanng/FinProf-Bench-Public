@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确设定68亿元为兑付门槛，结合日度对齐机制，更精准反映偿债日实际资金保障情况。\"}",
+  "answer_sha": "17579343aaa1aeaaab1b93e99c4e983f51b4830c790bef344fb5bca30f268f8a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:03+00:00",
+  "finish": "stop",
+  "hash": "ecfae053fc935eec4e6e5b922e5c8bc3b8e833ac96f1597cf4942f2866af0ebc",
+  "key": "ZF1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:01+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 571,
+    "total_tokens": 612
+  }
+}

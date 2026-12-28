@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接验证了规模信号与净值收益的依赖性，符合委托要求。\"}\n```",
+  "answer_sha": "3d9ffa376bd5f4f29c83555da5d1b9c3d8e0c52236a9347d4cd7c4223aa828f2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:39+00:00",
+  "finish": "stop",
+  "hash": "05be3ac674fcbf9f52c3daabca979945438ea5e8464133f6842e75ebb47a4353",
+  "key": "ZU1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:38+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 503,
+    "total_tokens": 537
+  }
+}

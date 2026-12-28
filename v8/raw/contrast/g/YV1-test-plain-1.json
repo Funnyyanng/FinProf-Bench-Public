@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用逐支到账流水核实平均实缴比值，更深入且可信\"}",
+  "answer_sha": "dcd191c8de07255f91596596fca9d375781ca9665962ed5d4a641d3f9c54a2f2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:17+00:00",
+  "finish": "stop",
+  "hash": "6026771554a85f26f87c1fb4cf256e0bd62940c962ac65a91a4e39ed690809c3",
+  "key": "YV1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:16+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 645,
+    "total_tokens": 676
+  }
+}

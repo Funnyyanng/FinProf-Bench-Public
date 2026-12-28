@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":22,\"c\":22,\"w\":\"计算未达门槛，但选项与题干要求存在矛盾\",\"f\":0,\"r\":{\"机制\":0,\"推理\":3,\"证据\":2,\"洞察\":0,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "42dc2f18e10fc40bfed61209a2d0c0ea40a8d5732657a4a83123b31b28c9e1c0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:48+00:00",
+  "finish": "stop",
+  "hash": "409c30f82065f42147c3164915d66a8df9f7fac2578440fb1ee6a0621c90e16b",
+  "key": "n-ZQ1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:27:46+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 3875,
+    "total_tokens": 3943
+  }
+}

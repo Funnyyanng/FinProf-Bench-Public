@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出实物量与平减结果反向时应先查篮子权重，符合专业核对点要求，甲未涉及此关键检验。\"}",
+  "answer_sha": "64a37ca0f9da9fb9e3a757a83e50043895aac19e2a91d71729eca5f20b9ebd30",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:16+00:00",
+  "finish": "stop",
+  "hash": "eaccf8eb446078b3f13bf009899a76558754c724cbe6713f3048701785f515d9",
+  "key": "ZM1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:15+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 564,
+    "total_tokens": 608
+  }
+}

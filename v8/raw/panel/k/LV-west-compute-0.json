@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":95,\"v\":108,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使指标降至95，跌破100门槛；乙路径为108仍达标，仅甲能翻转结论。\"}\n",
+  "answer_sha": "67bb9e3fcd1ec1f3d68271fa5e702af885c8eabfc1171779961d5b33221da7fe",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:06:43+00:00",
+  "finish": "completed",
+  "hash": "1477c6ebfbc0f8cf89c23b9b9067862c7d94e791a97d10b47d265575635843ba",
+  "key": "LV-west-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:31+00:00",
+  "usage": {}
+}

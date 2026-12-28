@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲关注铜的跳空风险，可能触发追加保证金条件。\"}\n```",
+  "answer_sha": "023875fd057a6b74bb2ab6f4b07ae9cc320e370dabb8d82ad15ff5175271cdf5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:55+00:00",
+  "finish": "stop",
+  "hash": "dff33536b5479908be2fb92afca061514c7f0673e3a49c37c4079e09ebed7db5",
+  "key": "HD-east-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:35:54+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 451,
+    "total_tokens": 482
+  }
+}

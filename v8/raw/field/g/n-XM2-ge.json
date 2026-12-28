@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":14,\"c\":21,\"w\":\"计算准确，但未说明相关系数的统计显著性，限制结论普适性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "0a6675d7d0f81494ee4101c288b3285b3b3e50e1285170798c0ad09832571be9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:49+00:00",
+  "finish": "stop",
+  "hash": "136bcaa2570d54d447b9ba53288e05c0acb90b9af53cec34e1dc1c87064e034a",
+  "key": "n-XM2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:47+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1718,
+    "total_tokens": 1790
+  }
+}

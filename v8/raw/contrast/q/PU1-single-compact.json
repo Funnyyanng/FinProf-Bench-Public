@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":4,\"c\":3,\"w\":\"稿件通过调整风格贡献值检验了归因误差对结论的影响，具有可观察的触发器和切换条件。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":4}}",
+  "answer_sha": "73ccc4c964543cb08dc48c08c654cd0a099ab59cc00047fc110a83e67f185316",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:04+00:00",
+  "finish": "stop",
+  "hash": "d68b2342a6f782cc5138dbf77ca50ad54bebc9044144b21caf6951202d1d9831",
+  "key": "PU1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:01+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 879,
+    "total_tokens": 954
+  }
+}

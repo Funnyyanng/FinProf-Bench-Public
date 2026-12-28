@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[40,41],\"why\":\"原文明确写出了反推十一月可比的供给指数为50.17%\"}",
+  "answer_sha": "fbc98dd5a3577ae17f43c9874e66b709769413a6ffc239fed5eb9c2942607f1d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:46+00:00",
+  "finish": "stop",
+  "hash": "59ab30af2a59d3601bf241bdd4b9cb9db7705a21b20b80a764c23f2520c00ef5",
+  "key": "ede40e95c502",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:45+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 719,
+    "total_tokens": 746
+  }
+}

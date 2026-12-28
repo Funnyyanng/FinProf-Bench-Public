@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"收入支出增速差为负，但基期未知，无法确定绝对缺口，仅能说明相对基期变化趋势可能为超支\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "a7e0d7d972510d465cbf89e6c3aa016ddad7a389a03cc363b91c9866e6a4068c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:32+00:00",
+  "finish": "stop",
+  "hash": "aaa9a1c44c899c1cf5b7aae1e7cae29588c70607ebfe0ce7c3fac75ff8494650",
+  "key": "YM1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:30+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 804,
+    "total_tokens": 888
+  }
+}

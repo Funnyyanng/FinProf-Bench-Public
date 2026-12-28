@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出内部分化检验，乙未区分单一品种与普遍承接\"}\n```",
+  "answer_sha": "771625066e8ca48e11d20077491a83b35cbd125aceb3fe75367484ac0e4e3cb7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:09+00:00",
+  "finish": "stop",
+  "hash": "275cf03202d38d2182a526552305915f1c0526cb165ea770fdd53a43e864f7c6",
+  "key": "XU1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:08+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 634,
+    "total_tokens": 665
+  }
+}

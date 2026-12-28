@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算和假设说明了产能缺口与实际产出的关系，但未明确区分合格供给缺口与名义产能缺口的定义。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "307924b0af1345993571e3d29a51fed7dd7e0666bd5205fe19fd87b0cbb0b9ef",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:05+00:00",
+  "finish": "stop",
+  "hash": "257477b7fb6ca6a9ff00a7acb1da5e26f37d3ecf259e1b45be043aee67626f73",
+  "key": "ZI1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:01+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 999,
+    "total_tokens": 1077
+  }
+}

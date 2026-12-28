@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":22,\"c\":30,\"w\":\"稿件通过对比两个时点的Rank IC和多空收益，得出B选项的结论，但未提供关键统计显著性信息，限制结论可靠性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "81c612ffa7a6a0b7d9889ba4db5a78dffd597220e10cad1805f39f6fd5ac6b99",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:52+00:00",
+  "finish": "stop",
+  "hash": "c6efd25297f773909e9f6b600176f8cae8a3daa5bc23f83a92203f88c7aecd9a",
+  "key": "n-XQ2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:48+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 2009,
+    "total_tokens": 2094
+  }
+}

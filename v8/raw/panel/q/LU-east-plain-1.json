@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析均未触及核心核查路径，无法判断对委托的贡献差异。\"}",
+  "answer_sha": "8b836548bad2b1f4011422e2e19007e82a4e067026a862b48f71cde154dfa047",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:11+00:00",
+  "finish": "stop",
+  "hash": "22977065a6e6d6bf5e83d90b27bee06ac06f4c29a4676400a17174a66050f220",
+  "key": "LU-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:10+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 486,
+    "total_tokens": 516
+  }
+}

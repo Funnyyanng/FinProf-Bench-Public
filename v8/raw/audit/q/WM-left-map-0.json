@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"101\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号在不同解释下出现情况不同，有区分力。\"}",
+  "answer_sha": "ea7f302b73865f161baad2c200316ef93a01be4f95ea309751fb792113f57aa3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:16:09+00:00",
+  "finish": "stop",
+  "hash": "9462a4431e97c91e408900952c9a65260104b25b35afac1c47c6f28465e188f5",
+  "key": "WM-left-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:16:07+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 559,
+    "total_tokens": 602
+  }
+}

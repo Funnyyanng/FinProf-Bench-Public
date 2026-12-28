@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过库存变化和出货量推导动销，但未明确说明如何还原上年动销，存在假设依赖。\",\"f\":2,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "2fb625a104ba426b2e2ea1ff4d6319bdcd7625f961e6ba37e38a4f5e1f8ce9ac",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:54+00:00",
+  "finish": "stop",
+  "hash": "40f9e29af39f8b61836953a616cd3b73f84520233a2c6fc7598d911b8e065aad",
+  "key": "PC1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:51+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 990,
+    "total_tokens": 1067
+  }
+}

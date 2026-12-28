@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出实物量与平减结果反向时的核查步骤，增强了分析的严谨性和对委托的针对性。\"}",
+  "answer_sha": "40cce829fb1b012b34432fc5b641dc90d3a11290df69a2fd98873e72e96aab41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:43+00:00",
+  "finish": "stop",
+  "hash": "c85f16492515efa5e3f6c5309f614b71377523f4e4871a7edacf337efb3fdd58",
+  "key": "ZM1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:41+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 672,
+    "total_tokens": 710
+  }
+}

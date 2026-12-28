@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅由解释2导致，而甲的信号可能由多种因素引起，区分力更强。\"}",
+  "answer_sha": "361a1a0c5900c9ccbfcdfd558894e4f9beea0b4d834322cae1ee031ddb03b057",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:10+00:00",
+  "finish": "stop",
+  "hash": "c0e7c896c92c9ed707d653f6250bfe011ba19a1eed617794b50af26976995ff1",
+  "key": "JQ-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:12:08+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 567,
+    "total_tokens": 602
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少实际利率波动数据及全成本约束条件，无法判断是否节省4万元。\"}",
+  "answer_sha": "e43fde46a15004daf91c35727036b07703bd35b1ed9b95fa559e7a3b05abd9e2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:35+00:00",
+  "finish": "stop",
+  "hash": "201a68f97ce8d556e16d1038061bb38e755c45216c370c3dadb565a9c612504d",
+  "key": "TF-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:33+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 329,
+    "total_tokens": 355
+  }
+}

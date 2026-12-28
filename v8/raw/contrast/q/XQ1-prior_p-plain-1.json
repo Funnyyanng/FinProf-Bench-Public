@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出样本外成本差持续影响结论，更符合限制回测外推的专业核对点。\"}",
+  "answer_sha": "7c28c8d8c2a2cad11cdd07c7e646a6da54cf63607b6e5cb5e98b1deb21da6b67",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:46+00:00",
+  "finish": "stop",
+  "hash": "a60497e5ad1eb41921db50ea532955e7ab7848854ca7d8d5e7aa1494b7282916",
+  "key": "XQ1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:45+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 561,
+    "total_tokens": 595
+  }
+}

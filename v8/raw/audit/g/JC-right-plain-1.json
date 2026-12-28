@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分原料替代与良品率提高。\"}\n```",
+  "answer_sha": "20c16ca78954e751eef2e9b725dd17cb9dcdd0f4975ae163b5342a2a5fc4468a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:11:08+00:00",
+  "finish": "stop",
+  "hash": "e24627c9ddc064a2dbba11dde3ba8f05cefcd2362c4cf34df92900d9aa2e0ac7",
+  "key": "JC-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:11:07+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 510,
+    "total_tokens": 540
+  }
+}

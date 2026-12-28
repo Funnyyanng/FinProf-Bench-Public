@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿在假设条件下得出更准确的12.26%降幅，与实际数据更一致，分析更可信。\"}",
+  "answer_sha": "b051ac2bae496f4de20adc36faa5525cf9766a3b3b75b38db53d60dda387be34",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:09+00:00",
+  "finish": "stop",
+  "hash": "348412de19e181f167eb20242eef9aadc2e17d8d4912b3c3c6ed4b30f4615401",
+  "key": "XF2-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:07+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 686,
+    "total_tokens": 725
+  }
+}

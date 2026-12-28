@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出复测条件，更符合准入评估要求\"}\n```",
+  "answer_sha": "153bc51abc35b11994f130d0a64e30848cc6bbf4c21f4b7cf16f2876ef3e9176",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:21+00:00",
+  "finish": "stop",
+  "hash": "d41254cda006f1f18e42819724cea1688c4881a511173e5e6e49e978bf99f022",
+  "key": "PS1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:20+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 540,
+    "total_tokens": 569
+  }
+}

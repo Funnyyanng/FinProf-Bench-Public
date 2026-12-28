@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿明确指出穿透权益变化的条件，而甲稿未提及该条件，分析不够严谨。\"}",
+  "answer_sha": "4b4fb8cd175307eb60e4b7e8ed9371b5c69ff375bd8f5d83fe23919bc6790d4e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:16+00:00",
+  "finish": "stop",
+  "hash": "939a0c55f512b8acf2e6a6396cc7af0cfe2eefa637594444a17fc5acc2aea123",
+  "key": "XA1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:14+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 643,
+    "total_tokens": 677
+  }
+}

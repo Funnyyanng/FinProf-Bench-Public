@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出信号在片区结构和统计范围变化时仍成立，能有效区分不同成因。\"}",
+  "answer_sha": "dbd6cd85a570cb84d63d0efa200b832af80b269a721352715608fa1d89cd4224",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:35+00:00",
+  "finish": "stop",
+  "hash": "00aa5ca867e111d4ef97e8b409b9c31acc4829877419e75b691422ceb217b7a4",
+  "key": "JI-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:45:33+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 555,
+    "total_tokens": 588
+  }
+}

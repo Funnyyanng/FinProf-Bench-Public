@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿未考虑新增储备对可分配金额的进一步影响，乙稿更全面\"}",
+  "answer_sha": "1947692d8b8af31d035dbb6517274fd44b63c3185a55af6d27545a698b8a5da4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:19+00:00",
+  "finish": "stop",
+  "hash": "f0bdb7b59cab8d34d1c2b7cd7d9573d0a4e17e70e1ed190a0137f5a3d6fc60c7",
+  "key": "NR1-open-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:15:18+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 407,
+    "total_tokens": 438
+  }
+}

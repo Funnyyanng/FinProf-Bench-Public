@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未给出具体资金短缺的检验条件\"}\n```",
+  "answer_sha": "5615e2eecee3206974fa5b6428bb66089eb2b62fdf76feb3f1d326f682260fe4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:27+00:00",
+  "finish": "stop",
+  "hash": "38e181b5900e9a75ec2fe3f5cdfd1964b4d66f7b4ecf7b391d85c5bbceab9687",
+  "key": "PF1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:26+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 606,
+    "total_tokens": 632
+  }
+}

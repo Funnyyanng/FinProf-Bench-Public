@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以同窗取数、均额降20%的条件测算总实缴约降5.90%，直接检验支数与募资额背离；甲仅重复环比核算。\"}\n",
+  "answer_sha": "d528f4595999c4c5a0cbbcd014f007e2ae815436e50b955f9144f8276884ec0e",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:23+00:00",
+  "finish": "completed",
+  "hash": "e4f91be9b6fc66d073a3402190d4063e0a851e61b097475f5a1032b0458f7805",
+  "key": "YV1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:12+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"同口径订阅收入下降但客户数增加，表明续费流失或新客户降价，支持区分客户扩张与经营质量。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "5c4c48c48541e9780f2167259f8b386112d1727443cf15ea4a415fc4c0fa1590",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:17+00:00",
+  "finish": "stop",
+  "hash": "3e0a4908b6df1ec7fbe7c67f2272043fe37263910d24783385a98f9fd4671692",
+  "key": "ZC1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:15+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 847,
+    "total_tokens": 928
+  }
+}

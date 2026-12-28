@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出续约与新客价差影响，紧扣专业核对点，更直接关联订阅质量与收入变化。\"}",
+  "answer_sha": "6ba93460f455f0033cccc5da7a63c599958fab40df4ca3b1b4d7666258dd2260",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:56+00:00",
+  "finish": "stop",
+  "hash": "451f6571573740a71a4f553af18f0acfe385772f0f999335ba3abe29060186c6",
+  "key": "ZC1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:54+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 563,
+    "total_tokens": 600
+  }
+}

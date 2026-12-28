@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":7,\"why\":\"乙稿提出系统性建议，增强分析的可持续性和全面性，弥补了甲稿仅停留在现状评估的局限。\"}",
+  "answer_sha": "dc840ecd8aa6a2f20a842f8b7754a6f0310e0e877203d3c1f499b82cb45d231a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:23+00:00",
+  "finish": "stop",
+  "hash": "ec9abb791f3f9d2e58b8d354a127154ccc9b194b517e4b433e0053f3b00cf0ea",
+  "key": "PI1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:21+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 806,
+    "total_tokens": 844
+  }
+}

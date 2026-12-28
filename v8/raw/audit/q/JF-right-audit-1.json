@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出行权日提前不产生卖出流水，与甲的调仓产生卖出流水形成明确区分，更符合题设要求。\"}",
+  "answer_sha": "3cc975df4e0dfdfe2d9bfb81a86be57869d2671d8c4a648c8e0148d0259402ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:43+00:00",
+  "finish": "stop",
+  "hash": "40c4d995dc57db6d47a5ed9b6eb2b2c95323f964b4a397793a0ab23bb3a13703",
+  "key": "JF-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:05:41+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 561,
+    "total_tokens": 602
+  }
+}

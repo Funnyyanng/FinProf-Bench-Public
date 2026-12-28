@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出系统性分析框架，涵盖流程、多维变化与扰动影响，提供持续评估机制，更具深度与可信度。\"}",
+  "answer_sha": "d25773f63efc646a4a1af98a4bbaf7e71863a0b7d22246d385369853e6317b89",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:58+00:00",
+  "finish": "stop",
+  "hash": "bccb5e4085bc6e17b0a9f25dbd53fbe2542a5aa3484c8f533a076559fa8bfade",
+  "key": "PI1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:56+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 652,
+    "total_tokens": 693
+  }
+}

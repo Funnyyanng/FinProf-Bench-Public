@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出数量变化需基于单价指数调整后的金额不变前提，更符合委托要求的因果判断。\"}",
+  "answer_sha": "1b4292fcaac666f26eaffe45ac7660b3180dfb2cf1065d180927800efbb2dfe3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:20+00:00",
+  "finish": "stop",
+  "hash": "44105485e4532a689ad6151a62a117176d3ce758c85556ef34e1a92bb51a73ec",
+  "key": "ZM1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:18+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 561,
+    "total_tokens": 596
+  }
+}

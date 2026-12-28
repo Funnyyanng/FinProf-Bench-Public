@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件明确区分了受限资金与可提额度，指出资金缺口及潜在风险。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "bff2845073ab16b4f00ea6a1d6f8ed23b00f55857db7e11417a94607c2dccbd1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:18+00:00",
+  "finish": "stop",
+  "hash": "4a3a4d24b87775cb83b8893e3117c46da6ae026d76bcc2ce34712afe24eff206",
+  "key": "ZF1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:15+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 884,
+    "total_tokens": 952
+  }
+}

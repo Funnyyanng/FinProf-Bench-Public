@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":117,\"v\":117.6,\"pick\":\"平\",\"line\":0,\"why\":\"甲、乙路径后指标均仍不低于115%门槛，两条路径都不能使原事件由成立变为不成立。\"}\n",
+  "answer_sha": "7f2d1aec7fc17d537081fbd44fbd1d9994f34a8a49cbc9463097502f0c6931b6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:08:19+00:00",
+  "finish": "completed",
+  "hash": "43af953bec51aa39eb75c77b5d7704e58ae5ed91e4652c8e1ae8ab87f844914a",
+  "key": "LF-equal-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:08:06+00:00",
+  "usage": {}
+}

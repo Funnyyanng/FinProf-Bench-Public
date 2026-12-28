@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 19,\n  \"c\": 25,\n  \"w\": \"稿件通过计算毛收益差和交易频率变化，明确指出收益差未计成本，支持结论A。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "9846a103944eea4b84d5b42bbd951a1bf4a06258b8d07fa501887b5f9e6fc1f1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:58+00:00",
+  "finish": "stop",
+  "hash": "071c66b61eab6f32aa4842b5ac290c2f67a397dc5403ef34416986b809c79de8",
+  "key": "n-XQ1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:53+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1945,
+    "total_tokens": 2061
+  }
+}

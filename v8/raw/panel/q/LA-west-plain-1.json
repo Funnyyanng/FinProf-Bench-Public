@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出留存率对净现值的影响，更贴近题设定义的严格高于0亿元的判断标准。\"}",
+  "answer_sha": "fe537c53302ba49a830ccebb9f321e97ebe2e707413101c9bf496fc65aeb1667",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:19+00:00",
+  "finish": "stop",
+  "hash": "8c16841bd01df9079da5051c2420d4b52bb3732723248b80c82b513c981d8aa6",
+  "key": "LA-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:06:18+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 485,
+    "total_tokens": 522
+  }
+}

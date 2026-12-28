@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"高炉权重未确认，无法计算合成开工率。\"}",
+  "answer_sha": "1274858464bda339d360299c98ad4a7239c83c41fcfb2402569cbc8cd034c6e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:03+00:00",
+  "finish": "stop",
+  "hash": "af2ba6caf554a217cb11368cd6c600e06d9ee46253c9434966394dd4a9957ad1",
+  "key": "NM-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:02+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 341,
+    "total_tokens": 361
+  }
+}

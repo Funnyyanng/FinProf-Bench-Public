@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的峰值需求计算更准确\"}\n```",
+  "answer_sha": "d33c0005f71329da937b28ddc71aebab307596a4f723b18086ed10e1ab879a69",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:56+00:00",
+  "finish": "stop",
+  "hash": "feface92dea8326767b113cb235a51bbaa156116206a57333de718568b3a48ec",
+  "key": "PV1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:55+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 648,
+    "total_tokens": 672
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出基于档案复原的观察退出机制，提供更明确的政策操作逻辑，弥补甲未涉及的行动依据\"}",
+  "answer_sha": "e06ead7eccce00359a863211e14b61b9c95e44eba947d01e34e12f24236adb1f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:30+00:00",
+  "finish": "stop",
+  "hash": "5c2051c793992f2e582a742ee38392778ddc3e108bf49347217fd6a6134b23ad",
+  "key": "PM1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:28+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 709,
+    "total_tokens": 747
+  }
+}

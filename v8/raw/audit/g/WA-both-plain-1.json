@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"股份注销信号能区分成本协同与资产处置，采购成本信号不能区分回购与资产处置。\"}\n```",
+  "answer_sha": "8e098d2908da060310de491d9b5817687dae88759ec9d11c9c266a7fb611a4ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:03+00:00",
+  "finish": "stop",
+  "hash": "3f8831347097bbba6a8bf870982a4332bfaba33c1b3954580cf54f9ed837623d",
+  "key": "WA-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:02:02+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 512,
+    "total_tokens": 550
+  }
+}

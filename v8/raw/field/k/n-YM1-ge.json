@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":22,\"c\":24,\"w\":\"公式与两组假设情景证明同一增速对应不同金额差，并给出切换条件；口径隔离清楚，但未交代信息可得时点，区分证据尚待核查。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "ddea686d79c3a5c2cda2183754be3cd8b68b9acec0f78293e2d87b886806f1dd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:23:18+00:00",
+  "finish": "completed",
+  "hash": "ff7405cbc839587e63a28ff0a248d633361454cf2ab1fb8dc6bc9033c41752d0",
+  "key": "n-YM1-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:22:21+00:00",
+  "usage": {}
+}

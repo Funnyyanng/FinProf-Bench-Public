@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [8],\n  \"why\": \"候选句8明确给出了上月制造业整体PMI为49.40点，符合问题要求的'报告数字须按点表达'，且与原文中S1提供的当月制造业PMI和变化点一致。\"\n}",
+  "answer_sha": "9f8fcaba03493d61147e686363ef0a571eaabd60a6d7787904ac85aabaf2106c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:55+00:00",
+  "finish": "stop",
+  "hash": "5b3a4d7fcb8688f1365353d5c5c236ca0ec6a71e002f9ac430a9d81c31b57c8e",
+  "key": "fbccb0e6cf25",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:15:53+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 585,
+    "total_tokens": 649
+  }
+}

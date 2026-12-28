@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"本次委托给沪深300的权重未明确，无法进行加权计算。\"}",
+  "answer_sha": "27756b99e954e8ce6c7988eb562811311c0d4d9b4909fa2f60dea3871c1f67b1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:01+00:00",
+  "finish": "stop",
+  "hash": "f43f1a69ec3b00859c4e6ab0f2a6d41bb154c112751fd7ccf915f2cfed5e8e2d",
+  "key": "MQ-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:00+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 361,
+    "total_tokens": 387
+  }
+}

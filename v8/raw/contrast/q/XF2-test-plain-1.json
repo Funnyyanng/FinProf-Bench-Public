@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿通过评级匹配分析，更准确区分结构变化与主体能力，增强了结论的专业性和可信度。\"}",
+  "answer_sha": "61dbf6a43afb94b52f4ee0054c9829d8d89bcddcabe3d9cfddd0cf7de4763aef",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:00+00:00",
+  "finish": "stop",
+  "hash": "5c9cde034b3671b7055a594bbf84de9617077be678d615e53153a119f54d676d",
+  "key": "XF2-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 656,
+    "total_tokens": 691
+  }
+}

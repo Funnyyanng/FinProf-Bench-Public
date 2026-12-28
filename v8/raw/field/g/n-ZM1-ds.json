@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":16,\"c\":32,\"w\":\"价格指数上升幅度远超数量下降幅度，支持价格因素主导名义增长\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "920830d3fd186a07c9f70c5071899ca4fad307ad29cb2889588380dfcae6d143",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:16+00:00",
+  "finish": "stop",
+  "hash": "ca0d4e35a2ec602daf4259551ea57606092c58dfd68e140310c90afa1c8c4f60",
+  "key": "n-ZM1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:40:14+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1686,
+    "total_tokens": 1757
+  }
+}

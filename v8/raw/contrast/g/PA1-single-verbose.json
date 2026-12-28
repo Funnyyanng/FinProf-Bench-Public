@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"报价低于独立股权价值加已签节约减整合成本后的基准估值，存在差异需要解释\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":0}}\n```",
+  "answer_sha": "011f9bbf72aeb661aac53884ab73f666be991d2198928820f1c5b8b592766353",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:19+00:00",
+  "finish": "stop",
+  "hash": "2fe3622dcfb015f4d3b9a595d861824039d7d595204f767c1d987cea77421ec3",
+  "key": "PA1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:17+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 878,
+    "total_tokens": 953
+  }
+}

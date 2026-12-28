@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":13.5,\"v\":16,\"pick\":\"乙\",\"line\":2,\"why\":\"乙使指标升至16%，严格高于15%而反转事件；甲仅升至13.5%，原结论不变。\"}\n",
+  "answer_sha": "b6f890e186f949f1f89707c3719cb2e441a5b3edb6db171630a5f1e3b04b0c08",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:12:47+00:00",
+  "finish": "completed",
+  "hash": "7c576b83075743c644fce9365e26b55d74e8218a123124173a2dcb832f2d447b",
+  "key": "HS-west-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:36+00:00",
+  "usage": {}
+}

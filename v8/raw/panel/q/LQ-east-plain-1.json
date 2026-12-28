@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出收益下修按权重比例减少净收益，更符合题设要求的核查路径。\"}",
+  "answer_sha": "def170595796963543d4e4226c18cc2c5ad376283e3be757c1e491f92e090e5a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:38+00:00",
+  "finish": "stop",
+  "hash": "21cd0271a81433ace087eb50c52709533c7afe6b010a2157090130394306b1fc",
+  "key": "LQ-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:30:37+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 481,
+    "total_tokens": 515
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[9],\"why\":\"候选句明确写出归母净利润与扣非归母净利润的差额占同期归母净利的11.91%\"}",
+  "answer_sha": "f6909b63ce30d6ba25f86e2ff2ebfe5bdd5b74fde0dfbbb3dea929cff3d38677",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:02+00:00",
+  "finish": "stop",
+  "hash": "e66c75f17f4869ba0ad0b5af82862c2a1e15a80d96eb706adcbc6ed39e2add6d",
+  "key": "2f10bab46430",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:00+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 514,
+    "total_tokens": 551
+  }
+}

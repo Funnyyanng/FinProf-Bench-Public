@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲稿未说明单位排放下降15%与合格产出增加10%的计算关系，乙稿提及的25%增长与资料不符，无法确定哪份更可信。\"}",
+  "answer_sha": "9ca5a9124f4ea989709babf0693dec2d8afc0ff8c2f6d9724d4fa6670b0397a3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:28+00:00",
+  "finish": "stop",
+  "hash": "7f20f0f6f66db5c6d83541036b1be3df3c0caedbd5df89dc8d68e5958b566bcf",
+  "key": "NG2-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:25+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 428,
+    "total_tokens": 480
+  }
+}

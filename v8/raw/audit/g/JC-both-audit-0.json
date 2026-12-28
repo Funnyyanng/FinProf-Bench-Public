@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"返工件占比下降能区分工艺改善与费用转列，配方替代虽也下降但信号效果不同\"}\n```",
+  "answer_sha": "824f1152f98151c4d1154938325ba48e3bd46b879bee29568a9fd96e8ec91119",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:42+00:00",
+  "finish": "stop",
+  "hash": "bd37dd3c7384838892fde9e21425e9078e95ad3ff4391c685b2836d6ac02b4ff",
+  "key": "JC-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:28:41+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 515,
+    "total_tokens": 554
+  }
+}

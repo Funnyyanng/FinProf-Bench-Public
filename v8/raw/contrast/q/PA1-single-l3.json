@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过基准估值计算说明了股权报价与协同效应的关系，但未明确区分已签与未签协同的处理方式。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "393b2dc5ba9ea094a492f4a0bd6c5193c4b3a45cb8ae929289cf256f73a40915",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:09+00:00",
+  "finish": "stop",
+  "hash": "02aa7b2a76603ae9274768cf000187c86380a0d41e1ad41291e1699e3e6a8caf",
+  "key": "PA1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:06+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 902,
+    "total_tokens": 980
+  }
+}

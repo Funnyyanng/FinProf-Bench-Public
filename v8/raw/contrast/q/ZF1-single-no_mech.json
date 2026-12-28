@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"指出解封与授信到账的时序差异对缓冲能力的影响\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":4,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "98b1402a102897188852310eae9a0a0b1cc0f5a606eea8169e87b769452fa9e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:46+00:00",
+  "finish": "stop",
+  "hash": "7fe45c6f28c057a7da6537694e50d0558b09a8e40ed37eff16174cca1deceb26",
+  "key": "ZF1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:43+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 918,
+    "total_tokens": 982
+  }
+}

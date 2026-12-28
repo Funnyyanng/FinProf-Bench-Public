@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":6,\n  \"b\":16,\n  \"c\":21,\n  \"w\":\"稿件基于明确事实进行多步推理，且指出关键假设，但未验证假设是否成立\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "fca2eb5a05347a20f7ad16c82805346825357ac7d58b3dd78e063903107193fd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:07+00:00",
+  "finish": "stop",
+  "hash": "a0fcba798b9ff9ca35e6df30df6284aa1bda0b2e7a65276d1327d53868e713a6",
+  "key": "n-PD1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:03+00:00",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 2147,
+    "total_tokens": 2249
+  }
+}

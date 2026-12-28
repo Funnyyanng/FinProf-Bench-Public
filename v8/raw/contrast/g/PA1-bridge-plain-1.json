@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出溢价15%需用净协同填平，乙仅要求协同兑现45%覆盖报价，甲条件更严，分析更深入可信。\"}\n```",
+  "answer_sha": "632a6c96b039d02a6e81ad1df85ee2b80c915c479cb826e65b3026f26deb4b5b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:47+00:00",
+  "finish": "stop",
+  "hash": "48ce4c292aec7a6c9fde1a3f69bb35c9a4d9bcbfbdd14f7bb3e313573d663de9",
+  "key": "PA1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:46+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 669,
+    "total_tokens": 718
+  }
+}

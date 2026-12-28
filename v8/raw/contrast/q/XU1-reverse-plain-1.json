@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲明确指出其余类别合计净流入90亿元，乙则引入假设且表述模糊，缺乏直接数据支撑。\"}",
+  "answer_sha": "ef0c76bfd2ed72906cec62e98eb7908bbd092f69440d917126afa0d6538fd168",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:20+00:00",
+  "finish": "stop",
+  "hash": "c5d9428958f03ed6c1682f8cbc12c053905dac2d6eca4f61d9b2e53998cbbac4",
+  "key": "XU1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:18+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 571,
+    "total_tokens": 608
+  }
+}

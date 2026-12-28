@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"是\",\"why\":\"本期车次增10万，实收单价略降，但收入增10*20=200万，仍高于单价变动影响\"}\n```",
+  "answer_sha": "b27ef72b3677f1570d4080e0c58e73ee95b5466290cfd2eeef2ac753191bc903",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:37+00:00",
+  "finish": "stop",
+  "hash": "a634c5c05fa82376b9b6ea086219bfe614bebdf03f2626cfb58d120883133193",
+  "key": "NR2-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:36+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 283,
+    "total_tokens": 324
+  }
+}

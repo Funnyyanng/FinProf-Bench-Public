@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿直接计算基点差对应成本节省，甲稿先限定费用空间再计算\"}\n```",
+  "answer_sha": "1ba833c7dcebd43027e43ad3b14778e4117b6f8aad7c4705c524d301bff42d1c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:26+00:00",
+  "finish": "stop",
+  "hash": "c07226f35e577be4a1ba92071c1bd625d71af7512cce3d8251d34c874352beca",
+  "key": "TF-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:13:25+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 457,
+    "total_tokens": 493
+  }
+}

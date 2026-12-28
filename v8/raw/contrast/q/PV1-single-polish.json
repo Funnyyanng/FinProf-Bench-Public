@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"稿件通过假设和情景建模推导出支付风险，但未明确说明设备款与融资到账的先后关系是否影响现金流计算\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "82322f279303f3006ce4f8aa9433b3544e05c7dc11f06f7e11acf80e5a5a1994",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:09+00:00",
+  "finish": "stop",
+  "hash": "e563bec37889abb52068ccb7ebcf2a2bb109abbcee40d1b7f5407aa1a8fe649f",
+  "key": "PV1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:07+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 996,
+    "total_tokens": 1075
+  }
+}

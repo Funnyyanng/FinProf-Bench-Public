@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿补充了新方案复测的条件，更明确地说明了入池标准，增强了分析的可信度和专业性。\"}",
+  "answer_sha": "60e882729b6e1554eca8f8804aad2e4970bda0c6983ff7bae0b184e4eb266bc2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:19+00:00",
+  "finish": "stop",
+  "hash": "4e624b10ab2d4d53e47369f8aa27060a9c30dc29180902c45dd3b61570a19308",
+  "key": "PS1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:17+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 701,
+    "total_tokens": 742
+  }
+}

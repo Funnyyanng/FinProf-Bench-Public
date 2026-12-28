@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出按实际公告时间延后下单验证前视问题，更深入可信。\"}\n```",
+  "answer_sha": "dce18222b7eed1dfe96a706e955597ce321bfb886d44553a6d68f0a2e0cbef5e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:01+00:00",
+  "finish": "stop",
+  "hash": "689e94ed9d43971cec5ad08ceba8fbd4af8c5c7d483564575564b22a92726904",
+  "key": "PQ1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:00+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 741,
+    "total_tokens": 776
+  }
+}

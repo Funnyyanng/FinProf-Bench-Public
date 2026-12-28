@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿明确指出修正后基点差不足50，给出具体计算和结论。\"}\n```",
+  "answer_sha": "4fb23d3559692c741e81b374f6f83ba09f4a9a58589a73f231d9f527830575b7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:23+00:00",
+  "finish": "stop",
+  "hash": "3bce12b10c078feec9e61d42c0b669038a953a8b2a957ca159a1a71ef084e27c",
+  "key": "MF-direct-open-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:23+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 427,
+    "total_tokens": 462
+  }
+}

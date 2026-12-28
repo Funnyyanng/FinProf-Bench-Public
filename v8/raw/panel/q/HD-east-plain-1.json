@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出每吨跌幅乘数量计算损失，符合题设单位与专业核对点要求。\"}",
+  "answer_sha": "d0530b5e816512bdbbc87dadb18e22a4a41a4122bc894d9a49cfbb18aa2911c9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:23+00:00",
+  "finish": "stop",
+  "hash": "2d93129766709d77bab99422311e02b127ba9f2ab548ee1b0dd5ef68567e30ba",
+  "key": "HD-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:21+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 488,
+    "total_tokens": 522
+  }
+}

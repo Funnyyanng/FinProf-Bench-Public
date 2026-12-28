@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确给出基期数值与计算逻辑，符合专业核对点要求，甲未说明基期数值与信息可得时点。\"}",
+  "answer_sha": "76e8d2ac4a49c0bcd9bacdb375dadbb1a84b7f90b9c5a7134837cb807593fbe0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:22+00:00",
+  "finish": "stop",
+  "hash": "4b89eff8e60086363134d213135a147edfe5666dcfc516b19b827e41bae78dd1",
+  "key": "YM1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:20+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 543,
+    "total_tokens": 585
+  }
+}

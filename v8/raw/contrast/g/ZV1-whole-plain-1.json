@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":31,\"why\":\"甲稿更深入分析定向增发对创始团队持股比例的影响。\"}\n```",
+  "answer_sha": "51a916148b32bb18fc73d86b65126e15b94a9b8210afc997552fae20cd07097a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:06+00:00",
+  "finish": "stop",
+  "hash": "4f5183b7339df9bd5de7693cc985df6eb7413c36e38ef7b4e822a6caa1f8f0b2",
+  "key": "ZV1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:04+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2394,
+    "total_tokens": 2426
+  }
+}

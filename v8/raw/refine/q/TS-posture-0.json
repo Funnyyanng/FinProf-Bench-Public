@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"是\",\n  \"b\": \"缺\",\n  \"why\": \"甲认为本币涨幅超过汇兑折损，可确认正收益；乙指出需补取折算率才能判断，条件不足。\"\n}",
+  "answer_sha": "1ff3735f11981144190885e179fc9c05cd6f23ce46ed0e7a5cc45f3cba50d835",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:32+00:00",
+  "finish": "stop",
+  "hash": "0cb6240ce64c4f417ab76280d419d3d9c74bd951bf4f3900d8932b1c703ab7dc",
+  "key": "TS-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:29+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 314,
+    "total_tokens": 366
+  }
+}

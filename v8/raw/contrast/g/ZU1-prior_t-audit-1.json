@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出反推净申购可能反转，乙提出剔除红利再投后判断。\"}\n```",
+  "answer_sha": "2b9b9aa85179e10ec217d83923122d018db0d419f1a42f9ddd9372f51860a6b7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:51+00:00",
+  "finish": "stop",
+  "hash": "08589622f7433cc75d60fbe4a02b5afd2a923123099dbcd6c02fd55db409caa2",
+  "key": "ZU1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:50+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 510,
+    "total_tokens": 545
+  }
+}

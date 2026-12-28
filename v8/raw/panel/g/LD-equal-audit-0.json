@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出核查基差偏离，能改变保护余额是否维持非负的结论。\"}\n```",
+  "answer_sha": "6be8bce97c87ddf25976e70f3320f9a962aa44e7d9a06fe78763373259272406",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:43+00:00",
+  "finish": "stop",
+  "hash": "ce1bbd0309eccfc64dd86dd55fd8c77a2fcb81c4d40c14c1334aa1b59b825c4c",
+  "key": "LD-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:42:40+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 460,
+    "total_tokens": 495
+  }
+}

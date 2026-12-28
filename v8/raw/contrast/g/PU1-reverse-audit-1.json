@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙仅说明改变风格贡献对残余贡献的影响，甲提出更全面的归因视角。\"}\n```",
+  "answer_sha": "e38001ff09a4ce6be196eb1be14425e220e9a6d600dacc3b45283cd77fce302c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:30+00:00",
+  "finish": "stop",
+  "hash": "c5f0982ae3da4dbccaf03ebd737b401b9870151879beb107d1af46f100538edd",
+  "key": "PU1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:29+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 577,
+    "total_tokens": 613
+  }
+}

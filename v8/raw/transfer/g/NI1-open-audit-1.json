@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出准备金增量导致亏损，乙未提及此核心错误。\"}\n```",
+  "answer_sha": "84164e6cf40da408d4e69c50ac5f4344f3b78a6232e3c898a5c316599ab76285",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:40+00:00",
+  "finish": "stop",
+  "hash": "efd4468c28f32712621ff21457aa0598d3222c7ff88a380600d46c4fc3bfe067",
+  "key": "NI1-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:09:39+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 407,
+    "total_tokens": 439
+  }
+}

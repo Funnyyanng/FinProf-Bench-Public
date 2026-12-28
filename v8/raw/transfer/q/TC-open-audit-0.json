@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未明确说明如何计算次季经常性净利率，且乙的计算方式存在逻辑漏洞，无法确认是否符合委托条件。\"}",
+  "answer_sha": "2b36391e50d87a811aa6b0cdd1cc1054d880558126b2f546957ced65b559c806",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:36+00:00",
+  "finish": "stop",
+  "hash": "76eff433ff2310fd09b16f918d031c4b065ba919824f71d7c553d877c7c3579e",
+  "key": "TC-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:05:34+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 517,
+    "total_tokens": 560
+  }
+}

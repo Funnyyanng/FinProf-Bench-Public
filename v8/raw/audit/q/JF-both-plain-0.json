@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分行权日与调仓，而甲未明确区分不同解释下的信号差异。\"}",
+  "answer_sha": "b469a4c688810660ea0b695c6d1435a81f1c31434264e2387ffc0e813bc18f50",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:35+00:00",
+  "finish": "stop",
+  "hash": "b6eae82854d9c65dfd8e30344bdd47f84ae03e70d8d4d3f724959f22f31bd203",
+  "key": "JF-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:01:33+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 558,
+    "total_tokens": 593
+  }
+}

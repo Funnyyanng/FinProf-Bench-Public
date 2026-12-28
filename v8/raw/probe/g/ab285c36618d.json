@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[10],\"why\":\"该句明确给出了创业板指相对万得全A的超额表现，单位为个百分点。\"}",
+  "answer_sha": "28051ed3223560084db5d74ba29a82a24ee41b739fb8ecfbc97329a3d3bff7fa",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:41+00:00",
+  "finish": "stop",
+  "hash": "b57a48d61b0d506d6514eb16ae8387b41c87715566bcd33850fb124a3bcae235",
+  "key": "ab285c36618d",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:40+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 449,
+    "total_tokens": 477
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出协商设备款延期，乙未提及\"}\n```",
+  "answer_sha": "18a6ceff9f7714203be0d533f0d3abd4fec643795ae92a88cc34a0b131667b84",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:54+00:00",
+  "finish": "stop",
+  "hash": "0730f6c32097b4134945f2eb80d027d04dffe78a0c3c7ed13052a034c28744d4",
+  "key": "PV1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:53+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 709,
+    "total_tokens": 736
+  }
+}

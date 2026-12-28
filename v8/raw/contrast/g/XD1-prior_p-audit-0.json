@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出检验净增有限且平仓多的条件，可改变行动方向判断\"}\n```",
+  "answer_sha": "3d43e171623d2caa0de16bd8af75e7f765110eee145f5b100e29e53a0983130e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:37+00:00",
+  "finish": "stop",
+  "hash": "71916d44a61d9990b372d659c47efb8abf98f84e37112c76548576c7ea8e33bb",
+  "key": "XD1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:36+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 515,
+    "total_tokens": 549
+  }
+}

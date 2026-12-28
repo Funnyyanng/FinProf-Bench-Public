@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿明确设定5点线门槛并结合授权条件判断，更具针对性和专业性。\"}",
+  "answer_sha": "206dccf8cebfedef6cb0d2922e9756f7eb71d65291414c0a3bf6368959a1c79c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:14+00:00",
+  "finish": "stop",
+  "hash": "842e3e277381534ec0c8a9130a1eab03405a03885a38a9cd11e27c50c85f217e",
+  "key": "YS1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:13+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 600,
+    "total_tokens": 632
+  }
+}

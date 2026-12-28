@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":45,\n  \"b\":50,\n  \"c\":63,\n  \"w\":\"稿件基于样本内回撤18%和净超额1%进行判断，但未明确历史最大回撤是否等于样本内回撤，存在关键信息缺口。\",\n  \"f\":2,\n  \"r\": {\n    \"机制\":2,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":3,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "12e2e3fef89c4a9443d86188bf693f7870ff89e53dfeb62f1c69b046c7d726f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:46+00:00",
+  "finish": "stop",
+  "hash": "ad0502d6eb3e91eada8dee76f214b67a1dd3404661ddafee276df382d72f94c0",
+  "key": "n-PS1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:40+00:00",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 2937,
+    "total_tokens": 3055
+  }
+}

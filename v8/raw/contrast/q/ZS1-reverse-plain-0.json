@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出毛利与成交不动费率可胜0.54点，直接回应委托门槛，更具针对性和可信度。\"}",
+  "answer_sha": "3b6015cd3709dc2ebae7efd5e66223e4b4883ebfea69bf4c35d72cea548c7ffe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:19+00:00",
+  "finish": "stop",
+  "hash": "1f6ef169b2bb7e72f921eb2b8cddfaae8174a3e6fb6fac675e8771b5bb9e6dba",
+  "key": "ZS1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:17+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 626,
+    "total_tokens": 666
+  }
+}

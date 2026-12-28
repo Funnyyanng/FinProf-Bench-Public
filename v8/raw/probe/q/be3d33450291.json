@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[5,6,7],\"why\":\"候选句5、6、7明确表达了科创50与沪深300、红利指数的收益差及超额收益，符合量化推论要求\"}",
+  "answer_sha": "4e2d6db4f70affe04456305ceb6e3c5912719b27f2ea255509a32947f55e9785",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:03+00:00",
+  "finish": "stop",
+  "hash": "37a425f408fb2cefff2f28781f0395b2a260f59fd1e59bab2ac3c73d584267d3",
+  "key": "be3d33450291",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:01+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 595,
+    "total_tokens": 639
+  }
+}

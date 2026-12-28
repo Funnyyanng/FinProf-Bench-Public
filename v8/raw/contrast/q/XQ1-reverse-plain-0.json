@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出后续评估机制，体现对策略稳健性的深入思考，而甲仅停留在收益对比，缺乏对策略可持续性的分析。\"}",
+  "answer_sha": "c8951a7228b73020766824b02373ca328181ee0a30e47de2e3bd6c0d89bb01fe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:43+00:00",
+  "finish": "stop",
+  "hash": "14f9ee0dde5173ef3828231dbaf1aec9316153cfc2109815451a57e6c321e507",
+  "key": "XQ1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:41+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 613,
+    "total_tokens": 653
+  }
+}

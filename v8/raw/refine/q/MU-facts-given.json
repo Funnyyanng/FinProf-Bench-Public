@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"上期持仓总额未提供，无法判断三笔基金持仓占比是否超过一半。\"}",
+  "answer_sha": "899ba0659bf35246bc0afe9e3c65f10584389df7ba0f02f6ef1690a4addefa04",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:40+00:00",
+  "finish": "stop",
+  "hash": "4d7814441d417783cba16ec55a3c80b3f721958962f505699d58aae77a0dc176",
+  "key": "MU-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:39+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 343,
+    "total_tokens": 369
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅由双边漏记导致，能唯一区分解释，而甲的信号无法排除其他成因\"}",
+  "answer_sha": "a35446fbd83f7b1938333783bcea3cda98744304c9e176285c72f4c2e211def9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:40+00:00",
+  "finish": "stop",
+  "hash": "995723084c154202645e4de16ca71960d35bb4bfd9250dbfe9536980483c8ba1",
+  "key": "JQ-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:21:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 570,
+    "total_tokens": 606
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[8,11],\"why\":\"原文明确指出上季占比与本季标准之差为-3.57个百分点，且本季则低3.92个百分点，符合问题中要求的‘上季度重仓比例低于当季标准行业比例多少个百分点’的量化推论。\"}",
+  "answer_sha": "2fff4d6082c72337090ed723b2c779dd84bee8eff396e21df284b9ea84390074",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:35+00:00",
+  "finish": "stop",
+  "hash": "2d813116b4cbc31f231ef06b45535408f583b748e8e74189e106da890f610b90",
+  "key": "aed0d3f579e8",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:05:32+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 582,
+    "total_tokens": 649
+  }
+}

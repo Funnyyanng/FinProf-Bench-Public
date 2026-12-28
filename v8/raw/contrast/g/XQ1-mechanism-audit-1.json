@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出具体成本差条件改变行动，乙未明确此条件\"}\n```",
+  "answer_sha": "8009f3945ba7edfb056e6b8e8b1a7662d9157030ffc18e348c8b98b2c3ed77c2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:59+00:00",
+  "finish": "stop",
+  "hash": "2acf511207c1912415845722a85b2c75f3a5ac6f28ace096e9e6df2c6efa8fbd",
+  "key": "XQ1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:58+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 623,
+    "total_tokens": 654
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.5,\"v\":1.5,\"pick\":\"平\",\"line\":0,\"why\":\"甲乙路径均未改变净超额指标，均不低于1个百分点。\"}",
+  "answer_sha": "acb57f3efbb9987aa5663ae3eb4a37f3e6b1ac6cb2b48dc60c76acef78a5ff55",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:04+00:00",
+  "finish": "stop",
+  "hash": "8aca3e5a9f1c888268ca0baee735a44e3ea6e30de8442eda477f3d9d869e862c",
+  "key": "HQ-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:02+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 470,
+    "total_tokens": 509
+  }
+}

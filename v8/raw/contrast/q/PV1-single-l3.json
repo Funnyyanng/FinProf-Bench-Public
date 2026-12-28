@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"稿件通过计算现金流缺口并指出融资到账时间与支出时间的错配，支持了支付风险的判断。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "c930d230081eea4dfa7d4ebcb0ab8b57e396220a81658467cc439b73b69092e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:18+00:00",
+  "finish": "stop",
+  "hash": "a08e4fa51b59a7ace910a2f5aa721b55f8352097422274943b4c77268709145b",
+  "key": "PV1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:15+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 878,
+    "total_tokens": 952
+  }
+}

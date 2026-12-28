@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出外采备选方案，体现对实际操作的考量，增强方案的稳健性和实用性。\"}",
+  "answer_sha": "ecf193e06c9451d640a1fed9e743935c1b718909c7c30dd5cb0baad1138366e9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:43+00:00",
+  "finish": "stop",
+  "hash": "d40a2fdf72354e9c7073cb361de1c23c08dff1bdd4a8b98147d574a634dd715d",
+  "key": "ZI1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:41+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 690,
+    "total_tokens": 725
+  }
+}

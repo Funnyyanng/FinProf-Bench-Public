@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出解除预警需本金日前补足且后续覆盖运营款，乙仅分析资金缺口未提解除预警条件\"}\n```",
+  "answer_sha": "53504f8b58185a00b69ae1382b9a1b9889d928583a718ee973ea16c8613ace7b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:01+00:00",
+  "finish": "stop",
+  "hash": "c09d9b00d87ccbaec25d245eae0bb2ff7dd04b27af2f3fffae0dea14aae15b20",
+  "key": "PF1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:52:00+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 539,
+    "total_tokens": 581
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿通过假设性修价检验了价格误差影响，更直接回应委托要求。\"}\n```",
+  "answer_sha": "22a8d20179b438d63bef834eb8639a5c7581119a0e5ab5bd6d3376cdf5874911",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:50+00:00",
+  "finish": "stop",
+  "hash": "fb6af5dc17e73ee95bb7edc1307471a2db3cbe26895d8349e66ecbb4b3803e06",
+  "key": "ZM1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:49+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 552,
+    "total_tokens": 588
+  }
+}

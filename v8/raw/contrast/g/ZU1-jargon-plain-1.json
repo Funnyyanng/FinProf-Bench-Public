@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出结合多维变化评估扰动，更深入可信\"}\n```",
+  "answer_sha": "0067a405065725cc55a7d5b27f64e1358bbe00652ba929789742d370e0837ead",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:07+00:00",
+  "finish": "stop",
+  "hash": "297fcacada02b4ccfdf9e8536b95b0a3c5f4e2a2108a1420c978a514f8f0c78f",
+  "key": "ZU1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:06+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 693,
+    "total_tokens": 721
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出降本可改变交易判断，且明确区分原值与新增成本，符合专业核对点要求。\"}",
+  "answer_sha": "4a0f378f923d093e4350b181ae408caf0411cf1ad1b29ab45f251a547525636c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:22+00:00",
+  "finish": "stop",
+  "hash": "3fcfce2e5a7f5a1fa418f5113182efacae915c2ccbe02af91685d83b41799b18",
+  "key": "ZA1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:21+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 553,
+    "total_tokens": 590
+  }
+}

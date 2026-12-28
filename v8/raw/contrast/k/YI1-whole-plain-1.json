@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":47,\"why\":\"甲以明示的市场系数假设算出残差-0.855个百分点，直接检验抗跌能否归因选股；乙仅重复已知差值与排名。\"}\n",
+  "answer_sha": "a42789b4e790001d2435d21deaac7042b3a764f4fe96be992d2d5a3412190afb",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:43+00:00",
+  "finish": "completed",
+  "hash": "8f53127329ffb7ddb72849a3911a30bf7316d4d6fb1f9291f04ef470137eb981",
+  "key": "YI1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:34+00:00",
+  "usage": {}
+}

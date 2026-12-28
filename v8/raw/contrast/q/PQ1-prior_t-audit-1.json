@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确按真实发布日期重排买卖，符合委托对信息可得性的要求，乙未体现该关键条件。\"}",
+  "answer_sha": "362c61acad925d872742601881095de1a181879534ad55a2a1087d5db431de3a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:54+00:00",
+  "finish": "stop",
+  "hash": "6dcd8aed6e77be9edfa3da70ca6f8736cd754cbd997f19b4a99a754d79948b1c",
+  "key": "PQ1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:52+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 572,
+    "total_tokens": 610
+  }
+}

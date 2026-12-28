@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑与结论实质相同，差异仅在表述方式，无新增机制或条件推导可区分贡献。\"}",
+  "answer_sha": "2dbe3187b07e99371d71cc78bad98e03d3d91659402dac2a1d57939188a8df8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:50+00:00",
+  "finish": "stop",
+  "hash": "b0ffea8405d30e91f1ee87bf8a52f914dbd2d90cffc7c300086955362045cb8d",
+  "key": "YM1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:48+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 692,
+    "total_tokens": 730
+  }
+}

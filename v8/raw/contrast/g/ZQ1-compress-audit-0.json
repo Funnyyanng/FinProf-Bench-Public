@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出追加新窗口的条件，乙未说明新窗口机制\"}\n```",
+  "answer_sha": "0ee8263ecd6a6a64d4d7a35faae288574ff2c1bbae4927c48b24a240cdf36e5f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:16+00:00",
+  "finish": "stop",
+  "hash": "116b6c62412e341ed1dc34673c7d8e45b356b677092aae7f99b0961c394f103e",
+  "key": "ZQ1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:15+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 657,
+    "total_tokens": 687
+  }
+}

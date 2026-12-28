@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过假设条件推导出新的峰值需求，补充了团队对资金需求的动态认识。\"}\n```",
+  "answer_sha": "9e3278e251eb862278ff27fc9a724fa9f5ae064e874a45b17a4b5313a7011c64",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:21+00:00",
+  "finish": "stop",
+  "hash": "a4ac1d415c64400408d88a4637668bb780c06d7fd51ee7d0475f377945f8f236",
+  "key": "PV1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:19+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 522,
+    "total_tokens": 559
+  }
+}

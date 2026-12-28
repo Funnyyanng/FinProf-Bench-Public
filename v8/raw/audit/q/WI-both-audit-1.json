@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号仅在终端需求回升时出现，能有效区分剩余解释。\"}",
+  "answer_sha": "95fb6a9830b91e57bce993a71238acbfd9064d5e2f8b7a0844b2c0c23eb85895",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:29+00:00",
+  "finish": "stop",
+  "hash": "1f5b7f2426472d2af0591d0b35d91f3254b4bd2a0d9fbc2079182e921f860271",
+  "key": "WI-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:26:28+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 553,
+    "total_tokens": 583
+  }
+}

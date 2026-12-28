@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算净现值并引入假设检验，展示了整合成本对交易决策的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "1b1d4d3751d3159549984d4f967d59ed531a7ff27cd2cfc653d676b07fff5fce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:30+00:00",
+  "finish": "stop",
+  "hash": "b64bfd0600381a6ea259e7541c4f2103cfa285216d256d9e1ade246f806c4018",
+  "key": "ZA1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:27+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 912,
+    "total_tokens": 981
+  }
+}

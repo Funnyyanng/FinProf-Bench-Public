@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确说明新增权益、协同与成本的计算逻辑，且指出重复计量问题，分析更清晰完整。\"}",
+  "answer_sha": "f2cfa174ede2bb1564665d6100a028bde8537b910066fba4b49530303bb1d3b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:43+00:00",
+  "finish": "stop",
+  "hash": "e77d75fb744a71555ba0316b1aa3f582036a90af1930cd6112a408d924ab326b",
+  "key": "ZA1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:41+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 650,
+    "total_tokens": 686
+  }
+}

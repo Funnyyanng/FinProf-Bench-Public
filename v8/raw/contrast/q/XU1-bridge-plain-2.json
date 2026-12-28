@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出其余类别内部仍存在分化，更准确反映资金流动的复杂性，避免单一结论。\"}",
+  "answer_sha": "230acb689c5e21d4e1e9b282b8247f992408b8447c9f0074afb887f0166a9719",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:34+00:00",
+  "finish": "stop",
+  "hash": "944b322f69f95c38981f0f7e1bc70b4a076175d09c7186adb1fdb0d82a6ae7e2",
+  "key": "XU1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:33+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 670,
+    "total_tokens": 704
+  }
+}

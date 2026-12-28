@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出溢价15%的结论，乙未明确计算溢价比例\"}\n```",
+  "answer_sha": "158e4cd5f1f2ab9982798d0a67b43dcfdd1107427ddcfcff320cb743d4671d61",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:44+00:00",
+  "finish": "stop",
+  "hash": "a9c7bc9cb367eebbf8d74034b13c40fc1f795b5e7f0dfc17072bfb7072ff7008",
+  "key": "PA1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:41+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 674,
+    "total_tokens": 705
+  }
+}

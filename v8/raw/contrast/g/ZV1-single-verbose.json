@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"两次发行后创始团队持股比例不足一半，直接支持新发行导致权益稀释的结论\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "8c887e7b18fa828e8b0ad6921d5a6d27da66e5a7a9cae0699f898c13772b1b95",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:52+00:00",
+  "finish": "stop",
+  "hash": "6a596561bb3fea399048aff2501d9149a28cc2c9e35824c3d7c58b3075bd0703",
+  "key": "ZV1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:50+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 863,
+    "total_tokens": 937
+  }
+}

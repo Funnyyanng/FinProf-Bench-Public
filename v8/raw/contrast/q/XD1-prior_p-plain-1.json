@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过开平仓数据区分净增与平仓，更准确解释风险敞口，甲仅用成交与持仓比，未能区分方向性变化。\"}",
+  "answer_sha": "cf3269b6eacd14d8b889a6adae16875d04d7b523937f8a11704ffbc4805c8052",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:41+00:00",
+  "finish": "stop",
+  "hash": "92e6693bc751ad5e5a0beba27957c83a53b83e9713c0bcd6e259a13e8ea541c0",
+  "key": "XD1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:39+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 554,
+    "total_tokens": 600
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需查变动表判断盈利，更符合专业核对点要求，甲未提及变动表直接推导\"}",
+  "answer_sha": "24dd20a5d7b8cb2e9b68423e1b27326ece3b2e5b5fecb5bf793ba825a3ff4aa8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:08+00:00",
+  "finish": "stop",
+  "hash": "da5c2a521a74e6ff595607b53a548b206e643ffcdd797b1e0aeffd6a910aae72",
+  "key": "NI1-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:06+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 441,
+    "total_tokens": 478
+  }
+}

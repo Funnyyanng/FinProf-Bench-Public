@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿结论更清晰，分析更聚焦，且逻辑更连贯，未出现甲稿中重复计算和假设性推导的模糊之处。\"}",
+  "answer_sha": "6d9e9c452b11634d05a54895b65883ed932d52bd3d47ca5f59e268741e3b26f7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:06+00:00",
+  "finish": "stop",
+  "hash": "fc9caf29f7c0755d1ef7efc1fe2805144a9c5edec82c8867fec2d22052e5e777",
+  "key": "ZU1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:04+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 610,
+    "total_tokens": 654
+  }
+}

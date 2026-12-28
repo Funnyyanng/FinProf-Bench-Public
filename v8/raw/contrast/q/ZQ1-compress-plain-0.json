@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙更清晰指出训练期可能沾行情，且明确说明达标与符号稳定是恢复跟踪条件，分析更严谨。\"}",
+  "answer_sha": "0ca701513d826aad639a5a449cc49904b611502af53d67a600b773cb7659567e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:04+00:00",
+  "finish": "stop",
+  "hash": "d2a387f888297d477c2a0cdaff26626111b2e398118c1eea773df21c61b46028",
+  "key": "ZQ1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:02+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 730,
+    "total_tokens": 768
+  }
+}

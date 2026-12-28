@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算平均每只规模下降10.03%更准确，甲稿12.26%与材料数据不符。\"}",
+  "answer_sha": "5d215f5f327e41b87c37cdeb5802203420a91d210d05fc5984f85b1e0f103c9a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:36+00:00",
+  "finish": "stop",
+  "hash": "1e638965884e0f5469f543d80311cfc6a62323272471bc820380efbd83b4d595",
+  "key": "XF2-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:34+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 689,
+    "total_tokens": 730
+  }
+}

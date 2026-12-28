@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":3,\"c\":5,\"w\":\"通过对比账面现金与到期本息的差额，结合解限回执与放款流水的对齐，可以评估实际可动用资金与需求的匹配程度，从而判断缓冲是否足够.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "fc8b592275f55db570a816b2c8df919be67cfbb3ef615f0c871a4bfe122ed404",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:21+00:00",
+  "finish": "stop",
+  "hash": "dcc7e841aa0ddaf8ce4b91cb2ee9f9d39085997ad05e64e0065fb70fe466ac8b",
+  "key": "ZF1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:18+00:00",
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 894,
+    "total_tokens": 991
+  }
+}

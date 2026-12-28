@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更强调修订值的持续性影响，乙侧重单月变化对比\"}",
+  "answer_sha": "58541814d5953b75b1ef9c8f20d942462d3f0fb44bbb3721ca725a4c444cf83d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:58+00:00",
+  "finish": "stop",
+  "hash": "51c114b8f9c574ac0818f2fae7e78f53af3b45e2fb519aa7151cfe15fa692036",
+  "key": "PM1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:57+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 619,
+    "total_tokens": 646
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出核查产业方承诺，能直接改变最低现金储备是否达标。\"}\n```",
+  "answer_sha": "0ed8d818c5f386dd388bf33f1b7e117cc8f7cb7435daeb8685c439421bfbb3aa",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:44+00:00",
+  "finish": "stop",
+  "hash": "b1b419b32ce7f6037eedbc3260f3b34a7872ca5fe946f165d2f2d42a1b7da97a",
+  "key": "LV-east-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:41:42+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 447,
+    "total_tokens": 480
+  }
+}

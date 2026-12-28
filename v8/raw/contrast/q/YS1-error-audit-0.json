@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出改用深证成指后差1.21个百分点，与甲的0.97不同，体现更准确的计算与分析。\"}",
+  "answer_sha": "60623a2ce13d2d77abd080d05e003950f80cc997642fb302dad90dddbd074bef",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:46+00:00",
+  "finish": "stop",
+  "hash": "f257ae7eb4fd8c6191735b4091a76d913ca8600f3385ad93645fbf3303b689c1",
+  "key": "YS1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:43+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 696,
+    "total_tokens": 741
+  }
+}

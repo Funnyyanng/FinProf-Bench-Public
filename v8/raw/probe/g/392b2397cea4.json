@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[11],\"why\":\"第11句明确写出了大型企业PMI分别高于中型、小型企业的具体点数，符合所问的增量要求。\"}",
+  "answer_sha": "7a0ea2b0c40a6e27f46f0bfa85991248576e3adea58cebb1e9ab8440f6b40668",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:34+00:00",
+  "finish": "stop",
+  "hash": "34077c346a8a9bdf221ad6a1f3de634d8f88e995dc76920775173f827c8fac54",
+  "key": "392b2397cea4",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:16:33+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 470,
+    "total_tokens": 506
+  }
+}

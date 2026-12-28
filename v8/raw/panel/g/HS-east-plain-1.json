@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"股票冲击对代理值影响更大，能更快触及15%界限\"}\n```",
+  "answer_sha": "f4927e10feeb156d060cfbe13f62a4f910cabfb3eb8b6038dbc178a9492a7a8b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:28+00:00",
+  "finish": "stop",
+  "hash": "972643223867de0fdd563f7c2da339c17b0ad344762e4a1c6d6f0eb0c311b910",
+  "key": "HS-east-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:27+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 443,
+    "total_tokens": 474
+  }
+}

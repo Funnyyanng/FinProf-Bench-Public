@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确界定事件定义为净现值严格高于0，紧扣委托核心条件，更具针对性和专业性。\"}",
+  "answer_sha": "95a8820bb10e821a1694dfe2241853d8351b865cc7288dcf52f3ab480ee3bf17",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:16+00:00",
+  "finish": "stop",
+  "hash": "869d2a3fa9e7297f79a98f5afdb77fab57aee6f48f61d13114edf449d0512638",
+  "key": "LA-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:14+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 485,
+    "total_tokens": 521
+  }
+}

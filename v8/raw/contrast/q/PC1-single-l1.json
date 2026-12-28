@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"稿件通过库存变化说明出货增长与终端需求增长的关系，但未提供关键证据或反证。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "71d557fbdd222aac99c7c537342de3d10c8906404f23497f47332f50c1d86ebf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:50+00:00",
+  "finish": "stop",
+  "hash": "09a8a3af30fa80ca295a832b354f1b7ef7cdaeeb6e79d4061206877e9b2a45c2",
+  "key": "PC1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:47+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 867,
+    "total_tokens": 940
+  }
+}

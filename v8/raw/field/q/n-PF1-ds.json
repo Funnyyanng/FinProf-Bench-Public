@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":27,\n  \"b\":31,\n  \"c\":50,\n  \"w\":\"稿件通过逐时点校验和现金流匹配法得出缺口18亿元，但未明确说明为何最终选择B选项而非A。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "db56234314fb281083bf40efecb90a885b3bdfb5e953df6c87eadee6a2285546",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:53+00:00",
+  "finish": "stop",
+  "hash": "1015849bde01dcb24105aa95f1fd3868ae1bf5822398c5cdffee4d0af4bedf46",
+  "key": "n-PF1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:46+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 2428,
+    "total_tokens": 2545
+  }
+}

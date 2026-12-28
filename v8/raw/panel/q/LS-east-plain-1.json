@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出估值下修可被空头收益部分抵消，更贴近题设中对事件定义的核查路径。\"}",
+  "answer_sha": "b265c7a0b98ebadd353465a3c263a917902ef7745195c13e15e0efc41994f8fb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:21+00:00",
+  "finish": "stop",
+  "hash": "2e8dae0b4a8d140cc8c1707fa5c58bc92df94f70af58f309e6a28b520985f6b8",
+  "key": "LS-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:07:19+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 468,
+    "total_tokens": 507
+  }
+}

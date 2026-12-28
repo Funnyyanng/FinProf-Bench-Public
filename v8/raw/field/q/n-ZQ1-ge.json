@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":17,\"c\":24,\"w\":\"稿件通过计算样本外均值并指出其低于门槛，逻辑清晰且依据明确。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "6f5930204f66b2d6600b121ffef35c8a866c13e282a4badab7c6e1db669e7203",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:29+00:00",
+  "finish": "stop",
+  "hash": "659789a62f25980ad984237b69bb434758d1c3cd701f7639ef59dc61873ab0f4",
+  "key": "n-ZQ1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:26+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1933,
+    "total_tokens": 2004
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"资料S2指出信号使用存在时间差，S3要求下单时信号需公开，S4和S5通过假设检验探讨时间差影响，支持结论。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "2e7cdf6631cb2e99c70d2ff7b8f0ae00435f35345cd90726d955c1152eca45ca",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:08+00:00",
+  "finish": "stop",
+  "hash": "d47eb7c9dedca976de06e9ced56f7103bf80aa5959c760d967d6f722bea608fd",
+  "key": "PQ1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:06+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 905,
+    "total_tokens": 994
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整覆盖所有关键点，甲稿遗漏了对单月误差影响的分析，削弱了结论的严谨性与专业性。\"}",
+  "answer_sha": "79f545fbde30e5ec13a6f9728470751146fa337dc3c9792611d24ad6add770bc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:01+00:00",
+  "finish": "stop",
+  "hash": "cd3818171e6ac67dad09417a4278d88c3c21454f0f70f1fcb70a77f9591ab0ed",
+  "key": "PM1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:59+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 715,
+    "total_tokens": 757
+  }
+}

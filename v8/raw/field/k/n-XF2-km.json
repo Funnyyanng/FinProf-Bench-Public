@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":29,\"c\":31,\"w\":\"复算与结论反转阈值正确，并区分发行均值和净融资；但结构归因仍属假设，尚缺逐只明细验证。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "b30e2134a84ba464f4af94420a4d5718a1fdfe6ef3afd391e3e769bb2b82004f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:22:21+00:00",
+  "finish": "completed",
+  "hash": "cbddffd5dbac1d56495265790ad1cb841585e1cad88f96e75952286e085719b5",
+  "key": "n-XF2-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:21:40+00:00",
+  "usage": {}
+}

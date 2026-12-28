@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":22,\"c\":28,\"w\":\"计算基于会计恒等式，但未考虑未实现收益和费用对净申赎的影响，这些因素可能扭曲结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "218b5be103c578eb66a0a431a86a381a8da65ae031aafc618d5c6a4ba9061a3d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:02+00:00",
+  "finish": "stop",
+  "hash": "11ccad67970be696af511d2a18c83d3748fa4dd9301c4acf9afff59d48272c6a",
+  "key": "n-ZU1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:00+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1667,
+    "total_tokens": 1748
+  }
+}

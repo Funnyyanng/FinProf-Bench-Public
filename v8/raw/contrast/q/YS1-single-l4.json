@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":3,\"a\":2,\"b\":4,\"c\":3,\"w\":\"稿件通过具体数值差异说明基准选择对结论的影响，但未明确说明考核线的设定依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}",
+  "answer_sha": "aca0d18f0f333e5107615aae5e1a97d6e2b44e475aa26741fb52b89f25ad9fbf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:25+00:00",
+  "finish": "stop",
+  "hash": "60edecf034732dae9c0136bf545dbc6160a0dcbd0e420cf522072c7df2aaa4b4",
+  "key": "YS1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:22+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 885,
+    "total_tokens": 957
+  }
+}

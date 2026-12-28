@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均指出整合成本对净现值的影响，无实质性差异可区分。\"}",
+  "answer_sha": "96da0096cc8bfc37d0621c6f39710cbcfd7ba62da2943ab6605abb878b4c0243",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:51+00:00",
+  "finish": "stop",
+  "hash": "41aea3699f00ac2f813ea78a47a6e25f306af2c9bf8f431a96bc9f635dba51c3",
+  "key": "ZA1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:50+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 720,
+    "total_tokens": 754
+  }
+}

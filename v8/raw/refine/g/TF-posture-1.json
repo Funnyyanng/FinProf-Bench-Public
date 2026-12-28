@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"缺\",\"b\":\"是\",\"why\":\"甲：缺少全口径报价数据，无法判断；乙：基于题设条件，可确认节省5万元，满足至少4万元的要求。\"}\n```",
+  "answer_sha": "4117a43f6c99d55a28f176dc7391491e88bc767a97a61df342a6099cc224c2a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:51+00:00",
+  "finish": "stop",
+  "hash": "e33a446eef92b523b9a5e170471fb54269d94a598b01d59eaa9d3b8709122f1b",
+  "key": "TF-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:49+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 289,
+    "total_tokens": 336
+  }
+}

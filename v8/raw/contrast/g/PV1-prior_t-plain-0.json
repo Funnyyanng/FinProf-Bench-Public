@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更具体量化了推迟一个月的现金需求\"}\n```",
+  "answer_sha": "7e162943e01c122977845b55e146eea11b7323d8a61b5ea09c7b88d0dd7618c2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:11+00:00",
+  "finish": "stop",
+  "hash": "a5a3261ab6061a569976ad6ebb2b8249f38b40bee6504ea791227a8f3bb2856b",
+  "key": "PV1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:10+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 514,
+    "total_tokens": 541
+  }
+}

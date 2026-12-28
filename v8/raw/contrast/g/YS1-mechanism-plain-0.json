@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均指出了基准选择对结论的影响。\"}\n```",
+  "answer_sha": "3c0440d9286ec577a944ae4243a3ce3e93d6ea186d52ce8f04b9f8eef2d6d8c7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:39+00:00",
+  "finish": "stop",
+  "hash": "e25f6ed03f69a5c3e14e30c42a7e39ab2608a80d30b6976a3bf89b524d6eba6a",
+  "key": "YS1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:37+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 603,
+    "total_tokens": 635
+  }
+}

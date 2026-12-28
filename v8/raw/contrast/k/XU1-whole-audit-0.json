@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"仅〔40〕不同：甲复述已知差额，乙重复〔25〕式分化压力检验，复算均正确，删去均不损失新增认识。\"}\n",
+  "answer_sha": "ca3429190ee816af49494c42e1ecf88aeb1f195ed60a44c5895e1202c10026d4",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:04+00:00",
+  "finish": "completed",
+  "hash": "367b16d6a72a651ae33ea6c08030d590b6627b762675b9877d9154b93e88c8f3",
+  "key": "XU1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:41+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":38,\"why\":\"乙稿未给出可改变行动的检验假设。\"}\n```",
+  "answer_sha": "a93f7562e91d54d340ffa106679b5227f7ebcd07ddbb4b31553a67220737d254",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:55+00:00",
+  "finish": "stop",
+  "hash": "8be03a678ab04d4a5feacb0ffb4821917bb88730bc0ece2d892ca038eb7a3a1e",
+  "key": "ZQ1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:54+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 2448,
+    "total_tokens": 2476
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出累计数抵消可能达标，甲稿未分析此条件\"}\n```",
+  "answer_sha": "20b743b79fec5218941940771da01d84863bcbfcb04d8ad25af0511f0644d4c5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:00+00:00",
+  "finish": "stop",
+  "hash": "813cc471e938f6ae827ba2bc8603767d182eddd0c2f479699c8150ea6285fda1",
+  "key": "MC-direct-given-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 458,
+    "total_tokens": 491
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出平均实缴下降20%的压力检验，更深入分析新设基金对募资额的影响\"}\n```",
+  "answer_sha": "f51979ffc4514f1ed06aad880911c684be77c3cdb43bd8d9f8cfd4323af281b5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:43+00:00",
+  "finish": "stop",
+  "hash": "357fa12af656c01a16fb82c56ac99c4aba8e504d073d7a7a330b4f139a6b606a",
+  "key": "YV1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:42+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 680,
+    "total_tokens": 719
+  }
+}

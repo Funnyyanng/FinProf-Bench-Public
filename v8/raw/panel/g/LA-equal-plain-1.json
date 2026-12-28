@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"制造协同调整更直接影响净现值计算，符合核查路径要求。\"}\n```",
+  "answer_sha": "644edc7d76bdb334523e9133150420d4dce6f4884a8a6320d95bbe8731713fbe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:12+00:00",
+  "finish": "stop",
+  "hash": "f3fc13a6f61d570e06806fca7bd73a16235caa96db47c162a4e84307b5922004",
+  "key": "LA-equal-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:11+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 454,
+    "total_tokens": 486
+  }
+}

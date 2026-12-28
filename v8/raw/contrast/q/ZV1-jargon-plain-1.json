@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出多维归因与动态分析框架，更全面地应对结构变化，提升结论的专业性与说服力。\"}",
+  "answer_sha": "0d77aee2ebb0b59d826c674901c5acfc47217f23064d246dd1c8b6d4f49f759c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:35+00:00",
+  "finish": "stop",
+  "hash": "51e6cc73a5974ccb61c6e1b493f1c03f787ee65d427571648006aea26d087f1d",
+  "key": "ZV1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:33+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 802,
+    "total_tokens": 841
+  }
+}

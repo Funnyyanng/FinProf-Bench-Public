@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":43,\"why\":\"甲以明确的成本差假设演示净收益排序反转，直接回应委托；乙同处仅复述毛收益排名和交易次数。\"}\n",
+  "answer_sha": "38af7a2f064f1460932405d83e5bcac536a821cceb50bfc8f0525659dd839b50",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:01+00:00",
+  "finish": "completed",
+  "hash": "2bb74bd7fb2709e8569b77b9eec1b0ba30bdd06c8246a6442f61e23c40db9660",
+  "key": "XQ1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:47+00:00",
+  "usage": {}
+}

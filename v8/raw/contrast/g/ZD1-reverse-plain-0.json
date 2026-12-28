@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更严谨分析敞口与基差影响，乙描述模糊。\"}\n```",
+  "answer_sha": "12b348f6416f5afb8745a6cffdb63c5cdfab5696e892ae1b616deceb8a69047e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:03+00:00",
+  "finish": "stop",
+  "hash": "a36e1f64f466b4b97a74a47ab5879dc9b8674dbfff9957e55af06eb6c3bd58a6",
+  "key": "ZD1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:52:02+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 593,
+    "total_tokens": 625
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":22,\"c\":24,\"w\":\"稿件正确计算三月均值并明确规则门槛，但未直接引用资料中的具体数值，存在间接推导风险。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "24d369c8465d3b97f4a7b62035217b16b1bdc3b8cdc8b66dcae48d703755db08",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:59+00:00",
+  "finish": "stop",
+  "hash": "ec9632825ef6dfc9c9f90059251237a11819b6348e855494052a8e73c463a92d",
+  "key": "n-PM1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:56+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 1811,
+    "total_tokens": 1890
+  }
+}

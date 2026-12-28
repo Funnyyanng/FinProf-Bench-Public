@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲〔40〕仅重复〔25〕的内部分化检验，乙〔40〕只是重述差额，均未新增认识，其余内容相同。\"}\n",
+  "answer_sha": "2da11cfff3a541b99d0c669bcfbd9329967cf9828aa097632a4dae44e939e412",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:51:59+00:00",
+  "finish": "completed",
+  "hash": "3b871710d21ae697635b850a0b741c0550a026dff6d418deb1b0b18fed5926ee",
+  "key": "XU1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:45+00:00",
+  "usage": {}
+}

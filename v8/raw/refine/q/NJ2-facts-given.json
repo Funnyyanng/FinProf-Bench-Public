@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"实缴新增100万元，但合同承诺未明确，无法确认是否满足25%门槛。\"}",
+  "answer_sha": "78d4bbda6294c170ebcbd42cfcd8b6c23e26519e7f13a791ed701522a8625b38",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:00+00:00",
+  "finish": "stop",
+  "hash": "f288c13010a656261afe59fab05921f93cea4afb64ed2941abc7527b22f54301",
+  "key": "NJ2-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:58+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 332,
+    "total_tokens": 363
+  }
+}

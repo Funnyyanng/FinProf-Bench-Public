@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲提出交易成本影响反输，乙未分析成本差异对结论的修正作用。\"}\n```",
+  "answer_sha": "b80fa15e82b13bb9f46d10057b3e0658d61aa84906278a892cf8e6e6629bd21a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:07+00:00",
+  "finish": "stop",
+  "hash": "bc62f59a57a00e12139f8e2926b9737ddaed92e4fb0c7520f88c6b10feaff3a0",
+  "key": "XQ1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:06+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 552,
+    "total_tokens": 588
+  }
+}

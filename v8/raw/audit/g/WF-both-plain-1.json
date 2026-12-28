@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分被动抛售与另两项解释。\"}\n```",
+  "answer_sha": "9b782d9daffee4be87099c1f56fce0528cf8408fe99cb3d0c16aab0237595555",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:15+00:00",
+  "finish": "stop",
+  "hash": "e13519ba0c7d988b29063cef99e5eb7cc7d7172f62b6c84ef860d4f2dfdfa95c",
+  "key": "WF-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:12:14+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 526,
+    "total_tokens": 556
+  }
+}

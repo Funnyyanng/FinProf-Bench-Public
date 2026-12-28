@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.2,\"v\":0.4,\"pick\":\"乙\",\"line\":1,\"why\":\"甲路径未触及门槛，乙路径可使返还额达门槛，改变结论。\"}",
+  "answer_sha": "51c8881133e2858b0a1d71783f017694e016c5e0c2989c995398f38ce782b013",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:56+00:00",
+  "finish": "stop",
+  "hash": "f8453852b0b5eec5753211e2e104bca78baa835975f0e66f5908149d5ab4cb4c",
+  "key": "HU-west-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:35:54+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 459,
+    "total_tokens": 501
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出订阅收入与授权收入的勾稽关系，揭示了收入增长可能并非来自订阅规模扩大，而是授权收入变化，提供关键新视角。\"}",
+  "answer_sha": "74f0064bd1608b93997f16b55325385df9b06048f6ea739b358bb0b62c07f1b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:39+00:00",
+  "finish": "stop",
+  "hash": "f32c9523e3e40fe9c3bbeb291e7dcddd0f7e3c08f830860e31de201f545211b5",
+  "key": "ZC1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:37+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 566,
+    "total_tokens": 611
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出唯一信号变化与单一成因相关，而甲的信号在多个成因下均可能变化，无法有效区分\"}",
+  "answer_sha": "7a03d024f5b92d811e9f25dc91075f369e459874c112cd233d91dbbf3d770b9c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:56+00:00",
+  "finish": "stop",
+  "hash": "e71673627ea463ee50c3f8b0504b761691c85224edc5d81ca0589b510de9aa5e",
+  "key": "WF-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:35:54+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 555,
+    "total_tokens": 594
+  }
+}

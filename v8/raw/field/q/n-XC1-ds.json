@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":27,\"c\":34,\"w\":\"稿件通过算术推导得出上半年归母净利润为-5.37亿元，逻辑清晰，但未提供具体数据来源或审计状态验证。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "43e899970c1af8b450dd188ad112768c6f037d39cb73082cfb62232c4a1b7726",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:52+00:00",
+  "finish": "stop",
+  "hash": "a7b32c487e34eddd521e5f86469c876f5644ca2d556efbf9eb6445650346fd1c",
+  "key": "n-XC1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:48+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 2087,
+    "total_tokens": 2172
+  }
+}

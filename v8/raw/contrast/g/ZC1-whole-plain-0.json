@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":32,\"why\":\"乙稿此句未区分新客户降价与续费流失，分析不够深入。\"}\n```",
+  "answer_sha": "9635607c63f90ae33b39e54b3c01e90b203651761771ccd43bf23e14a8a07b39",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:45+00:00",
+  "finish": "stop",
+  "hash": "e529530f4ff5bb5f6154bfd4982b5f0050e25012afc1999866523bef677228d6",
+  "key": "ZC1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:44+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2602,
+    "total_tokens": 2637
+  }
+}

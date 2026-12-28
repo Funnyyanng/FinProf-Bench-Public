@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出可取消补单的检验条件，直接关联订单安排决策，甲仅说明缺口未涉及行动检验\"}",
+  "answer_sha": "a49117bc00d8d58cf140af649adab00543bdfb3674b4465c982c35caefd03973",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:27+00:00",
+  "finish": "stop",
+  "hash": "cbe70486958cf3f661e4d9a36a334724ec962cb9e6f9f250e9e195b78fb96eed",
+  "key": "PI1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:24+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 583,
+    "total_tokens": 619
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"增量协同折现值与整合成本折现值的净额为正，但减去收购对价后净现值为负，说明收购对价过高，支持不收购的结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":2}}\n```",
+  "answer_sha": "cd315f00c6f06842b1db31e53c7a6c40e9781068bdcd87d4c1d2bdd44bfb1743",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:24+00:00",
+  "finish": "stop",
+  "hash": "4db490781df1122b70f5f14c6ae2a7e3bbf4f4928f8fb8a4e9344aa38b07c07b",
+  "key": "ZA1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:22+00:00",
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 851,
+    "total_tokens": 945
+  }
+}

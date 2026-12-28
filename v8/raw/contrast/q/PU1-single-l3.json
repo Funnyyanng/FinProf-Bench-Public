@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过扣费和风格归因计算剩余贡献，但未说明风格暴露是否准确或如何影响主动收益判断。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "3bb31a361ef64e98a12af674fbb286725e0af705296c1ba40f9d0f2d0c243a4d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:07+00:00",
+  "finish": "stop",
+  "hash": "ca70aac9b4cded13ab4885f81a29ad56b00834f8910012b671f4b2413a24b08f",
+  "key": "PU1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:03+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 874,
+    "total_tokens": 950
+  }
+}

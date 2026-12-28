@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出修订后等于50，不能称为高于50，而甲未正确理解修订量对指数的影响。\"}",
+  "answer_sha": "9423565b047dabe446da60c065f4c61079e763c40897b6291dd662f94b2abd25",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:35+00:00",
+  "finish": "stop",
+  "hash": "d223c3a01c9138d7d3504eef49915559865490d2e1b4ee770fcf1f802b245c45",
+  "key": "MM-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:33+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 452,
+    "total_tokens": 490
+  }
+}

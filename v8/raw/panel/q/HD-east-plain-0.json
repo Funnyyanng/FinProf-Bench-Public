@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均未触及题设核心条件，均未明确说明是否触发追加保证金的判断依据。\"}",
+  "answer_sha": "de8012bc5f6476d2d4547a18c6e5147dba909752d8fa2b93892e04dd6f4797a9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:42+00:00",
+  "finish": "stop",
+  "hash": "5a928de21ff7c727bab9f90ad197a999da4e7e9fcb0ce4b566b2fe903e4e56e8",
+  "key": "HD-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:40+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 488,
+    "total_tokens": 525
+  }
+}

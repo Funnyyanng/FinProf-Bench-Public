@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出回撤超出上限3个百分点，更直接回应委托对回撤约束的评估要求。\"}",
+  "answer_sha": "d987a59c7f695758b038fcc40de8119fa7e3fcbf9cb67de2fec97b4f3e3892cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:04+00:00",
+  "finish": "stop",
+  "hash": "0b6ee807104f513d3483e418d58b7b79f359248fbc5a925c57992686a902b124",
+  "key": "PS1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:02+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 722,
+    "total_tokens": 756
+  }
+}

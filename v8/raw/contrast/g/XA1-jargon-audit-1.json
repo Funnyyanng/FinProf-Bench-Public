@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出优先分配条款会改变单纯连乘推断，乙未提及此条件影响\"}\n```",
+  "answer_sha": "78c7a3ad8361259ecceb6768e65037d8801badc3cffede7b3b7845b7919f5f12",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:48+00:00",
+  "finish": "stop",
+  "hash": "7183cc7054dcc774d2fa458d26802470002f7af5652bebc7ad8f9a1adcf74765",
+  "key": "XA1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:47+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 677,
+    "total_tokens": 712
+  }
+}

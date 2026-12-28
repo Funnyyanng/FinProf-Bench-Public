@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号仅由停牌处理触发，能有效区分剩余解释，而甲未明确信号与成因的对应关系。\"}",
+  "answer_sha": "d69929a071bac1ef2fa1d18e7f12b4d623074f5d7fcb6a02cb28417e2473012b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:13:20+00:00",
+  "finish": "stop",
+  "hash": "4b8f252599432fb7b6b873ffddab2a98ac1e2df7834231cd09cb9124c93b247f",
+  "key": "JS-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:13:18+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 553,
+    "total_tokens": 593
+  }
+}

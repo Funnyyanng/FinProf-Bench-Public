@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出结论依赖基准，且用假设压力检验，更严谨专业。\"}",
+  "answer_sha": "bab4ac93150bd9dd213a97ce057d508d59eaf8cc35afa4cf586fabe52f8f4665",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:19+00:00",
+  "finish": "stop",
+  "hash": "1ad10b94063867f225a6e609decdb2a96afd836fd85840e45f0e4578beaa377b",
+  "key": "YS1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:18+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 629,
+    "total_tokens": 657
+  }
+}

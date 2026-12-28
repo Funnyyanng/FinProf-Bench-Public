@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":14,\"c\":25,\"w\":\"结论基于资料未提供成交量数据，计算和推导均未依赖该数据，但替代解释和触发条件指向该数据的重要性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "954efbb01aab48a331f56380c9f12c383bb9b93d28d13565b537c397101a931e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:08+00:00",
+  "finish": "stop",
+  "hash": "f55710115afe8cec091db8dfa9c2da7253501bdc368e77cac8dc7c617038c84a",
+  "key": "n-XD2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:32:06+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 1604,
+    "total_tokens": 1686
+  }
+}

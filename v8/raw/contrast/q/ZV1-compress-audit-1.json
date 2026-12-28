@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出买老股不扩分母，而甲未明确区分老股受让与新发行的分母变化逻辑\"}",
+  "answer_sha": "a2ba7ff925aec871e8bf6df336b73e3544533bc6680b58f83bce4b3d974382d7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:57+00:00",
+  "finish": "stop",
+  "hash": "8d7abb2f054fbaa4299874c5e451ac9425fb3f9702ed699f66616ba322379102",
+  "key": "ZV1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:55+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 673,
+    "total_tokens": 713
+  }
+}

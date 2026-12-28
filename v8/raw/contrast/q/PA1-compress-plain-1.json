@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出额外协同需按比例兑现45%才能覆盖溢价，逻辑更严谨，分析更深入。\"}",
+  "answer_sha": "43605c6271fe0459160b7ae469a9a0c9591879c9f562de1b76bd5d9af99a41cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:49+00:00",
+  "finish": "stop",
+  "hash": "2a21e1bf284158643f6e4b508a7afa4892a6c146ad897b9f929e1e1505e5e33d",
+  "key": "PA1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 680,
+    "total_tokens": 716
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出永久授权增量更大，更直接关联收入变化，有助于区分客户扩张与订阅质量。\"}",
+  "answer_sha": "3951ffd270e6478a9c2beec24ea4f564e51dbd59b577445689c09ac2a0a6a97c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:50+00:00",
+  "finish": "stop",
+  "hash": "1bb75e60506c819919f43082283196692bc74302c69d76aa8f217799b5f1fcc2",
+  "key": "ZC1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:48+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 734,
+    "total_tokens": 768
+  }
+}

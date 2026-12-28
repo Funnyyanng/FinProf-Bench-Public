@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算得出净赎回3亿元，但未提供依据或解释计算逻辑\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "1fcf47814c1a93f8709749d6d799552cd423723141bd40e4c7cbc9d36db89c01",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:55+00:00",
+  "finish": "stop",
+  "hash": "9fb9d64793ba3b717249cd2696c0e6b4cf2a1cd6077d63e0b15f30febc366d1e",
+  "key": "ZU1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:52+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 879,
+    "total_tokens": 946
+  }
+}

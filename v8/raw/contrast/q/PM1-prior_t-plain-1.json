@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出单改八月不触发观察，符合规则且避免因果误读，分析更贴合委托要求。\"}",
+  "answer_sha": "d09512a58fb6612f61c73a793589e352303e4aa9bc9d8261dd71d4dc9566a1cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:11+00:00",
+  "finish": "stop",
+  "hash": "d1c106fefb23df713e7bb4c32aaf7201e81bcd9189f9fdc6d051e1cc5b697a2c",
+  "key": "PM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 585,
+    "total_tokens": 623
+  }
+}

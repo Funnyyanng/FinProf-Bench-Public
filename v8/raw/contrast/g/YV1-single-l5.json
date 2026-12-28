@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"通过计算确认图示与文本环比数据存在差异，并指出新增基金可能影响平均实缴额，为募资额增长判断提供间接支持但非直接证据\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "86c25ced7952cfc68a4017c660219a654702c75028cc7a7f54c0f7eec1d2b314",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:45+00:00",
+  "finish": "stop",
+  "hash": "398f75c066b5e5e65166516247d396d989d157032875931e363cbf4f7bced320",
+  "key": "YV1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:41+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 895,
+    "total_tokens": 986
+  }
+}

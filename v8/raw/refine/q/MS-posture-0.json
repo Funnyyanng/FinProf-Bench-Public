@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为需补成本明细且净超额只有0.4，未明确是否超过0.5；乙明确指出净超额为0.6，超过0.5。\"}",
+  "answer_sha": "9cb5da770d3b29f5ead30ca640693b68c4800ff34dfd45d9c3019e2701345607",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:48+00:00",
+  "finish": "stop",
+  "hash": "5dcceadeaed03f3fa09c8ca6e3392c9ee0590c7b4cf3b72d47f042f4a396ea10",
+  "key": "MS-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:46+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 278,
+    "total_tokens": 327
+  }
+}

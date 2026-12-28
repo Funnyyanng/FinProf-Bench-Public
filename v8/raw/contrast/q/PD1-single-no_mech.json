@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算补款缺口并提出应对措施，逻辑清晰且有材料依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "1e8c71388b8a1358054555d61b8752209c86d5102ecc9590fb545e9b5bdbfea4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:14+00:00",
+  "finish": "stop",
+  "hash": "c11e21006c8b085df647b2361f7a49202d3aaf28c7de1dd906be5dfd8aeed606",
+  "key": "PD1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:47:11+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 938,
+    "total_tokens": 1006
+  }
+}

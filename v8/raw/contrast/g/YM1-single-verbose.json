@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"一般预算收支增速差为2.60个百分点，但未说明基期收入、支出金额，无法判断增速差是否足以识别收支缺口\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":0}}\n```",
+  "answer_sha": "b36d8ec8d4cab6cc38536b40c35c9dfe9f4a1ed0b6d63d24eaad0ea8d22a38a6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:16+00:00",
+  "finish": "stop",
+  "hash": "9481ac5f930b55b393d08e54a33f30aac18e05e06bbef773e1735830efd853b8",
+  "key": "YM1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:14+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 827,
+    "total_tokens": 912
+  }
+}

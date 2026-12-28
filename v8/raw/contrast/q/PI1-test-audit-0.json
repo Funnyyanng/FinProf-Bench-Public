@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出具体检验方法，根据放行单决定是否取消补单，提供可操作的决策依据。\"}",
+  "answer_sha": "6839f705b15e0b9f70b7b29cdd0aee1e5df631d25b0e509e4ed411d9055fd28d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:27+00:00",
+  "finish": "stop",
+  "hash": "24914d5f16955e680ece2f97f518e50e8ce7b3f39b6118882816d993a9d70aae",
+  "key": "PI1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:25+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 714,
+    "total_tokens": 750
+  }
+}

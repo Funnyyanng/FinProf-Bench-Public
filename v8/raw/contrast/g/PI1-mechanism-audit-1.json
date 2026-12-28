@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出新线投产时间与认证时间差导致有效供给变化，乙未明确此机制影响\"}\n```",
+  "answer_sha": "d80c4f5d83292e3c0e03c3ab39efb36a7daf65e9af2dd55c47a3015e30c1f3cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:04+00:00",
+  "finish": "stop",
+  "hash": "815bcc401f412a8ead6d07ab3039d7ca79e05e56944cb14f6cdf6b67a1e52b93",
+  "key": "PI1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:02+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 670,
+    "total_tokens": 708
+  }
+}

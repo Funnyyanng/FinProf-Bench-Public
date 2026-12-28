@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能直接改变覆盖率，乙不能\"}\n```",
+  "answer_sha": "20df8b88b618f05fd14c9bd1911d33f9eefb74d44b4d0c31cc4e23bedcf2bdc8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:43+00:00",
+  "finish": "stop",
+  "hash": "862a56081cb134eb075b48231b39a87cc285c6229c39929ac2310c90b60ed0c0",
+  "key": "LF-west-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:41+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 447,
+    "total_tokens": 472
+  }
+}

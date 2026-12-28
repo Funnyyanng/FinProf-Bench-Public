@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算更准确，85%开工率与80%合格率相乘得8.64万吨，比甲稿的8.16万吨更接近缺口，更具说服力。\"}",
+  "answer_sha": "e9a7a5a67657d1dcef5b8be3a0785367793e4145ccb3022e8e4bfe1c82c8929c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:51+00:00",
+  "finish": "stop",
+  "hash": "5bb07cbab323aa996027045c736a31418e3319e4f7edf3013c590f613206c2ca",
+  "key": "ZI1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:48+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 724,
+    "total_tokens": 779
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":39,\"why\":\"甲明确指出回撤超出限制且无法通过降换手解决，乙仅提及回撤超出但未强调其不可逆性与限制性。\"}",
+  "answer_sha": "1a5bc8ae3134a848b30e3b1aa398caf02a168c9481a3d7888a42b236ced87936",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:08+00:00",
+  "finish": "stop",
+  "hash": "160835f7082daf29c68542bb3688673c50af655509f44a88b4ed9314bf931074",
+  "key": "PS1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:06+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2737,
+    "total_tokens": 2782
+  }
+}

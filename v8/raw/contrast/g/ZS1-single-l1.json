@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供执行成本数据，无法计算扣除成本后的超额收益，限制了对策略有效性的判断\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "62ec651c2f1861f8af9f66a0c30f54d72cf005f88061a6e736f10977ae0ca20f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:52+00:00",
+  "finish": "stop",
+  "hash": "7f118e036416b50d739a1077b9150b077a5088f84130fda6c854d278fd215366",
+  "key": "ZS1-single-l1",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:50+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 772,
+    "total_tokens": 848
+  }
+}

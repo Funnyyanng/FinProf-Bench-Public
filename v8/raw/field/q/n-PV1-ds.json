@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":10,\n  \"b\":17,\n  \"c\":17,\n  \"w\":\"稿件通过逐月测算明确断点时间及累计缺口，但未充分说明为何五月末缺口需事前补资，仅依赖[S3]约束而未验证其适用性。\",\n  \"f\":2,\n  \"r\": {\n    \"机制\":2,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "118f6357567e39f9d684afde2a32e66480a04e1c8cb3636054077e8b92d1a40b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:51+00:00",
+  "finish": "stop",
+  "hash": "faef1ece6343547526dc38a260e8356ad2e043676d021e0fa98a9201f4bec6b9",
+  "key": "n-PV1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:44+00:00",
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 3228,
+    "total_tokens": 3350
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"日元升值与日股上涨连乘方向相反，但未给具体数值对比\"}\n```",
+  "answer_sha": "7a05cf98d5f85552ffb8e6da51a4f32e1ec51b76c1f0cc760e5d78e5d59ee46e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:19+00:00",
+  "finish": "stop",
+  "hash": "17ac8d34f1fb1ab9004c32e9273e591ef5aa0329c640fd7d7fcbddc6df760a3a",
+  "key": "TS-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:18+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 321,
+    "total_tokens": 351
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"指出基期缺失导致无法判断差额方向，支持结论限制\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "7dcc6326a8f2d76c78451006098bf62ae711f0b9506273b9db76d201e027a299",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:05+00:00",
+  "finish": "stop",
+  "hash": "245c7f8b242113fced944d3a7f9be20d649f5295e26a3bc5cee3399c090554f3",
+  "key": "YM1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:02+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 846,
+    "total_tokens": 910
+  }
+}

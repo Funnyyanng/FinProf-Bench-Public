@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"资料仅给出行业和基准的绝对收益差，稿件通过计算调整后残差转负，支持控制市场项后选股贡献的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "441dd7c4966ed47feccb0f3a5fa59741426a3b4f5a62edf4ba4730082601c643",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:33+00:00",
+  "finish": "stop",
+  "hash": "8facedf9d91e26ce60b7aaf84b7f37c459ee8c203cea00ed616ca60679b93bb5",
+  "key": "YI1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:31+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 856,
+    "total_tokens": 942
+  }
+}

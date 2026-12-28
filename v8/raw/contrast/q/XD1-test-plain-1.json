@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿通过核对逐笔数据验证净增仓有限，更准确区分成交与新增敞口，分析更具可信度。\"}",
+  "answer_sha": "9180830dbf5bc332be30800731c9853a5a07dd1ff7290e54c2e0bb7741c7c284",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:55+00:00",
+  "finish": "stop",
+  "hash": "40da4ac9e3797fcfa414b777d289f52f368684f47c3e629bf4660b68497e1d3d",
+  "key": "XD1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 690,
+    "total_tokens": 730
+  }
+}

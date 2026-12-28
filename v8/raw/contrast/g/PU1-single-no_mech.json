@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"通过改变风格贡献假设，展示了残余贡献可能从正变为负，从而影响选人判断，体现了机制和推理的强度\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "607c158797e84e91afbc73a03e1a25d45fbe7536560bdf93b9557c1b7b59617b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:47+00:00",
+  "finish": "stop",
+  "hash": "80b3f7e03b2413a0cc483c930314e5f65c655b1ed81c13752a54e12cbb66baae",
+  "key": "PU1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:45+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 854,
+    "total_tokens": 936
+  }
+}

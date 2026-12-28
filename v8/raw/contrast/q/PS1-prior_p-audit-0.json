@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体检验条件，明确需复测净超额与回撤，符合委托要求的新增分析与压力检验。\"}",
+  "answer_sha": "b2e5c6e0300040a3b4eb8521037dad868d226ee676c9cabef8da2c81d38b9863",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:20+00:00",
+  "finish": "stop",
+  "hash": "15969eb9b547128abf07932c22b0f9f6025df4b05fab771aa2b8abe210c59328",
+  "key": "PS1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:18+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 590,
+    "total_tokens": 628
+  }
+}

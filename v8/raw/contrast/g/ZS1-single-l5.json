@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"单位成本对净超额的影响计算直接支持结论，但未考虑高波动日的影响限制结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "42ec549c584f96d46fdd19ad61b1752b5ead3a3d190b97a68b9c97faeeded91a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:45+00:00",
+  "finish": "stop",
+  "hash": "15005b87ead564b3e62df8c89781ba13d76c3dbb736862fa9e27aeec48756040",
+  "key": "ZS1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:43+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 888,
+    "total_tokens": 963
+  }
+}

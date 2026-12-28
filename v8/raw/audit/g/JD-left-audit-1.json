@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"波动率参数上移仅由曲面变更引起，能区分其余解释\"}\n```",
+  "answer_sha": "f7ca0284dc4572d48246e2f972281883b2f33d9b0129aa1ca9bf99345d83764a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:52+00:00",
+  "finish": "stop",
+  "hash": "245bf7c5898a0d977d6696d8daa217811a20b5fe93542aa862780dd53f0c9b1f",
+  "key": "JD-left-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:14:50+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 539,
+    "total_tokens": 571
+  }
+}

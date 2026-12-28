@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":80,\"v\":30,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使现金余额达边界值，可改变事件结论，甲路径未达边界值。\"}",
+  "answer_sha": "95c634f7298db07ce1b307426ea2a7eeaada38480007937402fdebde4a8d0cff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:06+00:00",
+  "finish": "stop",
+  "hash": "fcc5671b0688806bfd274b787f2d7665a9be68b40cd9498e4452afd28199ce1c",
+  "key": "HV-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:20:03+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 453,
+    "total_tokens": 496
+  }
+}

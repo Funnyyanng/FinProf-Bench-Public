@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":36,\"why\":\"乙稿补充分析中关于债务支出的处理未体现对核心问题的深入分析。\"}\n```",
+  "answer_sha": "f899e213140dbb21dbcac966ab36a098bbf53ac49feb6b40c8e6f2ffb2f4f318",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:29+00:00",
+  "finish": "stop",
+  "hash": "efd77a3269b883da138f4dbccfa42de3c428d6f1c1c65fa4439d94dbcc7aa3de",
+  "key": "PF1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2706,
+    "total_tokens": 2741
+  }
+}

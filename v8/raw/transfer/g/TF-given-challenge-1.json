@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿直接计算差值，甲稿附加限制条件\"}",
+  "answer_sha": "b38b9c8dbc32d8b8c333dbb7e49d4e8307e9e773efc93593c38a2851799d1b9c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:24+00:00",
+  "finish": "stop",
+  "hash": "3dd34f0f2372cc6d20d1dff6e41d558a03fa50229639fe1fd02f9658e08dbf2b",
+  "key": "TF-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:22:23+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 450,
+    "total_tokens": 475
+  }
+}

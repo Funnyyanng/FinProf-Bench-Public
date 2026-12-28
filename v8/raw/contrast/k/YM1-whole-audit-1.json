@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":32,\"why\":\"乙以基期收入100、支出90复算出本期仍盈余7.71元，新增方向不唯一的反例；甲仅重复已知增速。\"}\n",
+  "answer_sha": "b6523da8f73235bda8121f391d9ab35ba9ae84df12e8be6d9ebf48956934b884",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:59+00:00",
+  "finish": "completed",
+  "hash": "3e7724d3e0eef2a627e3db5aa206550514b421502ef374f2c331d9e30f470a57",
+  "key": "YM1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:51+00:00",
+  "usage": {}
+}

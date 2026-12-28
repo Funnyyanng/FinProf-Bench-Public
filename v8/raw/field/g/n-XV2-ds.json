@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":9,\"b\":21,\"c\":34,\"w\":\"计算依赖S1和S2的增速差，假设口径一致，结论为平均募资额下降约9.8%\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "577eaa9148c1334ac6adf95ff9c002be75a09fa774ddc56354be470ad55d7e79",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:07+00:00",
+  "finish": "stop",
+  "hash": "38a7fff021d3c49eedddae4f5522e860f1bd5645118a9b427528e1072cd5d3a0",
+  "key": "n-XV2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:40:04+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2048,
+    "total_tokens": 2130
+  }
+}

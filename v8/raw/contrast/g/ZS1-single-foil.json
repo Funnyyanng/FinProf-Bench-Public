@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"单位成本对超额收益的影响计算明确，但未考虑交易次数变化对信号暴露的影响，也未明确停止准入的具体波动日标准.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "258f1bb15fa969094e707c79605181b9645cc1011d978d1aaa2cd25b259953b9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:06+00:00",
+  "finish": "stop",
+  "hash": "7b0a72b0335bb0fb1946d428968f3f6952317ba6cdd0bd4d8b6eb32796b2c747",
+  "key": "ZS1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:04+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 891,
+    "total_tokens": 974
+  }
+}

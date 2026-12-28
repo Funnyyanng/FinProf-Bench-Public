@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确反推出前周200公斤规格相对标猪的溢价为1.06元每斤。\"}",
+  "answer_sha": "1cd038a53d5d43468c25d2e3d71040564d8402efdb4cd0e3a4610f7d8910322c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:19+00:00",
+  "finish": "stop",
+  "hash": "4d74e6658f036b28131601d9c79c34873d5db1e6aec9e1d30fe80b1521f4eeea",
+  "key": "43573406bf19",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:00:18+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 586,
+    "total_tokens": 617
+  }
+}

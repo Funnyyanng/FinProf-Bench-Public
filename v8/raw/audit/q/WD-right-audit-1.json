@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出费率不变可区分解释，甲未区分不同成因对费率的影响\"}",
+  "answer_sha": "14d77ae9a7b927b6324c10199da95671f15421975ff1cbf1cc29479be0debe3d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:59+00:00",
+  "finish": "stop",
+  "hash": "0a483d72c92407d1397089032791eaa8462e65f02d12b489406279a6ec756b40",
+  "key": "WD-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:27:57+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 559,
+    "total_tokens": 589
+  }
+}

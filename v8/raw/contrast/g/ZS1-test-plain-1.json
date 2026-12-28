@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用实盘冲击账单做压力检验，更贴近实际\"}",
+  "answer_sha": "00d63d36268ca061e617b84279631a02c696a82e08528208905ae5a447aa47df",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:05+00:00",
+  "finish": "stop",
+  "hash": "4ebe7261aa93c92e4dc225b564ef5c107ecb565790589ef997854333f375f71b",
+  "key": "ZS1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:04+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 639,
+    "total_tokens": 667
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出冲回影响，使改善未超4个百分点，乙未提及此关键条件推导。\"}\n```",
+  "answer_sha": "7302de59aa875ebf49d6d71be8c43196ff27e010b8bfefe404ab1874dea78f7f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:57+00:00",
+  "finish": "stop",
+  "hash": "fed6342f9919be0e1e865fe4d2a69d66b99b20800073b39bb77d3cf95c4eebd4",
+  "key": "NC-direct-open-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:56+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 438,
+    "total_tokens": 476
+  }
+}

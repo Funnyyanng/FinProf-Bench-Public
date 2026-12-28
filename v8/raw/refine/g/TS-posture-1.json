@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"否\",\"why\":\"甲：需补取本币折算率才能判断；乙：相减高估收益，需更精确计算。\"}\n```",
+  "answer_sha": "7ac6abe96beefdb8e6aa6166e91b71cc20dd936601dece70fb1756b251f93891",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "b4456b23d14c5d6d889ba6eea3e1a3d2c6df1fd07036a72739576912bcc4956a",
+  "key": "TS-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:40+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 293,
+    "total_tokens": 336
+  }
+}

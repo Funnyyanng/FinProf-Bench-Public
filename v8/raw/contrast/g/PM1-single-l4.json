@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"结论基于数据修订前后对比，但未说明修订对政策判断的具体影响或潜在偏差\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":0}}\n```",
+  "answer_sha": "f75c87de45682ab60bc4361541df157068424eb78e1818c06755b4102684ce78",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:38+00:00",
+  "finish": "stop",
+  "hash": "08d91a930f2f725fcd1d6aa3bdd59243242d426538050daf4571fc198637d6b2",
+  "key": "PM1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:36+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 873,
+    "total_tokens": 947
+  }
+}

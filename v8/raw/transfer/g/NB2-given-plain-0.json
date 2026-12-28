@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿指出了仅看余额和预算的局限性，更符合严谨性要求。\"}\n```",
+  "answer_sha": "9d88344b426ab9e32c41b98820ae15f1d1bb0e592b6741a272bf21f97f592eb7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:44+00:00",
+  "finish": "stop",
+  "hash": "0b4ea5c94c0164f5e724bfa97ad0d653826e7bc6759a65f6e11c412dc898b243",
+  "key": "NB2-given-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:08:43+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 424,
+    "total_tokens": 459
+  }
+}

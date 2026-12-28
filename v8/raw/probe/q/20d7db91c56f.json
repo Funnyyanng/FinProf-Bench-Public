@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[7],\"why\":\"原文明确指出1至3年组与3至5年组加权发行票面分别为2.61%和2.55%，两者差值为-0.06个百分点，即3至5年组低6个基点，符合问题中要求的量化推论。\"}",
+  "answer_sha": "894f19ef606339997983d9a71be89d6ff6d8bf787436207aa942aa544685a6d3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:02+00:00",
+  "finish": "stop",
+  "hash": "5663438b288a309aa65bfb51dec6c8eb32f210a617629289a9444980549752fe",
+  "key": "20d7db91c56f",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:58+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 834,
+    "total_tokens": 905
+  }
+}

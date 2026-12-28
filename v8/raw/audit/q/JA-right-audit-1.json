@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅计量期重估会改变可辨认净资产估值，能有效区分其他未排除的解释。\"}",
+  "answer_sha": "466d70bc67f3af18c41f44b9720fdd64ddf362690d50203eaddd7ec6da0a28ea",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:04+00:00",
+  "finish": "stop",
+  "hash": "a1dd2d17ee0252e799cbc09ff8be060b2fbcbf11df7d2747f185b2eab311a359",
+  "key": "JA-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:02+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 572,
+    "total_tokens": 608
+  }
+}

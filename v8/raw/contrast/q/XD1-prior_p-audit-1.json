@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出通过逐笔数据检验净增仓，更符合区分成交与持仓的实质要求。\"}",
+  "answer_sha": "eac4408f8139a56efa262b3a40daeefbf3201b6c6a4d3462f389204b911cf89e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:35+00:00",
+  "finish": "stop",
+  "hash": "5c5f6baeeb27d8995af81c9b5f450715b0231f6a05ef203480c55ac9205c84f8",
+  "key": "XD1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:33+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 557,
+    "total_tokens": 590
+  }
+}

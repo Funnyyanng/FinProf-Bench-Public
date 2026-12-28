@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指明低市场暴露影响，避免混淆风险敞口与选股贡献。\"}\n```",
+  "answer_sha": "fb311146cf8a13b4d7f454560e710d83b6cfd02e1d8213a10caf259d78f87d6c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:08+00:00",
+  "finish": "stop",
+  "hash": "d797f58ae3b589c7bc85fdf234fbf1b50aaf8cf96678fd177152799fe9e8e45c",
+  "key": "YI1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:08+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 603,
+    "total_tokens": 638
+  }
+}

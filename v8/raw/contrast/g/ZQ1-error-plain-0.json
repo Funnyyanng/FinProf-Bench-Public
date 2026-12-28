@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的敏感性复核结果更稳健，剔除最高值后相关方向未反转。\"}\n```",
+  "answer_sha": "95d9d9c07da1b68770cc2304820f8a9517488d23e3d264dfd8ce19f735e5d2be",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:43+00:00",
+  "finish": "stop",
+  "hash": "5c2690ffefda4417af91607262909ca9959db069073c467ab150016112d5a6dd",
+  "key": "ZQ1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:42+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 717,
+    "total_tokens": 751
+  }
+}

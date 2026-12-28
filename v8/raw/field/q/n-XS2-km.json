@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":19,\"c\":27,\"w\":\"稿件正确计算了当日收益差，但未说明长期风格占优需多日数据验证\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "2f03dc3407b0c54c16a759e71f339a24c17e1adafcbd6d5f2eab75ecb740a527",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:17+00:00",
+  "finish": "stop",
+  "hash": "3b2a084d90b047028440a85a83804aa88624cab39402dee1f3183616c1998b15",
+  "key": "n-XS2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:14+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1725,
+    "total_tokens": 1797
+  }
+}

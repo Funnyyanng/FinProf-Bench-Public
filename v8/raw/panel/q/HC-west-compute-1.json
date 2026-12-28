@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":98,\"v\":84,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使可用现金低于门槛，而甲路径未明确影响数值，故乙决定事件结论。\"}",
+  "answer_sha": "f12b9494ec20b30fc39f01dd3b881ba749fb1c7acf18492d9e8ddeae9948b279",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:18+00:00",
+  "finish": "stop",
+  "hash": "c7b05a24b2e0dcf6e459e6a2fb776b171083fa558ffca8abea3627bff9dca92c",
+  "key": "HC-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:04:14+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 470,
+    "total_tokens": 514
+  }
+}

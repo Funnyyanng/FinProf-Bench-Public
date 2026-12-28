@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"S2和S3提供了关键证据，但S2的回款周期延长和尾批发货跨年可能掩盖真实需求变化，S3的确认条件限制了动销计算的准确性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "299b86097ddf6a92c70733f788dec8cfee4cc73cfcaf03c472327e98f3f4f972",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:39+00:00",
+  "finish": "stop",
+  "hash": "fb735393d3aa2274630303c40c122fa0037fdecb28c6e19addd6ae95e561b77a",
+  "key": "PC1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:37+00:00",
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 919,
+    "total_tokens": 1014
+  }
+}

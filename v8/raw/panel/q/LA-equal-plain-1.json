@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出留存率对净现值的影响，更贴近题设定义，分析更具针对性。\"}",
+  "answer_sha": "5775d8e898d1e0d1ef598e9130d35dc4e0bbce0b4a1ec98ddd6533ae960f46e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:41+00:00",
+  "finish": "stop",
+  "hash": "f3fc13a6f61d570e06806fca7bd73a16235caa96db47c162a4e84307b5922004",
+  "key": "LA-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:39+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 486,
+    "total_tokens": 519
+  }
+}

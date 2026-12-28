@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出原持股价值60亿元，区分了原持股与新增权益，避免重复计量，分析更清晰。\"}",
+  "answer_sha": "40784bac1513a64db23b511b0fe5ec813f8cccdf8d7503d3753c0a72f05facf9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:55+00:00",
+  "finish": "stop",
+  "hash": "e7744dac7088abe7aa35c13672b38c2025eee7a462bb821e500727744666a758",
+  "key": "ZA1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:53+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 720,
+    "total_tokens": 758
+  }
+}

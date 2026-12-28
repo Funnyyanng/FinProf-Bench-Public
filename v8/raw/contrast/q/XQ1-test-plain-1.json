@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出样本外成本差持续大于毛差的切换条件，补充了实盘决策的关键假设，增强了分析的实操价值。\"}",
+  "answer_sha": "e5380bef1222927e12c9be9809a4910b72bae7cc0521eb5e5337acd592b61af0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:57+00:00",
+  "finish": "stop",
+  "hash": "0b9d441389889132b67785dc7aa4d752a8082a4e3aee4779b4571919d023a141",
+  "key": "XQ1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:55+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 676,
+    "total_tokens": 718
+  }
+}

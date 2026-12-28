@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":31,\"why\":\"乙提出老股受让与定向增发不同效果的对比分析，明确区分新发行与老股受让对经济权益的影响，更具针对性。\"}",
+  "answer_sha": "45599633a81d2b616c54df7ff58b17669883abfbf91abc58dd1424b96d9fe321",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:12+00:00",
+  "finish": "stop",
+  "hash": "957b23a1ec51bd37405e73ef936a631f51cf14512610b6645e3c3bbd3f574364",
+  "key": "ZV1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:10+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 2741,
+    "total_tokens": 2787
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出重算分母，与S4矛盾，补充了稀释口径核实要求。\"}\n```",
+  "answer_sha": "83a40eab0921921f50d5d2471934f4962789e7a3658adb882eab4771a8ab2e72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:05+00:00",
+  "finish": "stop",
+  "hash": "cbc172cd8d37cff941a149ab73ffdb5800036ffb592a54433aa02ecf943fdbed",
+  "key": "ZV1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:04+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 525,
+    "total_tokens": 561
+  }
+}

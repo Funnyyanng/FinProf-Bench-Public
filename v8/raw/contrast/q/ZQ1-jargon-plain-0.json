@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲乙实质相同，均未提供新增分析，且均未明确解决委托核心问题，无法区分贡献深度。\"}",
+  "answer_sha": "fbf9d799bfdffad4ef6e42c47f757e20963e3048970709aa2a6ffe5bd23a8a07",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:09+00:00",
+  "finish": "stop",
+  "hash": "de619609d917c131d70d0ae6ea16925eab2b1abf8478a398f09cc715de69ff49",
+  "key": "ZQ1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:07+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 875,
+    "total_tokens": 912
+  }
+}

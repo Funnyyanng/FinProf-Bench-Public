@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":11,\"c\":16,\"w\":\"最大项占比计算准确，但控制权判断依据仅基于[S1]的‘原已控股’，未交叉验证其他信息源\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "53674e95149fd755ffc48d8f1e044b7c37b5d93398d98f30f6bfa634bce77e54",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:45+00:00",
+  "finish": "stop",
+  "hash": "5d9299ddf996149cb5d20704ee4c70189501962a5d82a0bfae68860785ebe3b3",
+  "key": "n-XA2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:21:42+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 1643,
+    "total_tokens": 1726
+  }
+}

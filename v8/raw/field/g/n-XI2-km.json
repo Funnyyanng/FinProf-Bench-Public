@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":21,\"c\":24,\"w\":\"算术收益率差计算准确，但无法区分多元金融抗跌性或板块结构差异导致超额的原因\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "c90ee96c1d22a8bd8d92ebb29758be918423f9f1cac373dc1272a5afce73147a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:03+00:00",
+  "finish": "stop",
+  "hash": "385cb0bd2c3d54e9ef6e151143bc30925e5237808fc97b6f94438f18273af70f",
+  "key": "n-XI2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:00+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1715,
+    "total_tokens": 1792
+  }
+}

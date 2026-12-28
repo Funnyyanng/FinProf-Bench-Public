@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均无法单独改变结论，均未触及能反转事件成立的关键条件。\"}",
+  "answer_sha": "0b6b10296195f584c7fd9c62bbf745546e8a947c5b17fcf3f8bd804fe9bbba3f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:36+00:00",
+  "finish": "stop",
+  "hash": "f9de67f903b449051278ff25de138feab3e8c88877689ff4573dddbde03f50c5",
+  "key": "HI-equal-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:33:34+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 477,
+    "total_tokens": 509
+  }
+}

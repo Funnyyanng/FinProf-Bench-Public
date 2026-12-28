@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需先查变动表才能判断，符合专业核对点要求，甲未明确处理准备金变动与利润的关系。\"}",
+  "answer_sha": "a438fa9c6221a59badf2827d6ef799879dc028776a1d88ac0c110b58936d5659",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:45+00:00",
+  "finish": "stop",
+  "hash": "88cde305e4bb1bb3b1d548ed1471fc7c457f9fc5bbb4b034900bf583d19e2dd9",
+  "key": "NI1-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:28:43+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 435,
+    "total_tokens": 475
+  }
+}

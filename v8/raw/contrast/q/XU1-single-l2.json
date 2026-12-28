@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过相减得出其余类别净流入90亿元，但未说明为何股票型ETF净流出能抵消其他类别净流入，缺乏机制解释。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "f4a040022a7f6583b557ceae93a8864161eeeb4e6a05d62574588ff4560ef532",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:00+00:00",
+  "finish": "stop",
+  "hash": "67f36bac505f699070dde0e531e9fedef7358f6a9113578ebfbb2ce4d530719f",
+  "key": "XU1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:56+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 812,
+    "total_tokens": 896
+  }
+}

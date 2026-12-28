@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确区分观察触发与政策反应，避免误用修订数据，分析更严谨\"}",
+  "answer_sha": "0e5ca7942fef00e899de70ec9a8df60b4c6263fcc23427ba01f76dce98b117e2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:45+00:00",
+  "finish": "stop",
+  "hash": "85c3fbc91b177b9e761fad24554e8a7471e804bb44457be849bb1f8a5f6ae40e",
+  "key": "PM1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:44+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 706,
+    "total_tokens": 736
+  }
+}

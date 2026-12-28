@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出商誉减值损失信号唯一，能有效区分剩余解释，而甲未明确信号与成因的对应关系。\"}",
+  "answer_sha": "67b131695bb68f1a6824a0a8f247961a13325e840d1398107b6bdc7ec14853b1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:18+00:00",
+  "finish": "stop",
+  "hash": "f8092425d12e119e733ad6bbd83b4f6b9959cbd6e9b1e35afb88ff88c4382015",
+  "key": "JA-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:44:16+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 572,
+    "total_tokens": 611
+  }
+}

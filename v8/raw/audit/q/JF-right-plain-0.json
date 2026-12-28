@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分行权日与调仓，甲未明确区分解释间差异\"}",
+  "answer_sha": "84806db670d76ab5ddbe8b202d0e6fee9da68b8a7640f824fb30d5c151f38264",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:10:41+00:00",
+  "finish": "stop",
+  "hash": "238c91464884b0c209bc86b2db0837a698b74bbabc00ca6c136e1f07b5de3868",
+  "key": "JF-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:10:40+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 558,
+    "total_tokens": 589
+  }
+}

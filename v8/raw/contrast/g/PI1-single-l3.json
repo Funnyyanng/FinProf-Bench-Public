@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"新线投产时间影响其当年有效供给，但文中未给出具体时点对全年缺口影响的分析\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "617a55ce202fa03fcc8a60986ca933f8ef29ee081c22d4f7248849392dce9ab9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:03+00:00",
+  "finish": "stop",
+  "hash": "f83ab15c1bc4937f30b234b7c610b3d3f92e204b69cc8ca8dfa73b43fd55f374",
+  "key": "PI1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:02+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 842,
+    "total_tokens": 919
+  }
+}

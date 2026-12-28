@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"上年各季实际产出等额，但第四季同比4.5%无法确定全年增速是否达5%。\"}",
+  "answer_sha": "24086f1f04b694953444dff7f01bfd557541989730f8244b4e93635d9147abd4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:30+00:00",
+  "finish": "stop",
+  "hash": "e25cffcf2acf0cbbf3c550ec43d2b01fca36ecb03bba9e3b99895d90b1eeeb4a",
+  "key": "TM-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:28+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 321,
+    "total_tokens": 354
+  }
+}

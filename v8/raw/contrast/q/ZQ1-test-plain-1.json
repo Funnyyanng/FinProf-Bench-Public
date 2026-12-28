@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲乙实质相同，均未提供新增分析，且均未明确解决委托中关于复核门槛和继续跟踪条件的核心问题。\"}",
+  "answer_sha": "53fea6f73ef5ded723a2566dd17246005810678a82ed1f7f118721a1d81d34f8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:18+00:00",
+  "finish": "stop",
+  "hash": "6d7c7d239eebd6dcb917c92e59a1e2d7102174583c4ed3943e3000911b1e15bd",
+  "key": "ZQ1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:16+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 780,
+    "total_tokens": 821
+  }
+}

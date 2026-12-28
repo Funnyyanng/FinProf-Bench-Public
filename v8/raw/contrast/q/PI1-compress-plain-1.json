@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分了准入时间与交付条件，分析更严谨，对订单安排有直接指导意义。\"}",
+  "answer_sha": "c9265153f544d0390e7488aae0ccd91a17af1290a079ed9e0f1b055a6354e9a9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:59+00:00",
+  "finish": "stop",
+  "hash": "cefb19ed5b317b615769ba6edb54de3c00d6de0596b6dca764fd5108f58365c5",
+  "key": "PI1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:57+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 684,
+    "total_tokens": 718
+  }
+}

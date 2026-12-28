@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能直接验证订单要求是否满足，乙不能\"}",
+  "answer_sha": "6b76bad356e3ef780d3cebef169b59de6335f5dd91f93fa928dc277f6d85dc37",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:17+00:00",
+  "finish": "stop",
+  "hash": "2c8eb94da0305193a4df730542d954984d6d726f1881ba663519eabebe897370",
+  "key": "HI-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:59:16+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 435,
+    "total_tokens": 459
+  }
+}

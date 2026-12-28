@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅收入若维持上期水平，总收入会更高，揭示了订阅质量下降对整体收入的负面影响，甲未提及。\"}",
+  "answer_sha": "277d969b2de53b8cba55fc15348d4b5cc5c4d233712b24080e0b85597bcb7791",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:08+00:00",
+  "finish": "stop",
+  "hash": "05caafd728c8537936c789653489814e69d825f9d353da073a3356bc295a201f",
+  "key": "ZC1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:06+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 737,
+    "total_tokens": 778
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过引用S1和S2数据进行计算，但未明确指出具体计算方式或假设，缺乏可核观察区分机制。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":2,\"证据\":2,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "e73fa7c2fab5cb5be3bd0fcb8d409786e62f5afa74b4e728102e60130d006274",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:41+00:00",
+  "finish": "stop",
+  "hash": "41b1feb2bb628d7f5d222f080abca9b50b9ae8607f0321403678d5467dd4bb61",
+  "key": "PU1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:38+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 912,
+    "total_tokens": 991
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出全局视角与系统性分析框架，更符合委托对综合判断与长期趋势的要求。\"}",
+  "answer_sha": "89b917c94d851130e76fe4d6945a17705a09f1f4ea992478fdad30574e9099c5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:19+00:00",
+  "finish": "stop",
+  "hash": "37492c96139e7db7bb9a6857d673ee15368c419a9d163e0cbba984a92d119015",
+  "key": "PC1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:17+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 838,
+    "total_tokens": 872
+  }
+}

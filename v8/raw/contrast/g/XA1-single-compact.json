@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"通过全资子公司持有购买载体70%，载体拟取得韩国标的85%的股权，按比例计算穿透权益为59.5%，但存在外部股东分益和优先权情况，影响穿透权益判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "90e27074ad3f42bb58795265013de24d638b020e7dba409c18ef78350282d5a4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:45+00:00",
+  "finish": "stop",
+  "hash": "9a37a2195703d94a0e1ba7464a91660f5ab18ed06dead9628ac12836279a48f2",
+  "key": "XA1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:41+00:00",
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 788,
+    "total_tokens": 886
+  }
+}

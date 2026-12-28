@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"被动抛售会因赎回而消失，经营恶化和估值源切换不会，能区分解释1与其他解释。\"}\n```",
+  "answer_sha": "6f91c62df87d7354de8535223cfa622e58bc8d17b6b70e84d65251827d407714",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:35+00:00",
+  "finish": "stop",
+  "hash": "5fdb6438feba0686786edfa6e23966f3f81b2d6da006e193b5634d235f2d2865",
+  "key": "WF-right-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:03:33+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 531,
+    "total_tokens": 573
+  }
+}

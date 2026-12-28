@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少第一季经常性归母净利数据，无法计算改善幅度。\"}",
+  "answer_sha": "b8d62150a9336797d617b25001872601b132105fa502c0a8d6dc1e10d6822577",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:33+00:00",
+  "finish": "stop",
+  "hash": "b8e79321e7197f58d0f0ae62ad2db40732791622c00f2fc8eacda55022b28c33",
+  "key": "TC-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:32+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 339,
+    "total_tokens": 363
+  }
+}

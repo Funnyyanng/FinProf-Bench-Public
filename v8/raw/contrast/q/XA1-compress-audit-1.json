@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出穿透比例变化的条件及影响，提供可改变行动的检验，甲未体现\"}",
+  "answer_sha": "0b9a6cac9515d64ca2bd6f098052478ee9cac3ceeb3f2f5a89ffde07653c96cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:38+00:00",
+  "finish": "stop",
+  "hash": "59f35c849ab37e59770ed1dd319d59b5f4a8e588a501d48d8880654bea3137ab",
+  "key": "XA1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:37+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 606,
+    "total_tokens": 639
+  }
+}

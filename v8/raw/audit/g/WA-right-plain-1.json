@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"股份回购注销改变股数，成本协同与资产处置不改变，能区分解释\"}\n```",
+  "answer_sha": "6723e54ec373fcbecd69219205b3a1e4e251453772a4828c9d60acd51031198e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:13:44+00:00",
+  "finish": "stop",
+  "hash": "b9779b1ac4cc09a1aaaa7d57c7a907012dae54d5d84826b1f2ee4c3f40e972d4",
+  "key": "WA-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:13:43+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 512,
+    "total_tokens": 547
+  }
+}

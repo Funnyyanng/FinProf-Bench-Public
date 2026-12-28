@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出备选样本权重与监测样本权重不同，质疑乙的计算基础。\"}\n```",
+  "answer_sha": "c75b0d4558cbd69cd80e7d5305c174a529528ed2e1375633c056433d8379d4d6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:44+00:00",
+  "finish": "stop",
+  "hash": "041fab7eb26b373193378e57e05744b92e47ba5d806053349b3c6ce536227fd4",
+  "key": "NM-direct-open-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:43+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 433,
+    "total_tokens": 467
+  }
+}

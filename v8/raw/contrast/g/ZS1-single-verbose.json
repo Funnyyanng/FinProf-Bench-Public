@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"单位成本与超额收益直接相关，但未考虑换手率对成本的影响，也未区分固定成本和换手成本对总成本的影响，限制结论准确性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "f366aa549e9982b72d8840f4a9eb13f38c3f7d3978c837635f89915c33d867b5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:17+00:00",
+  "finish": "stop",
+  "hash": "9f9fb78f9aa6248fb41fbc6608b8afaf565e2c3cb18bb504942ca08072b2995e",
+  "key": "ZS1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:15+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 859,
+    "total_tokens": 948
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲基于毛超额判断，乙指出需考虑成本且信息不足。\"}\n```",
+  "answer_sha": "2ccd8c9366cd7ee5a4b0c63aa6e2a110af0c78fb8f403989d082fd296233484e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:46+00:00",
+  "finish": "stop",
+  "hash": "35791777ccfb936105130971e9866b003f414545442f7571773a38a725a075dd",
+  "key": "MS-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:45+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 262,
+    "total_tokens": 294
+  }
+}

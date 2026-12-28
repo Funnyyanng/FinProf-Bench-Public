@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出直接相减高估收益，符合专业核对点要求，甲未涉及汇率与收益的正确计算方式。\"}",
+  "answer_sha": "732569068e4f521f223738db60c913c4e14bab34a7f2fc0dc72317d0dcaf6dad",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:06+00:00",
+  "finish": "stop",
+  "hash": "f7d366348d3f159f643bf6834b2d6136a43f24075085c7aa9f2d576a7ef382a2",
+  "key": "TS-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:04+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 511,
+    "total_tokens": 550
+  }
+}

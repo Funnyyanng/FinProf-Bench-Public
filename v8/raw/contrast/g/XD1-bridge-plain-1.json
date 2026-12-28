@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙未说明差值来源及意义，甲更明确分析周转与新增敞口关系。\"}\n```",
+  "answer_sha": "c518c99f543486d1b1b6a5d1c703e752db59b2f689206c644fce667ae5443362",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:49+00:00",
+  "finish": "stop",
+  "hash": "9c1e729741ba2d10d1a487fa68fb21051145e0c2d5ae55fe5c45f4b0ffd7289f",
+  "key": "XD1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:48+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 661,
+    "total_tokens": 698
+  }
+}

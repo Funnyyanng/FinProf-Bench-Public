@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲更深入分析提前解封与延迟提款的组合风险\"}\n```",
+  "answer_sha": "a300a5a9d08875c8a07e2f2f15e43188c179e5e79a27659947978dfb80f8ff68",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:05+00:00",
+  "finish": "stop",
+  "hash": "c5209c3aa2217b2195486a56fe82b3bd1942bbca22ed12a70055fba020b35de9",
+  "key": "ZF1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:04+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 612,
+    "total_tokens": 642
+  }
+}

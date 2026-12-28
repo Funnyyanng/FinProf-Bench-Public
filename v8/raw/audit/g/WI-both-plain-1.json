@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"同店成交笔数能更好区分需求回升与库存增加。\"}\n```",
+  "answer_sha": "10fbc878e54687e071fcd055f45c4e98fc801aa28d788970a4503e0bf31607e8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:53+00:00",
+  "finish": "stop",
+  "hash": "782ee3f3f12fffd7364bd8454aefe619d5c7ca92b8d98ea730241b5bc0188f77",
+  "key": "WI-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:03:52+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 515,
+    "total_tokens": 546
+  }
+}

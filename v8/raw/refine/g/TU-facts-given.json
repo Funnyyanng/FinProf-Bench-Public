@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"未提供指定单一比较对象，无法计算差值。\"}\n```",
+  "answer_sha": "e99d888bc7f82d25ec5ffbbda633e340c2c997cd3946084d568f88c2e362c78d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:40+00:00",
+  "finish": "stop",
+  "hash": "8e7128a338d0053600ec7d954b9cec137852a2937e1ff53b41c2b119f9abd117",
+  "key": "TU-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:39+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 298,
+    "total_tokens": 323
+  }
+}

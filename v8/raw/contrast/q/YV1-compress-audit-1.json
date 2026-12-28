@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3点直接指出均缴比低于1254÷1475即撤回回暖判断，与甲稿实质相同但表述更简洁明确。\"}",
+  "answer_sha": "13856cdf6e3c5b8189bf0f69ce6b3daee5f28f59b72b4c0e5c0ce09d74250c1e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:43+00:00",
+  "finish": "stop",
+  "hash": "0739a9831db956dc13e31e6cc37df97ab9d6d2877f6d06538cb5b661873ff91c",
+  "key": "YV1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:40+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 680,
+    "total_tokens": 729
+  }
+}

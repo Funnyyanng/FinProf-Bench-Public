@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅由主动减仓触发，能区分解释1和2。\"}",
+  "answer_sha": "87418d49445fbd30297d8a1c1e04f33c8eaa7c47fee7abbf5e7be9d8b01df3e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:11+00:00",
+  "finish": "stop",
+  "hash": "61ecb5141a0ea7f7ebeef0bef32105ce35855efe7a060198beb1e84672b5e19f",
+  "key": "JS-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:32:08+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 565,
+    "total_tokens": 610
+  }
+}

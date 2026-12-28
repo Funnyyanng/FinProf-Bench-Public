@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出退出分配会破坏信号，而甲未区分退出与借款对信号的影响，无法有效区分解释。\"}",
+  "answer_sha": "52dc466ec5d1491ab67e6a8795099b9fbb840f14507264465b3629bfbdef170e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:10:22+00:00",
+  "finish": "stop",
+  "hash": "ac48627d1804de88e4b8c01378979e044f2ef923ccd29141194541e30ea829e0",
+  "key": "JV-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:10:21+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 554,
+    "total_tokens": 591
+  }
+}

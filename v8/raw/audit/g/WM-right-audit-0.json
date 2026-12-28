@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的信号在存单到期和补贴到账时都成立，无法区分\"}\n```",
+  "answer_sha": "81133fa43c6da73123987630db3c731322c8c29534213ee4471b44b5e0d5ab09",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:12+00:00",
+  "finish": "stop",
+  "hash": "0e1e3a5169fc309732d7ecd43a92f9013a287a0963a6d805f76caf68cbf34345",
+  "key": "WM-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:46:10+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 520,
+    "total_tokens": 554
+  }
+}

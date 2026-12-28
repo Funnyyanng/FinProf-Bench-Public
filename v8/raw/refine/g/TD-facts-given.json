@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"调整额相同，无法判断基差变化趋势\"}\n```",
+  "answer_sha": "310abea6bc606c3e3a0c1118f4c83799492e332d2b5bd547b9f517e3b148ae7e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:19+00:00",
+  "finish": "stop",
+  "hash": "1e8b59ecb1a2096e468858360ab627bd8230840dee926facc949bd7b2ceb2448",
+  "key": "TD-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:18+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 312,
+    "total_tokens": 335
+  }
+}

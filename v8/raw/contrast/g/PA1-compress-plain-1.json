@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更直接分析报价合理性，乙对交叉销售依赖性论述更周全。\"}\n```",
+  "answer_sha": "748c0316a1296c5faa7b242497a26a12e79eb2a9b5a1a311b57d58539f65ecda",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:43+00:00",
+  "finish": "stop",
+  "hash": "2a21e1bf284158643f6e4b508a7afa4892a6c146ad897b9f929e1e1505e5e33d",
+  "key": "PA1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:41+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 608,
+    "total_tokens": 643
+  }
+}

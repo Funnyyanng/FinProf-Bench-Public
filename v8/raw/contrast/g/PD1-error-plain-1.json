@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的60手测算更严谨可信。\"}\n```",
+  "answer_sha": "1bb679df5d398b356dc85a6205984d66caee1c3fd2ead442b548a978218e9916",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:38+00:00",
+  "finish": "stop",
+  "hash": "842b13532aae0c465ae8d4cc82e7e87d33b7542a19fb01b43b91da7e1644f3bb",
+  "key": "PD1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:36+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 684,
+    "total_tokens": 710
+  }
+}

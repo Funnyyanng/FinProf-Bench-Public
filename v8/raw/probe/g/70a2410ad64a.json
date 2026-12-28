@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6],\"why\":\"原文明确写出了按只数计，偏股混合在存量中的百分比数字。\"}",
+  "answer_sha": "9499f42c02efd6de37ea7fa4de32714ef7c7489dde0f1e9603e846f4959c2a72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:15+00:00",
+  "finish": "stop",
+  "hash": "053b70bb25560828f7b29c1570f03e086b33ab0bf075bfe3f99e23aa6d3e4d1c",
+  "key": "70a2410ad64a",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:04:15+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 551,
+    "total_tokens": 578
+  }
+}

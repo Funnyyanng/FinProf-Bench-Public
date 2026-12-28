@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以3个百分点成本差算出优化净收益反低0.63个百分点，补充了成本反转结论；乙基本重复既定复核方案。\"}\n",
+  "answer_sha": "f09ef0abe640d656e8b9e250eb7b45d8ebd6e4c294be1ff4daff1a8390c47790",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:25+00:00",
+  "finish": "completed",
+  "hash": "62c654ac9a30153beeb9b13856b3a8adb4e5498f06f07746cf6c2eabd334b0ed",
+  "key": "XQ1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:11+00:00",
+  "usage": {}
+}

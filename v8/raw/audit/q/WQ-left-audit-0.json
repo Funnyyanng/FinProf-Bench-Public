@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出剔除退市样本会使信号消失，而甲未区分信号来源与样本筛选的影响，无法有效区分解释。\"}",
+  "answer_sha": "277e15205b4b71b4adf1d3fa42ddd3bf5e7773836acb744280464404c742cdd2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:02+00:00",
+  "finish": "stop",
+  "hash": "e88b0097150efd7313babc2bbb58ede85fcb96a13f07cec5ad68e5c953388b98",
+  "key": "WQ-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:00+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 559,
+    "total_tokens": 598
+  }
+}

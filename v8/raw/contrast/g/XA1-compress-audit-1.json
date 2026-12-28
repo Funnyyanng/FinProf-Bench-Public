@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙句3未说明优先分配如何改变权益，甲句3明确指出优先权导致不连乘\"}\n```",
+  "answer_sha": "9804ac2781c5d212fc2da3e19d1284ba0db56d248dc050744b8ec1115054e154",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:42+00:00",
+  "finish": "stop",
+  "hash": "59f35c849ab37e59770ed1dd319d59b5f4a8e588a501d48d8880654bea3137ab",
+  "key": "XA1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:41+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 558,
+    "total_tokens": 597
+  }
+}

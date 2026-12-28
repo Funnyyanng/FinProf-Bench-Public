@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体条件下的净超额和回撤检验，乙仅描述复测条件。\"}\n```",
+  "answer_sha": "2e096f260c9a388f4b8fae4230ddc6b95438e826571f8f4c21fcb5785232acc2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:01+00:00",
+  "finish": "stop",
+  "hash": "c224c0bb3e0e83374a374991129f28492e7d1221efd80f940c5f32e2e67261c7",
+  "key": "PS1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:00+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 534,
+    "total_tokens": 570
+  }
+}

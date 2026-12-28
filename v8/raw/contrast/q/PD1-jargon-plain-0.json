@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性流程建议，弥补了甲稿对操作机制的缺失，增强了分析的实用性和持续性。\"}",
+  "answer_sha": "43553177eae6878b67de3571d189e37a1232908266d9e9f6465f5ec933b2fd96",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:11+00:00",
+  "finish": "stop",
+  "hash": "7220cee5d347353b34538465fce8a004cae5a35a418ec138a18dc4230369cad1",
+  "key": "PD1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:09+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 811,
+    "total_tokens": 849
+  }
+}

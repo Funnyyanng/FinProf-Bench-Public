@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出意向额度比承诺额度高8亿元，更深入分析资金缺口压力。\"}\n```",
+  "answer_sha": "bee91f519bbf2df0d01759539b46d7cc9e8cb56ee961c2af5beb39bf100b1344",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:06+00:00",
+  "finish": "stop",
+  "hash": "c46605a774f5860483f119b56692d8a51767d41bdd9deefbf0b8ba3dbc3b71c8",
+  "key": "ZF1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:05+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 670,
+    "total_tokens": 705
+  }
+}

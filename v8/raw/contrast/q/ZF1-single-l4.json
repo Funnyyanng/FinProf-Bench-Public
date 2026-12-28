@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"第4句明确指出在特定条件下可动用款仍不足，支持结论的检验性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "ffd99731d570db1ed5efbe01027a5c8d918ebce82f400c84c5807e1a9469c584",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:51+00:00",
+  "finish": "stop",
+  "hash": "e1b40d12e716ce70bb0b864ffd0e54065673720b5a76a8f1180946ba261d802f",
+  "key": "ZF1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:48+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 910,
+    "total_tokens": 981
+  }
+}

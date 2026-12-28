@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出单车少收一元未能抵消车次增长，体现对实收费率与价目表差异的准确理解。\"}",
+  "answer_sha": "18e18ff801bcbc598970c52406eb3adda33a675f44bf9744abcaabbfb79645f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:55+00:00",
+  "finish": "stop",
+  "hash": "fe73d890f0817cf2b4a42a066d9fc0361c789a7a9cd26346d120a2444d28c2c1",
+  "key": "NR2-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:53+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 452,
+    "total_tokens": 493
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"疑\",\"why\":\"甲明确指出总排放减少，乙未明确结论，条件不充分，无法判断总量是否下降。\"}",
+  "answer_sha": "09752cb0f3de4385e3bcf0d3aec10c6e3e89187f182d60ccf3c4fbc7b17452b7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:20+00:00",
+  "finish": "stop",
+  "hash": "ea777a739efc806e368bfd3241696abae18aef946dd548a0f7a4e4ad9bcf77fb",
+  "key": "NG2-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:18+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 279,
+    "total_tokens": 313
+  }
+}

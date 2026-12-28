@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"指出规模与只数关系及均值变化，但未说明具体机制或条件\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":0}}",
+  "answer_sha": "9bf21c7788e3aa663222e22ff56eff4379b71cd3751b3f00ddca82b844fed7c9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:09+00:00",
+  "finish": "stop",
+  "hash": "0edb4001de4cf86e0be23f2f4973b702bd7f6f786feef7b3d4098e18ae756221",
+  "key": "XF2-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:06+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 845,
+    "total_tokens": 913
+  }
+}

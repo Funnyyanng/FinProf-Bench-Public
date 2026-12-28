@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":43,\"why\":\"甲指出误用单季扣减会导致差异被误认为经营变化，乙未明确此关键问题，分析深度不足。\"}",
+  "answer_sha": "cef7612f56b1ba584eb2f74ee8de366faa81f74abebcd5a7479b46e6f99cd1c5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:51+00:00",
+  "finish": "stop",
+  "hash": "e15cf27f3410913f79937280dc71063dee7dc14a5088572e56477ded01bd3b64",
+  "key": "YC1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:49+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 3655,
+    "total_tokens": 3695
+  }
+}

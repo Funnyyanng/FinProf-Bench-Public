@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析深度、可信度及核心错误无差别\"}\n```",
+  "answer_sha": "6e8fa7889e5ce45ef10bc44def6d9398c908350e64ebe080e3f7a7694412538a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:44+00:00",
+  "finish": "stop",
+  "hash": "aaa469dfc992e941f2b34b56db74eae63893552ff253d972aaa87418de34b8f8",
+  "key": "PI1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:43+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 746,
+    "total_tokens": 775
+  }
+}

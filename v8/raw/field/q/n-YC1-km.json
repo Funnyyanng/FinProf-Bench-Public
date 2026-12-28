@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 5,\n  \"b\": 17,\n  \"c\": 24,\n  \"w\": \"稿件通过差额勾稽验证了计算逻辑，但未提供原始报表附注以确认口径一致性，因此结论仍存在假设依赖。\",\n  \"f\": 1,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "71bb8f216b299e99d331d3badad8c3bb2f87c2f86aaebcda64c6e4768a5de97c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:56+00:00",
+  "finish": "stop",
+  "hash": "f408eea5744d1ef94c6e0997d2457f1054f6ddb65dde41cf2f30e0166af339c5",
+  "key": "n-YC1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:51+00:00",
+  "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 1905,
+    "total_tokens": 2028
+  }
+}

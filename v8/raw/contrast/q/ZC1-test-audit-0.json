@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出具体检验方法，通过查合同区分续约与新客，提供更可信的分析路径。\"}",
+  "answer_sha": "48ab4be48d972df44c9ee03b7358a5d3cecaace29a0f9a58b50212a951d5a0a6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:33+00:00",
+  "finish": "stop",
+  "hash": "07eb39c2db6cd870a770f8d61f4cb4934fc957c8fe898020dccc66dd38e9038e",
+  "key": "ZC1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:30+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 703,
+    "total_tokens": 737
+  }
+}

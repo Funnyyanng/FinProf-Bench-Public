@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出免补或补缺的条件推导，影响新线投产后的行动决策。\"}\n```",
+  "answer_sha": "de87129ba97a8525920da3149abce8eb322b5e50cc6139c8efdebc652ed41b49",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:51+00:00",
+  "finish": "stop",
+  "hash": "bccb5e4085bc6e17b0a9f25dbd53fbe2542a5aa3484c8f533a076559fa8bfade",
+  "key": "PI1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:50+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 600,
+    "total_tokens": 635
+  }
+}

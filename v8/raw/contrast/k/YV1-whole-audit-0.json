@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":41,\"why\":\"乙〔41〕在明确假设下算出总实缴约降5.90%，直接检验支数与募资额可背离；甲对应句仅重复环比。\"}\n",
+  "answer_sha": "ed8763643b37ee29ffd5936effcd3b60883fbaef5bb9f6539b126b3e333c6de3",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:02:03+00:00",
+  "finish": "completed",
+  "hash": "98aa2f4104bf3e6a1e48ac4e8636ffb62cfb9ad7636f2beafc3983dbead06a07",
+  "key": "YV1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:51+00:00",
+  "usage": {}
+}

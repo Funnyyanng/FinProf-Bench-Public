@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分融资与投资，提出应对策略，符合专业核对点要求，更具实操价值。\"}",
+  "answer_sha": "987d6d48f14a8bf00c6c9e7d6fcd67244a0e32bdacb875aa23005e13b67ff9ae",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:13+00:00",
+  "finish": "stop",
+  "hash": "853a88f4da1c20a211bc0027cdde3bfa13e07cad2facf120e9ec7dcd2e62e442",
+  "key": "PV1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:11+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 562,
+    "total_tokens": 597
+  }
+}

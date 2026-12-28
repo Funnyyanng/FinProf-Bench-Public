@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均未深入分析认证时点对缺口的量化影响及压力检验条件。\"}",
+  "answer_sha": "211451db921e1161a90e82749cd214507f8a0898afd71c7e16d11e4681f66cb3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:57+00:00",
+  "finish": "stop",
+  "hash": "478eba8badd7eae59cd04c4de54c902e07016fec669107f08bc3c7e4b6625bfe",
+  "key": "PI1-identical-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:56+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 691,
+    "total_tokens": 726
+  }
+}

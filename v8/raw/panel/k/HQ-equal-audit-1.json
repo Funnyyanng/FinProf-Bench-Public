@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两条路径上限成本分别为72、60基点，扣后净超额为0.78、0.90个百分点，均跌破1%入库线，故都能单独翻转结论。\"}\n",
+  "answer_sha": "00a3e8bea30c876f51fcc683a06b1e8acef8070219e46acc73b2113a215fca8a",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:16:32+00:00",
+  "finish": "completed",
+  "hash": "1c36ede30c964ec010bb5cdc5da57b3402261c340db995fb19e35ea3e7f6ec6f",
+  "key": "HQ-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:16:19+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"跟踪组合成本未知\"}\n```",
+  "answer_sha": "9912c5c3205270ebf9efad6ca2536cedd099ab0f688cd081aea61aa2db9ad535",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:29+00:00",
+  "finish": "stop",
+  "hash": "0cb6ca2d6484d7a79cdcd1bef831fa77f050e296e79e766f2233ce5b84db7c25",
+  "key": "MS-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:28+00:00",
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 302,
+    "total_tokens": 319
+  }
+}

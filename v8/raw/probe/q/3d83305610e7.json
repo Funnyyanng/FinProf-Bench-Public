@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6,7],\"why\":\"候选句6和7明确给出了科创50相对沪深300的超额幅度为2.06个百分点，符合题干要求的数字表达方式和对象。\"}",
+  "answer_sha": "e293987b88386f6c5c54db1ebe0c2d24a9d07534ccfa15d01de93598700cf7b7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:19:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a968dbfd1a5c7d09b1ce2883f59fbd75a3f2ed23f9e9b23ec0abcfb2cac33925",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:09+00:00",
+  "finish": "stop",
+  "hash": "2e6fffc49cbc6ccf262117cd76bf5a76a8a9fd5e9c0c335a03df706cce61f928",
+  "key": "3d83305610e7",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:19:07+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 612,
+    "total_tokens": 658
+  }
+}

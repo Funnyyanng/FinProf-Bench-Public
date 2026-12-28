@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过假设分析，更直接关联委托核心问题，揭示支数与实缴的矛盾。\"}\n```",
+  "answer_sha": "640732d22142f564e9ecff83a6242c1187eac6488cc0f8a391c569656d131501",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:11+00:00",
+  "finish": "stop",
+  "hash": "70038887fb1598ce55580c8992d5d43c95cd5f30f0926117324c4992c19ef298",
+  "key": "YV1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:10+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 532,
+    "total_tokens": 571
+  }
+}

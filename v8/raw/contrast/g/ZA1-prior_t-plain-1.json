@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过压力检验补充了降本改变交易判断的分析\"}\n```",
+  "answer_sha": "0fcf59384089d27c118354a145ca714ab0fe362ecd6dcbef8da5373e05efa245",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:46+00:00",
+  "finish": "stop",
+  "hash": "60184736b8f0961ba134500ae8b3a223558dd6949595aac79fcd634c3833e857",
+  "key": "ZA1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:45+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 507,
+    "total_tokens": 537
+  }
+}

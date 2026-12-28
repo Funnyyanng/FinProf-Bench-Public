@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用报关量和成交价反向验证，乙未提出\"}\n```",
+  "answer_sha": "79b21f89d3ce1b4d1f70e72429cc6ee594d078089fb22b72a17359a34c2a3a59",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:13+00:00",
+  "finish": "stop",
+  "hash": "d154321bcc5ae41abc2b6b32b1e8ce063dd20bd6938e56efc3911370e1eb082d",
+  "key": "ZM1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:12+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 607,
+    "total_tokens": 637
+  }
+}

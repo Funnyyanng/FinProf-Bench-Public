@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出退出分配与借款不影响实缴基数，能有效区分解释，而甲未明确区分不同解释对信号的影响。\"}",
+  "answer_sha": "66a3c36b63e26c2b2c076cd6e459988a769593d03afa2ee7cc88b16259db4f85",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:42+00:00",
+  "finish": "stop",
+  "hash": "14f601ec4b0288fb0656e1bf716273b04db71d2c969d85bf48f6d26018aad0f3",
+  "key": "JV-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:07:40+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 551,
+    "total_tokens": 591
+  }
+}

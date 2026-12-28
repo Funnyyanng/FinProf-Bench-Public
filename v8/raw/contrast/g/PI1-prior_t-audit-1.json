@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出新线认证延迟对全年供给量的具体影响，补充了甲稿未考虑的情景。\"}\n```",
+  "answer_sha": "96c06ca5ce60b48b1c89b120a97c7cb3b9ccde8f6a6764180a3d9c0a6efcad4e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:10+00:00",
+  "finish": "stop",
+  "hash": "f66be3614307303c743008dac25f670f4ceaaa88fbd225582af4c241d31214d7",
+  "key": "PI1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:09+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 539,
+    "total_tokens": 579
+  }
+}

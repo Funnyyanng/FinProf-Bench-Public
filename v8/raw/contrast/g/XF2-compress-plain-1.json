@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿通过计算规模与只数倍数差，更直接揭示均量下降\"}\n```",
+  "answer_sha": "24637d1e92f8b5cf7a0c8a1bf0c5586c73a2c82280decefabcc0d6ddfe84a22d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:57+00:00",
+  "finish": "stop",
+  "hash": "b904b67f842986183102b0cdb7a3563c9cf08f10775b4965b8067f6ed4e44be1",
+  "key": "XF2-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:56+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 574,
+    "total_tokens": 609
+  }
+}

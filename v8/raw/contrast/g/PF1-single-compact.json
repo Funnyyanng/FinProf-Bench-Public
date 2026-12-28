@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"资料提供了具体的资金流和存量信息，但未明确说明续贷落地时间对兑付的具体影响机制和条件，仅通过计算和假设进行部分推理和检验。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "8b2ba0898a4baf4ad1b4638012ebd09969ab9036e18f3b2f32bc8f7198529e6f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:47+00:00",
+  "finish": "stop",
+  "hash": "f0557f0ef98dba565102b27df8d141d556f40ebedee0b8396ca94c1a14512ff5",
+  "key": "PF1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:44+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 848,
+    "total_tokens": 940
+  }
+}

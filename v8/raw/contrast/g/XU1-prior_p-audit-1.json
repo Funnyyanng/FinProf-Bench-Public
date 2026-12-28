@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出通过检查单一品种抵消份额变动来验证普遍承接判断，乙仅重复已知条件分化情况。\"}\n```",
+  "answer_sha": "232177aac9d561933b02c55b81a51a2b2019a480a5b2d5c51ba869293a5f3aba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:29+00:00",
+  "finish": "stop",
+  "hash": "99ffa81bda444b22e4b72b85484e3e03321d254bf6dc4fff5c4225c9d95d1d04",
+  "key": "XU1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:28+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 505,
+    "total_tokens": 546
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法区分改账与银行延迟\"}",
+  "answer_sha": "7bd3e075c9758d4a23767e72ddf9f44585d0b2f3c015c4b14a3b3b7654cfce5d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:41+00:00",
+  "finish": "stop",
+  "hash": "15bebccbc01f28f0680917ac096150ab6c3b97fc9735b589dd19e708cc336563",
+  "key": "WC-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:38:40+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 559,
+    "total_tokens": 590
+  }
+}

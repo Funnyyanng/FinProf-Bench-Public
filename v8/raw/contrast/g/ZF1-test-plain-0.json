@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提供更具体的资金对齐分析，增强结论可信度。\"}",
+  "answer_sha": "07860fc7845d1ef6dcd1fb88c486ec49641fcb201e1e094197fbbd15bc664248",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:18+00:00",
+  "finish": "stop",
+  "hash": "324d75959f09f2d4381afc0cae8f7a90619d5203b87c97c7267e930d8a2733f5",
+  "key": "ZF1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:17+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 639,
+    "total_tokens": 667
+  }
+}

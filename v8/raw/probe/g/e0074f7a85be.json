@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[8],\"why\":\"明确写出了两者占比的差值\"}",
+  "answer_sha": "7ec215422a3f9fbbedb4d35c2654f3f6e4539c4c35c98c5894af85dd83dea40b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:28+00:00",
+  "finish": "stop",
+  "hash": "624509b4c40a1c7e4cc18a9b7308ff2403621dbd2917392367046d83831caf49",
+  "key": "e0074f7a85be",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:08:27+00:00",
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 454,
+    "total_tokens": 471
+  }
+}

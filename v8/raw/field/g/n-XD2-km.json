@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":15,\"c\":28,\"w\":\"品种数增幅计算准确，但未提供成交量数据，无法直接确定成交量增幅\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "b278e1622000131d594de1f267459503ee2e0164e777b509db9c75953b169d0f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:57+00:00",
+  "finish": "stop",
+  "hash": "c85d43a6bd30ce1c8bec6aa52dc0f7901a7e1f84dbce198954b6b5ef3c1405e5",
+  "key": "n-XD2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:55+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1618,
+    "total_tokens": 1690
+  }
+}

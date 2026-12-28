@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3句明确指出结论依赖基准，甲稿未直接强调此关键点，分析更深入且可信。\"}",
+  "answer_sha": "1fa978f32208c5b8ebe63131bc2f4feba73af3c78b7d8fe78875cad4706870c4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:46+00:00",
+  "finish": "stop",
+  "hash": "8a4b3ce9fb2f750046209e52093f0cb3c4cd8db2633fbe3d558154309575a387",
+  "key": "YS1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:44+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 632,
+    "total_tokens": 670
+  }
+}

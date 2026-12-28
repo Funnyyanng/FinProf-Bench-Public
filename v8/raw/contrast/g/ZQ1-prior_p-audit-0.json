@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出新窗口和逐月剔除的复合条件，可动态调整跟踪决策，甲仅作单次敏感性复核。\"}\n```",
+  "answer_sha": "8ce9f6ee1fd59983d0e78b04ad64f7964f77abec7c7aefa35ca19d1a26b8eb33",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:50+00:00",
+  "finish": "stop",
+  "hash": "a6df3643dcb198efe61f48913c2bad0c99d3abf8982fb4bdee108d5ed4318735",
+  "key": "ZQ1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:49+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 538,
+    "total_tokens": 581
+  }
+}

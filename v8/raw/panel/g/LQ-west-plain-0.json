@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"质量信号权重高，改变其收益对净收益影响更大\"}\n```",
+  "answer_sha": "19d94a5bb67fef3b7db83492a758df9e60beab0f97f553594bed850555556925",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:24+00:00",
+  "finish": "stop",
+  "hash": "085c65dc6b9fc5d25122ae58793e8912c957fe24746b5065ac6fc161ac9f31d2",
+  "key": "LQ-west-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:34:23+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 447,
+    "total_tokens": 477
+  }
+}

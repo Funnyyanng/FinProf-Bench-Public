@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":27,\"why\":\"乙稿缺少设备款展期后的资金余量分析\"}\n```",
+  "answer_sha": "1a3bf729524479d9e74499caa5c20a228b786444be0bbe040dc4182b800bfceb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:55+00:00",
+  "finish": "stop",
+  "hash": "ae539395985787ea159e475914bd0f63a58fe7a1d973dc3f361c6dfa766c573f",
+  "key": "PV1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:53+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2764,
+    "total_tokens": 2793
+  }
+}

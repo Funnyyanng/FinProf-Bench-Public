@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出剔除最高值后均值转为负，更揭示少数月份驱动风险。\"}\n```",
+  "answer_sha": "c5aab65a3419536206858ec5b539f42e8d29feca0a116246dc26ea87448d94a3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:37+00:00",
+  "finish": "stop",
+  "hash": "106db4a3edfeac3a104dc4aca5946f7398ecad977c7b6a1e55eb492e54524f5c",
+  "key": "ZQ1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:36+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 652,
+    "total_tokens": 686
+  }
+}

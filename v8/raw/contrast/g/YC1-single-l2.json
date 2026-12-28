@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"未发现推翻判断的关键错误\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "50f9d4fce26915979e38df699bb28e820e23ddb9b326627bc251f7ced75cbc6e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:23+00:00",
+  "finish": "stop",
+  "hash": "b7813e241893bf53916b690aeb49bb76b66461feb7c0e6c5ee9e6e6f9f41d70f",
+  "key": "YC1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:21+00:00",
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 798,
+    "total_tokens": 859
+  }
+}

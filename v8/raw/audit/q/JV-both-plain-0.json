@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了退出分配与借款对信号的影响，而甲未清晰说明不同解释下信号变化的差异。\"}",
+  "answer_sha": "40702ed41ac2a2b3cd75c216519bef3e5d32360141a3e7c3d7eb3fa426fc4da8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:11+00:00",
+  "finish": "stop",
+  "hash": "aed32678906e40781d397055db6eebc7aa466f0f3bd36c8edce8b9995116ae24",
+  "key": "JV-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 551,
+    "total_tokens": 588
+  }
+}

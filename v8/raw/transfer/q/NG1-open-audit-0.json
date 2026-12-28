@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅一千吨可抵，需外购一千吨，明确履约期末是否能避免外购配额的关键条件。\"}",
+  "answer_sha": "b6a87cae04ff45a75bf39b16bd093caf6c608f0aba2b92a78c3ee0385cadb928",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:48+00:00",
+  "finish": "stop",
+  "hash": "2e4d2de17539fbb93c039811db2a50b01ee592023e954e2b2f500b2a184b4055",
+  "key": "NG1-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:46+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 441,
+    "total_tokens": 480
+  }
+}

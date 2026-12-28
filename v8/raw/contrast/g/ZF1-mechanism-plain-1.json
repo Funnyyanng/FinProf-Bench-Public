@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更强调实际提款日对资金权利的约束\"}",
+  "answer_sha": "cbae797cccbb353ffcd44ec38e7fe7aea14c0496867414ca5d5e5599810f0a4d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:04+00:00",
+  "finish": "stop",
+  "hash": "1b43f82d1a41311ec644fa650d6a5392bce1d200442915a81cc3eb68148f9846",
+  "key": "ZF1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:03+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 645,
+    "total_tokens": 670
+  }
+}

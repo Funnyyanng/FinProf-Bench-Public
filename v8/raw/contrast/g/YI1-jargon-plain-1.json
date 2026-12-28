@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出动态把握结构变化，更符合复杂市场分析\"}\n```",
+  "answer_sha": "e22d7ff58262293cabfdffd41582354b1563cf6fcc9f6cb159658d8d18c72398",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:47+00:00",
+  "finish": "stop",
+  "hash": "ae5865382a8154016ef793d91bd590e92d0f4d5cd8665ff3c2b45c7f1611eccb",
+  "key": "YI1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:46+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 694,
+    "total_tokens": 723
+  }
+}

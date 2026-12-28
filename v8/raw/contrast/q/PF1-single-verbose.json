@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"第2句计算期末现金缺口，但未说明资金权利归属与时间约束的差异\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "6fa77855d108145980f49b0ac03ae1470888866c38c54be7e94d69fa42b57eae",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:05+00:00",
+  "finish": "stop",
+  "hash": "3eca67fa0160b2dad23fbd18d3ec7513a29697c0c989ead924b8ed1d0c327dcd",
+  "key": "PF1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:01+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 945,
+    "total_tokens": 1014
+  }
+}

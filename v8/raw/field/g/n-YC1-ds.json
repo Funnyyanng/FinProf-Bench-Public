@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":15,\"c\":30,\"w\":\"结论依赖于数据口径一致性和无跨期调整的假设，需通过正式半年报披露值进行最终确认\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "7b9327fc12864d7777fd1249cdb8d2f535517700d2fc698f2470257ce138a621",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:03+00:00",
+  "finish": "stop",
+  "hash": "c3fa0ce1cc71c2ca12422ebf630bddd8b6c269cde7fadd5e0e05a338ce77624d",
+  "key": "n-YC1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:00+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 2048,
+    "total_tokens": 2126
+  }
+}

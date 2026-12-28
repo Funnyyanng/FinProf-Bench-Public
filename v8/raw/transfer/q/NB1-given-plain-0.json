@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出利差变化有具体数值支持，分析更具体可信。\"}",
+  "answer_sha": "95a4271ec98363e900fddd7b655bae70bc82fb657ab9d9c34ae061a386af6677",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:00+00:00",
+  "finish": "stop",
+  "hash": "3efc481d38acb0ec3107b97ac5d58bcb0b925d3be11c688325ee80104a9c8500",
+  "key": "NB1-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:59+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 442,
+    "total_tokens": 470
+  }
+}

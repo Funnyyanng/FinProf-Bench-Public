@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"第3句指出换手率降低不会改变已发生的回撤，支持结论中关于回撤约束的判断。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "31c1afc9bae06b55194d8d5ead879990147787543b994df1241e04cfa17e91f5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:53+00:00",
+  "finish": "stop",
+  "hash": "b4f77251f6c83097cc36a23bb881bb761de9a001bf84b2e9c39b6c874d4c706a",
+  "key": "PS1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:49+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1015,
+    "total_tokens": 1090
+  }
+}

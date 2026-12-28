@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出开工与良率是不同路径，乙未提及，使分析更深入且可信。\"}",
+  "answer_sha": "0ac067b9222adf09ed5c5106acf595480173c591b2f90814ae5c4f81bd817f2a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:33+00:00",
+  "finish": "stop",
+  "hash": "53cbbec51f0834cebe81c471e48a64fae569857ad893eeaa53a45bfd7ccb6ecf",
+  "key": "ZI1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:32+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 700,
+    "total_tokens": 733
+  }
+}

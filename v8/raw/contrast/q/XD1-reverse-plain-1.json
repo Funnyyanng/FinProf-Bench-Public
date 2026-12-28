@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态结构分析，更符合委托对风险敞口的深入判断需求。\"}",
+  "answer_sha": "185065bb3122a3323ebb9fc9aea0521c5fc882c6b099f46b19000836e9cbb341",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:12+00:00",
+  "finish": "stop",
+  "hash": "378cbe02f8ee82f913342e7d127cab4e88fd775303961067297a4c8bd09bb5ba",
+  "key": "XD1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:10+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 612,
+    "total_tokens": 647
+  }
+}

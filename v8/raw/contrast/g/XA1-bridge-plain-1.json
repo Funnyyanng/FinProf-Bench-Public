@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出载体层稀释会改变经济权益，更深入分析穿透权益变化。\"}\n```",
+  "answer_sha": "eda547991e7d2b8bb556c08b626613d82f05be763b909d61075153ef173823c6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:25+00:00",
+  "finish": "stop",
+  "hash": "2131696b81747169238fad7684c69a77d489f53bf2dbc66ccbd473fbcc05d4cb",
+  "key": "XA1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:24+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 618,
+    "total_tokens": 652
+  }
+}

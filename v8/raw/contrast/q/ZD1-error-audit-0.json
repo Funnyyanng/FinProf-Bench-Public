@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿在关键计算结果（2.15万元 vs 1.25万元）上存在差异，但其他分析内容实质相同。\"}",
+  "answer_sha": "e4a6381d73792ec381d2d546ce5feae2f014be007378bfb94ceb2f9bbfe54fad",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:12+00:00",
+  "finish": "stop",
+  "hash": "b3ad2adebda33ed56746d5f59c1533a4989a22fa1e964c459b39a5dcea431215",
+  "key": "ZD1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:11+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 777,
+    "total_tokens": 820
+  }
+}

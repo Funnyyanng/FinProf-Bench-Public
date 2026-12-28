@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更深入分析载体层稀释对母公司穿透权益的影响。\"}\n```",
+  "answer_sha": "eacca3b20383dc40894c6dfc623af4a81e729313810e215c3f4cfcb2e604089b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:04+00:00",
+  "finish": "stop",
+  "hash": "939a0c55f512b8acf2e6a6396cc7af0cfe2eefa637594444a17fc5acc2aea123",
+  "key": "XA1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:03+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 591,
+    "total_tokens": 622
+  }
+}

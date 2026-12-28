@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均基于市场影响消除后判断选股贡献，但未提供具体数据或检验方法，无法明确区分分析深度。\"}",
+  "answer_sha": "68b22aea2bce93b79f0497e5370c2e7d2464945f765c0082f123460e435c9b2b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:15+00:00",
+  "finish": "stop",
+  "hash": "8cdd4a63b8b66b97fbf68c042f26f709d6cf4fe360c99b335e15927ef2b507e6",
+  "key": "YI1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:13+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 540,
+    "total_tokens": 579
+  }
+}

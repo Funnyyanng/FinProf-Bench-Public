@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙更准确指出收入与自由现金流的区别，符合专业核对点要求。\"}",
+  "answer_sha": "46187b59a052c1bb477192ddcbf93bf9b606305584acff6c9dff5db92571c4ce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:12+00:00",
+  "finish": "stop",
+  "hash": "e312627d0f0881814742a9bfbe9a735113f36993ee9a8598483f37f66110da0c",
+  "key": "NJ1-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:57:11+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 432,
+    "total_tokens": 461
+  }
+}

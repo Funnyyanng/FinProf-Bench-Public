@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出成本差异对净收益的影响，与团队已有分析直接呼应，提供更可信的判断依据。\"}",
+  "answer_sha": "e084ec6529f38205aab8cdbb7b687c239386d342ef847983df2a642a9cd7d8c9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:14+00:00",
+  "finish": "stop",
+  "hash": "63b2c833b01a264cf8aac1365c7d1c74147fd89f8e3f17f7f5e9b4d8ee16af49",
+  "key": "XQ1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:12+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 564,
+    "total_tokens": 600
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出解限回执与放款流水对齐的检验机制，提供更具体的行动验证方法。\"}",
+  "answer_sha": "e19515d6e929a874daca251b97edd06e06db596237a57aaf086ebd3ea2eaef82",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:02+00:00",
+  "finish": "stop",
+  "hash": "814e4718069d1e62f6424f217ee0e09e5d326de216bd2cd3b3e2560287a8000e",
+  "key": "ZF1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:00+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 679,
+    "total_tokens": 714
+  }
+}

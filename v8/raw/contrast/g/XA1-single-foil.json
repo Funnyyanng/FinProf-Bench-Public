@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"通过连乘计算得出的经济权益比例可能因收益分配协议中的优先分配条款而变化，限制了对穿透权益过半的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "df3b282f2f6229c0d3bf876b99f5b9521a545ef6d55f21c7513b789c373a7286",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:20+00:00",
+  "finish": "stop",
+  "hash": "3b923b1d9bf5007afa619dda685a02e9a1c2e5cfe165f3f6a47f6734900aea3c",
+  "key": "XA1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:18+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 853,
+    "total_tokens": 936
+  }
+}

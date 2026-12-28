@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出基准条款未明确，事后选择比较对象缺乏约束力，更符合专业核对点要求。\"}",
+  "answer_sha": "0d248ff2f70c77558aed66245fc1c586f8d4349f9bd34412496ac6f9e4aefc4c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:30+00:00",
+  "finish": "stop",
+  "hash": "dd320b902923bcd831ffd9208587fb0dca9e42178991db4608190f3f958ff539",
+  "key": "TU-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 481,
+    "total_tokens": 516
+  }
+}

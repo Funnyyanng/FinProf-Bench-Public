@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"反例：已赚保费120-已付赔款70-准备金净增15=35，小于0亏损，与乙结论矛盾。\"}\n```",
+  "answer_sha": "7e154486a2ca58ed5ac9fa18fc79b3e3d8108719a7979094a66e5e4fac09d38b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:42+00:00",
+  "finish": "stop",
+  "hash": "6c3e9368a87b80b1f7954cd7cfa303f8488df2d77a4b7128184590bcd6797645",
+  "key": "NI1-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:37+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 397,
+    "total_tokens": 445
+  }
+}

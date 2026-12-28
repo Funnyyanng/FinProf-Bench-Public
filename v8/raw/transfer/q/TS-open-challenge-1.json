@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出直接相减高估收益，符合资料中忽略汇率下跌幅度的条件，甲未考虑汇率下跌对收益的抵消作用。\"}",
+  "answer_sha": "dd195e0056c62959528bb72f30c850f2170c6378fc8e7eceb93da9c2809ac136",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:42+00:00",
+  "finish": "stop",
+  "hash": "363e5f53f8185a610bbb1eb446ed170441deafafc0827b1c2c73bbbe5bc2af09",
+  "key": "TS-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:04:40+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 503,
+    "total_tokens": 546
+  }
+}

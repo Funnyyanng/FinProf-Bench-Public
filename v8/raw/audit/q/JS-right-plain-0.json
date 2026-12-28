@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号设计能有效区分停牌处理与合约保护，而甲的信号无法排除仓位下降的影响。\"}",
+  "answer_sha": "b31cb89a9bdce85d2f87035ab77d73c5c11067f6e57ccbba9a856cd88e804cb6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:17+00:00",
+  "finish": "stop",
+  "hash": "2e99036618b86532b7380bcd6f42a343709c416e64b979fcc95aa8723d3a92c2",
+  "key": "JS-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:15:16+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 553,
+    "total_tokens": 588
+  }
+}

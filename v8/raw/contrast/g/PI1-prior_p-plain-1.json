@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更深入分析新线投产时间对首批订单的影响\"}",
+  "answer_sha": "1422f308c4cc29d2584bf8ce62c4eee1fb7802044a34a349324971e35f73fccb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:15+00:00",
+  "finish": "stop",
+  "hash": "7df069c45ffa26b8da21567ccf80644eb920c77c1b7b84cb025c4688ed1c6460",
+  "key": "PI1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:15+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 536,
+    "total_tokens": 561
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿指出外部股东优先权影响穿透比例，更深入且可信。\"}\n```",
+  "answer_sha": "7e3ceeb5f4098605a45d160b356537016ba8fbc2eac75908cb72aaa9774e48a6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:08+00:00",
+  "finish": "stop",
+  "hash": "6545731194d8fdebf50b014abcf751ab3f8c51c5c4e909a8ac6ae187e7ab5aec",
+  "key": "XA1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:07+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 522,
+    "total_tokens": 555
+  }
+}

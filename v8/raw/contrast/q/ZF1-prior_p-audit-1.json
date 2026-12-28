@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了可用资金与兑付本息的时点条件，符合专业核对点要求。\"}",
+  "answer_sha": "a217a47b7689933b194884a612e90ae4845036ea99b9984025ad17941f33a207",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:29+00:00",
+  "finish": "stop",
+  "hash": "ffc7132235cdb80f9a2b4f7e7ba9eaf6617caafaa99d455ef0c5d6fa46110a7c",
+  "key": "ZF1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:27+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 569,
+    "total_tokens": 604
+  }
+}

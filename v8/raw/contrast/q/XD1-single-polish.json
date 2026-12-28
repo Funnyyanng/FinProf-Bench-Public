@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"稿件通过对比成交与持仓数据，指出成交倍数不等于新敞口，具有材料依据且逻辑清晰。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "be8a225ad6ab3e02a0a6da0a48949202c0f27dce23c86b7d88f04c83588ddbbf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:34+00:00",
+  "finish": "stop",
+  "hash": "9039eefa619977d26496bb463f88320d4d3abc7936364905c3e675df0fc7e8b5",
+  "key": "XD1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:30+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1002,
+    "total_tokens": 1077
+  }
+}

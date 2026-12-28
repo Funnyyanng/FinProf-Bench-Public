@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6],\"why\":\"候选句明确写出当期同口径单笔投资均值为0.9512亿元，符合报告数字须按亿元表达的要求\"}",
+  "answer_sha": "a0852038e2cb3aba0e26762c139e54f3a18df16916763b78c7732da8523b4846",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:41+00:00",
+  "finish": "stop",
+  "hash": "97ab890beb302e70abdf9c47ff149ee55a6c048defca406d29eea72014d76406",
+  "key": "976940701ea4",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:39+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 592,
+    "total_tokens": 630
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出认缴额与实缴数的区分及按入账确认的逻辑，更贴近专业核对点要求。\"}",
+  "answer_sha": "5910ec2e2a5d85038f18bc5e2b9048883450e4b0797cd18bcb2e8bf0d4eb13ba",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:30+00:00",
+  "finish": "stop",
+  "hash": "e347d7a3d497b63aede0be0e703a0e078fb8356683f62ad5f5b715f057a6f16a",
+  "key": "NJ2-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:27+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 470,
+    "total_tokens": 509
+  }
+}

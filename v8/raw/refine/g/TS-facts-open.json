@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"日元走弱幅度未知，无法确认本币计价收益\"}\n```",
+  "answer_sha": "d4731a6816026873fc3e2116e7f8bc6c4ca3bd7acd2821cbcfafa2d4ba1e31a8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:54+00:00",
+  "finish": "stop",
+  "hash": "442d1fd5095e1053bf2787f4b18e330e4b0f3872ffe3ec3c2d5ba7bdd1b04039",
+  "key": "TS-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:52+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 316,
+    "total_tokens": 342
+  }
+}

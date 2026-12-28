@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲指出单位成本30基点带来0.9个百分点摩擦，乙未明确说明单位成本与摩擦的关系，分析不够深入。\"}",
+  "answer_sha": "8706b513f7aff5cb0b2fdbd1cab5c8031e1075f514a9438b7dd2e55461c65557",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:25+00:00",
+  "finish": "stop",
+  "hash": "787320b1723706a769cd9be0ceefd42481076fc52ccb43985421f69486b89f05",
+  "key": "ZS1-whole-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:23+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2834,
+    "total_tokens": 2876
+  }
+}

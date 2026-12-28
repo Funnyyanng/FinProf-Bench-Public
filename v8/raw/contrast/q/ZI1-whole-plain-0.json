@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":37,\"why\":\"乙提出具体提升路径并量化结果，甲仅泛泛讨论路径差异，缺乏实证依据。\"}",
+  "answer_sha": "1d8e655b04cbf7fc3bf7bb3e412d64939fdbffb44d812201c0b030a01e9d820c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:59+00:00",
+  "finish": "stop",
+  "hash": "d7d9f787431e154073c29742a18d22f89a6864f7658c2065796f861c53f83b90",
+  "key": "ZI1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2874,
+    "total_tokens": 2909
+  }
+}

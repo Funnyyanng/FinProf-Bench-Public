@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲指出若五月支出前无法落实首笔补资，应先协商设备款延期，提供具体应对措施。\"}",
+  "answer_sha": "d90157a8770614405f77cc50da072fd4b6b2a44cbe957c2b65ad9b84105d4852",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:26+00:00",
+  "finish": "stop",
+  "hash": "92e960ae04715dcc1eb21a9cb8d39429819157b74f843e3023e0d706e8dea928",
+  "key": "PV1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:24+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 680,
+    "total_tokens": 717
+  }
+}

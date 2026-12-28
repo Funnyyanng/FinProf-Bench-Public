@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出控制市场后优势消失即撤回判断，更符合委托要求归因选股\"}\n```",
+  "answer_sha": "59c7cef075c29d4896e00c57768954e1306bbe24d2152692f8bf523d076ee525",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:14+00:00",
+  "finish": "stop",
+  "hash": "a3942d8f9056b625628422fcf59ff8bdfc5d1e005fc86f88d15f43cefb854e08",
+  "key": "YI1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:13+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 494,
+    "total_tokens": 532
+  }
+}

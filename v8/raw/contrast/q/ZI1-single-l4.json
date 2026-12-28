@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算产能与合格率的乘积，明确指出缺口与实际产出的差距，支持结论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "5a07c69b0ef53c956348e65b375f0ddc4d7c6fec021478baa90f38c8a7fa4b1a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:46+00:00",
+  "finish": "stop",
+  "hash": "c1df61d42710a3f0bc7cea03d0c5d9b80a423771084396a4fe6b4fc7902703d6",
+  "key": "ZI1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:42+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 908,
+    "total_tokens": 981
+  }
+}

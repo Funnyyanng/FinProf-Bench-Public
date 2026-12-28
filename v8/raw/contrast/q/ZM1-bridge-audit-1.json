@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出价格变化的反向检验，能验证数量复苏判断的可靠性，甲未提供此类检验。\"}",
+  "answer_sha": "145523f103a406de6bb97d41af036fc1f8fd88bb42eef2554982c90813d75766",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:50+00:00",
+  "finish": "stop",
+  "hash": "0a7f75440b95fda4a6d01f03dac45e5b1f6f35415bdc97ab20161e89f05aed45",
+  "key": "ZM1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:48:48+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 707,
+    "total_tokens": 742
+  }
+}

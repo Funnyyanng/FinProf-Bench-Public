@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出基期权重为一半，与题设单位一致，更具专业性和严谨性。\"}",
+  "answer_sha": "a4e0de573d098e788158b2c594f1045e9294c07371446c955c53c88c67fbcf69",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:00+00:00",
+  "finish": "stop",
+  "hash": "514e6f39e275910126aaf2adbebbf650b78b8cd7b81fdb3991266da5f28925ee",
+  "key": "HM-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:23:58+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 493,
+    "total_tokens": 526
+  }
+}

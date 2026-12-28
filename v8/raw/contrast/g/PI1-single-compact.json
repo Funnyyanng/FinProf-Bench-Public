@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":3,\"c\":4,\"w\":\"新线投产时间、良率及放行政策直接影响有效供给，是分析关键\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "6346671854b4b0ce1c37e640e244aa5d7f5058f847ccc113ec7dc6f89c84697d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:20+00:00",
+  "finish": "stop",
+  "hash": "7e3ab6b5cc3d1d93ce29de32921ac13a2d859e0ce019e2313c4a8247d4c1f420",
+  "key": "PI1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:16+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 851,
+    "total_tokens": 924
+  }
+}

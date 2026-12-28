@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲：现货上涨导致基差走强。乙：需补上周调整数据才能判断。\"}\n```",
+  "answer_sha": "13a4ca5d02fbe864d2637522e848a04adbbaee4e7a66b457b905141f444342cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:18+00:00",
+  "finish": "stop",
+  "hash": "b02cedc2b97fc3fdaca03e8134807c0d5f27314ff9220faae5d20f37e8c344cd",
+  "key": "TD-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:17+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 285,
+    "total_tokens": 322
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[5,8],\"why\":\"句子5直接说明创业板指跌幅小于科创501.76个百分点，句子8通过超额收益差值验证了这一差距，且与跌幅差完全对应\"}",
+  "answer_sha": "5f257ab0699696c6c8026949fcda57f804558e089cc64bffe82adb8043a689bd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:19+00:00",
+  "finish": "stop",
+  "hash": "91bc1463a2ad0f8997b5dc5a3ce25bf7dde8137d5b6e3b823b5f415f6d97b9d3",
+  "key": "20893efad8c1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:03:17+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 856,
+    "total_tokens": 901
+  }
+}

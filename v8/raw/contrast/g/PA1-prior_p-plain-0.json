@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更直接回应委托要求，分析报价支持条件及压力检验\"}\n```",
+  "answer_sha": "b2d8de0d01f7f7abf69b1fa9372e93fecd638c042f4688ca4e8adcb3a5e4f11b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:31+00:00",
+  "finish": "stop",
+  "hash": "3e041ee4d6d94867ef460d779fd6193baa995db5e565c9e018968e5fadbcd946",
+  "key": "PA1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:30+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 532,
+    "total_tokens": 563
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":3,\"c\":0,\"w\":\"稿件通过股东名册核查提出分母重算的必要性，但未明确说明如何区分增发与老股受让。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "e84c9d112992265d4f181bd1e1c277b50d6db906c92c595decae9a1eb8720f64",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:38+00:00",
+  "finish": "stop",
+  "hash": "11732a8accb0acde61d4ba9b580073c1eb28056c463cdf04defbfd9c5bd97a19",
+  "key": "ZV1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:34+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 959,
+    "total_tokens": 1038
+  }
+}

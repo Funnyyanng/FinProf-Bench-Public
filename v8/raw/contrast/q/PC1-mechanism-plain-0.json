@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿额外增加对赊销政策变化的分析，更全面解释库存变动原因，提升结论的专业性和说服力。\"}",
+  "answer_sha": "351a05c27a660469161868b05a093524874a1ff3d5460b9b19dec4eabfc2f537",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:47+00:00",
+  "finish": "stop",
+  "hash": "977f686294c4e8330d71be008b80814a7a6d93392280bbb846578871249de32a",
+  "key": "PC1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:45+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 746,
+    "total_tokens": 784
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性建议，增强分析的可持续性和应对复杂情况的能力，提升对委托的实用价值。\"}",
+  "answer_sha": "5647735be6e2a5d8e6bbe6c0ce53d402d023718886480f3459a2cb093e2cba6e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:03+00:00",
+  "finish": "stop",
+  "hash": "e56395e4dcb245a0b019ced5516330867bb9322efd4d8cf8bc3e2d87fe0604b2",
+  "key": "ZF1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:02+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 766,
+    "total_tokens": 802
+  }
+}

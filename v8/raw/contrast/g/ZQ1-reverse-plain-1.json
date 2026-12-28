@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更全面，结合多维归因、风险预算等动态分析，乙仅关注简单剔除。\"}\n```",
+  "answer_sha": "12c66330b24d7e4f5c4d524220e63ce30b7e784833b5bfe0aefc612e677f6a17",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:29+00:00",
+  "finish": "stop",
+  "hash": "bfb56167f9b25e66d24c01be414df9e37b25bd861ac251ac1e32175667efb9db",
+  "key": "ZQ1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:28+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 624,
+    "total_tokens": 662
+  }
+}

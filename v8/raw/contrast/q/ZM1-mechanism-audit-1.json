@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出价格偏高可能夸大数量跌幅，提供相反解释，甲未涉及此关键机制。\"}",
+  "answer_sha": "25184a91f2d3f63115faf8081b30582cebd467df23fb5acc512fa4fa4ccf145e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:52+00:00",
+  "finish": "stop",
+  "hash": "24e26a7d106ee932b02a4ca5dd68efb0a9b78a1dfd0da2f9667c158b489a08b4",
+  "key": "ZM1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:51+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 682,
+    "total_tokens": 715
+  }
+}

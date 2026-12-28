@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":20,\"c\":21,\"w\":\"复算和分类正确，并给出修订后的重判边界与核查顺序；但归因仅列竞争解释和所需证据，未用成分、广度或多窗口数据实际区分。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "7577b439b113e65c1070cc852e777e50ed1802e248ad4174cbce9ed6203d3482",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:25:17+00:00",
+  "finish": "completed",
+  "hash": "effc61e044dbb351b162d19cd7940e3a5e7fa3ed98e2c96fcc9a851fd857ae4a",
+  "key": "n-YI1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:24:28+00:00",
+  "usage": {}
+}

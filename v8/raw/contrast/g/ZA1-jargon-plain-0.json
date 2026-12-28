@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出持续评估各类扰动，更符合动态决策需求。\"}\n```",
+  "answer_sha": "f8bb0dbc38393a0fc0a1f1fef2df97b565a9af83fddd90d2a410f88b903f5bb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:49+00:00",
+  "finish": "stop",
+  "hash": "4e27dc6b16595dead51d2500aa623d8c1dce0c4234c326bb5ddd9e54dcfe7efb",
+  "key": "ZA1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:48+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 710,
+    "total_tokens": 740
+  }
+}

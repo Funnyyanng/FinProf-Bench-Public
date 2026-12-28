@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":3,\"c\":4,\"w\":\"S1提供了出货和库存数据，支持计算动销，但未说明账期变化对需求的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "f8b5122fdf583c76ab479737dd9718776eed0188aa3a8f4cb1ef19a290425bfc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:47+00:00",
+  "finish": "stop",
+  "hash": "03f2b6ea2cd93556af21a3cdac8497f959816dbec1d19c2a4727aa12883df021",
+  "key": "PC1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:45+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 870,
+    "total_tokens": 948
+  }
+}

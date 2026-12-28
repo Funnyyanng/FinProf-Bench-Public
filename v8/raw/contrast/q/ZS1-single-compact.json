@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":4,\"w\":\"稿件通过计算换手率与成本的关系，得出策略在扣除成本后可能无法达标，但未明确说明成本扣除方式是否符合委员会要求。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "60e3cf4fa2d493c080306043135ab089db37d786fd5e249559b623cfe140b3f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:39+00:00",
+  "finish": "stop",
+  "hash": "f6975353e2bb4ed7dab1380bc80667b99868e3b7c9fc264d1c6827f82555dd69",
+  "key": "ZS1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:35+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 878,
+    "total_tokens": 960
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出控制市场后判断选股贡献，更深入可信。\"}\n```",
+  "answer_sha": "8bf43165bd7b9e17a2bd998f36ae9a61c0c6b168254df053ef47b0d95e090e31",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:36+00:00",
+  "finish": "stop",
+  "hash": "d89e7a146d6512e72d2ec2049ae721bd21eabb2a79ec7bde0765bc9c39cbe7cb",
+  "key": "YI1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:35+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 496,
+    "total_tokens": 527
+  }
+}

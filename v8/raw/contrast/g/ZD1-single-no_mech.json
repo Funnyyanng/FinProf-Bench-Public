@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"期货盈利未完全抵消现货损失，且套保效果受基差影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "45e153219550c689906f54333ba9dfae6c02e1334fc98bca6aeaff4d51a3e4c3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:09+00:00",
+  "finish": "stop",
+  "hash": "a19024786b30e4c14c712f587d7f174ce0919d266be82bacffc0f722d6f5b97b",
+  "key": "ZD1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:07+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 885,
+    "total_tokens": 957
+  }
+}

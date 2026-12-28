@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":7,\"why\":\"乙稿结论更聚焦委托需求，未引入额外框架，分析更直接贴合问题核心。\"}",
+  "answer_sha": "44d0956738d3d1f7a34a4dee478f4a6bca06ef2cf76f2c71e1d6f3da3300ec3a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:03+00:00",
+  "finish": "stop",
+  "hash": "76deb0eeac027769661a34b2ec5cf8616862179fac25d2b16514302322c98abb",
+  "key": "ZV1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:01+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 802,
+    "total_tokens": 835
+  }
+}

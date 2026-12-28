@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过区分原持股与新增权益，明确计算净现值并指出重复计量风险，支持结论的严谨性。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "e70b7dda819eee26e9147d5a6798d209468602458575ace34548d942f0fc93d0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:30+00:00",
+  "finish": "stop",
+  "hash": "52d39f766818e51bee9a02b0a509bed92c1d84b3d700209e9c44fe1f5d1927df",
+  "key": "ZA1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:26+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 941,
+    "total_tokens": 1017
+  }
+}

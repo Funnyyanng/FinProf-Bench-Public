@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为当时可得值满足条件且不可追溯修改；乙认为初报可能不可靠，需取回初报值。\"}",
+  "answer_sha": "6a22c579e08d0dad54eb3674c9246ce1ac7db51aa939e7c5ac5680427c67a313",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:47+00:00",
+  "finish": "stop",
+  "hash": "780b98be4d7c263c515e745701fb096172935903c4216600cd56261794a4ca01",
+  "key": "TQ-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:45+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 302,
+    "total_tokens": 342
+  }
+}

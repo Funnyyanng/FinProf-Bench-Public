@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":4,\"w\":\"资料S2提供了修订前后数据对比，支持了(1)的结论，但未说明触发规则细节，限制了(4)的结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "f180dad6f0022959da6d85ee9c3cbfc32d7a2a74956d2a9038f3645fed11f9fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:02+00:00",
+  "finish": "stop",
+  "hash": "224b0958b91055dd303ee4b536ccfda6d8ccf3be7463cf170014e18e08c72c90",
+  "key": "PM1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:59+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 842,
+    "total_tokens": 927
+  }
+}

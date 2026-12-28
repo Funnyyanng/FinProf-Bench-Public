@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出修订后恰到分界点，不能称为高于50，更准确反映PMI是否高于50的判断标准。\"}",
+  "answer_sha": "bc38b7b79240f9c436a63b4278c6b24d59ee403f77577027b3f2f85151a32dc7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:05+00:00",
+  "finish": "stop",
+  "hash": "a260a59a5a3e0c705c5230e4265d4bfe01fb7b489fc8cd3d62912c363bb76070",
+  "key": "MM-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:02+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 452,
+    "total_tokens": 493
+  }
+}

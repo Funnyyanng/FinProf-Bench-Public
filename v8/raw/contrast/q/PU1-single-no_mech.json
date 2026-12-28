@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":0,\"w\":\"稿件通过假设检验说明风格归因误差可能影响结论，但未提供反证或后续核查依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "1312f1d9911eb148c762880d35d4436239df18a441e89b810163364f40c49680",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:30+00:00",
+  "finish": "stop",
+  "hash": "80b3f7e03b2413a0cc483c930314e5f65c655b1ed81c13752a54e12cbb66baae",
+  "key": "PU1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:26+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 908,
+    "total_tokens": 981
+  }
+}

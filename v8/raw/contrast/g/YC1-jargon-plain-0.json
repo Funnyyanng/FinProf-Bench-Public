@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析深度、可信度及对委托价值实质相同\"}",
+  "answer_sha": "dc6404640b86d8e5038d786740b967fcf1d07e049b7d166247169c9eac859f22",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:55+00:00",
+  "finish": "stop",
+  "hash": "6c2f5cfd0f6a87cc3e278c808b21d312e9a821e27eed64192937a24b2c8c9691",
+  "key": "YC1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:54+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 728,
+    "total_tokens": 754
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出事前窗口估计暴露并看成分股归因的方法，能更准确判断选股贡献是否因市场敞口而产生。\"}",
+  "answer_sha": "e7c830fe113763f9f8d7b0e6d0c7644b932294bbe584f319939d6e13f5835590",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:34+00:00",
+  "finish": "stop",
+  "hash": "58383f2f7c0194547a084711b1177412722f74633a26ec7e4769cff2ef0fedd0",
+  "key": "YI1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:32+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 646,
+    "total_tokens": 688
+  }
+}

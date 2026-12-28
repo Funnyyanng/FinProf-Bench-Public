@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":12,\"c\":30,\"w\":\"复算与同比、图示交叉勾稽，并提出标签对调和口径差异的区分证据及改判区间；但编辑原因仍未证实。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":4,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "956d0297165fddef13b9b6f2c44339cdae1244c4248ee2c660070a56da2e902c",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:30:07+00:00",
+  "finish": "completed",
+  "hash": "79cb33a2a9ac16319017d970c6f733d010f56fbc58dce80f496dedf56943b1f6",
+  "key": "n-YV1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:29:38+00:00",
+  "usage": {}
+}

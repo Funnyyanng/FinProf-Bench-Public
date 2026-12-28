@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出样本外成本差持续大于2.37个百分点时不切换，更符合实盘检验要求。\"}\n```",
+  "answer_sha": "47918f3ad6bf31a1a996762a90824c7c0401d4a78f6ee74fdab646bc7b87ecad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:19+00:00",
+  "finish": "stop",
+  "hash": "99e8b54d974edf1715218109e65fb5a3248a6dfa22cbdd99f52f044d8214c55c",
+  "key": "XQ1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:18+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 610,
+    "total_tokens": 649
+  }
+}

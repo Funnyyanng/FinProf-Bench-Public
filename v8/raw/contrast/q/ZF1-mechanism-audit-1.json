@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第3句与乙稿重复，乙稿第4句更明确说明解除缺口警示的条件，更具分析深度。\"}",
+  "answer_sha": "afb8f123e8e4336e5ad6827625a8f92ff29998d68eeb4eee55f9d54d0eb56448",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:31+00:00",
+  "finish": "stop",
+  "hash": "ba03e6f13e4ea40f0effb8f1a07a7d48c4c8028a277f4575ec5f9fb41526acc1",
+  "key": "ZF1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:29+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 687,
+    "total_tokens": 727
+  }
+}

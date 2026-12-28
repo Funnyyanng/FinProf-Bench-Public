@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"样本可能更换城市和户型，无法确认同质单价变化情况。\"}",
+  "answer_sha": "65555db9edd96e364bbfbb5035928d3e49ec1bc1cf6ce0fb73b4d07365c3d070",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:36+00:00",
+  "finish": "stop",
+  "hash": "c8c61d1c895c3f5ea2c5f0086cba0ed8157e94dac25d98dcf8d25c221c110ede",
+  "key": "TI-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:34+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 308,
+    "total_tokens": 331
+  }
+}

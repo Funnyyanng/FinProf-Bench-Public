@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体检验方法，结合扫码记录与库存变化，能有效判断终端需求，弥补团队现有分析的不足。\"}",
+  "answer_sha": "ad214aa6272852ced6e15e221a7ab76160826412ed8075a41b3b92880717a481",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:50+00:00",
+  "finish": "stop",
+  "hash": "018b25edc4049e18bdb3b39a3ee832a1cc4e07f3c6f0d105821c071056cf2422",
+  "key": "PC1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:48+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 605,
+    "total_tokens": 643
+  }
+}

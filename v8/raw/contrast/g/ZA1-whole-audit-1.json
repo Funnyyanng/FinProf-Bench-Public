@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":36,\"why\":\"乙稿提出整合成本降低可改变交易判断，甲稿未明确此点\"}\n```",
+  "answer_sha": "691ee5baa9ff6938d7dafc0037ee32667da3fc9301fa04a962e754f02c1718dd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:31+00:00",
+  "finish": "stop",
+  "hash": "fcc5e3e245c433e03ee4493866089b38f2aaa827c672c2952c6d458fc5521d52",
+  "key": "ZA1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:29+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 3005,
+    "total_tokens": 3039
+  }
+}

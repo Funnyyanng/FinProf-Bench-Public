@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出解限与放款需按日对齐，提供具体操作依据，增强分析可信度与专业性。\"}",
+  "answer_sha": "a4142d8cb8988640248439480acd2364c2b2d6427c4697e1d8c7878d8bcb9a93",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:35+00:00",
+  "finish": "stop",
+  "hash": "324d75959f09f2d4381afc0cae8f7a90619d5203b87c97c7267e930d8a2733f5",
+  "key": "ZF1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:33+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 676,
+    "total_tokens": 715
+  }
+}

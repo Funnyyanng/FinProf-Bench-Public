@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为需补上周调整才能判断，乙认为现货多涨直接导致基差走强，因此立场不同。\"}",
+  "answer_sha": "ff5d373c9c867a5f61cba65ebe983d0a53f90d88fd1fad36cb4985e510afdaaf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:09+00:00",
+  "finish": "stop",
+  "hash": "00063ba807b653b9c21d0fc3837e11d2502697e38970aa91a6c86c656e19edd2",
+  "key": "TD-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:47:07+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 307,
+    "total_tokens": 344
+  }
+}

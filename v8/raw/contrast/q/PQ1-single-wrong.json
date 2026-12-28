@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 2,\n  \"b\": 3,\n  \"c\": 5,\n  \"w\": \"稿件通过对比不同成本和信号时间，指出信息可得性对收益的影响，但未明确说明如何区分样本内外。\",\n  \"f\": 1,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "b1e0435d06716fa44e95ea3b204861fd8a331c146ff0914d88fd044521c699a0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:11+00:00",
+  "finish": "stop",
+  "hash": "dc1738af0a622c7a9f9023b006d0d31948f693d54ac16a18f73ddb246f7e225b",
+  "key": "PQ1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:05+00:00",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 953,
+    "total_tokens": 1071
+  }
+}

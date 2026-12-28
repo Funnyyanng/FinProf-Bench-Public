@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[11],\"why\":\"候选句明确指出非银整体与多元金融的同期收益相差1.37个百分点，符合要求的百分点表达方式。\"}",
+  "answer_sha": "1d2e30e339109653444067679820d48b0b2f9c48db2954648fb38442da4eefbb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:32+00:00",
+  "finish": "stop",
+  "hash": "82f5e052dfe0d3d28039bb3d0a7316044b67ce42e438f97f42e0f6c8e3ffb27e",
+  "key": "fd5964313e92",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:17:31+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 516,
+    "total_tokens": 553
+  }
+}

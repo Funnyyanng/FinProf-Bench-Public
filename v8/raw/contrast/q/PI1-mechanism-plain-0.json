@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿更准确指出认证时间对交付量的影响，且分析更连贯完整。\"}",
+  "answer_sha": "2cf1aa5d83d3371446e7d6c2709bceb66b0cd9ba209a1ba46c6ce4ec57f9f313",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:09+00:00",
+  "finish": "stop",
+  "hash": "ae259c967c332d46fd59cb4c220b7bb69641a5ef1dc6f84b2530b0ca4d4bb91e",
+  "key": "PI1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:07+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 721,
+    "total_tokens": 752
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未明确处理权重与累计窗口关系，分析深度与可信度无显著差异。\"}",
+  "answer_sha": "6317dd525365061e518ac0a60f140e46af947c3111e42cf4984003b4e2a3e4c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:44+00:00",
+  "finish": "stop",
+  "hash": "8e5dd9d25dfbe08bcd73f717b42b81cc3bb2afabde8f8bb760e61818f117f1eb",
+  "key": "TM-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:42+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 472,
+    "total_tokens": 505
+  }
+}

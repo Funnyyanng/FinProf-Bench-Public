@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出实际仓位影响结果，乙未分析此变量\"}\n```",
+  "answer_sha": "8630fba0789797a5bf3241e16b6f90b3481007fe18bd4b119a91b0a63a8e8b49",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:04+00:00",
+  "finish": "stop",
+  "hash": "a80f8fb9a13fd2c86cfa47ec7d573f37ff4b361b6dc0158c2fa029aa1358cad9",
+  "key": "NI-direct-open-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:02+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 435,
+    "total_tokens": 464
+  }
+}

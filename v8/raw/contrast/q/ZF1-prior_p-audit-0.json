@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明已承诺额度中4亿延后到达导致缺口，甲仅提及条件未体现实际缺口计算\"}",
+  "answer_sha": "64071d7070cff9c5e21ac546167a8f22104aeb6e0895169531cf2f607c284b80",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:03+00:00",
+  "finish": "stop",
+  "hash": "e610b6b1d6df855ed6530b04f5a29009dd434af514466f448cb2dcb357c06195",
+  "key": "ZF1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:01+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 569,
+    "total_tokens": 605
+  }
+}

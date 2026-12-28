@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设更合理，平衡式计算更准确反映上年动销\"}\n```",
+  "answer_sha": "b1482b12f2698b443e4d6e17d6b9b2581de1a1c346140817dbf3188e072ea208",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:58+00:00",
+  "finish": "stop",
+  "hash": "46f97003f3ff1e64fe896bcf63b7e1d427d8f6c08bac9b91565ea933946dd35b",
+  "key": "PC1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:55+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 696,
+    "total_tokens": 728
+  }
+}

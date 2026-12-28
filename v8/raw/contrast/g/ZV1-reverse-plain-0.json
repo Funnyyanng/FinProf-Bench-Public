@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿明确区分新发行和老股受让对恢复权益的影响，更符合委托要求。\"}\n```",
+  "answer_sha": "39f13eac665b0e0a0211e4e9e944af9d5266da09d14a22d87aa23d9903b9f6ad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:27+00:00",
+  "finish": "stop",
+  "hash": "7c849c7d990c5602e566e63b048f570c21afcec009cb929401d62424ac2b3a51",
+  "key": "ZV1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:26+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 570,
+    "total_tokens": 607
+  }
+}

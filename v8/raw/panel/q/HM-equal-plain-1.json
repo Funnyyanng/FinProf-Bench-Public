@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确说明权重分配逻辑，更符合题设要求，分析更具专业性和说服力。\"}",
+  "answer_sha": "156267c17758a2a4dc12fc57db902b0d6fcef57d9122aee27887659fe1035375",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:18+00:00",
+  "finish": "stop",
+  "hash": "619a64324c94a810c259de3cf848d018664364c6df5a97635807b028252d44a9",
+  "key": "HM-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:40:16+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 493,
+    "total_tokens": 525
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用实盘冲击账单检验，乙未提出检验条件\"}\n```",
+  "answer_sha": "d3b0b8ad3d7a736d3989381e0dac96e7e92a93163a3057ab7b511779b09210e8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:18+00:00",
+  "finish": "stop",
+  "hash": "b451d28cdd222f5568f49f1eea71049bc386ca02ab61d0bc83401f9f5d623fdd",
+  "key": "ZS1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:17+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 644,
+    "total_tokens": 676
+  }
+}

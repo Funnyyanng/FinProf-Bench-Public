@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出降本可改变净现值方向，与委托核心问题直接相关，具备材料依据和专业性。\"}",
+  "answer_sha": "67f1e32604bed5834d0df9cb93a51bc4429ab4913513cae9c1a754257951b2aa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:46+00:00",
+  "finish": "stop",
+  "hash": "1d99aff780a0cdd867b5b0c32ee9be41305d1303270ea935b7da2a2580d6b396",
+  "key": "ZA1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:45+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 554,
+    "total_tokens": 592
+  }
+}

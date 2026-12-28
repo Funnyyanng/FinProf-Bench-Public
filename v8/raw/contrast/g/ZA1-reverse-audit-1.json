@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出重复入账会掩盖成本，更直接关联核心错误分析。\"}\n```",
+  "answer_sha": "f1c8006c5d7b28bcdb690d4cf292fc63de76ba5a121d2a45c523b2381f0e6125",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:48+00:00",
+  "finish": "stop",
+  "hash": "d149872a7cd70528e4ab78915a387788362fb614a84eb7e5f4882a77cb2e8eb5",
+  "key": "ZA1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:47+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 564,
+    "total_tokens": 597
+  }
+}

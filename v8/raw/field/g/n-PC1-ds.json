@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":11,\"c\":29,\"w\":\"基于[S3]确认条件[S2]尾批未验收事实，得出尾批收入不能确认结论，但计算终端销量时对未验收部分处理存在矛盾\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "0ddd878e803081a6171e984ce29a3d4a1a45aeec1540d7de2279000f091a77ed",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:52+00:00",
+  "finish": "stop",
+  "hash": "479a5df893e696b278c41709d69b15295655b5f97f821c934d0033efe8a10f71",
+  "key": "n-PC1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:22:50+00:00",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 3578,
+    "total_tokens": 3668
+  }
+}

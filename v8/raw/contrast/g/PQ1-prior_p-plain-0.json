@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿分析实际下单时间对超额的影响，更贴合委托要求区分交易成本和信息可得性。\"}\n```",
+  "answer_sha": "c817450a53d51473bca2bf127cb394ff804652eb518b43fdb659e37d737288c2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:36+00:00",
+  "finish": "stop",
+  "hash": "5d02c06eb76a304aea3b65cd2b94d4a38725fa3e7b8ef7246e018029ede43997",
+  "key": "PQ1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:35+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 533,
+    "total_tokens": 571
+  }
+}

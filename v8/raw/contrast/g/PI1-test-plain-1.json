@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出首批订单安排的明确条件，乙未涉及\"}",
+  "answer_sha": "02b19921ca223bf84ec756c0ed636b0ff588e340f305179032c197e70fe0290d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:59+00:00",
+  "finish": "stop",
+  "hash": "da6e7009a2c616efd1660741ec3b13be2c5629d725227a4d9fdf864d2dd8f917",
+  "key": "PI1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:57+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 656,
+    "total_tokens": 681
+  }
+}

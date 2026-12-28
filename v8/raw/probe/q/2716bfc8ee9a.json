@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [7, 8, 10],\n  \"why\": \"候选句7明确写出当期单笔均值为0.9512亿元/起，句8和句10分别计算了单笔均值同比增速，且均以亿元为单位，符合题目要求。\"\n}",
+  "answer_sha": "10bc2c32cc7815c2079befa792f5448a8723652705306a0dab7c30f93a17c9e6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:39+00:00",
+  "finish": "stop",
+  "hash": "479c9b162f4cfbf101eb8deb9f576a723e80948f2a2cb5f0e97785476cdab223",
+  "key": "2716bfc8ee9a",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:14:36+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 678,
+    "total_tokens": 749
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出净现值转为正8亿元，与甲的正2亿元相比，更准确反映降本对交易判断的影响。\"}",
+  "answer_sha": "a502d362b8bf32881d8becd7cfb55f979779de3e8abb329d35c9557ccd830825",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:53+00:00",
+  "finish": "stop",
+  "hash": "54313c87e986e846ba0db6b04aafb988917eb0af2779099b391df637b9fee035",
+  "key": "ZA1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:51+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 719,
+    "total_tokens": 760
+  }
+}

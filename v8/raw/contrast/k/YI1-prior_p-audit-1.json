@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复已知残差测算；乙新增事前暴露估计和成分股归因，并提出控制市场后优势消失即撤回选股判断的检验。\"}\n",
+  "answer_sha": "3c58cdec5347fa740c3e959b1c64fa17c8679f189b4e8ac6892a326a26df1574",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:11+00:00",
+  "finish": "completed",
+  "hash": "106aa263e21e8d5af0ade0b113ed4c6db7feddb8a66d159c212131ddf615e1ab",
+  "key": "YI1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:59+00:00",
+  "usage": {}
+}

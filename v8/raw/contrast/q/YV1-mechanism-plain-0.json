@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3点补充了平均实缴下降对总实缴的影响，更全面地解释了支数与募资额可能相反的逻辑。\"}",
+  "answer_sha": "2622322144242de4beb46c496c91364f338088a63f82d3eb0abd01ef1f6579d9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:45+00:00",
+  "finish": "stop",
+  "hash": "02801a8ee4cb8cd41b05861300e89b9727e2125803caa632791185169d92013f",
+  "key": "YV1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:43+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 719,
+    "total_tokens": 763
+  }
+}

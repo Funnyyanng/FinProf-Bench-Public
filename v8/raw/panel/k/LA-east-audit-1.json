@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"制造项取边界使净现值由8降至-4.8亿元并翻负；销售项取边界后仍为5.5亿元，不能改变结论。\"}\n",
+  "answer_sha": "3ce46d5de4249c32c979a83efce1b9109fdeae3555288adce59d015bc23ed053",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:11:05+00:00",
+  "finish": "completed",
+  "hash": "ce2603f0a0c9eac188ec1346794aad748cd298013aa2cb11a6266daa3bdd444e",
+  "key": "LA-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:56+00:00",
+  "usage": {}
+}

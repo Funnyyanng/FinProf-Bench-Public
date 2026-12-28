@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更深入分析价格误差对数量指数的影响\"}\n```",
+  "answer_sha": "a12846b3d787b4f720a302a8c0708311ea095d8d821d632f8ce58c3462997022",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:06+00:00",
+  "finish": "stop",
+  "hash": "7c893f27ed390b71845e45bfe548f0fba5bd75cb03ecfe96bb7c2dc8cb825933",
+  "key": "ZM1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:05+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 607,
+    "total_tokens": 634
+  }
+}

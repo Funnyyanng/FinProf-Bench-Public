@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":3,\"c\":0,\"w\":\"指出基期金额缺失导致无法直接判断收支差额方向，支持结论的不确定性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "b09a68bf336a2c534cc6a1f76082f6be1311eebde848b3f83456516cf6b112cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:39+00:00",
+  "finish": "stop",
+  "hash": "c0111881a5e2124a496f1a76dce9dbaec06c5f488da3ccfbd86a58932ce43646",
+  "key": "YM1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:36+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 910,
+    "total_tokens": 978
+  }
+}

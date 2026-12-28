@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":21,\"why\":\"甲更深入，提出假设情景测试结论稳健性。\"}",
+  "answer_sha": "14e9bb51cd66eacd4cc66e5ee1a5ef7add074c57c710277cf52f05b64a9410d9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:01+00:00",
+  "finish": "stop",
+  "hash": "3e7eb347bf1e4e6eba03679471d74a9c64b96a477008950df517d592ff0405ca",
+  "key": "ZA1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:00+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 3000,
+    "total_tokens": 3025
+  }
+}

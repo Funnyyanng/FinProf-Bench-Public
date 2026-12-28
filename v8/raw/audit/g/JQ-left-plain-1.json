@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"调度器时间戳能区分额外调仓，而日期重合无法排除其他解释。\"}\n```",
+  "answer_sha": "37fb59ebceed55fb0b7467aab5a5e9646462fb557db984e0f2b2686502c70281",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:31+00:00",
+  "finish": "stop",
+  "hash": "d7a702ba865f77e55e3337520ebe69eea24a90743bee82ec73b3d4342c2a0b2c",
+  "key": "JQ-left-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:30+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 531,
+    "total_tokens": 567
+  }
+}

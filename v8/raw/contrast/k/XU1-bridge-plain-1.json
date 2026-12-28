@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲第4处以条件假设拆解其余类别，揭示内部对冲分化；乙仅重述已知净流出，缺少新增判断依据。\"}\n",
+  "answer_sha": "030b7275badb0b7d255d1a0bce030f7f2b8e9e1b3f9050c271ada5d7be00c4a6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:00+00:00",
+  "finish": "completed",
+  "hash": "b37fd1a8ad95f2a1d820ceb93d06065f2f36a3d9e8c2b6d844fd1fc40813a7ec",
+  "key": "XU1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:54+00:00",
+  "usage": {}
+}

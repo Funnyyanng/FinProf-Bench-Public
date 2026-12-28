@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":15,\"c\":24,\"w\":\"交叉销售设想未签约，但报价中已考虑其价值，依赖客户转化率等假设\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "3cb84a695f985b568c11949a0eb51cd1210586662d31c9659726806bea6139d4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:05+00:00",
+  "finish": "stop",
+  "hash": "efa4bafa24c70febd0ebda161f4f84ea2871812c314e687d6e703022bea9f40a",
+  "key": "n-PA1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:03+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1751,
+    "total_tokens": 1826
+  }
+}

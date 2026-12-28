@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的假设系数0.5缺乏依据，甲仅用实际差值更可信。\"}\n```",
+  "answer_sha": "ef3644a660c4f4f651cd80b3affe8ecdff83c64f9fcb45ffa1517632da1a2c8b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:51+00:00",
+  "finish": "stop",
+  "hash": "7238b87be8608130337b5bf2d3815c3fcc137105c7062a5791ab762a855c83f4",
+  "key": "YI1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:50+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 628,
+    "total_tokens": 664
+  }
+}

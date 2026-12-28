@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿压力检验更贴合委托要求，直接评估兑付时点资金缺口。\"}\n```",
+  "answer_sha": "c9e9c085d4687dc7be09771c05dc3854600e62f0944850d4f1e8059d1895ef7b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:02+00:00",
+  "finish": "stop",
+  "hash": "32f5e77e955dbdf280feb43332c50baa5435d90906228dd9128def9849765b32",
+  "key": "PF1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:01+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 535,
+    "total_tokens": 570
+  }
+}

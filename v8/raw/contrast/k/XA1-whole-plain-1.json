@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲以载体份额降至55%的明确假设算得穿透46.75%，直接检验过半阈值；乙仅比较两层比例。\"}\n",
+  "answer_sha": "628bf8426517dc395717634a4e93e5b614a0946dc75f99f55c3e92a4050d55c3",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:41+00:00",
+  "finish": "completed",
+  "hash": "41695e05167bb7b626236822157291b6720607600f2f17de2eb6dcd501c1ce87",
+  "key": "XA1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:32+00:00",
+  "usage": {}
+}

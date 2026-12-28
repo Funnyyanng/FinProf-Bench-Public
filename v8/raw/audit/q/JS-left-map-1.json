@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"101\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅停牌触发，可区分解释2与1、3。\"}",
+  "answer_sha": "9bc0330dc78a37814c7fbab2ccbaafea80a37ddd22777d5a0848791b4117c8ee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:31+00:00",
+  "finish": "stop",
+  "hash": "6b2a7ed80132dcb55a369abc4e7019977a8396391dc3a66fe7354267911caa58",
+  "key": "JS-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:24:29+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 565,
+    "total_tokens": 609
+  }
+}

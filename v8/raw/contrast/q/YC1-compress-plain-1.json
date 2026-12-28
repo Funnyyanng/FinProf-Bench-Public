@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲指出误用单季总数扣减累计营业收入会放大差距，乙仅说会夸大，甲分析更具体且有材料依据。\"}",
+  "answer_sha": "c7d818723feef9fd32f4f31342c56748a5b8002bbea67fa1da6d25f143d065bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:22+00:00",
+  "finish": "stop",
+  "hash": "69f1329f52c507562b3845b8f6092f826bf6effb6e4e4ee495b494dd4b5d0347",
+  "key": "YC1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:20+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 681,
+    "total_tokens": 723
+  }
+}

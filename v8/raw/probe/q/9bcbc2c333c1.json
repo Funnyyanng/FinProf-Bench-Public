@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [6, 14],\n  \"why\": \"候选句6和14明确给出了红利指数落后沪深300的幅度为2.06个百分点，符合题目要求的数字表达方式和统计期（12月24日）\"\n}",
+  "answer_sha": "29bcd1cfe6e0bcb12c3b474d967c662efcbf74678f47e64691d23d4ebe905164",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:05+00:00",
+  "finish": "stop",
+  "hash": "27dad75a706e729e9281110bb4c97aa439d3936b84fd2e462d366013c982149c",
+  "key": "9bcbc2c333c1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:00:02+00:00",
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 599,
+    "total_tokens": 660
+  }
+}

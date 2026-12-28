@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析角度相似，均未直接区分总量、结构与净融资，缺乏明确材料依据支持结论。\"}",
+  "answer_sha": "913ca6ae6b546434575cc01fe87c8b9d91bab4c03bb291d5b55bd02476b9b0fd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:18+00:00",
+  "finish": "stop",
+  "hash": "5c06f0afb9ce69655b784fa160e89649c6fd56a6258cecc8537f439fb794cc22",
+  "key": "XF2-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:16+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 536,
+    "total_tokens": 572
+  }
+}

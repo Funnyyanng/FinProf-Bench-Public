@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":5,\"a\":6,\"b\":21,\"c\":23,\"w\":\"稿件通过算术差计算超额收益，明确指出改用深证成指会降低超额，但未验证假设情景是否成立。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "5abde90fe9d5b133ae0551af3975d42ac139dc64c0aa97b8a2a6135bf63f294b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:30+00:00",
+  "finish": "stop",
+  "hash": "65f9c03426d65b61742db9890c9962a43776285b214b6ad7094026213d3c8356",
+  "key": "n-YS1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:26+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1717,
+    "total_tokens": 1798
+  }
+}

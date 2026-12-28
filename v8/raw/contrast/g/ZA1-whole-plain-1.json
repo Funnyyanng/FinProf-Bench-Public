@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":36,\"why\":\"甲稿更深入分析整合成本降低对交易决策的影响。\"}\n```",
+  "answer_sha": "c15c48c09caa8d32902babb3d787a393469680359add528f04d1398db79efbb1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:11+00:00",
+  "finish": "stop",
+  "hash": "a1cf3e31a3d3ec8a30ec13f36756daa080a920cc3851b74c914a20a54f46fe5f",
+  "key": "ZA1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:09+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 3000,
+    "total_tokens": 3030
+  }
+}

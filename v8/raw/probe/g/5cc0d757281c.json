@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[10],\"why\":\"原文明确写出了反推前一周供给指数的数字和单位。\"}",
+  "answer_sha": "ca9014be228a9c621cec027ddac779ff6681953ad5e57ce2215da1e9b4064701",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:40+00:00",
+  "finish": "stop",
+  "hash": "9eb37b3a0abc5966a556458f068e7cd1eda79a6e443b04706fc605e1ea8922a9",
+  "key": "5cc0d757281c",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:40+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 657,
+    "total_tokens": 681
+  }
+}

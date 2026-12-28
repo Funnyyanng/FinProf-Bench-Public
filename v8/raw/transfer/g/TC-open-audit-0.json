@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明首季净利中经常性与非经常性构成，甲指出核对必要性\"}\n```",
+  "answer_sha": "fd80827b6e14ff6d84c88c5fc4162b4f82322fe28aa64963df15e093bf4e0aeb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:28+00:00",
+  "finish": "stop",
+  "hash": "76eff433ff2310fd09b16f918d031c4b065ba919824f71d7c553d877c7c3579e",
+  "key": "TC-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:23:27+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 470,
+    "total_tokens": 506
+  }
+}

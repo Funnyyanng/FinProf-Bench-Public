@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲：另锁25万不足，划转金额未核清。乙：现金流余42万，不应再扣利息。\"}\n```",
+  "answer_sha": "a00790f50e82399c9f6b83b714aacdc4682791bfbb639e14b1a0996b29e5fff3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:15+00:00",
+  "finish": "stop",
+  "hash": "5f9b648cdc14b39bb916819704b2e76bc4ebb75c5fb2534c5943064f98345aa8",
+  "key": "NR1-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:14+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 265,
+    "total_tokens": 309
+  }
+}

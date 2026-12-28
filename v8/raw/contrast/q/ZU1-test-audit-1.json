@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出具体检验方法，能更准确判断渠道吸金情况，增强分析可信度。\"}",
+  "answer_sha": "5ed6a0959a5eb58d4dd6e97307ec82d08f26fd9979dd59753cd87a02695ab20e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:09+00:00",
+  "finish": "stop",
+  "hash": "1cdcbf0b78542feacba0266c3e35345d280a1efc9eb5c8df7b9e8133262a4c68",
+  "key": "ZU1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:07+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 641,
+    "total_tokens": 673
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":17,\"c\":25,\"w\":\"计算准确，但未说明为何绝对回报为负时相对超额仍为正\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "af5ba0300e8b84ab745fe76fe4b6debd4951020005e4aeb471a8ff23d524d25f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:00+00:00",
+  "finish": "stop",
+  "hash": "70e25d327c3312fd7bfa9b29832692db8e66fe4b3bcfc847f61b4f2c36da6b97",
+  "key": "n-YI1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:58+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1733,
+    "total_tokens": 1805
+  }
+}

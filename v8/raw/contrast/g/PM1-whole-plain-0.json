@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":41,\"why\":\"甲稿补充分析更深入，指明单月噪声影响\"}\n```",
+  "answer_sha": "4db36abf4730ca8641db1ad845396098c636bb9382015a5d580581cfb13664b4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:13+00:00",
+  "finish": "stop",
+  "hash": "ca99020ff1af10c946bf2b9ad538e41c732a633fb9bf785417a02e79b87c97f9",
+  "key": "PM1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:12+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2596,
+    "total_tokens": 2626
+  }
+}

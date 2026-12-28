@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在解释1成立时消失，其他解释不改变，有区分力。\"}",
+  "answer_sha": "41fe995aadcd8bcb1a48bfbfb49a2029f34451b6c9b9c7c22d3ce611d35c3fa5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:01+00:00",
+  "finish": "stop",
+  "hash": "8913e37785fb54d2e658b9f7bcba3ddb6ddbbae00143886577fd289cd8d2cc68",
+  "key": "WF-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:59+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 564,
+    "total_tokens": 612
+  }
+}

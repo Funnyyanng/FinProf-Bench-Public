@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出独特信号可区分解释，甲未明确区分机制\"}",
+  "answer_sha": "d7c1bdb7190411ace0010a5d2d5b6a1a14b8bb3825ec2ac88d5a63e2054fdf4d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:34+00:00",
+  "finish": "stop",
+  "hash": "2bf3997d57803308fd54bd28dca9402abe0dae515886ef2cc1044c9304e9bb50",
+  "key": "WS-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:37:33+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 559,
+    "total_tokens": 584
+  }
+}

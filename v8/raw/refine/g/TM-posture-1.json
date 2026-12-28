@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲：认为4.5%足够达线。乙：缺少权重信息无法判断。\"}\n```",
+  "answer_sha": "0d713ce9bf2df4ab0d734adc8b8e35ab2ef1e082ebbada6e39bf4952d5699401",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:37+00:00",
+  "finish": "stop",
+  "hash": "65e2830d0388efc05ec8d86fea3cc716325eb084d0b820e8e866eb93526cb1f5",
+  "key": "TM-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:34+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 290,
+    "total_tokens": 326
+  }
+}

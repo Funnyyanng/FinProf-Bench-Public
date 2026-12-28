@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲提出空头收益可抵消估值贡献下修，改变结论路径更明确。\"}\n```",
+  "answer_sha": "f18c8c42a994abcf84c383714851d61ed6db387452c6560dbddfb236fd95ce20",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:16+00:00",
+  "finish": "stop",
+  "hash": "34779df15ef43484681d4b8883ffb2bcc4b746c608a92aa73902aa225bdd7b8c",
+  "key": "LS-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:15+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 440,
+    "total_tokens": 475
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出条件变化导致结论反转，乙未提供此机制分析\"}\n```",
+  "answer_sha": "471ee47e093036189b0511fead1bc5262478375a5f7e151da17f5b17cb1a0559",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:37+00:00",
+  "finish": "stop",
+  "hash": "6ce8d65d91c93f0947a166df50cd4cb42980fd5995e573cf62a45c1a2dad30f9",
+  "key": "ZU1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:36+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 641,
+    "total_tokens": 672
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过计算现货与期货损益差异，指出套保未完全覆盖导致亏损，符合专业核对点要求。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "cb3de20e02f63bed5a7be95b34a092114644803f2fca70309118f7221bb85333",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:53+00:00",
+  "finish": "stop",
+  "hash": "555812f4135d7239aaaa10360604eaa5aef76eb0469ba6e36dd2191d41ac9301",
+  "key": "ZD1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:50+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 902,
+    "total_tokens": 978
+  }
+}

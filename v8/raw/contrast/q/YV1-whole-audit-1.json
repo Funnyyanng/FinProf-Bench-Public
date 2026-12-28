@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":41,\"why\":\"乙稿提出平均实缴比值与总募资判断的关联，甲稿未涉及，提供更深入的实质分析。\"}",
+  "answer_sha": "3da9e694409976cbac96b43dd8d9741ae342d0320f131d2c2b53004eac46636f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:14+00:00",
+  "finish": "stop",
+  "hash": "fb66fb720f3783c500870ddf9422a0f65affd9ea681e19b485803b7a66876907",
+  "key": "YV1-whole-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:12+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 3266,
+    "total_tokens": 3306
+  }
+}

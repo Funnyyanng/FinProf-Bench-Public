@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出归因检验方法，能有效区分市场与行业贡献，更具专业性和说服力。\"}",
+  "answer_sha": "7a121aa05cd6bf72bcd13fae4aa393931e8619b6e71f952fd7c93b4914e5e222",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:46+00:00",
+  "finish": "stop",
+  "hash": "7436d6989c5cffcbbb9c7f8e29569f10f150761b8bd3462b721e9658eaf628d2",
+  "key": "YI1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:43+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 536,
+    "total_tokens": 569
+  }
+}

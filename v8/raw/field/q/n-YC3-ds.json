@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":10,\"b\":12,\"c\":31,\"w\":\"稿件通过计算差额和增速差异支持结论A，但未明确说明非经常性损益的具体构成及影响机制。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "4891c14179d9b9dccb544fb4e7e0d13cd20370432cdaf2a8ab317755970982b4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:02+00:00",
+  "finish": "stop",
+  "hash": "084565b3f1c5bc8f2af3b63e402851200f665e7e73fac9041251dfec180d7d20",
+  "key": "n-YC3-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:58+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 2065,
+    "total_tokens": 2145
+  }
+}

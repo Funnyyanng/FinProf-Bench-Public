@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"质保金最高4万元、半数计入现金，可增2万元使98万元达到门槛；回款最多仅增0.8万元，仍不足。\"}\n",
+  "answer_sha": "7b511376815267ed729374cd1415bce2b8be3a2b1891c778719ef742550395ef",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:11:07+00:00",
+  "finish": "completed",
+  "hash": "3d33d4d116732aef9e273ccf35109f6baef22ab6e245a5b95f56fdf3ca580fd5",
+  "key": "HC-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:58+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出核对逐支到账流水的检验方法，能更准确判断总募资是否真正回暖，具有实质性的新增分析。\"}",
+  "answer_sha": "e68be234f3c5c4456cce3468b10708364e404272dbf704cd6eec064a4d161e12",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:55+00:00",
+  "finish": "stop",
+  "hash": "99eed0cc224acfe835e564c68338b33e6fae71077b0acce21d6182f3b8fa2f14",
+  "key": "YV1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:53+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 715,
+    "total_tokens": 756
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":15,\"v\":12,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径核查北线投料影响，可改变库存是否高于12吨的结论。\"}",
+  "answer_sha": "563647464304f038899718b4229b5c9c5baee5a1170aba7a326a865b411a64a6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:40+00:00",
+  "finish": "stop",
+  "hash": "b233a22dbc74efb395201f63a860401f3b616c57fd0f6cbff5eb38d1f9d49989",
+  "key": "LI-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:09:38+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 492,
+    "total_tokens": 534
+  }
+}

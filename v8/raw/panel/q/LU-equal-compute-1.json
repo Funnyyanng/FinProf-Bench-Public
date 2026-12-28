@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":7,\"v\":7,\"pick\":\"平\",\"line\":1,\"why\":\"甲乙路径均未改变现金占比是否达7%的结论，故判定为平。\"}",
+  "answer_sha": "345c2c0394ab994ced52949bd9884279519a7f82b8e484604a849e7f8b5808bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:35+00:00",
+  "finish": "stop",
+  "hash": "d8547e0a6a4606302e3d5baff0eb30faa9b06e4ae2087d039c3a969bbdd0ec56",
+  "key": "LU-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:33+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 475,
+    "total_tokens": 515
+  }
+}

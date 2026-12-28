@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出应按季核对，提出冲回贡献2个百分点的假设，提供更严谨的分析框架。\"}",
+  "answer_sha": "fab7083b6752c77155bb5083bdf74ffd0b0b4fcc80c5a087e1efeaff1d1e9ec7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:41+00:00",
+  "finish": "stop",
+  "hash": "b1e731a785e5404b703a05906cfba7d780c18a28cc0bb67e39dcfca3c656f644",
+  "key": "NC-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 475,
+    "total_tokens": 511
+  }
+}

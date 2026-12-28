@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿明确区分新发行与老股受让对分母的影响，更符合委托中核实分母的专业核对点。\"}",
+  "answer_sha": "943a1581e72e30880f984587c3178fde804a0d16e8619fb2e1e0ad443f224e3f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:27+00:00",
+  "finish": "stop",
+  "hash": "8dd785364158648e8e61d86497ff721cbcfc2a10c212a30181754670c26aa68f",
+  "key": "ZV1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:25+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 712,
+    "total_tokens": 752
+  }
+}

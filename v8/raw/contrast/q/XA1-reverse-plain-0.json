@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了原持股与新增权益，指出外部股东分益对穿透比例的影响，更具材料依据和分析深度。\"}",
+  "answer_sha": "392a18507a3b5f197565f1208cefd777c39c445aa931ef52a604ae7e91d569e1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:00+00:00",
+  "finish": "stop",
+  "hash": "6545731194d8fdebf50b014abcf751ab3f8c51c5c4e909a8ac6ae187e7ab5aec",
+  "key": "XA1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:58+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 565,
+    "total_tokens": 604
+  }
+}

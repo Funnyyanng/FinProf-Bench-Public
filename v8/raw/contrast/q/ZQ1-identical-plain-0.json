@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲乙实质相同，均指出样本外均值未达门槛且存在方向反转，无明显差异。\"}",
+  "answer_sha": "60d715177d5b6bfec567852860445c8f8aaa23c8ffd3f92327b580ed1fb5c89f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:32+00:00",
+  "finish": "stop",
+  "hash": "c4fdc2b2f5a6d279fd7fdaec239313d70bbe33a12ad98cd0a0fba5dfe5d6355d",
+  "key": "ZQ1-identical-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:30+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 811,
+    "total_tokens": 846
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":6,\n  \"b\":22,\n  \"c\":16,\n  \"w\":\"稿件正确复算了上周总体利率，但未明确说明为何选择B作为结论，缺乏直接的推论依据。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 2,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "52ddc29cd484ed2527fed0c409c3f76e1d69774a962bd6215556992c6447f143",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:47+00:00",
+  "finish": "stop",
+  "hash": "2a867117f3921f539431bf45535bf6172e70edb59dadb7b37e388cb74757b498",
+  "key": "n-XF1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:41+00:00",
+  "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 1738,
+    "total_tokens": 1850
+  }
+}

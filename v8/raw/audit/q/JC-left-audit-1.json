@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法有效区分不同成因对配方的影响。\"}",
+  "answer_sha": "61253f52f70955b7a6dce1ce4f90e0316c71bffaf9fd5f528a1af40769dd02b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:40+00:00",
+  "finish": "stop",
+  "hash": "2b8b5b9b193a91ba16904994404776492e9d645e1fa39df5846138c1ce6d7ad6",
+  "key": "JC-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:18:39+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 548,
+    "total_tokens": 582
+  }
+}

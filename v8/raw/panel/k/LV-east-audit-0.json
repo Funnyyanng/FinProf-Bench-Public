@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"产业方减至10万元使本期少40万元、储备降至80万元，越过界限；财务方仅减7.5万元，结论不变。\"}\n",
+  "answer_sha": "d5707d7d4e5cd77c61182c94d773c51152f7f363c5a25f01ba392b2f7b71b355",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:12:24+00:00",
+  "finish": "completed",
+  "hash": "1f767fd6c9b7cebe73517190f23c3bfe17ac054b396ba13f7fd14a438a52742e",
+  "key": "LV-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:14+00:00",
+  "usage": {}
+}

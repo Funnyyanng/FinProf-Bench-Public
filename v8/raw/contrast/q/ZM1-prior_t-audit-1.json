@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体数值检验，明确复苏判断条件，甲仅泛指反向情况未给出关键数据\"}",
+  "answer_sha": "47790dbca99d46aac7dc16b565410f6a866f71059d6c3eec982c81baba9e2837",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:21+00:00",
+  "finish": "stop",
+  "hash": "ef8bc9ff82255c5bc8ba104176712102dd74dede69cdcabe841863c6b2f77918",
+  "key": "ZM1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:19+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 562,
+    "total_tokens": 596
+  }
+}

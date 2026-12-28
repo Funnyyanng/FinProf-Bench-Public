@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲：未给权重，无法加权判断。乙：基于前三季数据，4.5%已足够。\"}\n```",
+  "answer_sha": "a474df454c5664fad19a3f125d694643f5afb20e288f264b0281257cfa47705b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:30+00:00",
+  "finish": "stop",
+  "hash": "37ab33a9ba8d8c445b1237584d3e24a4b00358a010b9ccabd06df600a19784bc",
+  "key": "TM-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:29+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 290,
+    "total_tokens": 331
+  }
+}

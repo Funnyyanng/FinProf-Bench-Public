@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出不应重复扣减利息，符合专业核对点要求，甲未直接涉及该关键点\"}",
+  "answer_sha": "f0f0c09971100b4ba643b58631952681255b0363237db8915a1581715b8e5d8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:15+00:00",
+  "finish": "stop",
+  "hash": "13023652021bd628dfaae2bcee188011cb8ea7ebcb951ff93cd11fcbf8b3fd46",
+  "key": "NR1-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:04:13+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 446,
+    "total_tokens": 481
+  }
+}

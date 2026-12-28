@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出备用金最多承受75手，更准确反映资金与头寸匹配情况，甲的60手计算存在偏差。\"}",
+  "answer_sha": "fd58cf5370216571dcf8383cb16deceb67f22eb22cc79a2e6c0b11b16968e88d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:51+00:00",
+  "finish": "stop",
+  "hash": "22c1a065d21d7cda390f69c89971565429a5c1a38a5c0e948eb6d29bbcb06637",
+  "key": "PD1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:49+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 755,
+    "total_tokens": 796
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿指出审定不保证注销，乙稿未提此限制，乙稿结论更乐观。\"}\n```",
+  "answer_sha": "c7a93b8ae0ad65779b62ea49d6b43437297c14500ad31b9df6cb4c444b81ce7e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:46+00:00",
+  "finish": "stop",
+  "hash": "3eae63091365fe93392edf689f0019830818e15633fe887c57a5d3b3e88e45f7",
+  "key": "NG1-given-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:45+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 416,
+    "total_tokens": 454
+  }
+}

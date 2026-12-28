@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件说明了基准估值的计算逻辑，但未提供关键假设或反证。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "637ff7db5248af12b7c26e8365299fbca692c8351baf8a4f4f27b6a337851e25",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:52+00:00",
+  "finish": "stop",
+  "hash": "5134851bfd0aa172c9cf8dea7d1f6eee48ab8618e3fabafb82a0dbfb4557bc16",
+  "key": "PA1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:48+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 878,
+    "total_tokens": 946
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":17,\"c\":24,\"w\":\"稿件通过指数计算和假设情景验证，明确区分了价格与数量变化，但未提供独立实物数据验证，存在信息缺口\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "921a5f8ef594e0e808a98a250e2a22aeee8068e217d68ac2452e14167a59edff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:14+00:00",
+  "finish": "stop",
+  "hash": "6278acad7b992efcbb25e25eda9e9f983277e159fed8afb6e444f2a1106c36e5",
+  "key": "n-ZM1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:10+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1871,
+    "total_tokens": 1951
+  }
+}

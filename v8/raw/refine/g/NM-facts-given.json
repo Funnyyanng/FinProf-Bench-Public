@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"高炉权重待确认\"}\n```",
+  "answer_sha": "7110a51e6c2f69e13da89d9469a337dc9d5b21f6f5b7d517b357b886e992fd48",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:11+00:00",
+  "finish": "stop",
+  "hash": "3760bd4bebb196950cb433f5d2e08da7c8258cf1bba7ca594795c08f702387e3",
+  "key": "NM-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:11+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 313,
+    "total_tokens": 331
+  }
+}

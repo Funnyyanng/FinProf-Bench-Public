@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出表面提升可能因单季损益对冲消失，需分季核对，更深入可信。\"}\n```",
+  "answer_sha": "1670eaf8662a7475c76657bd5f2f046e702895e33f1ef3ab200a919fcc26e9bf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:38+00:00",
+  "finish": "stop",
+  "hash": "0b174616c6d9b38cf9339a49d34fe49ece569da16f25aa67836d04030deb0444",
+  "key": "TC-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:36+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 470,
+    "total_tokens": 510
+  }
+}

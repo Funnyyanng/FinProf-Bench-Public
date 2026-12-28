@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供交易成本、样本外表现等信息，限制结论外推性。\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "b91d59fecf9b492b1a779666c73f11cfb46f4a09a7c35b945556f91c12595108",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:44+00:00",
+  "finish": "stop",
+  "hash": "3d5072c78ddaed6e25f7e8a4b1782d6ddb729cc5a5cfeaa5421f7b861a26b264",
+  "key": "XQ1-single-l1",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:42+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 759,
+    "total_tokens": 831
+  }
+}

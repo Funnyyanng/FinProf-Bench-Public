@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验在成本协同和资产处置时均无法区分，甲的检验能区分成本协同与资产处置。\"}\n```",
+  "answer_sha": "6fdb0a7ae22238a077aa495be90cd20d3d2c035e40f5ebbdb68bacba65118ca0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:23+00:00",
+  "finish": "stop",
+  "hash": "256b8ea7c134e307ce0919156c5e70a590185ddd0ea3b232d39a1515f3464490",
+  "key": "WA-both-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:38:22+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 517,
+    "total_tokens": 559
+  }
+}

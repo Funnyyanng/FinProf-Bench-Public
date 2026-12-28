@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为利差方向有数量支持，乙指出需按重定价批次判断，不能直接认定增加。\"}",
+  "answer_sha": "eba0a933d2687199a8499b5153b9e7f969e9d8a810bf97e45a82446560e73f7e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:37+00:00",
+  "finish": "stop",
+  "hash": "3ad816ce73847aa68a90acc5b2dd7a2fdee37f36a28d74f258c6f9734519bca9",
+  "key": "NB1-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:35+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 282,
+    "total_tokens": 317
+  }
+}

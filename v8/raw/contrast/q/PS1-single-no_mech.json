@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过成本与换手的调整说明了机制与传导路径，但未明确解释为何成本上升与换手下降能保持毛收益不变\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c0fe400268f20dfcc82946beae473123f5fa1316cfe8c4e9b1b2d3a51146a196",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:57+00:00",
+  "finish": "stop",
+  "hash": "d3103a7363cc86e574afd5cad1b3c877c5fa7aacc0c54f109f3bf85a41c68d42",
+  "key": "PS1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:53+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 929,
+    "total_tokens": 1010
+  }
+}

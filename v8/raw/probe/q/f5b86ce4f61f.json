@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[12],\"why\":\"候选句12明确给出了2028年相对2027年的变化为0.47亿元，但该句同时提到本题仅要求2027年相对2026年的变化，因此该句是针对问题的直接回答，且数字与单位符合要求。\"}",
+  "answer_sha": "a2668d2e65649b6a8760e8105f3dd891900bad7ff9bdf100861fe855acb904de",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:23+00:00",
+  "finish": "stop",
+  "hash": "e260dc0b123144e3b34503ed59236418b23e736ab6ca4b0b6c9a99370902345e",
+  "key": "f5b86ce4f61f",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:19+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 548,
+    "total_tokens": 621
+  }
+}

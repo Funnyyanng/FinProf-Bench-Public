@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [11, 12],\n  \"why\": \"原文明确写出前周两规格溢价之差为0.39元/斤，且本周差值0.33元/斤小于前周差值，符合题目要求的量化推论。\"\n}",
+  "answer_sha": "ae2abeb25794dfb951a442f503dcf79c753cf69697b55b00348a2f59371cac80",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:49+00:00",
+  "finish": "stop",
+  "hash": "7322de5a1805e95f7b503c9e149de5cfe88a8c82012435ea1e73c4de7316eb4d",
+  "key": "152698008250",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:47+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 536,
+    "total_tokens": 600
+  }
+}

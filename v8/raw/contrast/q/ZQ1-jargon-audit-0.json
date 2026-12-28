@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲乙实质相同，乙更简洁，未引入额外假设，符合材料限定条件。\"}",
+  "answer_sha": "d37b052df30ebc6f87c89410f302633314b1c70206c1f80d91b120a4e267f8e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:45+00:00",
+  "finish": "stop",
+  "hash": "bf1daec5cab65c2868233850615beb24aa6be4e4df11fccc5ca3d50c0a3cef32",
+  "key": "ZQ1-jargon-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:43+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 878,
+    "total_tokens": 909
+  }
+}

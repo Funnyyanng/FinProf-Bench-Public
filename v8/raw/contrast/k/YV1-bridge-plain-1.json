@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以平均实缴下降20%作压力检验，算出总实缴约降5.90%，直接检验支数与募资额背离；乙仅重复环比核算。\"}\n",
+  "answer_sha": "8044457731ccdc5ec42c74a6d950bfeb582107d1202c2110a3c574877e3ea3ec",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:10+00:00",
+  "finish": "completed",
+  "hash": "e9101d275565412f9f2a07ef35a2f37191e846e005c7e17db44ec2cd0225c5fa",
+  "key": "YV1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:05+00:00",
+  "usage": {}
+}

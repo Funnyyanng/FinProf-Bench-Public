@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"产量增加10%，单位排放下降15%，但两者乘积变化未知\"}\n```",
+  "answer_sha": "89a3e62754e7489efe5538ee38612a02f5d28394723b70e489e6681418104af2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:42+00:00",
+  "finish": "stop",
+  "hash": "78cb3c407cb5e27a79554fd72cf0a927dc66e5c51b9586f04087ff189ecdcbd2",
+  "key": "NG2-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:41+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 269,
+    "total_tokens": 297
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出新窗口和逐月剔除验证条件，补充了甲仅作简单敏感性复核的不足。\"}\n```",
+  "answer_sha": "c5a8d7535e2b3ae994af717d077107f2b0667e01c1a7454ecbe338ac4b86be72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:58+00:00",
+  "finish": "stop",
+  "hash": "57f9f9257d582fb7de73b7c84a2ca250544d9771edf1435ae5e637881f6e7602",
+  "key": "ZQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:57+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 543,
+    "total_tokens": 582
+  }
+}

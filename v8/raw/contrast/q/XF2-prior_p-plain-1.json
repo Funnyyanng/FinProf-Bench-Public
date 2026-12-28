@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分结构变化与小型化，用评级匹配提供更严谨的归因分析。\"}",
+  "answer_sha": "0e521f0fa639a4946f0d49264bdd0d06ed5ad1f5c9e0db7f91769c17de32622f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:47+00:00",
+  "finish": "stop",
+  "hash": "de19c41e399c712bde5e2f62dea33259144ccf3cdb9b4ecf8da3c39b639a9399",
+  "key": "XF2-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:45+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 538,
+    "total_tokens": 570
+  }
+}

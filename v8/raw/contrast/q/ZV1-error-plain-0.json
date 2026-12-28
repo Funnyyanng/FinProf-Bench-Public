@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算50.91%更符合题设要求，甲稿52.91%与题设中‘经济权益过半’的判断标准不符。\"}",
+  "answer_sha": "ccab0132fbf8255e672de20ceb9b60cb7988f66cdbc0f9c8d728504d58cea929",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:04+00:00",
+  "finish": "stop",
+  "hash": "fc05aec0eeb8e722b0c684062ef5dcb4609d98ef61cce6e071f0ae8c92484dab",
+  "key": "ZV1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:52:02+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 738,
+    "total_tokens": 788
+  }
+}

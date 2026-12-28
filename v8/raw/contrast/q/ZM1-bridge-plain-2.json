@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出单价与出口额指数差异，揭示价格与数量关系的结构性问题，更具分析深度。\"}",
+  "answer_sha": "4a8c5f331345fd38832095c2b71c13a5c8db16fcf53160d492e1f2305704bb27",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:08+00:00",
+  "finish": "stop",
+  "hash": "4d1f7bbbb0c2f17c54cbbff203a1e354a124e36a05bb121740d66da09074f43e",
+  "key": "ZM1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:06+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 704,
+    "total_tokens": 738
+  }
+}

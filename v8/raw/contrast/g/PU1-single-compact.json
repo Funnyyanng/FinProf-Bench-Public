@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":4,\"w\":\"资料S1和S2提供了组合收益、费用和风格贡献的具体数字，支持了计算和归因分析。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "3c70727556671474db1e45ed3fae6ee4ca1c89a7e1203fe81c175a7dba2e119e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:53+00:00",
+  "finish": "stop",
+  "hash": "d68b2342a6f782cc5138dbf77ca50ad54bebc9044144b21caf6951202d1d9831",
+  "key": "PU1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:50+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 825,
+    "total_tokens": 905
+  }
+}

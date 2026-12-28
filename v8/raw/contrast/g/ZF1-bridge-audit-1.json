@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出提前解封和延后提款的具体情景，更深入分析缓冲的脆弱性。\"}\n```",
+  "answer_sha": "e0089b92b6462d2f1a704f13d7f463c2dd6e965d80c4fe98e9d9d107b0e8ac4b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:43+00:00",
+  "finish": "stop",
+  "hash": "f34ccea2bc7873882d09880002f7a1b36b05cc8ca14733e8631e6e16167db056",
+  "key": "ZF1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:42+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 670,
+    "total_tokens": 708
+  }
+}

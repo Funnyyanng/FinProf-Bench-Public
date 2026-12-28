@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出实收均值之比达到1.53倍，符合委托要求，而甲未提供具体数据支持结论。\"}",
+  "answer_sha": "9ccd3df6aec78fd81aafe8b56fc16b97c29a3a1bc2b73b004c6d6930f914df31",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:50+00:00",
+  "finish": "stop",
+  "hash": "d6c0e123fb3872dd452bf23a7f2a21603a16f950df3cdf0d6b34abd91c1a7be6",
+  "key": "TV-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:15:48+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 492,
+    "total_tokens": 533
+  }
+}

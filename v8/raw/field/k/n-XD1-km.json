@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":12,\"b\":16,\"c\":21,\"w\":\"复算、交叉验证和改判阈值完整，能区分结构差异与口径错误；但193/137应约为1.4088，且原表未提供，经济含义仍待核验。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":4,\"证据\":4,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "eaf763d361aa9195081d2a4b84aec32d247e3e27a17e7d24639be029e6a66881",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:41:19+00:00",
+  "finish": "completed",
+  "hash": "67ff14ba07999b500475ce4304b0a95d0b6bbacd0e8db47e6e91c122d0c8b2d0",
+  "key": "n-XD1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:40:42+00:00",
+  "usage": {}
+}

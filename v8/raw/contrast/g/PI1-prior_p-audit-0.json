@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出新线投产即放行可取消补单，改变行动检验，甲稿未涉及\"}\n```",
+  "answer_sha": "eb16e2417294957b357f63c4ed7a8d10f4ac10f1fc01dfd193fdf28262af1a7d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:21+00:00",
+  "finish": "stop",
+  "hash": "cbe70486958cf3f661e4d9a36a334724ec962cb9e6f9f250e9e195b78fb96eed",
+  "key": "PI1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:21+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 541,
+    "total_tokens": 580
+  }
+}

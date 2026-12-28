@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未明确利率调整时间，乙给出具体数值与条件相符，分析更具体可信。\"}",
+  "answer_sha": "bcb33038e94e2d67bbbff5185e20051408517fdf2eb1d86d0167fcf0578802a6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:48+00:00",
+  "finish": "stop",
+  "hash": "f05c57b9528f2092e4ec4c58e04b0033f6755e014c12944a248ccd4cae03ce3b",
+  "key": "NB1-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:57:46+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 442,
+    "total_tokens": 474
+  }
+}

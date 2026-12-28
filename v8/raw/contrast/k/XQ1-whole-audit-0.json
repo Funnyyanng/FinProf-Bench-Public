@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲〔43〕的反转算例已被共有〔44〕“成本差大于2.37个百分点则不切换”涵盖，未形成实质新增认识。\"}\n",
+  "answer_sha": "7190afeaaec85d4447921a5bc9fa28be47d6f5cdbb55a7cc6c2cb126605a13ef",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:56+00:00",
+  "finish": "completed",
+  "hash": "340b5f2beb259255fa5778174a26edf88a356e1fbb8e6dccef8782d222382e8d",
+  "key": "XQ1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:35+00:00",
+  "usage": {}
+}

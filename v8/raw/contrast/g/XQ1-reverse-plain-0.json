@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲考虑了交易频率和单次交易规模对年化收益的影响，更深入可信。\"}\n```",
+  "answer_sha": "d2f6d4a181049f35282090e63967c3a2b5d4a5939824c1d980da0d8df4fa89d5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:50:24+00:00",
+  "finish": "stop",
+  "hash": "14f9ee0dde5173ef3828231dbaf1aec9316153cfc2109815451a57e6c321e507",
+  "key": "XQ1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:50:23+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 547,
+    "total_tokens": 584
+  }
+}

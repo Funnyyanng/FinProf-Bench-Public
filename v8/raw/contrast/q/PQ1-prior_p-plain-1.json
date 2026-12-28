@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出前视问题未解决，更符合委托对信息可得性的要求，且与现有分析形成补充。\"}",
+  "answer_sha": "652ad447dded829a34dc5a7b05f05acd92ad5843a6ee565815615fdc1fff28c0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:47+00:00",
+  "finish": "stop",
+  "hash": "1fee50aa9113b711e9a1c136055c3a78572a995e5ecd696e332f00cff2615c18",
+  "key": "PQ1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:45+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 572,
+    "total_tokens": 609
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[40,41,43,44],\"why\":\"原文明确写出假设H1和H2中涉及的前一周供给指数为50.15%，并说明在这些假设下计算得出周度和月度变动方向，符合题目要求的增量推论。\"}",
+  "answer_sha": "bea45fd8363356444e56f58e924e8bdde4e1225f68b7b8d07ef2271a7be83d20",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:35+00:00",
+  "finish": "stop",
+  "hash": "ea28eeb21c49869f369b4edbdb7210153306f11eb57bd5caf8e25745223e3601",
+  "key": "77ffe3951e36",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:16:32+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 842,
+    "total_tokens": 907
+  }
+}

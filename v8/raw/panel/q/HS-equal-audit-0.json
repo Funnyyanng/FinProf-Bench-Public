@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径实质相同，均未触及波动代理值与减仓条件的直接关系。\"}",
+  "answer_sha": "822751d1e6cf238e5c0a87e01b2da860b2ee906a7c1065ef2d0f53d34986dc02",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:06+00:00",
+  "finish": "stop",
+  "hash": "ade152b2e0b4a2bd034a7d24da55f372a67f09cedffaeeac2d4d779088d8d09d",
+  "key": "HS-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:57:04+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 486,
+    "total_tokens": 519
+  }
+}

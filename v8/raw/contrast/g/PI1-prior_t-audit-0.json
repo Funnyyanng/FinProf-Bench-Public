@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出的新机制（十月认证影响）更深入，乙仅讨论放行条件\"}\n```",
+  "answer_sha": "e71f7ad3c9f3f722f5340601229a0cfc5b6e7293bc02d117268e61a8d5adf175",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:07+00:00",
+  "finish": "stop",
+  "hash": "47d012d550bd1385edcf157cf50d6fd82f0c1d0faa76b7be92e14cdb2cac1ffa",
+  "key": "PI1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:06+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 539,
+    "total_tokens": 574
+  }
+}

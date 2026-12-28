@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":8,\n  \"b\":11,\n  \"c\":16,\n  \"w\":\"稿件通过计算最大单项对价占比并引用[S1]和[S3]支持结论，但未明确区分控制权变化的条件与传导过程。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":2,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "087fc7ff49a372e39132ab0d3abda6d57d2b200224078e8b77167d7cb64f796b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:01+00:00",
+  "finish": "stop",
+  "hash": "5d9299ddf996149cb5d20704ee4c70189501962a5d82a0bfae68860785ebe3b3",
+  "key": "n-XA2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:57+00:00",
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 1787,
+    "total_tokens": 1901
+  }
+}

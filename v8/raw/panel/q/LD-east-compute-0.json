@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":5000,\"v\":6400,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使保护余额达6400万元，高于原状态，甲路径未改变结论。\"}",
+  "answer_sha": "74f189afdf6980b7710ef2a7bd2994dcf973eda77a4c446027c9143cf09e1193",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:15+00:00",
+  "finish": "stop",
+  "hash": "178044e59f14c1a7298535774216484a7caa48e7510d5ee6431123350d7297a2",
+  "key": "LD-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:20:13+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 490,
+    "total_tokens": 538
+  }
+}

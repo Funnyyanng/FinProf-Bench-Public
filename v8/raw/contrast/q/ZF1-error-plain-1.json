@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出可动用款仍比本息少4亿元，更准确反映实际缺口，甲的数字与材料不符。\"}",
+  "answer_sha": "20c45b9d2407692809506ca2b231a55033b864fd3ca2e5cff83d24afa7480e0d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:01+00:00",
+  "finish": "stop",
+  "hash": "58a5dff4897bdf1ca1cabc4d62790c2fab4cbc13a4af9cf59643d0727b000ba9",
+  "key": "ZF1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:59+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 707,
+    "total_tokens": 746
+  }
+}

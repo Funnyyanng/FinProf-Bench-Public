@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"压力检验更直接反映订阅经营质量\"}",
+  "answer_sha": "9ded6e0daf1c09cc9799d66ee8a3501c80a09e1ad22b540c34d1e7dba626e3fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:35+00:00",
+  "finish": "stop",
+  "hash": "7f5ec74b36944ec17567abfa33c1e03d9d0555d7165fee8c29fee71435026947",
+  "key": "ZC1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:34+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 653,
+    "total_tokens": 674
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅收入若维持上期水平则总收入应达1450万，与实际1380万形成对比，揭示潜在问题。\"}",
+  "answer_sha": "88679ed363008098445181c710620f2b0d565d151061f032242fa1e95a04de28",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:58+00:00",
+  "finish": "stop",
+  "hash": "db01774a1ebc5e50093504d51ee1d2f5e793edb3551d5e13df579c9d9abc72d2",
+  "key": "ZC1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:56+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 673,
+    "total_tokens": 718
+  }
+}

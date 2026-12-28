@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出覆盖倍数1.25超过要求，甲未提及具体倍数，分析深度不足。\"}",
+  "answer_sha": "44118f071e4894c0ad6d38b07a8bb7ed6b6063f11cd2f7b3ebca025df40fa74c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:54+00:00",
+  "finish": "stop",
+  "hash": "73d931d0465f9ca50f6249ac0bfcc915d61f09500c5d693ebf9341f5e3d9636d",
+  "key": "NJ1-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:52+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 435,
+    "total_tokens": 471
+  }
+}

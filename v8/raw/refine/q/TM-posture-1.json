@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"是\",\n  \"b\": \"缺\",\n  \"why\": \"甲认为4.5%增速足够达线；乙指出缺少权重信息，无法准确判断是否能维持全年增速在5%及以上。\"\n}",
+  "answer_sha": "adfd0e2c2103293cfa0c80882512b22fae004080f5965d9dd9c6ae9d0dc2358c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:20+00:00",
+  "finish": "stop",
+  "hash": "65e2830d0388efc05ec8d86fea3cc716325eb084d0b820e8e866eb93526cb1f5",
+  "key": "TM-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:18+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 308,
+    "total_tokens": 360
+  }
+}

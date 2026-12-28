@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [7],\n  \"why\": \"句子7明确给出了创业板指相对于万得全A的超额收益为-3.29个百分点，符合题目要求的'创业板指落后万得全A多少'的增量信息，且以百分点为单位。\"\n}",
+  "answer_sha": "c9bb666820098cd6ad471dabfc3321369a69901befd29f7d6063d531128122c9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:17+00:00",
+  "finish": "stop",
+  "hash": "fddc297fd6091e8724433f8f63f3fb57ef9637dcad8c40c6c5b12b0275fe12de",
+  "key": "4b6cb6c6cb29",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:04:14+00:00",
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 543,
+    "total_tokens": 605
+  }
+}

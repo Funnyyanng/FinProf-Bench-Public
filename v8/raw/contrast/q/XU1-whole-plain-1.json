@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":41,\"why\":\"乙明确指出股票型净流出超过全部ETF合计，避免重复计入，甲未强调此关键区分。\"}",
+  "answer_sha": "2d843528263061077e76e61a6eb566c2cc39a0b62d48066fbec88fa81a546964",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:41+00:00",
+  "finish": "stop",
+  "hash": "fa05ce33ca2e9eb535b1e5354635873b98502a78b173965aad194e07a1b50f63",
+  "key": "XU1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:38+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2771,
+    "total_tokens": 2807
+  }
+}

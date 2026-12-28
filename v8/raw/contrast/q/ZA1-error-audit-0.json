@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出降本使净现值转为正2亿元，更准确反映成本改善对交易判断的影响。\"}",
+  "answer_sha": "848a92e0bfc77930f9cb81dcae70e30cca035290c4685ecd29964f2b0a9b59f8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:29+00:00",
+  "finish": "stop",
+  "hash": "ab4ac819b8fa51dd1ac297998df2fcf2d1b6a7066c40df2e93e449c463be8afa",
+  "key": "ZA1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:27+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 719,
+    "total_tokens": 756
+  }
+}

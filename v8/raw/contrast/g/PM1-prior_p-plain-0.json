@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出动态观察规则，更符合政策决策的审慎性要求。\"}\n```",
+  "answer_sha": "65211b8ce512fc94c6de0cc18607748025fb774fa79fd9d034aba8a17960f993",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:55+00:00",
+  "finish": "stop",
+  "hash": "4032ef821ce5ca53ef557f0da24df98a342ff13abc6f9ba9c7ced0fcad3304e0",
+  "key": "PM1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:54+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 533,
+    "total_tokens": 567
+  }
+}

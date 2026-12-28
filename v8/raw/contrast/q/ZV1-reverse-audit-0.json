@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出买老股不扩分母的条件推导，与委托要求的区分融资与投资、稀释口径相符，提供可检验的相反解释。\"}",
+  "answer_sha": "30c177797b04ceff33fea21dd4bb3f2dcd7c3cf151c63072a8eb9ad3c819d51c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:35+00:00",
+  "finish": "stop",
+  "hash": "4fd7836a8e517b05a2244ed05ed51fd4e81984846ad823d4ec6076823a4e80a8",
+  "key": "ZV1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:33+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 646,
+    "total_tokens": 693
+  }
+}

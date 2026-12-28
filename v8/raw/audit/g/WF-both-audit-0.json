@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"经营恶化会打破现金流信号，而赎回和换估值源不会，能区分解释1与解释2、3。\"}\n```",
+  "answer_sha": "76d054090252090265b1dfe28767380c73d0cfd7a55b9004be10375435d77314",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:01+00:00",
+  "finish": "stop",
+  "hash": "48a78579bc2b38604b2e2d89d953ad27e9f191b3cf4b2e9ef43ecb3a4390459f",
+  "key": "WF-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:24:00+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 531,
+    "total_tokens": 574
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":48,\"why\":\"甲用5个百分点考核线作条件压力检验，区分持续领先与达标反转；乙仅排列基准涨幅，未新增达标判断。\"}\n",
+  "answer_sha": "431d9bcbfcc270ebee8cd7698ba9ff7adfa9d27f032e688ffe666f7de319cb4e",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:08+00:00",
+  "finish": "completed",
+  "hash": "a60cc405b7962e5a66dc9a49488dec7bf7b167f537c06b232108559ed2fa1b02",
+  "key": "YS1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:54+00:00",
+  "usage": {}
+}

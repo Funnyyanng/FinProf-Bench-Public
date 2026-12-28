@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算三笔合计并得出占比结论，甲仅陈述原则未提供具体数值与结论。\"}",
+  "answer_sha": "3bb7749af3bd75b52d197447c249ad16abab4a14822ed62c6e43c98ba84b8774",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:42+00:00",
+  "finish": "stop",
+  "hash": "f0d41a3ca8e8296c93a665759c8547dc07e5de811f85840ca0b5afc8f29d8e2a",
+  "key": "MU-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:40+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 475,
+    "total_tokens": 509
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲指出现金流不确定性，乙仅基于假设计算\"}",
+  "answer_sha": "0c7a5622c654ee106e7cabb64827828bcd2d0196544232e33018fa535c158014",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:52+00:00",
+  "finish": "stop",
+  "hash": "c513287cc2abf7cec2fc9d9c56a1262b0bfb263e09d94b40bdc53cc9b923a5f1",
+  "key": "NB1-open-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:49+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 402,
+    "total_tokens": 427
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"修订版调整八月数据未触发观察规则，说明修订未改变原有判断依据\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "370e09404526d0c2a432162f65b7052f3a264d3f3f3e3438630d85db0437ff59",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:18+00:00",
+  "finish": "stop",
+  "hash": "08d91a930f2f725fcd1d6aa3bdd59243242d426538050daf4571fc198637d6b2",
+  "key": "PM1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:14+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 929,
+    "total_tokens": 997
+  }
+}

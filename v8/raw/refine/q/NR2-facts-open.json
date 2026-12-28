@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"实收费率未明确，仅知标准一类车费率为19元，无法判断平均实收单价是否提高。\"}",
+  "answer_sha": "269060fb53601e835d2e9415b80f725ad9dcb384966c589c6f2f3b1a25678ab5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:54+00:00",
+  "finish": "stop",
+  "hash": "3a9589e2be49dedd3c09a5898d3027e52f81fb2eafdeb4d180b61c7128255551",
+  "key": "NR2-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:53+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 306,
+    "total_tokens": 340
+  }
+}

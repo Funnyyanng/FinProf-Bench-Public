@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[12],\"why\":\"该句明确给出了投资金额同比增速和投资数量同比增速的算术差为17.2个百分点。\"}",
+  "answer_sha": "3c11d248c21b9c977d2f63b6b83c2440dae579605c691e5d05e6f5ba9d156851",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:28+00:00",
+  "finish": "stop",
+  "hash": "958f6f1696ceca2cd4ef5d7343f3d470a96436d88ac799bebd98d1f513bfcfea",
+  "key": "7064d4c41b1d",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:17:28+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 449,
+    "total_tokens": 481
+  }
+}

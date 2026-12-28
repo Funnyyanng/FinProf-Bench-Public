@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲对平均实缴下降20%的压力检验更保守，结论更可信。\"}",
+  "answer_sha": "02c71da40eeffed2e357367b90bad3d2378db036656e01e13dde06e3ed5144e7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:14+00:00",
+  "finish": "stop",
+  "hash": "9a57e5fe3ba33d825496c028ffdc0273d7de8109cf8e164dd8be1f679e18729f",
+  "key": "YV1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:13+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 679,
+    "total_tokens": 709
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能通过假设检验揭示订阅收入未达预期，印证团队现有分析，乙则聚焦合同细节，分析深度有限。\"}\n```",
+  "answer_sha": "56bad1a8115d47a41918fb9e02c39fd8fca996743234a7127b2b962d44782965",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:44+00:00",
+  "finish": "stop",
+  "hash": "05edc16b3830ae2e849c5f38d0d788c57b70e8577d91492c21a62cd3db3abfab",
+  "key": "ZC1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:43+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 514,
+    "total_tokens": 558
+  }
+}

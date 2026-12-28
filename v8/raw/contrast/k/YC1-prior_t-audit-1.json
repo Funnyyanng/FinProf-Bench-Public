@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙量化出混用会低估7.46亿元、约0.83%并放大收入差距，甲仅复述团队已有的复核方案。\"}\n",
+  "answer_sha": "96835c67a7d3c4bf0990bd9a4c647601fe14f60ecb879804264b2ed879840c47",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:34+00:00",
+  "finish": "completed",
+  "hash": "244a45f6a0e6b848970ea426b39c07a7a148e39afa126669e5681d0d1cad0087",
+  "key": "YC1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:23+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未明确利率调整时间，乙直接计算净利息收入变化，符合委托条件且有具体数值支持。\"}",
+  "answer_sha": "d213475d2b42ee1ae832005a1986d9e2215140ec50fabda965dca8778f48916c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:17+00:00",
+  "finish": "stop",
+  "hash": "bb2dc7aaa70a726af170e6016e1de6977f91cb24db72e544fbbfa228898128da",
+  "key": "NB1-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:12:15+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 439,
+    "total_tokens": 475
+  }
+}

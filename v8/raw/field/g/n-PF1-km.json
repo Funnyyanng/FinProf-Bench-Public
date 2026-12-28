@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":15,\"b\":18,\"c\":31,\"w\":\"计算依据明确，但未核验续贷条件及资金路径，限制结论可靠性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "2809ab4ec1538aec9aee4bb8fa70ccf8cefccddff2c675a7232ac22032d6e7b0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:52+00:00",
+  "finish": "stop",
+  "hash": "2f5197afa43fd9d147446e8bf92498c6bb91bc64b97915ac255e1950f3a299f1",
+  "key": "n-PF1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:49+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1659,
+    "total_tokens": 1732
+  }
+}

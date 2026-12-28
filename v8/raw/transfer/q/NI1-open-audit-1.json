@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出准备金净增15亿元，直接计算承保利润，而甲未明确准备金变动与利润的关系。\"}",
+  "answer_sha": "ea01eb379373181e8c2e5b59710ec7052a61a1e81458219e70ef0fa0818bda2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:36+00:00",
+  "finish": "stop",
+  "hash": "efd4468c28f32712621ff21457aa0598d3222c7ff88a380600d46c4fc3bfe067",
+  "key": "NI1-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:34+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 441,
+    "total_tokens": 481
+  }
+}

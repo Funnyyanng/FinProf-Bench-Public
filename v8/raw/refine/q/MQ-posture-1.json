@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲未明确说明本次评分是否达到30分，仅提及不能沿用上次分配和分数情况；乙明确指出本次评分达到30分。\"}",
+  "answer_sha": "be710b021bb232a36f00c129cb3bee6fb3aa63a694f6f51d64c8a6c9e2124f83",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:21+00:00",
+  "finish": "stop",
+  "hash": "96df123c289d49d72d66a359595a743cfce3186e186358e523f45a4bf674276b",
+  "key": "MQ-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:19+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 277,
+    "total_tokens": 322
+  }
+}

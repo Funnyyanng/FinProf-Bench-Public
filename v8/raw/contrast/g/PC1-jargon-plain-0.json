@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均未深入分析账期、验收对需求的影响，也未提供新数据支持结论。\"}",
+  "answer_sha": "e3ac6496e823b0764ca55b79e2cedac265932996d713af788e8779472dadf198",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:48+00:00",
+  "finish": "stop",
+  "hash": "37492c96139e7db7bb9a6857d673ee15368c419a9d163e0cbba984a92d119015",
+  "key": "PC1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:47+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 758,
+    "total_tokens": 795
+  }
+}

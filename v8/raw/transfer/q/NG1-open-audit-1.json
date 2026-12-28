@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出凭证未超上限且可多覆盖500吨，提供具体操作依据，甲未涉及具体抵扣能力计算。\"}",
+  "answer_sha": "2bb4b23a28941c1f9782be80971f77f11942a0413420a54792b70934891b82cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:42+00:00",
+  "finish": "stop",
+  "hash": "d12a48fa0c55b5be0e5133f5cb30a9340edbb104342162a029e6ce0db5744add",
+  "key": "NG1-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:27:40+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 441,
+    "total_tokens": 483
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":7,\"c\":5,\"w\":\"稿件通过计算补款缺口并提出应对措施，但未明确说明如何区分头寸与现金流，存在信息缺口。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "863cc5d5acc79a50859bd1e3c66b506eae19a9fdfa2133cef9261bd71ead8454",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:20+00:00",
+  "finish": "stop",
+  "hash": "af4eef16b43f91c63b7f243444966dc2ce5077b7187e72b30a7b0af2f2cef57e",
+  "key": "PD1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:18+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1027,
+    "total_tokens": 1103
+  }
+}

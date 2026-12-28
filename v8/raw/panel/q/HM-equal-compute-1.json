@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":4.6,\"v\":4.6,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径均无法使预测增速突破5%门槛，无法改变事件结论。\"}",
+  "answer_sha": "1d2b8badd83e9d8fe5d20d7698804b523ee2e6a9f140b7924edeeefbb38b8813",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:39+00:00",
+  "finish": "stop",
+  "hash": "9f56f8be9fe25e054bb7eb4ef9c7dcdeb3026d5ab973583277b0284c020e4ecc",
+  "key": "HM-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:02:36+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 482,
+    "total_tokens": 523
+  }
+}

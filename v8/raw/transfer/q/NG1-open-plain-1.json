@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出凭证未超上限且可多覆盖，甲未充分考虑抵扣上限与实际可用量的匹配性。\"}",
+  "answer_sha": "b12795e0624da9f5f322894e17d64a3c0384d5d10cdd2e8696159c3662fe0878",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:31+00:00",
+  "finish": "stop",
+  "hash": "06a8697e15845066e3ccbdd9aa2e0f06312fb7829197653b46754ff7827ac61a",
+  "key": "NG1-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:22:29+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 438,
+    "total_tokens": 477
+  }
+}

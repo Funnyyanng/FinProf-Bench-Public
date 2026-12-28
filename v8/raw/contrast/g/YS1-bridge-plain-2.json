@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出更全面的基准比较，揭示基准选择对结论的敏感性。\"}",
+  "answer_sha": "2c7943cea9fc2f568722f10373cd3c3c02afcec3eb81e6eb28829be0ef88c6e4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:15+00:00",
+  "finish": "stop",
+  "hash": "7c613adf1341bb000059c01b139523827543db470602f9d42632ca469e694970",
+  "key": "YS1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:14+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 632,
+    "total_tokens": 660
+  }
+}

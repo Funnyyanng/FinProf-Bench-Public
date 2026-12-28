@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"委托书缺页导致无法确定比较对象，基准依赖条件不明确\"}",
+  "answer_sha": "d531bcbad8736db5767aad986d15716714c5213779309917eae75203a3efd9f6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:51+00:00",
+  "finish": "stop",
+  "hash": "5d4b0ea06dd2ff7e94b67dae178dcf02bbc384767a0202f5034fbd9e98cf9fdc",
+  "key": "TU-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:49+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 337,
+    "total_tokens": 360
+  }
+}

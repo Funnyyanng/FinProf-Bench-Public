@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均包含净值上涨掩盖申赎、净申赎推导及撤回判断机制，无实质性差异可区分。\"}",
+  "answer_sha": "5d117e12d602d80c87ab658cb7dca15ce81e4dff103cfd52e57a13ce6b6c275e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:48+00:00",
+  "finish": "stop",
+  "hash": "881e2896ba155bc40d3c98fd7697d6ec019bb8ed23180db3281d25c0947e8e86",
+  "key": "ZU1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:46+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 613,
+    "total_tokens": 655
+  }
+}

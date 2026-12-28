@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过假设检验说明续贷到账时间对兑付的影响，但未明确区分流量与存量。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "866d55b0d6e425e33f4c9c8b4804818aa47894cd29b76a29f46c57eb762d1194",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:20+00:00",
+  "finish": "stop",
+  "hash": "bf197abba66312fa89ad893dc623bbcb0fc9ab91a1d77a4f2ae9a1dec5280118",
+  "key": "PF1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:18+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 944,
+    "total_tokens": 1016
+  }
+}

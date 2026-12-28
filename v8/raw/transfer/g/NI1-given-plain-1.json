@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"增量准备金可能使结余变亏损，需先查变动表确认盈利\"}\n```",
+  "answer_sha": "01788527ee4281d6cce2983d74b1a64c708344e52bdd38ab138012c34de241aa",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:31+00:00",
+  "finish": "stop",
+  "hash": "2b208293f0188e5c1e75664a5897361178f0fc01ee8d82008580179b5c46fef5",
+  "key": "NI1-given-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:30+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 399,
+    "total_tokens": 433
+  }
+}

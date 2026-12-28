@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":8,\"v\":15,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使销售协同下修至7.5亿元，低于原基准净现值8亿元，改变结论。\"}",
+  "answer_sha": "9315bd957ec6bed7bbb7db73cfd0c3eaa2f3208e3b41e2e1254dbfcfe8a517c2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:03+00:00",
+  "finish": "stop",
+  "hash": "8dea7ee2b8bc23ced18d7c4a182feaf6cffad04c64b98d8e47d6676ff098d56f",
+  "key": "LA-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:00+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 476,
+    "total_tokens": 522
+  }
+}

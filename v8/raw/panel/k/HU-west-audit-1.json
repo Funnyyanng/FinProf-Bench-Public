@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙的出借净贡献为0.84，使超额升至1.24并跨过门槛；甲的返还仅增0.2，仍不达标。\"}\n",
+  "answer_sha": "5439781b06219a539db2927950d8854784d6aca2f4756fd2db185b8aef4f8573",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:09:12+00:00",
+  "finish": "completed",
+  "hash": "e54b0acbf79d8b21e7b5ade841db40ffe13c37ff80d08d49c20fbbed9a167b13",
+  "key": "HU-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:09:01+00:00",
+  "usage": {}
+}

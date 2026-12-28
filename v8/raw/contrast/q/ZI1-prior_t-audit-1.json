@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体数值和条件推导，说明提升开工率可补足缺口，甲仅描述行动逻辑，缺乏量化分析。\"}",
+  "answer_sha": "5fa39f18090cc51389ff2bdfb520904c505a2aa426a8f535fad2a93c73bb4498",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:35+00:00",
+  "finish": "stop",
+  "hash": "1b65bcea2dc2d9c7dc2d9f228aeeee6d1bb537020db3755c7e43f3f155e695ea",
+  "key": "ZI1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:33+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 559,
+    "total_tokens": 599
+  }
+}

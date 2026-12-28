@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"可用资金55亿元减去各项支出后期末仍缺18亿元，说明仅靠现有资金和续贷意向不足以覆盖60天还本节点。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "98706455d1f2f7d8ae6cb862e6bd9106f9f0cd683e73482aef8041276ea5dddf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:34+00:00",
+  "finish": "stop",
+  "hash": "3fee729ef57b82d897f17d404ad88352a4b7f3ff8f6db375b450a94380d1759a",
+  "key": "PF1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:30+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 908,
+    "total_tokens": 994
+  }
+}

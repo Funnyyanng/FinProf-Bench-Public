@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更全面分析风格变化，乙仅基于单一基准做简单判断。\"}\n```",
+  "answer_sha": "325f2ed1e2cb2abdba371bb811adcde980b72cd01174060c6ba7206b957f9192",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:08+00:00",
+  "finish": "stop",
+  "hash": "842e3e277381534ec0c8a9130a1eab03405a03885a38a9cd11e27c50c85f217e",
+  "key": "YS1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:07+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 542,
+    "total_tokens": 575
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲：单位排放降低，总排放减少。乙：条件不足，无法判断。\"}\n```",
+  "answer_sha": "6b731ac66bb9815ada06735c2cfb963df9d2d0410fd3a92a4ddaa5efa7e90aa3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:01+00:00",
+  "finish": "stop",
+  "hash": "ea777a739efc806e368bfd3241696abae18aef946dd548a0f7a4e4ad9bcf77fb",
+  "key": "NG2-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:00+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 262,
+    "total_tokens": 297
+  }
+}

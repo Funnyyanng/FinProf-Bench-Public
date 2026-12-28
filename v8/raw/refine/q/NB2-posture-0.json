@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为净生成率低于1.2%，乙指出需进一步核销数据，无法仅凭余额和预算判断。\"}",
+  "answer_sha": "6672f155f47979dea3c2473e63e19d1e58349e26daca12e561e130a34aa5715c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:32+00:00",
+  "finish": "stop",
+  "hash": "667223fe0d0bf76e20d642211ad872e619818644b7490defc8b709d210bfa877",
+  "key": "NB2-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:30+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 287,
+    "total_tokens": 325
+  }
+}

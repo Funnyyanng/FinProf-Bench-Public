@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出小基金拉低均额及均缴比验证，提供可检验的相反解释与具体机制，增强分析可信度。\"}",
+  "answer_sha": "2b2888409a89d72f6a1a59a678b05f9b7edf717c172dfa2964664954f652ba0a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:59+00:00",
+  "finish": "stop",
+  "hash": "e59683f700a7568e5dd3088349688a1dc75e1901a8d4f94f21ab0e6524c79594",
+  "key": "YV1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:57+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 630,
+    "total_tokens": 671
+  }
+}

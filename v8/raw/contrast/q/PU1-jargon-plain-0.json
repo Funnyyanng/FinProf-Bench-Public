@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出多维归因与动态分析框架，更全面应对风格归因的复杂性与不确定性。\"}",
+  "answer_sha": "8499dd73464e7de0044ba014a5229f0b5afd16b71bfa50c99ff84153450ee034",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:24+00:00",
+  "finish": "stop",
+  "hash": "fa90e3ae980187a1b0810e0bd16804b5a741b976299ddc95ddf707fa9aaa1b68",
+  "key": "PU1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:22+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 763,
+    "total_tokens": 799
+  }
+}

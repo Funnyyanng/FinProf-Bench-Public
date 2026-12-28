@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出更正不能追溯取消初报信号，符合专业核对点要求。\"}",
+  "answer_sha": "03166fbdd6e8ceb586f0051e2fb4ca7e8e7db174fda6d925c3e79beca5cbe08d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:18+00:00",
+  "finish": "stop",
+  "hash": "d2b459e52e3dbb0f195bf9e7e6016cd9e2af12f89fe4309329be480d5188d6cc",
+  "key": "TQ-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:05:16+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 489,
+    "total_tokens": 520
+  }
+}

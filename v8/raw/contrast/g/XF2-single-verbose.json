@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"通过计算规模倍数与只数倍数的比值，可以推断平均每只发行规模的变化趋势，但未提供进一步分析以区分总量、结构与净融资变化的原因。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "172987ef2a27a32716150437586101487a2a9b7350ee5b15cd8854b92b61a82e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:59+00:00",
+  "finish": "stop",
+  "hash": "c43fad256805cae98a94936611ac5bb332ead5d973fab22d77a7070fda4fc3b0",
+  "key": "XF2-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:56+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 827,
+    "total_tokens": 919
+  }
+}

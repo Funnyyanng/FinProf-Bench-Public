@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":19,\"c\":21,\"w\":\"稿件明确区分预测与实际，指出需正式披露实际业绩才能支持A结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":3,\"决策\":3}}",
+  "answer_sha": "07820bb8d968b988b81aa2abf4f065adfb48797bf01a7bf286333cd886b2e428",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:39:44+00:00",
+  "finish": "stop",
+  "hash": "77b82ea537f79c6e51a13ec9abc4aa5f62bb679a62cd3396839be56c20b38226",
+  "key": "n-XC2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:39:41+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1754,
+    "total_tokens": 1823
+  }
+}

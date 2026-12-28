@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":17,\"why\":\"甲稿提出差值随季度波动，乙稿未提及\"}",
+  "answer_sha": "930012b441fd09d05a0a0e1ba4d63720de5bdb8be20ad9ead98730b830d8e923",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:50+00:00",
+  "finish": "stop",
+  "hash": "fc35fa46cb9a59bf72f1469125b2fbc54d6d8baf289fda9d167b14a4108bfc46",
+  "key": "YC1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:49+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 3342,
+    "total_tokens": 3368
+  }
+}

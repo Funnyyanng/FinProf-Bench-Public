@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出备用金承受能力分析，更直接回应套保规模与流动性匹配的委托要求。\"}\n```",
+  "answer_sha": "24da92c0d256659eb9e927aa4bce45602f02860cd8a3f15ff9e6e288e49e34ec",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:40+00:00",
+  "finish": "stop",
+  "hash": "51d667f6c0ad87c3b7cb0b4ba664b3d5f266b4fd736138fd6c23184bb4a50115",
+  "key": "PD1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:37+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 524,
+    "total_tokens": 562
+  }
+}

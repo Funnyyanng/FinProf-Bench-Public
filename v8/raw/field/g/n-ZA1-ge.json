@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":17,\"c\":24,\"w\":\"计算准确，但未考虑折现率、现金流等动态因素限制结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "1015ca6c2adbce95edadc472752fd2570ab427837519846be12532ed1c5a85f9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:06+00:00",
+  "finish": "stop",
+  "hash": "0b12c3facd6566fbe74c547f3881c600bed82cfd14a71a6fb6a1085a5373c2b1",
+  "key": "n-ZA1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:04+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1919,
+    "total_tokens": 1990
+  }
+}

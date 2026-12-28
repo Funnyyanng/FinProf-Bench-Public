@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿考虑了调整额变化对基差方向的影响，更严谨\"}",
+  "answer_sha": "e7373f0566769b205a5b603aec3259555bdbd07b5d48f8dd33c76fd7fb56b300",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:29+00:00",
+  "finish": "stop",
+  "hash": "b6649e805fd0dadb861771b13089025ad2794b8043ce270ab4b8ca4936345c77",
+  "key": "TD-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:28+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 447,
+    "total_tokens": 475
+  }
+}

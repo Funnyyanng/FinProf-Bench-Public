@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复团队已掌握的10%压力检验；乙新增同发行人、同评级匹配检验，可识别低额组权重上升导致的结构性小型化。\"}\n",
+  "answer_sha": "e4fcf5ff1e2d5929d22f5deae2786821a1a6371b03a573cf6d1b1e2af7ce2c13",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:37+00:00",
+  "finish": "completed",
+  "hash": "a768937f86edd181f2afc398cca95ffd4567af271860bb8158b1bb84179d1317",
+  "key": "XF2-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:25+00:00",
+  "usage": {}
+}

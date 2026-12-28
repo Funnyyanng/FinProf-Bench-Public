@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"通过对比不同交易量下的成本变化，间接支持了降低换手可能缓解拥挤和回撤的假设\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "3757136abfa820b18b60509aab46f718c3a9477c0c7a11df5d734f95d70fc920",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:13+00:00",
+  "finish": "stop",
+  "hash": "2cdadcc5416cbeb18aea87883193324ef576b459e1639c9db210384272a92584",
+  "key": "PS1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:11+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 843,
+    "total_tokens": 921
+  }
+}

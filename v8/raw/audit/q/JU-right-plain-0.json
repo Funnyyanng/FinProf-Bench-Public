@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分分红再投资与新申购，而甲的信号无法区分转投与拆分\"}",
+  "answer_sha": "6a92c0e87e9ace8cb1d83e037e0c8efd2503fca2f0309374766a2cd5fa5f89a2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:51+00:00",
+  "finish": "stop",
+  "hash": "d9fc6eba356f719d7d2faa9613cc998d3634d4950c300c2e9388cad1b7e7ddc8",
+  "key": "JU-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:49+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 544,
+    "total_tokens": 579
+  }
+}

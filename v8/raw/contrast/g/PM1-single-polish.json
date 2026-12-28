@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料S1提供了修订前后的就业数据，但未说明修订对观察名单的重要性及政策反应的影响，信息缺口明显\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":0}}\n```",
+  "answer_sha": "fbb90ec8b484d5c0a0fdc2d466d9d9bad7df98546cb303263418a190339d3fae",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:57+00:00",
+  "finish": "stop",
+  "hash": "d574ede851dd5522631e30005100be369cec5a9e4d39303e29f1a7cbe5d17bbb",
+  "key": "PM1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:55+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 959,
+    "total_tokens": 1040
+  }
+}

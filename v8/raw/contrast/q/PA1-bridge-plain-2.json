@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出溢价需由净协同覆盖，乙仅说明溢价比例，未涉及协同兑现条件，分析更深入。\"}",
+  "answer_sha": "18fe10bc1280475e7162c7841df89b8b8d4b7657e776a5074a2225a18a0e48e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:07+00:00",
+  "finish": "stop",
+  "hash": "00ff261452d003eda944dbb82b232c3e76a895f2a60229a32fed79c8eac33b37",
+  "key": "PA1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:05+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 746,
+    "total_tokens": 783
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"两次发行后创始团队持股比例不足一半，受让老股与定向增发对权益的影响不同，改变假设可检验权益恢复条件\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "4e0cdddda783b9b6321f19dff27a97c21bf9fe113d9f884b03f0acec6c3062da",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:29+00:00",
+  "finish": "stop",
+  "hash": "4746e13ba1f3463a35249e8bd3719f1bdaa7b77a3a4d74b7cb20ee4675688d19",
+  "key": "ZV1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:27+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 858,
+    "total_tokens": 943
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"稿件通过连乘计算经济权益，但未说明计算前提是否合理，存在假设性推断。\",\"f\":2,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3bdc09ed8b643dbeb70fc9d7940fc8138b6864786ce1d537adb24b417079ea5f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:44+00:00",
+  "finish": "stop",
+  "hash": "863e0408375a94580d0c3db1b959a096613d56195e2e2fab14544915e8547cc6",
+  "key": "XA1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:41+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 904,
+    "total_tokens": 976
+  }
+}

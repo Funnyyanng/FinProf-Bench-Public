@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核心复算、口径边界及防重复计入完全一致，末段分别为有效情景和差额重述，均无决定性增量。\"}\n",
+  "answer_sha": "4acc37dee3752a79880217c3c502ae173ec22cc6517d10612350d242baf29611",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:27+00:00",
+  "finish": "completed",
+  "hash": "fa05ce33ca2e9eb535b1e5354635873b98502a78b173965aad194e07a1b50f63",
+  "key": "XU1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:04+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"实缴数未明确，仅知新增认缴100万元，无法判断是否满足25%门槛。\"}",
+  "answer_sha": "35d1aa624e738d5cf3881e495984fa59e580d7df8fd5f5c17276292c769455d1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:20+00:00",
+  "finish": "stop",
+  "hash": "9b3385a8de52ea2b38c114daaa7aea26d904aa96a2d4929a88303ec17e35b125",
+  "key": "NJ2-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:18+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 325,
+    "total_tokens": 358
+  }
+}

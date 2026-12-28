@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"合格产出增加10%但单位排放降低15%，总排放变化需具体数值计算，信息不足。\"}",
+  "answer_sha": "79df5218b10a83e798332fed01fb30e8a6fa4c138340f42ab143ddce579a61bc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:01+00:00",
+  "finish": "stop",
+  "hash": "add969a971f3bcf314e2b178b0345a817ce361adf7671aa602efe664a2d84f87",
+  "key": "NG2-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:59+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 292,
+    "total_tokens": 324
+  }
+}

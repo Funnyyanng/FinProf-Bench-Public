@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙更准确区分流量与存量，且结论更严谨，甲在计算逻辑上存在混淆。\"}",
+  "answer_sha": "ae6e3ac0ba25872ceb2fa2f67ed45ff14a4506c90c30b273d8873b38fcd3a1c4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:54+00:00",
+  "finish": "stop",
+  "hash": "0c074f19db5dcb73bee2b038e71177c3fc1baecfb16c32fdb68dd69fd2604c81",
+  "key": "PF1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:52+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 684,
+    "total_tokens": 717
+  }
+}

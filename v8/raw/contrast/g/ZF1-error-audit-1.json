@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出提前解封5亿元但承诺额度延后4亿元，可动用款仍比本息少2亿元，更精确反映缓冲能力。\"}\n```",
+  "answer_sha": "4dd97cf6ee2af7a8ede990421b13139e2c1b534ee060e87e5483ce8331f23098",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:56+00:00",
+  "finish": "stop",
+  "hash": "f4d5bdc0aa44c052679aadd16ac70d90d013d79332fe32c30120755a6651ac67",
+  "key": "ZF1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:54+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 674,
+    "total_tokens": 724
+  }
+}

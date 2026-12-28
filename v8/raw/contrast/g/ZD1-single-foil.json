@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":3,\"c\":5,\"w\":\"句[4]明确了覆盖率，句[3]和[5]指出了基差和后续核查的重要性，支持结论的区分性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "fad296bbde0b646e75dc8ea860eb941247579f9b0959d380fa7611fecad7a169",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:18+00:00",
+  "finish": "stop",
+  "hash": "a3dbd1b199f43a8a78d06f1ccbc883728d80c4c06ac4afdda1ea356669760269",
+  "key": "ZD1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:16+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 906,
+    "total_tokens": 991
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"通过计算确认图示与文本环比数据存在差异，并指出新增基金可能影响平均实缴额，进而影响总募资额。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "69ae9820ff143bf32200d2f02d6355d81f765ed65486df3e6651f389b2a8edf1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:24+00:00",
+  "finish": "stop",
+  "hash": "504697e7d8566819234afe3746e53dbfd4a460f3ec8ca27a637f25076667d934",
+  "key": "YV1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:21+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 861,
+    "total_tokens": 945
+  }
+}

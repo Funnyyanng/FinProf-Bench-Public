@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验在波动率参数上移时，收盘价与模型更新不改该参数，无法区分波动率输入提高与模型切换加入提前行权的解释。\"}\n```",
+  "answer_sha": "fe0e9b01bfedd3a3004ff1a9105f910b47da6add1a5dc75f5c1672697ac2744b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:50+00:00",
+  "finish": "stop",
+  "hash": "06abe7da7a34ab44e6798788c82d9dcbfea6e6b22cdd7c5f06f97444d02a8acf",
+  "key": "JD-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:36:47+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 539,
+    "total_tokens": 591
+  }
+}

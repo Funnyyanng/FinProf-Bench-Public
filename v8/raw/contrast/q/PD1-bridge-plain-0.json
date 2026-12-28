@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出套保覆盖率为80%，而甲未明确说明覆盖率，分析不够具体。\"}",
+  "answer_sha": "50f0f9262e710d9dfea2af57d1c25705274f3a0df92a13602afe6f9a978cd140",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:56+00:00",
+  "finish": "stop",
+  "hash": "745f8eac3beede149bd2a27ded26520ad81fe2d1ca6c589ca0628ec67e1f5afb",
+  "key": "PD1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:54+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 756,
+    "total_tokens": 789
+  }
+}

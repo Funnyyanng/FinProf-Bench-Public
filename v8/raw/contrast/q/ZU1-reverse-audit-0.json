@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出净值上升可能掩盖净赎回，提供相反解释，揭示潜在问题，更具分析深度。\"}",
+  "answer_sha": "b919111a1d718acb4b711ef696f5e4e6ef14651a76b01ee7d455ceb40259cef5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:01+00:00",
+  "finish": "stop",
+  "hash": "89b6d4ce4e9e8f14d31c15a4339350cb9b5374439cf1d3ae836e59448be48a20",
+  "key": "ZU1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 585,
+    "total_tokens": 618
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅维持原水平总收入可达1450万，高于实际1380万，揭示订阅质量下降对总收入的影响，甲为1550万，逻辑矛盾。\"}",
+  "answer_sha": "18cf17b89028b194a2385bb63674ad75e957c124c2a7c7aac567f16dbd8c65e2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:56+00:00",
+  "finish": "stop",
+  "hash": "0fb14eaa861342886c8e8a74fcc389706e30f07e6e06bfe5bcbc6c1666467e63",
+  "key": "ZC1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:54+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 737,
+    "total_tokens": 790
+  }
+}

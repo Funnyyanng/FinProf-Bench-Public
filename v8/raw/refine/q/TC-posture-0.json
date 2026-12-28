@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为半年归母不能保证季度表现，需分季核对；乙指出经常性净利率提高约0.99个百分点，符合0.8%的条件。\"}",
+  "answer_sha": "1fe2cffe61595505793bfe39eb316f20f70ee61e3d47ffed17f8597c3f6901bc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:02+00:00",
+  "finish": "stop",
+  "hash": "d994912e1c479161c7460c7b8bd4368755787ec04f677ea7b362d9b7c68171c0",
+  "key": "TC-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:59+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 329,
+    "total_tokens": 379
+  }
+}

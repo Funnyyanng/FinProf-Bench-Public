@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分同质普涨与片区集中成交\"}\n```",
+  "answer_sha": "d7704d40809229df8fa5225266c3113d7194d15ccec4dcb4efb534c3a0235434",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:19+00:00",
+  "finish": "stop",
+  "hash": "00aa5ca867e111d4ef97e8b409b9c31acc4829877419e75b691422ceb217b7a4",
+  "key": "JI-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:18+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 522,
+    "total_tokens": 552
+  }
+}

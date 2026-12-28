@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿提出多维归因与动态分析框架，更具专业性和说服力，能更全面评估结构变化对经济权益的影响。\"}",
+  "answer_sha": "5cac75d1708ec3a013df525f9264758cd65ea7dddaf662ad7a8cf1b3fe507525",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:06+00:00",
+  "finish": "stop",
+  "hash": "060d141d36c6819cc7c403e1c611d9404f02f58e4e1ea9971494913aacbc7ca7",
+  "key": "ZV1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:04+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 643,
+    "total_tokens": 684
+  }
+}

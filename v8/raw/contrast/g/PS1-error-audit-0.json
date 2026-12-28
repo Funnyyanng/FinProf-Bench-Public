@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙句净超额计算错误，削弱分析可信度。\"}\n```",
+  "answer_sha": "243ae1d9cd3a5547d8422f33142db62409b873e817978b7665431151fa048791",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:20+00:00",
+  "finish": "stop",
+  "hash": "708af0ddf2c47278c1730544241418aedaaf8b74c301ea329514e9fcf6c6cb59",
+  "key": "PS1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:19+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 683,
+    "total_tokens": 712
+  }
+}

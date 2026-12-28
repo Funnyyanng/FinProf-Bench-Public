@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分额外调仓与其它两种口径错误。\"}\n```",
+  "answer_sha": "9a2a0657b9b15be4a90b27f62e4daf61909d64a2055dbe91d5c9cdb5373112bb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:10+00:00",
+  "finish": "stop",
+  "hash": "682a655599a9fefe42284ecbfcc4bf5e1cdac6627e90eabdd0b2116f1612ae43",
+  "key": "JQ-right-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:09+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 531,
+    "total_tokens": 562
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲仅用库存数据推导动销，未涉及验收与账期，乙提出扫码记录与库存消化的验证机制，更贴合委托核心要求。\"}",
+  "answer_sha": "d1a92c290427621d38a833352e998be18a4e58583607b21182d54b72ab1fd871",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:17+00:00",
+  "finish": "stop",
+  "hash": "d530dec41608f2ee03c1adeced836f4ee9b77799f9bea81240a67a37ca82f31a",
+  "key": "PC1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:15+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 606,
+    "total_tokens": 653
+  }
+}

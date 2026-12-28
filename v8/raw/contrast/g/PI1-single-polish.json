@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":6,\"w\":\"新线投产时间影响全年有效供给，需结合认证时间进行压力检验\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "c266720065a68db41c7c963e121543d79c1323a9a3000ab776d8a7cae7ba388c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:13+00:00",
+  "finish": "stop",
+  "hash": "3e55c5679258cc8376fb48153e409201044b18cb8afd3ff04dab284f4171a1db",
+  "key": "PI1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:10+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 964,
+    "total_tokens": 1035
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出样本外成本差持续大于2.37%的检验条件，更符合专业核对点中对交易成本和样本外的考量。\"}",
+  "answer_sha": "c32d4f0e3fb459442c731b0cacac7ac217c2820539329d6b148f2ee96a8a03ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:20+00:00",
+  "finish": "stop",
+  "hash": "62c654ac9a30153beeb9b13856b3a8adb4e5498f06f07746cf6c2eabd334b0ed",
+  "key": "XQ1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:18+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 564,
+    "total_tokens": 609
+  }
+}

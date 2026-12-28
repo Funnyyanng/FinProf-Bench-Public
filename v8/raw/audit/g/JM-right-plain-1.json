@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"报关到装船间隔不变能直接检验解释3，而订单件数增加无法区分解释2与解释3。\"}\n```",
+  "answer_sha": "c6ccff840b889809731e436188ab3f33479da75d81bebfb6600399e95eaa8b04",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:49+00:00",
+  "finish": "stop",
+  "hash": "0751b5e0f6baf3f93e7335c7c4a9fec3fa39417006121797c60bcaba2b97f5e8",
+  "key": "JM-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:48+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 514,
+    "total_tokens": 556
+  }
+}

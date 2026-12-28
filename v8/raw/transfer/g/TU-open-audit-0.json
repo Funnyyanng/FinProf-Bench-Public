@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指出基准条款缺失使比较无效，乙仅说当期考核不足。\"}\n```",
+  "answer_sha": "a98188f98c379e28d9a3bc74e11111a3245e02aa64cdcc32a875cfe7109ad58e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:08+00:00",
+  "finish": "stop",
+  "hash": "9fa3906a40fc78d6d13ed34da061df1e7aabdc45e4b1ca94656721ab003783e1",
+  "key": "TU-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:07+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 438,
+    "total_tokens": 472
+  }
+}

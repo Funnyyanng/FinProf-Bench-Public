@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":34,\"why\":\"乙稿此句分析更细致，指出了合同额度到账的不确定性对结论的影响。\"}",
+  "answer_sha": "c1a45081a2f4f5a5a7665a3f04481a7116840c7960a242513c59c765301a9eb3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:32+00:00",
+  "finish": "stop",
+  "hash": "d5d2143c6f9af4bc7f7b74a7c5f1600c2681bfe60ae64f0b2525f4f43347b51c",
+  "key": "ZF1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:31+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2562,
+    "total_tokens": 2595
+  }
+}

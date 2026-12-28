@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 2,\n  \"u\": \"100\",\n  \"v\": \"010\",\n  \"pick\": \"甲\",\n  \"line\": 1,\n  \"why\": \"甲的检验能区分解释1和3，而乙的检验无法区分剩余解释。\"\n}",
+  "answer_sha": "7606f9368638a3af902e5299e1cc7adc43b234cdf4cf7a71b0b40380e1b02ed9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:09+00:00",
+  "finish": "stop",
+  "hash": "a82c95d4f920b81b2e4b9c88ed9143b6dbf1294172267f1aa4d355054e1131a4",
+  "key": "WQ-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:14:07+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 568,
+    "total_tokens": 634
+  }
+}

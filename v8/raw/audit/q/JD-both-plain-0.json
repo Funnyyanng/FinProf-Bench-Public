@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号更特指波动率曲面变更，能有效区分解释1与解释3，而甲的信号无法排除模型切换影响。\"}",
+  "answer_sha": "0e4a77c8fdb542283ac4194dedea0908043c046ab1f1c44ef4a617fa94175f76",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:49+00:00",
+  "finish": "stop",
+  "hash": "fd617e099bd3268a32bbac322a1f4047b8812738989eb589ec578231b9e1b431",
+  "key": "JD-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:23:47+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 572,
+    "total_tokens": 615
+  }
+}

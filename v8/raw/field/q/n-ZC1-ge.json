@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":7,\"a\":7,\"b\":20,\"c\":22,\"w\":\"稿件通过对比两期数据，明确指出订阅收入下降，且提供情景假设与核查条件，支持结论B。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c8c7a9fbc4d94a71a89484a854d3ba7fa38e302568a3b5ea3fed792aae2e9f74",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:48+00:00",
+  "finish": "stop",
+  "hash": "ee30e310e86031527f430bd63537bfe72f2d408476ca115375ffcdfb45f9eb21",
+  "key": "n-ZC1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:45+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1879,
+    "total_tokens": 1956
+  }
+}

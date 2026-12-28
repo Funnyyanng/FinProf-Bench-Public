@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[5],\"why\":\"原文明确写出上个月制造业整体PMI为49.4，按点表达，与问题要求一致。\"}",
+  "answer_sha": "175f46e565e5355b67524d4a9f26fc15e84d954cffadae7bafe0bf41f6fb6b31",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:34+00:00",
+  "finish": "stop",
+  "hash": "99e431d564558a1303c7d9a8de26d60a6c503b65695fccfad279d77bf6c8d66b",
+  "key": "7ed80df1e891",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:06:32+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 492,
+    "total_tokens": 524
+  }
+}

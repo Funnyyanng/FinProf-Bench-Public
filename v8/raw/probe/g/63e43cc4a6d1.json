@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[8],\"why\":\"原文明确给出中小100相对沪深300跑赢0.91个百分点。\"}",
+  "answer_sha": "1d8d5e4fd7486274118701a0ced62ff0420524e2def640682b99aa8fafac7b24",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:04+00:00",
+  "finish": "stop",
+  "hash": "737535161f6a8510cb6b340012eb667e49ae304d74bda04f4b5bb226c0f2a169",
+  "key": "63e43cc4a6d1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:03+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 492,
+    "total_tokens": 516
+  }
+}

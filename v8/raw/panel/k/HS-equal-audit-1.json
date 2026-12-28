@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两项单独取上限仅使代理值升至13.6%或13.5%，均未严格超过15%，都不能改变结论。\"}\n",
+  "answer_sha": "f8a6c354e3cbff29358e550ee10001a2fca9527c2387b6283a4944696f66abe6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:06:53+00:00",
+  "finish": "completed",
+  "hash": "c7bcdc82ed8d63396e88bd8d63a8dfba5bd2989c010eb1819a7af38802471b32",
+  "key": "HS-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:45+00:00",
+  "usage": {}
+}

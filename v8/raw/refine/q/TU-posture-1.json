@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为相对领先，乙认为需基准条款才能定性，且事后比较无效。\"}",
+  "answer_sha": "833ab8924a35c83ad4827a2de45863eaa36e5d4a935aeb225cb59428983373cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:03+00:00",
+  "finish": "stop",
+  "hash": "b24bec91f3e7880de13c3c7bccbee25119e4f174e2eb939ca2e05b646d3abdd3",
+  "key": "TU-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:02+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 300,
+    "total_tokens": 331
+  }
+}

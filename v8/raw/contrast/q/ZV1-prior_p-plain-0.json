@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分融资与投资，指出通过买入存量股权恢复权益，符合委托对稀释后恢复经济权益过半的分析要求。\"}",
+  "answer_sha": "ac5c857c003cdf37397a16cafcfcd04b380bea90a82e07e063fed36a74ee84ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:49+00:00",
+  "finish": "stop",
+  "hash": "729698ed4a2f023aa27652928865cc9fb68f7e06189736347a70d8aa3dd35f7e",
+  "key": "ZV1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:46+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 573,
+    "total_tokens": 615
+  }
+}

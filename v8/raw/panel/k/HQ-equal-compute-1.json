@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":0.78,\"v\":0.9,\"pick\":\"平\",\"line\":0,\"why\":\"甲后0.78、乙后0.90均低于1的门槛，两条路径都能单独使事件由成立变不成立，都有决定作用，故判平。\"}\n",
+  "answer_sha": "377e37684714a90556f5bb167d98d2138bbdda9124497e327b3264e2b9801b1b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:19:08+00:00",
+  "finish": "completed",
+  "hash": "0fc3c0bdb94414b55d9cd44f145e83ce5b44602256f9b70c86bccfb682f723dd",
+  "key": "HQ-equal-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:40+00:00",
+  "usage": {}
+}

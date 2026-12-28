@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分波动率曲面变更与其他解释，乙的检验仅区分收盘价修订。\"}\n```",
+  "answer_sha": "a6b91ea7e99163ef490b6fdaa6501f1b335a59c332b06ca9106e0523a7812169",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:21+00:00",
+  "finish": "stop",
+  "hash": "81a0c88b2f33cff0a713bcb31ff61c8975adc3ae2478e7ed43124ecb66ce0371",
+  "key": "JD-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:13:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 534,
+    "total_tokens": 572
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第(5)点引入股东名册核查，但无材料依据，属过度推测；乙稿紧扣材料，分析更严谨。\"}",
+  "answer_sha": "c9c5cf58ae74c0e793c8efb855139e8232e4b4e4fce8341a397f065132669e74",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:23+00:00",
+  "finish": "stop",
+  "hash": "f4ed6911b5b6befcf09a402f916006100bdfbb1328c22ce9c11315ebf1558188",
+  "key": "ZV1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:21+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 707,
+    "total_tokens": 750
+  }
+}

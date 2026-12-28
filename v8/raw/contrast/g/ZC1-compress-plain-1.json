@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿通过假设检验更严谨地排除了收入增长可能仅来自授权扩张的情况\"}\n```",
+  "answer_sha": "e4f621dc7003afd94e4196dabc3637eba2049f39bd501c703eb80a721ac9b9f7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:51+00:00",
+  "finish": "stop",
+  "hash": "db01774a1ebc5e50093504d51ee1d2f5e793edb3551d5e13df579c9d9abc72d2",
+  "key": "ZC1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:50+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 596,
+    "total_tokens": 631
+  }
+}

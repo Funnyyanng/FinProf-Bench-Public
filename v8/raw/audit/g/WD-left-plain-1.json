@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"失去抵扣不改变合约数，能区分解释1和解释2\"}\n```",
+  "answer_sha": "adc2d0886752a5a0689dce05a694648128bed8829931376457f37cd1653f680d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:21+00:00",
+  "finish": "stop",
+  "hash": "2b3a0fe57f2a8bab8e80972885a237e613804954379cf905e542c7e34671c887",
+  "key": "WD-left-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:02:20+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 525,
+    "total_tokens": 557
+  }
+}

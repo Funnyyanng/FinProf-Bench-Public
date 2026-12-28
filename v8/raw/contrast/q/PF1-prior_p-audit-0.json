@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了资金到账时间与还本日，提出具体条件推导，符合专业核对点要求。\"}",
+  "answer_sha": "555558684ec2e5a8ff2eb2060f5ad446702662fd13c6c9431ff5f342e72a2f8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:40+00:00",
+  "finish": "stop",
+  "hash": "a89cc0efd301bba7118ab53e49b7fe00460a057c0be86483533df3f45a034857",
+  "key": "PF1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:38+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 586,
+    "total_tokens": 623
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[10],\"why\":\"候选句10明确写出上周供给指数为50.15%，与问题中的反推逻辑一致，且直接给出数值。\"}",
+  "answer_sha": "ffcb882de3f31719f10f79ded2577581ac76b982076a96474a4775a1e69e5e12",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:48+00:00",
+  "finish": "stop",
+  "hash": "9eb37b3a0abc5966a556458f068e7cd1eda79a6e443b04706fc605e1ea8922a9",
+  "key": "5cc0d757281c",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T07:58:46+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 768,
+    "total_tokens": 806
+  }
+}

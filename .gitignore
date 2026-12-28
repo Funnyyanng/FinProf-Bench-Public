@@ -31,3 +31,11 @@ private/
 local/
 *.pptx
 *.keynote
+
+# FinProf-Bench 8.0 local reviews and downloaded working copies
+FinProf-手工评阅*.json
+FinProf-待评输入*.json
+R[12]-答题*.csv
+R[12]-草稿*.json
+R[12]返回*.csv
+/finprof-v8-output/

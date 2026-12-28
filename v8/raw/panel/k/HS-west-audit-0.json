@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙按股票冲击上限可增3个百分点，使13%升至16%并触发减仓；甲按信用上限仅升至13.5%，不能改变结论。\"}\n",
+  "answer_sha": "4131b9925ec364bae0938db26ea2d5b7ca8cc1ca399223f606bdea0d50d30226",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:15:48+00:00",
+  "finish": "completed",
+  "hash": "cf0a6c9f73b6cf189255529bc183774ab8a688a6400a4dfb80db75c140a35c45",
+  "key": "HS-west-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:15:37+00:00",
+  "usage": {}
+}

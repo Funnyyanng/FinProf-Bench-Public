@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出小基金可能稀释均额，乙未提及此条件推导。\"}\n```",
+  "answer_sha": "ea5214cf5acec4b6b8bd8ae92fce8016c36e9aeddf987c7941626920f560a458",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:15+00:00",
+  "finish": "stop",
+  "hash": "dba2e6d1d9115eb562229382b0bd1fc3379479f893e212847f1ce8bad61161ab",
+  "key": "YV1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:14+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 656,
+    "total_tokens": 689
+  }
+}

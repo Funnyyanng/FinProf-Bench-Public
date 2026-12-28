@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲提出归因分解、情景建模等管理建议，更深入且具实践价值。\"}\n```",
+  "answer_sha": "f547539983c6809f468231a4487caa63c53d5ab6e1d5fe848d3804fe20913678",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:46+00:00",
+  "finish": "stop",
+  "hash": "405d4718c8d4016abdba210b29aa2bf127a21e7640aa0fca9c3cb2b6296c6fbc",
+  "key": "XA1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:45+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 672,
+    "total_tokens": 708
+  }
+}

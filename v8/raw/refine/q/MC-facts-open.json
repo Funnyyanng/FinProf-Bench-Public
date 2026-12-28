@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少前两季非经常净额数据，无法计算前三季度平均值。\"}",
+  "answer_sha": "bd292b16de467b63a62cd7762cc2bce5e64b43ec0cb8e691d46dec174d409f5e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:40+00:00",
+  "finish": "stop",
+  "hash": "162310bb7b5718bfbacc647fe1e09388df16284d38f8370dced33e6a76efe6d4",
+  "key": "MC-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:38+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 352,
+    "total_tokens": 376
+  }
+}

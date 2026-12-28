@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"扣除成本后仍存在超额，说明信号质量本身有贡献，但前视问题使结论不可靠\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "862fcc1b168beba7f506b825a275ac4c7d3d0e781c411e0f23d5e9e2feb7835a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:18+00:00",
+  "finish": "stop",
+  "hash": "dc1738af0a622c7a9f9023b006d0d31948f693d54ac16a18f73ddb246f7e225b",
+  "key": "PQ1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:15+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 905,
+    "total_tokens": 982
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿在核心分析与检验逻辑上更完整，甲稿虽有分析但未明确说明价格误差对数量判断的影响机制。\"}",
+  "answer_sha": "8e3e00fdba95d52e8080de9614cdbab3b2c384228e0bbe6c65eda4baf35608e6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:04+00:00",
+  "finish": "stop",
+  "hash": "df4d906839d74248f125e6323cadefe1bf5f5f846b2b86183cb428f09389f67b",
+  "key": "ZM1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:02+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 645,
+    "total_tokens": 686
+  }
+}

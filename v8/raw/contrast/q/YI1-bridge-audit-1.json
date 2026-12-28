@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑与内容实质相同，均指出相对收益与市场暴露的关系及归因方法，无实质性差异。\"}",
+  "answer_sha": "5c7541da17c15aa212ae8b8183e7f614a0f083b5b262acdc4cd5e42abb0f430c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:46+00:00",
+  "finish": "stop",
+  "hash": "dcf4f5a324a968ca75d1fa656907ce0d2ce7f8c2186ca5a9f6694964f42a3103",
+  "key": "YI1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:44+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 676,
+    "total_tokens": 714
+  }
+}

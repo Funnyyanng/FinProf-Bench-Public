@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲更强调误用口径对差异放大的影响，更深入\"}",
+  "answer_sha": "0a08a13010b72e0592b1963728f0796a8aefa2a390acea322028e665ca01eee5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:11+00:00",
+  "finish": "stop",
+  "hash": "bb90d8253bd23d2fe1dc4c33bc0cb9a91a39e29f31120dbb1e3fdb9b2249cb75",
+  "key": "YC1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:10+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 651,
+    "total_tokens": 678
+  }
+}

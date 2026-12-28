@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性研究框架，涵盖归因分解、情景建模与风险监控，提升分析深度与专业性。\"}",
+  "answer_sha": "2f4845d1c94b5d46f00d7ca2446517c754e66d24ff8c4af284ad416a54bb0a12",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:19+00:00",
+  "finish": "stop",
+  "hash": "33390eb3bb8ac5f3d4ce2ddac94448e71d25efa3c06016119bab274c31394bd7",
+  "key": "XA1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:17+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 727,
+    "total_tokens": 766
+  }
+}

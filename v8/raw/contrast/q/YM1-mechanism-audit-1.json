@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3句提供基期假设与外推逻辑，明确说明增速差与余额关系，甲稿未提供此关键检验。\"}",
+  "answer_sha": "7e106e0fee1dd61cd8d75d049738f6ef1538c8ccf69f963238fa6949baabef9f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:50+00:00",
+  "finish": "stop",
+  "hash": "3bd20b79cf4f6cd7ce03fd088e933babe098f2f23a7c6c9466ffd01dd93f61a4",
+  "key": "YM1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:48+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 671,
+    "total_tokens": 713
+  }
+}

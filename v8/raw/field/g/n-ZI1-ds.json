@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":23,\"c\":35,\"w\":\"计算依据S2中稼动率与合格率，但未考虑实际投产首月表现对全年增量的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "7e66256f5dca17ffffed0afdd4da93307df6bd13d06437929f8cdfc9358fd736",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:06+00:00",
+  "finish": "stop",
+  "hash": "9595091b7e5c1a61f42f0d9dff7a0093bc662c3dfa9163afc22690c9dc19c048",
+  "key": "n-ZI1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:03+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1774,
+    "total_tokens": 1854
+  }
+}

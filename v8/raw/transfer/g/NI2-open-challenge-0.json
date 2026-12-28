@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿前提首保批次，乙稿未提，甲稿分析更聚焦委托条件\"}\n```",
+  "answer_sha": "87a0bd02228b25a04a8e49ad07bd845a1c987868ff43d7014c2bd954e93245f5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:10+00:00",
+  "finish": "stop",
+  "hash": "0439ad95309a58c524bed4589e4b594434c023d7d1e3cfd850f30eaace0bb71f",
+  "key": "NI2-open-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:08:09+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 422,
+    "total_tokens": 458
+  }
+}

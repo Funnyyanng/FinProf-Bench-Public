@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲认为需按季核对且冲回贡献不足，乙指出剔除后毛利率提升4.4个百分点，符合问题条件。\"}",
+  "answer_sha": "f832b91ea9c5d136f2bdc6442e55aa90ff0864429eab9be3a66e9019297befd0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:08+00:00",
+  "finish": "stop",
+  "hash": "6a1ca245032e9dfd765b48f8c033137a906d4adf3e6d14b8bba7bd7d89ffc0c0",
+  "key": "NC-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:06+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 279,
+    "total_tokens": 320
+  }
+}

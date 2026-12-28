@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出半年归母净利不能直接推断季度经常性表现，更严谨地强调了分季核对的重要性。\"}",
+  "answer_sha": "120ede86fc70d295375162acfa8d39ab80f51458a2ab237d2b7c942d950bccd0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:58+00:00",
+  "finish": "stop",
+  "hash": "61694b91e8680f52984daf6ca617c2b1402f52487b36c511fa3ef1bb2a97af39",
+  "key": "TC-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 514,
+    "total_tokens": 553
+  }
+}

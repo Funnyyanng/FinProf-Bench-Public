@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确假设基期数据并计算具体余额，符合专业核对点要求，甲未说明基期数据\"}",
+  "answer_sha": "e10a4aab7f7e8381203f136c8f2104fa867404a07acb426f388d1ef87c6799b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:55+00:00",
+  "finish": "stop",
+  "hash": "894b83b54a223f174c5fea0a1d478447133a6b26dfc7dc600affefb13e773372",
+  "key": "YM1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:53+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 541,
+    "total_tokens": 577
+  }
+}

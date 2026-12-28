@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":38,\"why\":\"乙稿增加的符号分组分析更深入\"}\n```",
+  "answer_sha": "a1a6b35a889bfe7f3b41708bfb046ade7345abe287e86e02c5596dfcfc22c1af",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:47+00:00",
+  "finish": "stop",
+  "hash": "ee1900016e15a0896c14274451adaf4e856921745c186d0b1e0b0a9d8c08b453",
+  "key": "ZQ1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:45+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2443,
+    "total_tokens": 2469
+  }
+}

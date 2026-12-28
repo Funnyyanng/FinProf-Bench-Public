@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"100\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两检验均无法区分剩余解释，信号在解释2、3中均可能出现。\"}",
+  "answer_sha": "dbd0227ef661cb7ce5a31e29fc7cecb4a478c93e59fd63543035b6ced733df81",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:34+00:00",
+  "finish": "stop",
+  "hash": "aa80045cfd2b575d0b12a930371e422cc5f046987fe7cfdceab4524fc24b7065",
+  "key": "JF-left-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:03:32+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 570,
+    "total_tokens": 617
+  }
+}

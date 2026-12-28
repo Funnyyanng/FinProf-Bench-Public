@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"走廊中点利率1.55%，低点利率1.55%，无差异\"}\n```",
+  "answer_sha": "1dcdb7d6341c741105027d3ea76424fe72b83e51af2ffb9753f7f04ffb012b3b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:19+00:00",
+  "finish": "stop",
+  "hash": "0a0245488caa6f975cfbea4ee39fe5cd04f9464146da5e925f5c4188107f4cbb",
+  "key": "TF-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:18+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 314,
+    "total_tokens": 344
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出新机制：基准排序影响达标判断\"}\n```",
+  "answer_sha": "8061a0c0162792f0607a0dc36da48ed5238af1d72685a02b45331d5be99d516a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:06+00:00",
+  "finish": "stop",
+  "hash": "8199fc42ca0cd85fc2fcca460f3850f3fca4e27d3a6b0015c392cc8cd8303c2a",
+  "key": "YS1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:06+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 637,
+    "total_tokens": 664
+  }
+}

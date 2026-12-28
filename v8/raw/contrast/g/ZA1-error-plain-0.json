@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的净现值计算更准确，乙计算错误\"}\n```",
+  "answer_sha": "bf57873b92b37785aaa069991e2ba632ae3d7231487d7ab0a480a3b987e21edf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:50+00:00",
+  "finish": "stop",
+  "hash": "1a7ef2bde8e77212ca5da72b2a7c4034241b2faa74a204f82ea48efd1f1c9bdf",
+  "key": "ZA1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:49+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 655,
+    "total_tokens": 684
+  }
+}

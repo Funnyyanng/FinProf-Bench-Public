@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":2,\"a\":2,\"b\":2,\"c\":0,\"w\":\"稿件通过换手率和单位成本计算摩擦损失，但未说明成本扣除的逻辑与基准收益的关系。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "a43926a158b2d9acdfe845c517afe304be78d9a8159beea313bdda64251bf7f6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:39+00:00",
+  "finish": "stop",
+  "hash": "99bc9ecb9bf2ad95a12fe421cbd713e3a391f9f975913d0ce913c25c903095f1",
+  "key": "ZS1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:36+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 854,
+    "total_tokens": 928
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":13,\"c\":36,\"w\":\"计算准确，但假设情景与触发条件依赖未提供的数据，限制结论的普适性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "9c15ccecc5feabc669ef8aa103a522e279772351a040aed4c98c13c25a8889c9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:00+00:00",
+  "finish": "stop",
+  "hash": "2a62437f4938d4e95480fbd170a6a28129ecbf6316aa2895c72ed88c67ebc60f",
+  "key": "n-XD2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:25:58+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1746,
+    "total_tokens": 1821
+  }
+}

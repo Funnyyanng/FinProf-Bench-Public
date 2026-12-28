@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分认证时点与有效供给，结合行业基准给出更严谨的缺口判断。\"}",
+  "answer_sha": "3db3858a48520d4e3454b76ea9c691839963977638d491a7c891f9ccafb2a7ce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:12+00:00",
+  "finish": "stop",
+  "hash": "7df069c45ffa26b8da21567ccf80644eb920c77c1b7b84cb025c4688ed1c6460",
+  "key": "PI1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:10+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 580,
+    "total_tokens": 612
+  }
+}

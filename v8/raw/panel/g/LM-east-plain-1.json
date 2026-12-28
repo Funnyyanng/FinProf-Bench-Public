@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"出行调整后预测为1.95%，低于2%界限；食品调整后预测为2.35%，高于2%界限。\"}\n```",
+  "answer_sha": "399b4b56196d60c88f3c122e04547364a58595e7764d90c2563d78d75fac6774",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:59+00:00",
+  "finish": "stop",
+  "hash": "f43bd3b4d249f6459fb8821bbd1eb9a4b57d75b10114deae4f4720e43e0ed6cb",
+  "key": "LM-east-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:36:58+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 439,
+    "total_tokens": 484
+  }
+}

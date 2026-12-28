@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 21,\n  \"c\": 13,\n  \"w\": \"稿件通过复算链明确区分了价格与数量变化，但未提供原始数据验证假设情景。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "705fe64bd33840eae975e7ad7840d4f900b7e8fb06cf67782fa16cce464b7eb1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:17+00:00",
+  "finish": "stop",
+  "hash": "5e61564485925f28f9a903041940fad475a2d56a16f697c5657fb4f927d18197",
+  "key": "n-ZM1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:12+00:00",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 1775,
+    "total_tokens": 1890
+  }
+}

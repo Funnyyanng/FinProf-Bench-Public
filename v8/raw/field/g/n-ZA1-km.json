@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":16,\"c\":33,\"w\":\"计算准确，但假设情景和复核优先级未直接支持结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "606df3a9d738fbf8338cc8ce7a63eb71b5596dbf0e2e95a2b622fa817df0ce90",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:57+00:00",
+  "finish": "stop",
+  "hash": "fd9b2a9900c2c7b93253b514b8f5810939a1db9554cb36cc255722fbe0405889",
+  "key": "n-ZA1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:53+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1694,
+    "total_tokens": 1763
+  }
+}

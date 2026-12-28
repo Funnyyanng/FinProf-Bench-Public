@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"通过计算平均发行规模，结合小额发行人占比可能影响均值的观点，以及结构变化的分析，支持对小型化趋势的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "9e697cad4772cc55c34cee43cebe9eb2b6db2a3e48cf62e96728f47e90f56d26",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:59+00:00",
+  "finish": "stop",
+  "hash": "1b7cb519b304e3145b34a2aa1aed5ac9c5e77fe9f0b82df2257e629523fc1243",
+  "key": "XF2-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:57+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 858,
+    "total_tokens": 942
+  }
+}

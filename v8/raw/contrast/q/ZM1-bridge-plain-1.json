@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出测价偏高可能使数量跌幅被夸大，且提出假设情景验证，更具分析深度与可信度。\"}",
+  "answer_sha": "9e3219c87fbf040a87eb8ac960102f97d3c3f2e624bded1a541ecec2cbf70301",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:13+00:00",
+  "finish": "stop",
+  "hash": "1140aa494d6cb747f118484a664ecafcbf498acc50eac2159451680574950f8f",
+  "key": "ZM1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:09+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 704,
+    "total_tokens": 742
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头规模与跌幅的关联，更贴近题设中保护余额维持非负的核心核查逻辑。\"}",
+  "answer_sha": "09f9b0547fdca31e0a8a9577cc2b237663eee374eacb808bd646a36bd226b37b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:03+00:00",
+  "finish": "stop",
+  "hash": "84227373b837e2be0f10ec5adfc5c393bb523167e2f96e29e17ca26bc165b6b3",
+  "key": "LD-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:19:02+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 500,
+    "total_tokens": 537
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"增量协同折现值与整合成本折现值的计算直接影响了净现值判断，且通过改变整合成本进行压力检验明确了决策条件\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":3,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "abc086ac7f42e9976ab4a9f1fa357276bc4e12d8c75e1c905bdd8817eeb4aeee",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:24+00:00",
+  "finish": "stop",
+  "hash": "9ae375d8b7de0948b48007c609c2c1b38e4a3420e9797b783c391cf0870335c2",
+  "key": "ZA1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:22+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 937,
+    "total_tokens": 1022
+  }
+}

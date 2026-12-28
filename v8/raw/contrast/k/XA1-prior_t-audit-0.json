@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙以55%×85%=46.75%的条件压力测试补足过半判断，甲仅重复既定的交割结构与收益安排复核。\"}\n",
+  "answer_sha": "4f84fac8615135049c97bdc0e8706537899d8aeb95c63fc9f65da80dd07dbe2f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:11+00:00",
+  "finish": "completed",
+  "hash": "21c99bdc9c3273f2757afada80b1920ad4496eec33060df524df5db344f89101",
+  "key": "XA1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:00+00:00",
+  "usage": {}
+}

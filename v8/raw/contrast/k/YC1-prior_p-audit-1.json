@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲补充原表勾稽与追溯重列的核证路径，乙仅重复已知的0.83%偏差及差距高估。\"}\n",
+  "answer_sha": "12862f19e34ab0c6a62130e649c6e2c4fa918cecde5808ba27cb81f12374e245",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:42+00:00",
+  "finish": "completed",
+  "hash": "294370f69998a9ac6f6e25abd965bf6218be0a529a90d69ffdc5bbb471f43b9a",
+  "key": "YC1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:32+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"两次发行后团队持股比例不足一半，受让老股效果不同，改从他人手中买入可重回过半，需核实实际增发情况。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "6b85bfd2efd23bbed84ca2c43ecfc01869cbf4ae5103809d266a922ada5c91e6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:34+00:00",
+  "finish": "stop",
+  "hash": "38ec656cdc1bd4eade5e0cd9b70bf962514a1fa2912dfac029f1f89167dda939",
+  "key": "ZV1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:32+00:00",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 888,
+    "total_tokens": 975
+  }
+}

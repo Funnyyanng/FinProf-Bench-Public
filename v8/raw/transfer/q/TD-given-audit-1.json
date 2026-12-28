@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出调整额变化影响基差方向，甲未考虑调整额差异，分析不够全面。\"}",
+  "answer_sha": "ede1125e5f1906cc48a77bbce4e4b9e3d143103b89e582a980c503c9805b4fb6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:13+00:00",
+  "finish": "stop",
+  "hash": "b38a2e4cfaeb102ab6ef055523884aeb2a4346b6ee59a1318ff5d342b6c616f8",
+  "key": "TD-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:58:12+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 492,
+    "total_tokens": 525
+  }
+}

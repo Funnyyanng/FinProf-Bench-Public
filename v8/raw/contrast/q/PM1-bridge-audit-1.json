@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出单改八月不触发观察，甲未提及，提供新机制与条件推导。\"}",
+  "answer_sha": "08b6f6d6294890172353b123f889e15e7d46a34f9d56c4400facc7a781026e73",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:46+00:00",
+  "finish": "stop",
+  "hash": "21abd0e45e40382033f5e2fd64c4d00ac6e521b65c667e6487ba5f5c5bdf039b",
+  "key": "PM1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:44+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 741,
+    "total_tokens": 775
+  }
+}

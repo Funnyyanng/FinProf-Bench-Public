@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":40000,\"v\":38000,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使保护余额低于0万元，改变事件结论。\"}",
+  "answer_sha": "dbfa3cad1bf4c3557ce03ca096129c7e51491099b0e3c118b35f40c3447e8dfb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:24+00:00",
+  "finish": "stop",
+  "hash": "0f6ad98550412478738d4799a4a54b858c169d0d36f5a17e11ecf3385e6e0b8d",
+  "key": "LD-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:01:22+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 490,
+    "total_tokens": 531
+  }
+}

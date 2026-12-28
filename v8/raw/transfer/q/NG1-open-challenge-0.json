@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅有一千吨可抵时需外购，与S2的0.3万吨上限及S1的0.25万吨凭证直接冲突，更具针对性。\"}",
+  "answer_sha": "192a876d179a3b5b0422572b410ce8c2cf9009969a050edf73f2874ab899ab45",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:16+00:00",
+  "finish": "stop",
+  "hash": "689e432073ab69109d8f1dca695dc727d0a3df5b2a9b795a6caf460b27d5b0b7",
+  "key": "NG1-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:27:13+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 438,
+    "total_tokens": 488
+  }
+}

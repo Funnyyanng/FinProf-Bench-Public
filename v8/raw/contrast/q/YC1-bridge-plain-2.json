@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出前三季度累计差异为24.50亿元，更准确反映口径误用对半年数据的影响，分析更具专业性。\"}",
+  "answer_sha": "e7693f62f583a715658dd278dae408287a011a4e9d5dbc6f0d34d0fefc4c2188",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:11+00:00",
+  "finish": "stop",
+  "hash": "0082d985cba2edab88e19a052afe9dbd0f0b583de639116be8fcd89e6911ca3a",
+  "key": "YC1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:09+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 754,
+    "total_tokens": 795
+  }
+}

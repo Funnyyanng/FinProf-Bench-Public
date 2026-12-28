@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":12,\"c\":16,\"w\":\"预测数据为前瞻估计，无法证明实际扭亏，需后续实际数据检验\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "d07cfb828f36c624911f25d1907fe0cf6c9901d288ddf4df873a973386e3cf3a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:58+00:00",
+  "finish": "stop",
+  "hash": "abbffca3319389c3e16c8a921a298c5e1fdde2a946e70f591c80480453e861df",
+  "key": "n-XC2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:56+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1640,
+    "total_tokens": 1712
+  }
+}

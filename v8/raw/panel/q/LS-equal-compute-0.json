@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":2,\"v\":0,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使净超额降至0，低于事件定义的严格高于0，改变结论。\"}",
+  "answer_sha": "a5d81ac09167bc289e5e0cc731ef07ba31fc53ee61560dd13f67367ea29d2204",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:42+00:00",
+  "finish": "stop",
+  "hash": "f962fb2b91158c2d0b5f349ced00f4c7a3d7ecf7c480aad3e7ebe97799949dde",
+  "key": "LS-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:11:40+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 458,
+    "total_tokens": 497
+  }
+}

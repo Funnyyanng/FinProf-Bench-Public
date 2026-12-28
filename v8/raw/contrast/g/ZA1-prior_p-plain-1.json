@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿直接给出整合成本压降后的新结论，更直接补足团队对交易决策反转条件的认识。\"}\n```",
+  "answer_sha": "1a73d9b895a48baab9e7fb51448b8e60d4972e8fba78914880ff9c056bd755fe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:35+00:00",
+  "finish": "stop",
+  "hash": "f1f4c46c9832d9b362be2ec4d1c7a13189bd9c84ae7e4d7e2a2021eac799d301",
+  "key": "ZA1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:34+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 511,
+    "total_tokens": 552
+  }
+}

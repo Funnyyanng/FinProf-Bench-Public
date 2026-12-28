@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿明确区分单月噪声与持续走弱，更符合委托要求检验长期趋势影响。\"}\n```",
+  "answer_sha": "e7daa4d914a0eb717590233b10d6915f4d64752ca8fb2845e84163c04b155cad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:04+00:00",
+  "finish": "stop",
+  "hash": "f5cbb8babae04b0e819a2c17a9de7734a5e0531b56d118f80d8bca8e4e5c5568",
+  "key": "PM1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:02+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 587,
+    "total_tokens": 625
+  }
+}

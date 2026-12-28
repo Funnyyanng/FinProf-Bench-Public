@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙更强调基差变动和方向风险对套保效果的影响。\"}\n```",
+  "answer_sha": "773c5d901a977e014d2f0f85a437b11160997d99980caef3812dd064f1b6fe3a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:56+00:00",
+  "finish": "stop",
+  "hash": "e588a0418e23d45e7c7c488f5cc8785a3d9fe0dc488b882c05bd7a302b1c03b4",
+  "key": "ZD1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:55+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 674,
+    "total_tokens": 706
+  }
+}

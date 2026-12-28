@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"稿件引用S1和S2数据，但未说明风格归因的具体机制或条件。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "ac12ff1c603d0b6a06d1a8ca351ad6b9065cc291ca750dcaa135218508f1ba8d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:51+00:00",
+  "finish": "stop",
+  "hash": "31ab637d0b1b411c88d79da6e8f73c7182c4b437dcfb4fc20b14743b5f9c0f29",
+  "key": "PU1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:47+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 824,
+    "total_tokens": 894
+  }
+}

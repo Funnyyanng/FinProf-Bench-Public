@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙未分析符号分组对结果的影响\"}\n```",
+  "answer_sha": "09652850f596868587a6e9cf2237516157d8e7f84e14739d901be4cc05723372",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:47+00:00",
+  "finish": "stop",
+  "hash": "e9a21a6f10b05e0feb5a42d3f6c7d4fdbbc3144e7f91c376cc1951c1b21b91f0",
+  "key": "ZQ1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:46+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 720,
+    "total_tokens": 745
+  }
+}

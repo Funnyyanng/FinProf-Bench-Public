@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"否\",\"why\":\"第二季经常性净利率为10.6%，第一季为10.5%，改善不足0.8个百分点。\"}",
+  "answer_sha": "2ca968a792673ed4f26f8590f0e36f952761f27a61da5cfd6e955181fd48244f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:10+00:00",
+  "finish": "stop",
+  "hash": "af37a2d575e4639dba4c358756ce784a98010cc5bb8cc31f32e9e94a5bb373bf",
+  "key": "TC-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:09+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 338,
+    "total_tokens": 373
+  }
+}

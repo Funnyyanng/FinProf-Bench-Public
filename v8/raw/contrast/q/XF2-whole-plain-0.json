@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":41,\"why\":\"乙明确指出按评级匹配后组内规模稳定而低额组权重上升，支持结构化解释，甲未明确此归因逻辑。\"}",
+  "answer_sha": "c6b156aa122b7940bd632f3ce564cd595b1838ce5271754623c0780b4b23dec8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:13+00:00",
+  "finish": "stop",
+  "hash": "a7281d0fa8a9358afbf01076837cc4543c55ffa64d5c6b979051ac3adc958213",
+  "key": "XF2-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:10+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 2744,
+    "total_tokens": 2788
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲由其余类别约净流入90亿元推出假设情形下须净流入140亿元，提供新压力检验；乙基本重复既定对账方案。\"}\n",
+  "answer_sha": "50fbf850815141a634bd69ba004c5484366b0407a58bc5633353b231aece741f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:34+00:00",
+  "finish": "completed",
+  "hash": "49e76f59b771a04ab6026c60918883a8d4840cf26f1fdd49b37aa51c26c4cc9a",
+  "key": "XU1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:22+00:00",
+  "usage": {}
+}

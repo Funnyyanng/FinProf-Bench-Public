@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出具体检验方法，说明需复测净超额和回撤，更具操作性和可信度。\"}",
+  "answer_sha": "5ee446d0f25520e20e5b4f4ed0f57d70c8e77b81b3fdffa9daffc817fa5ad0bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:05+00:00",
+  "finish": "stop",
+  "hash": "8024f05bef7eb32b53caa5ff598136c76c46a2845c8f229030cc94bae5c031ab",
+  "key": "PS1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:03+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 699,
+    "total_tokens": 733
+  }
+}

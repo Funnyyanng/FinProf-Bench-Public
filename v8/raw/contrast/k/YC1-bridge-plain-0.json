@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲量化误用使半年营业收入低估约0.83%并扩大差距，乙仅复述累计差额。\"}\n",
+  "answer_sha": "4c05c21a827643d17dc4218d9bc19a561ad56e4de11d48308994650cb3076515",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:57+00:00",
+  "finish": "completed",
+  "hash": "0082d985cba2edab88e19a052afe9dbd0f0b583de639116be8fcd89e6911ca3a",
+  "key": "YC1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:51+00:00",
+  "usage": {}
+}

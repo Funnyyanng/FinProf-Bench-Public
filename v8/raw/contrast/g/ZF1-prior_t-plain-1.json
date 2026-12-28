@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能通过压力检验，更深入分析缓冲能力\"}\n```",
+  "answer_sha": "66b6defef3553f395938731bdbf3b36722077c322d095dbfbd987640b0e01ed0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:49+00:00",
+  "finish": "stop",
+  "hash": "a48e7e42d0f06a1619c3acb46f30ffe1953f3c1fab7a44c069ba7177b39138b9",
+  "key": "ZF1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:48+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 532,
+    "total_tokens": 560
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了可用资金与兑付需求，符合专业核对点要求，分析更具针对性和严谨性。\"}",
+  "answer_sha": "8c24833861fe8d615b94ac528decb0831fe29483e60a899419f049c2a9b8f17c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:19+00:00",
+  "finish": "stop",
+  "hash": "a48e7e42d0f06a1619c3acb46f30ffe1953f3c1fab7a44c069ba7177b39138b9",
+  "key": "ZF1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:17+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 568,
+    "total_tokens": 605
+  }
+}

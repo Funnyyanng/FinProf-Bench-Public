@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均指出其余类别净流入90亿抵消部分股票型赎回，无实质性差异可取舍\"}",
+  "answer_sha": "10cca3310ab11a0798ff9b90e079c3c46482835eff52b65494ef1cc82ecc850e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:57+00:00",
+  "finish": "stop",
+  "hash": "7c494fc653a28df8086ff0c19fc58e6a42a81a71428e65a5eb10435c997cebec",
+  "key": "XU1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 574,
+    "total_tokens": 613
+  }
+}

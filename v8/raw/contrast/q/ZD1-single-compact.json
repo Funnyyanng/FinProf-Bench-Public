@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":2,\"c\":0,\"w\":\"稿件通过计算现货与期货损益得出净亏损，但未明确说明基差变化的具体数值或影响路径。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "0304bb7ad37b6a48029beb1bf9f17afdcab1fc7a6e91e72f465eafd50556500c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:00+00:00",
+  "finish": "stop",
+  "hash": "3b8d701ba7b98431714abe38fde4e1c4c33fe5f276b2caa1ffd4f4c90a0decc4",
+  "key": "ZD1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:57+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 903,
+    "total_tokens": 978
+  }
+}

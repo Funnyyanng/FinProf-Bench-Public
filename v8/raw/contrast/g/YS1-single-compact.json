@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"S1和S2提供了具体的市场指数涨幅数据，是计算超额收益的基础。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "2c9ca75949b223096f840467a37f8f687b082b55040602862e40075d2bc7f5d2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:02+00:00",
+  "finish": "stop",
+  "hash": "184510b7399c5a82f0ea651f5f8945cffa2c2307a462fd2eadfb9294e48eb13d",
+  "key": "YS1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:00+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 793,
+    "total_tokens": 866
+  }
+}

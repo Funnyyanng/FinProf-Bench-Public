@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":7,\"c\":5,\"w\":\"指出交易成本对收益的影响及切换条件，支持结论的检验依据\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "d51993463661f57814b16a688a024d001be64bd7bfd6993d308b1fce276ce227",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:56+00:00",
+  "finish": "stop",
+  "hash": "96693b62842d73cb01c3ba3aac1379e99f7d79709a5ce7d10a40cd41304f2e16",
+  "key": "XQ1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:53+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 992,
+    "total_tokens": 1057
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出重复计量问题并提出检验条件，甲未涉及\"}",
+  "answer_sha": "cbc494181ffb3576467f492bc73879c2a3cdffcb213197f677484a8c2b9b100c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:21+00:00",
+  "finish": "stop",
+  "hash": "d149872a7cd70528e4ab78915a387788362fb614a84eb7e5f4882a77cb2e8eb5",
+  "key": "ZA1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:19+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 621,
+    "total_tokens": 647
+  }
+}

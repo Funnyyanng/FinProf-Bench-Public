@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出观察退出条件，明确触发与降息关系，符合专业核对点要求。\"}",
+  "answer_sha": "91b3c5bfc163cf667ed31f747b7019ddfe9ae2cf01132a6d55f16aea659febd7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:58+00:00",
+  "finish": "stop",
+  "hash": "e37cb9368a646c4bb6f965794f27df3e369d76e778f77b32fdae856ad0cc4d59",
+  "key": "PM1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:57+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 587,
+    "total_tokens": 619
+  }
+}

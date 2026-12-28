@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":38,\"why\":\"乙稿额外提出七月支出假设，揭示潜在更高过桥需求，增强分析深度与风险预见性。\"}",
+  "answer_sha": "f89ba1e1b3b56fc2acac1950042f06d82f5a3573754bcc263cc14884c0f46985",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:40+00:00",
+  "finish": "stop",
+  "hash": "d4bd80d16a52089ed0eb40e42d1a2bdaa07c94a7893eedec774ac8aaa64ff133",
+  "key": "PV1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:38+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 3097,
+    "total_tokens": 3133
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未明确计算偿债覆盖倍数，且乙的结论与资料冲突，无法验证其可信度。\"}",
+  "answer_sha": "18cfe7fc919b53fd849e87548dc028be00580cfad652395d75fcef0179ea6b9f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:31+00:00",
+  "finish": "stop",
+  "hash": "385f932a5764339a967dcce680f2ad6f6aeaebbb3946acd995685b3eb62e51af",
+  "key": "NJ1-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:29+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 436,
+    "total_tokens": 474
+  }
+}

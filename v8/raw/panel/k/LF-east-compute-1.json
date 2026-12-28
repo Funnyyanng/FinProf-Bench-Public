@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":117.6,\"v\":112,\"pick\":\"乙\",\"line\":1,\"why\":\"甲路径后仍达标，乙路径后由达标转为不达标，仅乙能单独改变结论。\"}\n",
+  "answer_sha": "db122e573d394cc617ab80507c9d9d20ccf084a26e2e2fde157f0c6aaacc6bce",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:07:14+00:00",
+  "finish": "completed",
+  "hash": "2d6f3d05de32e6ccbb8fe1d31cd2fd5233cbcce9647d15eeb34e57878d329372",
+  "key": "LF-east-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:07:03+00:00",
+  "usage": {}
+}

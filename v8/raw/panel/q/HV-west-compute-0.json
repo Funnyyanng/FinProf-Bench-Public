@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":30,\"v\":40,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使现金余额达40万元，高于事件定义的0万元门槛，可改变结论。\"}",
+  "answer_sha": "b28f082da88bb3b0fe477e188fb63f6bf44f4341273d6a1f0b935e06cfc0862d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:41+00:00",
+  "finish": "stop",
+  "hash": "697b55560a44a5581a2d2766320ee8ca97b90b62bb844e914ecd504a09b79063",
+  "key": "HV-west-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:39+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 453,
+    "total_tokens": 497
+  }
+}

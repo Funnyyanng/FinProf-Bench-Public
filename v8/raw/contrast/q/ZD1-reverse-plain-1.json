@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿提出系统性研究方法，强调归因分解与风险监控，体现专业性与严谨性。\"}",
+  "answer_sha": "d241652167fdc636a223f61d65e4d2127025288f4b51dfaf57c1d944a69dac53",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:49+00:00",
+  "finish": "stop",
+  "hash": "ba03fac73119a05b2357fe0f69d4031a7bea37c920198181a184ef0e9b71859f",
+  "key": "ZD1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:46+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 655,
+    "total_tokens": 690
+  }
+}

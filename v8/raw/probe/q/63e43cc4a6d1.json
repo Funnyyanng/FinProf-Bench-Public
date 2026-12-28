@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[8],\"why\":\"候选句明确指出中小100指数当周跑赢沪深300 0.91个百分点，符合问题要求的表达方式\"}",
+  "answer_sha": "dccb6e3448d97e1d7935f758315054492e6293376b41961a70987051d950cdcd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:26+00:00",
+  "finish": "stop",
+  "hash": "737535161f6a8510cb6b340012eb667e49ae304d74bda04f4b5bb226c0f2a169",
+  "key": "63e43cc4a6d1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:24+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 564,
+    "total_tokens": 602
+  }
+}

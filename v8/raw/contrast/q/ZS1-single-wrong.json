@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算和假设检验明确成本影响与达标条件的关系\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "6e007877931fc3686be9e9acf2dd4c3316e208d8aa47772e77e28ccf9af05d18",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:25+00:00",
+  "finish": "stop",
+  "hash": "bc6dae67f714dc8c8fb5335aefe99c50fb59e2ac7f1807accf3c303ae4eb6638",
+  "key": "ZS1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:22+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 942,
+    "total_tokens": 1005
+  }
+}

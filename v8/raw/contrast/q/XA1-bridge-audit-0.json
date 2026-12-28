@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出若母公司份额下降，穿透权益会跌破一半，提供具体检验条件，甲未明确此关键阈值。\"}",
+  "answer_sha": "2e168dbcc4150b0de1b177ff48fdd54e7b7d92ac981c72bb403ea9d74e0abe0c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:48+00:00",
+  "finish": "stop",
+  "hash": "947a9f801d1d02135f1191cca4990b608287ca4c92d037237cbbb5c3ec88aa00",
+  "key": "XA1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:46+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 677,
+    "total_tokens": 715
+  }
+}

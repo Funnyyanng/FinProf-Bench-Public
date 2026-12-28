@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出名单未改变是区分换样解释的关键信号，而甲的集中信号无法排除分红再投入影响\"}",
+  "answer_sha": "d69ae99e8e4c6d527baeae92c0dfa3104e5e67a61bc0bcbeeb37e1b14e803f0f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:31+00:00",
+  "finish": "stop",
+  "hash": "408849c8d9075466a52d04d6b20fd5cff02f2d85ec736f6b009705d799239865",
+  "key": "WS-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:29+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 559,
+    "total_tokens": 595
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确区分融资与投资，指出意向融资不能替代确定资金，且设备付款会提前耗尽现金流，分析更深入可信。\"}",
+  "answer_sha": "9b10405150564d1bce4985ffd08859f316981ff178541ee1770f4313d0f681c6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:30+00:00",
+  "finish": "stop",
+  "hash": "c7b783a6747cdf333e3ed68b3778f744d0abbb2508b2004d63c0ae9e70628e75",
+  "key": "PV1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:28+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 686,
+    "total_tokens": 727
+  }
+}

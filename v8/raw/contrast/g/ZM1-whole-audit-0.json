@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":27,\"why\":\"甲提出质量升级对价格指数影响的具体量化假设，乙未提出\"}\n```",
+  "answer_sha": "4079b2bc2d062dd048eaada54839206c09dfc4e180bba48569e1d1307d160de8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:37+00:00",
+  "finish": "stop",
+  "hash": "ec9e837eadebd85382e9fd2620304ab12e98757a995f2fbea2fa8b86437efdca",
+  "key": "ZM1-whole-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:36+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2542,
+    "total_tokens": 2574
+  }
+}

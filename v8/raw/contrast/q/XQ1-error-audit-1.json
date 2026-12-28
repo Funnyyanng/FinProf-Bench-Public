@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿在核心分析和结论上完全一致，仅在第(4)句净收益差距数值上存在差异，但未影响整体判断。\"}",
+  "answer_sha": "1d0d97628b2a91d548360bb7b6e79378b527fea67a14cf33b5bcf595a683c148",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:35+00:00",
+  "finish": "stop",
+  "hash": "72c17f2c0d1da4a9d936acca6de7df10f876b0581648653f35e284702bca5625",
+  "key": "XQ1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:33+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 712,
+    "total_tokens": 756
+  }
+}

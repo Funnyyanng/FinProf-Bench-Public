@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":3,\"w\":\"稿件通过明确分母变化区分新发与老股受让，推导出团队持股比例变化，支持结论。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "fc0154b66c05139c232ea07a7b71faf36aa5f2f4ff98bcdf942f75cd4f6c434d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:38+00:00",
+  "finish": "stop",
+  "hash": "4746e13ba1f3463a35249e8bd3719f1bdaa7b77a3a4d74b7cb20ee4675688d19",
+  "key": "ZV1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:35+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 928,
+    "total_tokens": 1004
+  }
+}

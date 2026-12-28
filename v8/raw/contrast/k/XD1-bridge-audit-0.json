@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕复算成交/持仓得出约2.13倍的相对周转代理，直接回应周转与新增敞口之别；甲〔4〕仅列差值。\"}\n",
+  "answer_sha": "098d8da6785e6dd094ee0bb50ab12c7afc54dff959c4a183cbe380ca80681b66",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:50+00:00",
+  "finish": "completed",
+  "hash": "33fda0682f1cd85c5cf36faef617168b77d1ca08f9b8daa253442fa0db01e309",
+  "key": "XD1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:41+00:00",
+  "usage": {}
+}

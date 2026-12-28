@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出的价格调整假设更直接关联复苏判断的翻转条件。\"}",
+  "answer_sha": "837d20cbcced0603b21b471f03c33e1c153a54b8aa9b94b1a7729e05b3a0820d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:41+00:00",
+  "finish": "stop",
+  "hash": "4d1f7bbbb0c2f17c54cbbff203a1e354a124e36a05bb121740d66da09074f43e",
+  "key": "ZM1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:40+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 632,
+    "total_tokens": 659
+  }
+}

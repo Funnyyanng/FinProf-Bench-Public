@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第5句提出额外检验条件，但乙稿已包含核心分析且无重复计量错误，实质相同但甲稿多一冗余检验。\"}",
+  "answer_sha": "2e91996a9cf8a04913c1b914f45f76140bf5c6a171231702cf8c15daf828f22d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:47+00:00",
+  "finish": "stop",
+  "hash": "3da7b68534087e675783432b2c24ca27a6e65499b3fd22d42537a790eb68957c",
+  "key": "ZA1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:45+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 692,
+    "total_tokens": 738
+  }
+}

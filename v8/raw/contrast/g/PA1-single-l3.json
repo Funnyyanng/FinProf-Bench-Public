@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"报价低于估值可能基于未实现协同的预期折扣，但未说明折扣率是否合理\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "4af387cdeb55ef1f53d23db5ee42343ec810b80dc2f078997875573fb99660c4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:17+00:00",
+  "finish": "stop",
+  "hash": "02aa7b2a76603ae9274768cf000187c86380a0d41e1ad41291e1699e3e6a8caf",
+  "key": "PA1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:15+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 839,
+    "total_tokens": 913
+  }
+}

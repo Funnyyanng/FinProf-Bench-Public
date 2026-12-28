@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出官方收盘价追溯更正为唯一信号，可有效区分其他解释，而甲未明确区分机制。\"}",
+  "answer_sha": "0c51139f4c7508e75684218e522d15ff42c2b38f002b3698e0b193e47d25b0c3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:11+00:00",
+  "finish": "stop",
+  "hash": "a35c9628383fb6aabf9e661aa0149b2be1808e84ea4322dfbee00e1481aa566b",
+  "key": "JD-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 575,
+    "total_tokens": 612
+  }
+}

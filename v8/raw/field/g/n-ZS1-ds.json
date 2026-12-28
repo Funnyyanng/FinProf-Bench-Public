@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":10,\"b\":14,\"c\":45,\"w\":\"换手成本计算方式存在歧义，但按常规金融口径处理不影响结论；成本扣除时点未明确，保守估计不影响结论；主要限制在于换手率与成本的非线性关系未考虑。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "4308a6150063708e99b9424771bd93df0902381b9fde3bb42bbf6ab38038291e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:02+00:00",
+  "finish": "stop",
+  "hash": "cec254150dc957aedfdaf77128cbaf17ceffb0284d5f9428f85c85815baf1357",
+  "key": "n-ZS1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:59+00:00",
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 2117,
+    "total_tokens": 2216
+  }
+}

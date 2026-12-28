@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲更具体分析了解封与提款时点差异对缓冲的影响。\"}\n```",
+  "answer_sha": "779ea996751d5f89118b90d6346422365d558c04757b49fcb4dda67150e15a27",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:44+00:00",
+  "finish": "stop",
+  "hash": "fbe6994beefd7985b59c20b1e7e525fc70986da0730e0717cda72542465c50e7",
+  "key": "ZF1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:43+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 581,
+    "total_tokens": 614
+  }
+}

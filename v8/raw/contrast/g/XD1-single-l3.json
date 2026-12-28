@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"成交与持仓倍数差异说明周转可能远超新增敞口\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "c0f74b8a76d2052a65a70924dce0cae90c7e9e180aa2dec790937ea5ed51df2f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:14+00:00",
+  "finish": "stop",
+  "hash": "b905240a3eb35d7c51654d278a38a6f60dc465ea18047c2a6db63fd6d40abf16",
+  "key": "XD1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:12+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 815,
+    "total_tokens": 884
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"乙句仅给出特定条件下的反例，甲句提供普适性检验方法。\"}\n```",
+  "answer_sha": "caf4280496c941baa90a79daebe64ebbd2495fd0d7cecd16425045d0bc67249b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:19+00:00",
+  "finish": "stop",
+  "hash": "ef8bc9ff82255c5bc8ba104176712102dd74dede69cdcabe841863c6b2f77918",
+  "key": "ZM1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:18+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 513,
+    "total_tokens": 549
+  }
+}

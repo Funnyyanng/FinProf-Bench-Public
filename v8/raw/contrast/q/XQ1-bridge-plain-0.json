@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出收益排序与交易次数减少的关系，而甲未提及排序对决策的影响，分析更贴合委托要求。\"}",
+  "answer_sha": "f5d90dd885fa9faefbdb7e42681f21b288b989a480b4ac0e948c9c9385d7c7d9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:35+00:00",
+  "finish": "stop",
+  "hash": "49b57f6309880e8d85772ce33b5d4bac8897a4368e2cf0b620ea6e7a1490bf00",
+  "key": "XQ1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:33+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 713,
+    "total_tokens": 752
+  }
+}

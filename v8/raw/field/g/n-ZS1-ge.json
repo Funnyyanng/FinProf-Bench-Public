@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":22,\"c\":28,\"w\":\"计算准确，但未考虑基准成本对结论的影响\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "dd9bef2b972684ee073339d4c7d4fc63804b31efc0ef0a09b2b5bce8051084fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:56+00:00",
+  "finish": "stop",
+  "hash": "e45802130ca6c7ec415c0412aa5027716a003812abf973024fb5dba84e4eee3c",
+  "key": "n-ZS1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:25:52+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 1690,
+    "total_tokens": 1756
+  }
+}

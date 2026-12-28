@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出现单中混有新单，更关注数据准确性对委托判断的影响。\"}\n```",
+  "answer_sha": "c0e389e0ee6f4e78b992fc860f8a0548b3992c64a431ac6970e3983ae8e31005",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:04+00:00",
+  "finish": "stop",
+  "hash": "cf9e9d408c73d7a2142e4af90723abb754287179b857b6f1cff45d2c3bee214a",
+  "key": "NI2-given-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:23:03+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 419,
+    "total_tokens": 455
+  }
+}

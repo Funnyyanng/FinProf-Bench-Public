@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出宽基ETF包含在股票型内，避免重复计算，更符合专业核对点要求。\"}",
+  "answer_sha": "8665aa8cb2375d4891ea186df645376bb711956e6c31633eb89b650279045e04",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:15+00:00",
+  "finish": "stop",
+  "hash": "dbbf0f77993014a6fae2c561503169f8751b11d4e4804ca9402b57dad1fab758",
+  "key": "XU1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 646,
+    "total_tokens": 681
+  }
+}

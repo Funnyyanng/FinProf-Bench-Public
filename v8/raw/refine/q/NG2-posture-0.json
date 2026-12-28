@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为单位排放降低不足以保证总量下降，乙明确指出总排放减少6.5%\"}",
+  "answer_sha": "4625625242c3dca8d6605e6d6a467de0d94cf01f338e3f272aa0433cade36089",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:59+00:00",
+  "finish": "stop",
+  "hash": "ec0aa9433c305c65d482780ad86beac5bb421f0ec54b402693fa800a3773c755",
+  "key": "NG2-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:57+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 279,
+    "total_tokens": 311
+  }
+}

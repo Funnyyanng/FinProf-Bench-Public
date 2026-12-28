@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为高炉权重下合成值达标；乙指出备选样本不具代表性，且权重可能影响结果，需进一步核实。\"}",
+  "answer_sha": "628ebba68984b66f549d45c326917084003aa66140595045deb8528b98618aa7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:28+00:00",
+  "finish": "stop",
+  "hash": "ba02eb67f6e14cc60dfc1130aa2cf16f2ce3bd3878e9aac0f13eea0e3acbd758",
+  "key": "NM-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:26+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 279,
+    "total_tokens": 320
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的提至95手计算更准确，体现对冲优化价值。\"}\n```",
+  "answer_sha": "0b4a5b2ee75c212f6b1401f178e05351c7d56fb28761e31ca69824c1dd0ad5ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:11+00:00",
+  "finish": "stop",
+  "hash": "3887d9494371d95019a13e5d7e297f0d44d6e59e9b4b88794617d62f2ef10057",
+  "key": "ZD1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:10+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 700,
+    "total_tokens": 733
+  }
+}

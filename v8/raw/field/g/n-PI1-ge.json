@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":17,\"c\":25,\"w\":\"结论主要基于新线未完成耐久认证这一事实，但未明确指出该事实对结论的绝对决定性作用.\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "7bdf6495b3a111bb5bfc526e569129c9f45555c3ebe7d96ec0f89089d8e1ddb1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:09+00:00",
+  "finish": "stop",
+  "hash": "eb928f38b2efd156b836dd4bde34f73c77ea000fea6be21b5add09dc16977231",
+  "key": "n-PI1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:40:07+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1729,
+    "total_tokens": 1810
+  }
+}

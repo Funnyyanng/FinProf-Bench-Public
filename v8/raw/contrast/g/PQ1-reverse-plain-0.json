@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指明信号获取滞后影响分析可信度，乙未提及\"}\n```",
+  "answer_sha": "375f4ad7909611b7b50a6fd2bfb7d797f7778be06486dd6d1abbc519b8ac60c5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:55+00:00",
+  "finish": "stop",
+  "hash": "6e9f4b004610eb884c0667fbde8781c7a96953b8d4c42431993672f238d163c9",
+  "key": "PQ1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:54+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 594,
+    "total_tokens": 625
+  }
+}

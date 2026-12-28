@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":11,\"c\":44,\"w\":\"依据[S1]和[S2]的数据计算，九月末可得的三个月新增就业均值为10.00万人，低于规则阈值8万人，因此未触发观察规则。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "e613c19e323a009a0eafc7539f5ac4c0515bb2fbd3e44f86fad608edc13e7ce0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:59+00:00",
+  "finish": "stop",
+  "hash": "c6dadf83aa58045fee4e30544aaa3f48522fb5dd79751122788091679d415617",
+  "key": "n-PM1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:56+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 2305,
+    "total_tokens": 2397
+  }
+}

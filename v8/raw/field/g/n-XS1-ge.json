@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":22,\"c\":32,\"w\":\"计算依据S1和S2，增量推论依据S22，反证或后续核查依据S32\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "ebbe63734e6fe3f038ed7aa36fe2f17371b23acc27b0edc7913bd886aa469696",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:51+00:00",
+  "finish": "stop",
+  "hash": "72d749ff1de7552ab089de4355f46e6a87f90a59b730cef6cf4b59f05a33ff3f",
+  "key": "n-XS1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:49+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1722,
+    "total_tokens": 1800
+  }
+}

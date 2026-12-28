@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出提高开工率至85%可补足缺口，乙提出需验证提速后产量是否达标\"}\n```",
+  "answer_sha": "818046a9fd298608d18d6e81ce4169041c313f6a9fc255ec3a247995eb5f6af9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:05+00:00",
+  "finish": "stop",
+  "hash": "eb6b102a6ec72e384662a2240d75ea8e3730d8e645e685f18572e481d6f321ed",
+  "key": "ZI1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:04+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 522,
+    "total_tokens": 561
+  }
+}

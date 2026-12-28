@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"新申购与转投拆分在现金流入上表现不同\"}\n```",
+  "answer_sha": "a4098747e4ff379205f7fcdc863fb2b85c74ddbb111699650f0c6769e75733c8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:04+00:00",
+  "finish": "stop",
+  "hash": "aa4fb3eecc9addb37292cacaf666ef9f946c53776427739e1fa757ba37f175e7",
+  "key": "JU-right-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:03+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 517,
+    "total_tokens": 547
+  }
+}

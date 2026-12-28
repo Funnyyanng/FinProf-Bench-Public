@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于开平标记和持仓变化的检验，能有效区分新增敞口与当日平仓，更符合委托要求的条件推导与风险敞口解释。\"}",
+  "answer_sha": "9748f5f1b43990a7551aa6b0e36334cebb3f98b53658c3e53c9ae247cfc6f202",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:50+00:00",
+  "finish": "stop",
+  "hash": "e0d763b85f95c86aeea6b2bd0304dfceef037cb8f223040107252bfe0f428054",
+  "key": "XD1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:47+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 563,
+    "total_tokens": 612
+  }
+}

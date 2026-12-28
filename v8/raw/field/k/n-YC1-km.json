@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":31,\"c\":23,\"w\":\"复算及17.04亿元反转阈值成立，并明确口径失效条件；但两条勾稽同源，不能独立排除抄录或口径问题，仍须原始报表及附注核验。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "b25616023610b2fa3dfb4800f8d459f48876e6c635b1aaa30541b4691cce19ac",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:26:25+00:00",
+  "finish": "completed",
+  "hash": "f408eea5744d1ef94c6e0997d2457f1054f6ddb65dde41cf2f30e0166af339c5",
+  "key": "n-YC1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:25:15+00:00",
+  "usage": {}
+}

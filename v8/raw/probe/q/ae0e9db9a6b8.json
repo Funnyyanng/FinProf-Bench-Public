@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6],\"why\":\"候选句明确写出当周日均成交额较前周减少约3955.99亿元，且单位为亿元，符合问题要求\"}",
+  "answer_sha": "6fed9ce0a5ecaa2f9f41cbec440b0b48e4fb627608636783f2344f75274babe8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:15+00:00",
+  "finish": "stop",
+  "hash": "9295025fece62b8e6958050bea9d954ef133b9f156fb2e58f61dd656c7a6046b",
+  "key": "ae0e9db9a6b8",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:05:13+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 603,
+    "total_tokens": 643
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"否\",\n  \"b\": \"是\",\n  \"why\": \"甲认为需补取折算率才能判断，乙认为汇率影响已被考虑，收益仍为正。\"\n}",
+  "answer_sha": "aecdb583862b0f12b95309078b5b4497c9edf676815244d21ada078e76bb27bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:33+00:00",
+  "finish": "stop",
+  "hash": "b4456b23d14c5d6d889ba6eea3e1a3d2c6df1fd07036a72739576912bcc4956a",
+  "key": "TS-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:31+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 314,
+    "total_tokens": 359
+  }
+}

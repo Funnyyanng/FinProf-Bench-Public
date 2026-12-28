@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过对比成交与持仓数据，指出份数口径差异，但未明确说明如何区分头寸与敞口。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "bd0bdfc4236078866ed63ab8ec804b1363768f942b696a424d1399c5d0bb4e3d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:50+00:00",
+  "finish": "stop",
+  "hash": "db852b12cb540b8cf9ea40e57447cddf5be81442f0569aa276d6ded6da35e9a4",
+  "key": "XD1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:47+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 904,
+    "total_tokens": 980
+  }
+}

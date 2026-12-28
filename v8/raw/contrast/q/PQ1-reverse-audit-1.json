@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出使用未公开数据导致调费不治前视，甲未清晰表达此关键问题。\"}",
+  "answer_sha": "cf6860740f2f6d10f9ba47ca4359afa754ca98e6d108309920d66ab7d3ad9c2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:52+00:00",
+  "finish": "stop",
+  "hash": "97af320a2b803557cc5fb7350536ad2692930f99c426980f91590d039809b8cf",
+  "key": "PQ1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:49+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 637,
+    "total_tokens": 672
+  }
+}

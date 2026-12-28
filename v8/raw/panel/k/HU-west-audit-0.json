@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"出借净增1.2×70%=0.84，可使相对收益达1.24并过门槛；返还净增0.2，仅达0.6，不能翻转。\"}\n",
+  "answer_sha": "f1a3aea795791ff0fff2305d68df3025b821cffe9798ac4dfb7f44879f3b2dc7",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:17:39+00:00",
+  "finish": "completed",
+  "hash": "cb18dff9d8620344d764359375afc5d57a3c27ce56d3266ad4877216f85f6657",
+  "key": "HU-west-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:27+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿通过系数检验提出调整后优势消失，更深入分析归因可靠性。\"}\n```",
+  "answer_sha": "49190a8fc0bfc1d5ac0737d0f973699bbe233eb849427874bccfb0f51712fa3b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:57+00:00",
+  "finish": "stop",
+  "hash": "06617bef15addb3e89f0235cde733a2ede1276059ea64121c2a0dd14567f3c7a",
+  "key": "YI1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:56+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 535,
+    "total_tokens": 570
+  }
+}

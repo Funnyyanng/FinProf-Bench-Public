@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均未触及题设核心，均未明确价格冲击如何影响剩余缓冲至触发追加保证金。\"}",
+  "answer_sha": "4f11dfde3fa39e5b5418a68ddd8a57339d9eee7c00d89d2fc751529cb2a731a2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:56+00:00",
+  "finish": "stop",
+  "hash": "e372c3f51ea6ab2050f68ee2c934a6b98a9a49e4bf6466353e2e8781d3630e51",
+  "key": "HD-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:19:54+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 487,
+    "total_tokens": 525
+  }
+}

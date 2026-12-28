@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿第4句指出第60天还本时短8亿元，更精确反映资金缺口。\"}\n```",
+  "answer_sha": "c26c64f0dc7ae1fcdb6d039a4fe40bc98708cd701d90f5e2c4f9d5b14c3df80c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:39+00:00",
+  "finish": "stop",
+  "hash": "beeb70b24e55f649b180e2feaf115e8d509f96953bcb051493be178c2be07478",
+  "key": "PF1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:38+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 687,
+    "total_tokens": 726
+  }
+}

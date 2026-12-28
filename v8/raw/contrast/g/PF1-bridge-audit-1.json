@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出续贷资金到账时间假设，乙未提出\"}\n```",
+  "answer_sha": "f0a432311124876ee432d365986d917054e7bcd61b17185c5d0dbc12278b483a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:50+00:00",
+  "finish": "stop",
+  "hash": "60c8bba371a914ccdc4a956479a90a7ef2a66eb7c69c2801708bbde6493d1a36",
+  "key": "PF1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:48+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 686,
+    "total_tokens": 716
+  }
+}

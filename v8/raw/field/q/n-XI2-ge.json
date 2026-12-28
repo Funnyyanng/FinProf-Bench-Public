@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":5,\"a\":5,\"b\":18,\"c\":21,\"w\":\"稿件通过算术差计算超额收益，明确区分了跑赢基准与绝对收益为负的逻辑，支持结论A。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "d7e15dd05f89fa5fc867728f4d92de8d9272ea92f928d3a678c6857b0d715604",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:56+00:00",
+  "finish": "stop",
+  "hash": "a8f93e091d1cfbcffc071552062a43f2a632b1991e6c69b2a7164d726e504f62",
+  "key": "n-XI2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:54+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 1896,
+    "total_tokens": 1975
+  }
+}

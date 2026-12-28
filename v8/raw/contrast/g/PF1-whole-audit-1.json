@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":36,\"why\":\"乙稿未说明第61天到账如何改变第60天风险\"}\n```",
+  "answer_sha": "337be46fcdfe9318d69e3317b6d3fb9e0e3ca87dc43ae31d54c375f90b77e261",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:32+00:00",
+  "finish": "stop",
+  "hash": "9ea6631fae268d0ae4b9b5d92650a5119ecfb9f3c1bd06f708df59ec18897e8f",
+  "key": "PF1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:31+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2711,
+    "total_tokens": 2743
+  }
+}

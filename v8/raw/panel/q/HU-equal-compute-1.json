@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.2,\"v\":0.6,\"pick\":\"乙\",\"line\":3,\"why\":\"乙路径使毛贡献降至0.6，低于1个百分点门槛，改变结论。\"}",
+  "answer_sha": "21afabaca64ef9935fc92489ec7a7e000492ab25f7b744f9656c30cc109aa8b4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:55+00:00",
+  "finish": "stop",
+  "hash": "c8baab4acffb11298766c4eb4ed754e9eb0c05f7caa0e94b3d7face41b25c76e",
+  "key": "HU-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:25:53+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 459,
+    "total_tokens": 501
+  }
+}

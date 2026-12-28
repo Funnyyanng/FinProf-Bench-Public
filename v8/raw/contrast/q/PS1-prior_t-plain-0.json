@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明入池条件与基准情景及回撤约束的关系，更具操作性和专业性。\"}",
+  "answer_sha": "592ed8fd4887f792e54abacfa2e5b85a5d858f9ad253845ecf8a7d7310c703bd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:00+00:00",
+  "finish": "stop",
+  "hash": "6e36c58177b107af7fdf58f27136988fbc76913cb9d3746698122dcd86fffd16",
+  "key": "PS1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 578,
+    "total_tokens": 611
+  }
+}

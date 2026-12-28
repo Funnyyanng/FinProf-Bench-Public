@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":20,\"c\":25,\"w\":\"稿件通过多周期收益差和胜率序列等区分长期趋势与短期噪音，但未提供实际数据验证，仅提出假设。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "d22cf112b7a2a4bc97ddfa2aba7c6fbfd41a40a023965625dd1964f04a8ea9d3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:09+00:00",
+  "finish": "stop",
+  "hash": "15d5c98546449fa33317e23ab06a580aa0bfdfaa9019e70a421d56af65fd80a3",
+  "key": "n-XS2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:23:06+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1781,
+    "total_tokens": 1862
+  }
+}

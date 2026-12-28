@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未区分原持股与新增权益，分析重复计量问题不够清晰。\"}\n```",
+  "answer_sha": "d308a1f4e39f760518b8f0fdfea3a73bd20bd89afce4676e64a1de912fa9bde0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:36+00:00",
+  "finish": "stop",
+  "hash": "a56b7e6da563faa17dd84f0726904c23a8006e02e85a99c4c6e7fefea6d4155d",
+  "key": "ZA1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:35+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 590,
+    "total_tokens": 623
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":28,\"c\":23,\"w\":\"复算与翻转阈值均正确，并区分口径、基准暴露和窗口问题；但超额来源仅提出检验，现有资料不足以证实。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":4,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "3ebabe17a268aca9a43db6573808f011e1e89afe9d586daa9c385a82f93b10d0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:42:34+00:00",
+  "finish": "completed",
+  "hash": "c637f638faae7bc3225ec6d91ba3e413482645b885217d0e0d3744cb0a3a91fe",
+  "key": "n-YS1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:42:12+00:00",
+  "usage": {}
+}

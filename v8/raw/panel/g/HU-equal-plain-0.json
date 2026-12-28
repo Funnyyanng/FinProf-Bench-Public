@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能直接改变超额收益结论，乙不能\"}\n```",
+  "answer_sha": "64e095d1735bf34c4be41871d54a32bdb394c59a4318f4f434b7339571fdc830",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:53+00:00",
+  "finish": "stop",
+  "hash": "7c4b6cfbb0e5ea11751506cb56928bf0b540ef86457204295246e6769010a695",
+  "key": "HU-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:52+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 436,
+    "total_tokens": 463
+  }
+}

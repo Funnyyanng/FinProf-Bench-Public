@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出载体持标比例高于上层持股比例，揭示结构差异，有助于判断穿透权益是否过半。\"}",
+  "answer_sha": "def91b938885c867257d391266f5a1b3cea6a7c09c83354ea4ca8d01d3297e8b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:46+00:00",
+  "finish": "stop",
+  "hash": "7dbf930173bdd4c6d34cf60c5233acea5fb7f35e244cf8106c9d325ba4fc44eb",
+  "key": "XA1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:44+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 677,
+    "total_tokens": 713
+  }
+}

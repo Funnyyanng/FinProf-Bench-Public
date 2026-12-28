@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"101\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在补贴到账时出现，能区分剩余解释。\"}",
+  "answer_sha": "812379f79185ee5ffb5d886ae66d5b93d40a50107cefbe99f8dfbd310240148b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:50:00+00:00",
+  "finish": "stop",
+  "hash": "83fc1246f8289ed7b073e49046b6cab84973705c48f3f6b9a67194b6803ab499",
+  "key": "WM-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:49:58+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 559,
+    "total_tokens": 602
+  }
+}

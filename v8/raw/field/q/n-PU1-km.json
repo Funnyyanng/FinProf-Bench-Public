@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":8,\n  \"b\":22,\n  \"c\":23,\n  \"w\":\"稿件通过复算明确残余贡献为0.70个百分点，但未解释为何残余为正仍不能满足入选条件，缺乏对关键假设的检验。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":2,\n    \"证据\":2,\n    \"洞察\":1,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "e71cd3cdbef435c0510f236b106f4535e5888c7fc1afa019d1b5506ace9cf36b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:24+00:00",
+  "finish": "stop",
+  "hash": "27e4a6e072aa33b29840515cc685d955d5418e3c1e38b804b8c6e1126bca748d",
+  "key": "n-PU1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:40:18+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1738,
+    "total_tokens": 1855
+  }
+}

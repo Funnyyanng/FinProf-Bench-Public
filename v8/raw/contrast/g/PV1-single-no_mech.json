@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"计算显示六月末前累计缺60万元，假设七月支出和投资款支付时间后峰值需求升至95万元，但未说明最早支付风险点在哪月及具体金额\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "7ab9bcf252bafd06cfe56d3828806d5ef309346b9146153d361a639fbfb6ab17",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:57+00:00",
+  "finish": "stop",
+  "hash": "0dd78a809985f9bb494b939b2945b87546385a5a2cdb7da64a7024e7997e85f2",
+  "key": "PV1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:55+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 858,
+    "total_tokens": 950
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅收入增量与永久授权增量的对比，提供更明确的分析依据，揭示收入结构变化的关键点。\"}",
+  "answer_sha": "f46fd8767a9a5b09522609dd5e99efc8bd09172b5452386889af1aa077adb24b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:54+00:00",
+  "finish": "stop",
+  "hash": "515c632ea0978601fafb283be607221d832d51159b3f3017e6407d62b2293b84",
+  "key": "ZC1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:52+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 737,
+    "total_tokens": 775
+  }
+}

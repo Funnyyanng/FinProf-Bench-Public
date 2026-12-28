@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":5,\"c\":4,\"w\":\"第3句通过假设市场系数进行压力检验，支持结论；第5句提出控制市场后检验残差，限制结论；第4句计算残差变化，支持结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "0d67cbc6fea2b272bf54bddab639b49dc80345f97acef675f349954b13c00a77",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:34+00:00",
+  "finish": "stop",
+  "hash": "b2b711630da89b1223c0265a7d1dbf3e177d6b5264054b66bf6fc6e7a9276156",
+  "key": "YI1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:32+00:00",
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 918,
+    "total_tokens": 1011
+  }
+}

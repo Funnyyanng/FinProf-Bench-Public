@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲明确区分融资与投资，指出设备款不能提前使用，乙未充分说明资金性质差异，分析深度不足。\"}",
+  "answer_sha": "b90904ab5ac2cf1ef635cd7f2fc00e3bacc40da01c5317fb09a19cd4cc00e14c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:50+00:00",
+  "finish": "stop",
+  "hash": "a61af8351ce847861b9015cc639a79b14cda732c832d94c7e5f87746dc30b780",
+  "key": "PV1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:48+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 661,
+    "total_tokens": 699
+  }
+}

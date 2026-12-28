@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿方案能直接补足合格品缺口，甲稿仅提出保留外采的维持现状策略。\"}\n```",
+  "answer_sha": "dd76c03ee39f95f17d15fcd454c34ae3cc26ee27fdf9f713c423c12a053097ad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:15+00:00",
+  "finish": "stop",
+  "hash": "36aad11d1e3912e25014564130beaf234d58facf1d8db9dddca6299efebb6624",
+  "key": "ZI1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:14+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 515,
+    "total_tokens": 555
+  }
+}

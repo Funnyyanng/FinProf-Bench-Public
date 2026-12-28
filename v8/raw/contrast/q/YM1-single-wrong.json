@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":3,\"c\":0,\"w\":\"稿件通过假设基期金额说明了如何用增速差判断收支缺口方向，但未提供实际基期数据，无法验证。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "d04d8a2ac07850aa207fd7484290eaeadfe606113ae82799a83e69b878b98d25",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:57+00:00",
+  "finish": "stop",
+  "hash": "a568d4370e319e2c6f0da7f8788482fe965655cb50e7d9d6dc0dda9e6b6eaedf",
+  "key": "YM1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:53+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 916,
+    "total_tokens": 994
+  }
+}

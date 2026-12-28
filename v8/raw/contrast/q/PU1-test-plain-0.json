@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整呈现分析逻辑与压力检验，甲稿缺少关键压力检验内容，影响结论的严谨性与可信度。\"}",
+  "answer_sha": "d38f0556191f60d7efb4db7c6fbf1476b82be0711af06de0b80751d4b6cf94c2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:45+00:00",
+  "finish": "stop",
+  "hash": "1cd22c872dd405b6c946552ce27330f345eabfc1877d6c6f5183826bed8a1810",
+  "key": "PU1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:43+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 669,
+    "total_tokens": 708
+  }
+}

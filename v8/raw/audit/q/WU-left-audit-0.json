@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能明确区分出借、降费、基准调整三者，而甲的信号无法区分降费与基准调整\"}",
+  "answer_sha": "6261a97540820dfad8cfcae341bd2be4d10dab0c9f227368d7342e5d0e42c81d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:59+00:00",
+  "finish": "stop",
+  "hash": "011ee7148167c3414887edcaf86a6cdb76004270b30de1c7998ce856e542c063",
+  "key": "WU-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:15:57+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 549,
+    "total_tokens": 589
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整呈现核心分析，包含优化与原策略的对比、成本影响及样本外检验逻辑，甲稿缺少关键检验条件的说明。\"}",
+  "answer_sha": "62c795e577cafb239e6706ff505ea02c380255bba487bccdc004f0ce6fb96828",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:54+00:00",
+  "finish": "stop",
+  "hash": "c3d24ab155686768e30a845bdd3d5e6fb5d2931106ab5afe06fd69e66673f642",
+  "key": "XQ1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:52+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 688,
+    "total_tokens": 732
+  }
+}

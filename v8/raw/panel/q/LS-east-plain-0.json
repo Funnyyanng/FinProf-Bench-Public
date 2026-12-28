@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"盈利贡献与净超额的直接关联更明确，能准确改变结论。\"}",
+  "answer_sha": "44d1945a8b83aa915f07ff868c57ca84f86e9c1eff197341dba74654067cad4a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:36+00:00",
+  "finish": "stop",
+  "hash": "01173e97e60b4283fca19e8f486999a49987cb4f41109451a33fdde1d1be1d6c",
+  "key": "LS-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:35+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 468,
+    "total_tokens": 496
+  }
+}

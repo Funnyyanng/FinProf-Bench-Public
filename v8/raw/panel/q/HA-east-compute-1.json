@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":4,\"v\":12,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使净协同达边界，改变事件结论，甲路径未达边界无影响\"}",
+  "answer_sha": "f2f1add0ccff022fe4cd882b85ed64cc30435a19fe240ebe627ffa1112c8d5b2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:25+00:00",
+  "finish": "stop",
+  "hash": "e2b1ff8249856c926b24e0232f90236bd4a152ac38713fc88271517c9056fc41",
+  "key": "HA-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:22+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 451,
+    "total_tokens": 491
+  }
+}

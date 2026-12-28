@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙句3指明减少交易次数可能改变信号暴露，未提供新机制或条件推导。\"}\n```",
+  "answer_sha": "8d6037912ad75252a93a8ff39e29e383cbadd521211ee6541b8b3dbdf7a82d5c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:45+00:00",
+  "finish": "stop",
+  "hash": "4e383a3b19451a4e5c7cd2659c619afb75aaedb4fcc7479610abdbc10d943873",
+  "key": "ZS1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:44+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 649,
+    "total_tokens": 687
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿提供新机制推导：规模与只数倍数差解释均量下降\"}\n```",
+  "answer_sha": "42ad69aa52e37389226c9093aee96b011634937f1ef69bc41e9e110f9ed6ffd9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:07+00:00",
+  "finish": "stop",
+  "hash": "d9b2bc8853528efcd63bb194a821204b6340fe4b078c73f8ddb0adb10f3aa786",
+  "key": "XF2-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:07+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 548,
+    "total_tokens": 583
+  }
+}

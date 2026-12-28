@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需补取折算率数据，更符合专业核对点要求，分析更严谨。\"}",
+  "answer_sha": "53915392ddeb707950cc14967f901ecff029fb7c98022b1d3e677abcc00272d2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:08+00:00",
+  "finish": "stop",
+  "hash": "9dc449b0ef31835e26a066f751877e8676d74c28d64bacf3587933b7dce1a165",
+  "key": "TS-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:01:07+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 508,
+    "total_tokens": 542
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出成本上升与换手下降对回撤无影响，且提供具体检验条件，甲未体现\"}",
+  "answer_sha": "631b9352c079d95b09922d5760ec01b6dcee811ee6557a22a8ccc204f39b5573",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:27+00:00",
+  "finish": "stop",
+  "hash": "e4eca2d8922be5dc1eb7052a812433421e2dbd73a312a85c6dd7b70219e6af8a",
+  "key": "PS1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:25+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 672,
+    "total_tokens": 708
+  }
+}

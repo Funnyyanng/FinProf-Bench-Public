@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确给出高炉权重为75%，直接用于计算，符合题设要求。\"}",
+  "answer_sha": "de3c1c13d5c83ea80a6c8c0bc5e81ff3ae4c674c927c7926ab413dc1d1d1793b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:51+00:00",
+  "finish": "stop",
+  "hash": "041fab7eb26b373193378e57e05744b92e47ba5d806053349b3c6ce536227fd4",
+  "key": "NM-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:50+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 475,
+    "total_tokens": 506
+  }
+}

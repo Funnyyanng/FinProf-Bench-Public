@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出覆盖率和基差共同影响，乙未明确基差影响\"}\n```",
+  "answer_sha": "c9773902aac6c89a291b111f7ec03d9aad47610462a360e26e55b2464c30d1ba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:58+00:00",
+  "finish": "stop",
+  "hash": "dc481ba8d12a221032223424d6e12d6478107d0343d04e87175e34dc41288336",
+  "key": "ZD1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:57+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 700,
+    "total_tokens": 732
+  }
+}

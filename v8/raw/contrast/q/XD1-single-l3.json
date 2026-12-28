@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"稿件指出成交与持仓的差异，但未提供具体数据支持其结论。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "d6d921cc682b49492daf00676f4304acea4520d975f8a7db6aeb71fe875c185b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:23+00:00",
+  "finish": "stop",
+  "hash": "b905240a3eb35d7c51654d278a38a6f60dc465ea18047c2a6db63fd6d40abf16",
+  "key": "XD1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:20+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 869,
+    "total_tokens": 936
+  }
+}

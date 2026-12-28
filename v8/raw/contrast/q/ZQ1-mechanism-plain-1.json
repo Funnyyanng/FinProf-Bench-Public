@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿在分析逻辑和结论严谨性上更完整，未遗漏关键假设与压力检验条件。\"}",
+  "answer_sha": "5756de25759d413d63aa8594a6540e02a7f7686d5f1273eb645d169b90f2266b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:41+00:00",
+  "finish": "stop",
+  "hash": "954d995ff889e026c07bc1a861f2820ae8a37e7403d103807c1542ef69827533",
+  "key": "ZQ1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:39+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 779,
+    "total_tokens": 813
+  }
+}

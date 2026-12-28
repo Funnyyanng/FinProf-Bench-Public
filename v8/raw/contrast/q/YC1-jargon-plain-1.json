@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均正确分析了单季口径误用对半年数据的影响，无明显差异。\"}",
+  "answer_sha": "f881b985be8a51f70beb55a27005c4ca03a596e0fadb1e4477b1b0db82ca23cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:09+00:00",
+  "finish": "stop",
+  "hash": "42be3044125052acf2a854092b33e9e388cb461f45fdd4c582e23893c7bfbc4a",
+  "key": "YC1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:07+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 810,
+    "total_tokens": 846
+  }
+}

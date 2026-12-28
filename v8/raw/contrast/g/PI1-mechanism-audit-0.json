@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出认证时间影响交付，乙未提及此机制\"}\n```",
+  "answer_sha": "08844874644e87954b7b0b4b5b65f6f5adfcb582b3c7b7853f8759f5461c5d8a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:43+00:00",
+  "finish": "stop",
+  "hash": "c781c524f0540e5be34aee4f58b54f0a91d75f68ee2db4d3344767a14bf9309c",
+  "key": "PI1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:42+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 670,
+    "total_tokens": 699
+  }
+}

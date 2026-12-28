@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":2,\"v\":1,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径下估值贡献下修一半可抵消，使净超额低于0，改变结论。\"}",
+  "answer_sha": "b21848c3a99f3c18a877e1da8673e585361c87f103ba9c679941a3f70b7e328d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:56+00:00",
+  "finish": "stop",
+  "hash": "bcae766568c9cfb8efbbe12f7a0f405b4d3e10bab82d694730298d30c5267749",
+  "key": "LS-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:02:54+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 458,
+    "total_tokens": 499
+  }
+}

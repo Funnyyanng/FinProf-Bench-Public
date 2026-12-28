@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未明确说明如何从半年数据还原季度经常性净利率，且乙的计算与资料不符，存在矛盾。\"}",
+  "answer_sha": "295b77de944b5a6d35f3abb3e0ffd5597af0977ab01da8e60cf824a0a7225895",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:42+00:00",
+  "finish": "stop",
+  "hash": "61670358a9664c7c0d576353d4b576fce6bbe52fbc4ea21172cd493828796625",
+  "key": "TC-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:23:40+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 513,
+    "total_tokens": 553
+  }
+}

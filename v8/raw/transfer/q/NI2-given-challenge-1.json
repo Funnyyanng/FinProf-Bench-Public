@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出继续率计算需以首保批次为分母，避免其他批次干扰，与专业核对点一致。\"}",
+  "answer_sha": "c9cf81275da894ba4a716656f94b782c261d93162da23480693e2480863fa13b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:17+00:00",
+  "finish": "stop",
+  "hash": "8de3b0aaa260c16799711f85b5054207eac504e04bb0a1c341e3391e42305f5a",
+  "key": "NI2-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:01:15+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 464,
+    "total_tokens": 502
+  }
+}

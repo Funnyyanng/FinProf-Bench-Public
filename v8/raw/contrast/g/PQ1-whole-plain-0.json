@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":9,\"why\":\"甲稿更深入分析前视偏差的合规性影响。\"}\n```",
+  "answer_sha": "e5fcbfb80b656fbae4def051b1c1e0281ab20a759a3d53eab548504cf06fbd4a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:27+00:00",
+  "finish": "stop",
+  "hash": "481aac7860106ae86a0c8c7671a3f23c51edadd26e07ff1b37441fdd8d8a3ee8",
+  "key": "PQ1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:25+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2851,
+    "total_tokens": 2881
+  }
+}

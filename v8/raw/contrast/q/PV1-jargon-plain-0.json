@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均准确分析了现金流缺口及融资风险，无明显差异可区分。\"}",
+  "answer_sha": "ba90692bb8d2c7652ce479b487d4789c68f116a30429c260f274a9178dbd3232",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:33+00:00",
+  "finish": "stop",
+  "hash": "0dfbf25545dc13391a9e526dc4743d66556797fca530ad3a23100e90254282d2",
+  "key": "PV1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:31+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 764,
+    "total_tokens": 798
+  }
+}

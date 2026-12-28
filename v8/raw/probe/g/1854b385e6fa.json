@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"明确写出了前三季归母非经常性损益净额为-3.11亿元，与同期归母净利润-2.29亿元相比，低了0.82亿元。\"}",
+  "answer_sha": "6f54807db8bb75d8d18c07af38c88c0bb9e7986d5ded51c1c6101c525abecf5f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:42+00:00",
+  "finish": "stop",
+  "hash": "c2ef0ba17ae9af05861bc7a042aff1a35616596e0ba18dc094162a5f164f911e",
+  "key": "1854b385e6fa",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:40+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 622,
+    "total_tokens": 670
+  }
+}

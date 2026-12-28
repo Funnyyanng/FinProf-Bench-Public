@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过库存变化推导动销，但未说明尾批验收对动销计算的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "b20e36d059703283fa84613054043888c18cdb0f49010cea43a5f23db0dfd8ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:59+00:00",
+  "finish": "stop",
+  "hash": "8cb425afacf44e67c5ff7befb2116cac5b275219b93c788732cc603b1630d26c",
+  "key": "PC1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:56+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 898,
+    "total_tokens": 969
+  }
+}

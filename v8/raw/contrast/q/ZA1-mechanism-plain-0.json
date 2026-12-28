@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿明确指出降本可改变交易判断，而甲稿在第3点重复提及原持股份，可能造成混淆。\"}",
+  "answer_sha": "b5a15990a80205452f03a1115273950f440d0406425683a8401a357d9af20935",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:59+00:00",
+  "finish": "stop",
+  "hash": "fa70524a857693de2de289d8dad4ec2c2b53f63c0d2e330f00bde240dc173bb8",
+  "key": "ZA1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:57+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 688,
+    "total_tokens": 728
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":20,\"c\":36,\"w\":\"残余贡献为正但记录时长不足，限制结论为否决\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "8cf688cc71c2fd1d933dc0fb8a802cd98b51dfaaa0761b74beccc31f3716de7f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:59+00:00",
+  "finish": "stop",
+  "hash": "61eb3bf05c34aeb952366a97c9d94db21b0be914eea100e2aa95fd508ae8fc9c",
+  "key": "n-PU1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:54+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1923,
+    "total_tokens": 1992
+  }
+}

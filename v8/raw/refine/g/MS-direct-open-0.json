@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙仅给出毛超额，未扣成本，无法判断是否超过0.5%门槛。\"}\n```",
+  "answer_sha": "d41545a4d69e01f06425f0688991aa26ee5d6c82b552fe7af48871723dcc711b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:41+00:00",
+  "finish": "stop",
+  "hash": "6e8de0f80cb50f641fe0ac53da2a2cc6650762f8a20e854f2381b39d2e6ec77d",
+  "key": "MS-direct-open-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:40+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 424,
+    "total_tokens": 461
+  }
+}

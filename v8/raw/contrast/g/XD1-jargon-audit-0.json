@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出结合多维归因、风险预算与情景矩阵动态把握结构变化，乙未提及\"}\n```",
+  "answer_sha": "912d288688dbc0df94c107f30f870334e8b68e2ecd2b8a02e8ab7a3b7b685ff4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:35+00:00",
+  "finish": "stop",
+  "hash": "755894d7f7ea6092d22bd5acc0d63d10404232fc18b6ba42bcef8123fb613367",
+  "key": "XD1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:34+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 732,
+    "total_tokens": 769
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出可转债转股与员工增发均未涉及团队，明确区分了融资行为与团队参与，更符合委托中区分新发行和老股受让的要求。\"}",
+  "answer_sha": "81f7517121a276c7830d75ca0eb2ea8f279882dd6394feee604172dcab6ae868",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:04+00:00",
+  "finish": "stop",
+  "hash": "36c3fc7823d746466bc95d82ad284e2f963593c42578e5652720d2319a962b5e",
+  "key": "ZV1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:02+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 741,
+    "total_tokens": 792
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 20,\n  \"c\": 26,\n  \"w\": \"稿件通过计算和情景假设分析了平均募资额变化，但未提供实际数据验证，仅依赖假设。\",\n  \"f\": 1,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 1,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "c9fca4b95cb36121ee9fda2b25e18c4a6116cb34b0681f5256c6dfe5089804d1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:15+00:00",
+  "finish": "stop",
+  "hash": "09bfde1009eb9cbc825bf65718dcdfe36b90a8c36f1c9425cc2b23a4dcbb268c",
+  "key": "n-XV2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:10+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1973,
+    "total_tokens": 2090
+  }
+}

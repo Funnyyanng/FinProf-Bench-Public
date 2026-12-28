@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲用具体数值验证了增速差不足以识别缺口，更直观可信。\"}\n```",
+  "answer_sha": "427c456e7ef9ea5eebb64ae10a4d74cd3e485fe86fd6200f418dcc22db9bd76d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:05+00:00",
+  "finish": "stop",
+  "hash": "d8b1d17f04bc6d2ec0ec9ab2bae4b98ea8960374c71401d4e3ad3be779f8d7d4",
+  "key": "YM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:04+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 495,
+    "total_tokens": 528
+  }
+}

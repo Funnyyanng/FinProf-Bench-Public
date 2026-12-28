@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更完整，包含对毛收益与净收益的对比及压力检验，甲稿未提及压力检验条件。\"}",
+  "answer_sha": "5b3af45acc372da39c0dc2b57d80e33b19640790a5bfd2484ae353e733dc92c6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:02+00:00",
+  "finish": "stop",
+  "hash": "99e8b54d974edf1715218109e65fb5a3248a6dfa22cbdd99f52f044d8214c55c",
+  "key": "XQ1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:00+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 676,
+    "total_tokens": 715
+  }
+}

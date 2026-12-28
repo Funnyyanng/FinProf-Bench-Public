@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确计算规模倍数与只数倍数关系，揭示均量下降15.81%的机制，甲未明确该计算过程。\"}",
+  "answer_sha": "505272b5db93f581d263dda4332827895075775b6fc96a18f682b8ed9c1911c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:37+00:00",
+  "finish": "stop",
+  "hash": "be6ec93fdea7a7123b41a746e5e7fc3b847d1036df9a5028a3e64eee154d4520",
+  "key": "XF2-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:34+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 596,
+    "total_tokens": 641
+  }
+}

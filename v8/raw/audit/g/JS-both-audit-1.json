@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分沿用旧价与真实减仓，乙的检验不能区分\"}\n```",
+  "answer_sha": "7182415c259726cf18ebc67a3ec01cfd59531376e8004d2e0db4a4ba3b79e0fe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:32+00:00",
+  "finish": "stop",
+  "hash": "a1a2473f7cce2e510af5a7132b9f31ced3aee30618ac30e562d51c7b66e7a37d",
+  "key": "JS-both-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:14:30+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 525,
+    "total_tokens": 560
+  }
+}

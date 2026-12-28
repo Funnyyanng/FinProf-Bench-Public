@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"占比增长但基数未知\"}\n```",
+  "answer_sha": "a7f3930e1c0d2a6fa33739a9debc36b9b575b946da542f6a04651fdfdaa7ddfc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:38+00:00",
+  "finish": "stop",
+  "hash": "9b6f75d5955bc262df453dae97a4e8259302b73a560b7d278cb32b8acb478ba3",
+  "key": "TA-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:38+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 283,
+    "total_tokens": 301
+  }
+}

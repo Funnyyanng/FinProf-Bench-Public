@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出新线十月放行及前货禁售，明确时间限制与良率影响，提供更具体的分析与判断依据。\"}",
+  "answer_sha": "e8199a1c174307d47c1b8955741e37dc3352f5f3e8fe4a2be1b9bdf6ff7ef02f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:55+00:00",
+  "finish": "stop",
+  "hash": "d26330b007e11b6e8b58e97684b15411d8971478d1ae8fa1c1667688e8098333",
+  "key": "PI1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:53+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 652,
+    "total_tokens": 693
+  }
+}

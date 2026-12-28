@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"稿件通过计算和假设说明了资金缺口与时间的关系，但未明确区分流量与存量。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "4567d972a5065600d7c55c763b624e8f55f9be1ffe153e8b9a304fe09f18e6f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:39+00:00",
+  "finish": "stop",
+  "hash": "f0557f0ef98dba565102b27df8d141d556f40ebedee0b8396ca94c1a14512ff5",
+  "key": "PF1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:36+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 908,
+    "total_tokens": 979
+  }
+}

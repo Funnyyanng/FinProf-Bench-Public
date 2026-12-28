@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出成本上升与换手下降对净超额和回撤的影响，提供具体数值检验，甲仅提及条件未量化分析\"}",
+  "answer_sha": "58a2c4e019c4c1b941dce82d82f774442a549b560068094b6d33f5d0557e2c68",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:00+00:00",
+  "finish": "stop",
+  "hash": "3a2b5e6e3b240baa8cccff27393c8db95ab4d154823c3ea502ed20fd01eeda5f",
+  "key": "PS1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:58+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 581,
+    "total_tokens": 622
+  }
+}

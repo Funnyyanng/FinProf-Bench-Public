@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"通过计算得出净赎回额，支持了规模变动主要由净申购驱动的结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "4f11d0c34f6483daa89d76de2f5032bddd06a9a5364f71fb41b4cfd4cc07057c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:55+00:00",
+  "finish": "stop",
+  "hash": "9fb9d64793ba3b717249cd2696c0e6b4cf2a1cd6077d63e0b15f30febc366d1e",
+  "key": "ZU1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:53+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 838,
+    "total_tokens": 911
+  }
+}

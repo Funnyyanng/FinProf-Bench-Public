@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲在β=0.5假设下算出残差为-0.855个百分点，说明相对抗跌可能源于风险敞口；乙仅复述已知差值。\"}\n",
+  "answer_sha": "987a78b154dbb002b76f93e33a7fd0bcdfd802a709dc23bff82129764754a068",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:37+00:00",
+  "finish": "completed",
+  "hash": "dcf4f5a324a968ca75d1fa656907ce0d2ce7f8c2186ca5a9f6694964f42a3103",
+  "key": "YI1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:28+00:00",
+  "usage": {}
+}

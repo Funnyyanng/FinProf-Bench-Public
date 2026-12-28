@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的质押融资款能直接补充资金缺口，乙的担保额度转换需先核验文件，路径更间接。\"}\n```",
+  "answer_sha": "11db2f71fcf4fe5aa8e93d5371e40d4ad0a04a11a75b05772ba427573c5deb22",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:29+00:00",
+  "finish": "stop",
+  "hash": "9b2b8cfb9187aaf5b9c096405e79c01c5c27a35470f2698b1c4454f31419475b",
+  "key": "HF-west-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:28+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 434,
+    "total_tokens": 477
+  }
+}

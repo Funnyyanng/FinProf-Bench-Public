@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更深入分析成本影响\"}",
+  "answer_sha": "7e80b9b6edf8c2abc8bcd26d9840ad85d082f9b1ecc5f0f166ac4cf1950950f7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:47+00:00",
+  "finish": "stop",
+  "hash": "0b9d441389889132b67785dc7aa4d752a8082a4e3aee4779b4571919d023a141",
+  "key": "XQ1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:46+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 610,
+    "total_tokens": 629
+  }
+}

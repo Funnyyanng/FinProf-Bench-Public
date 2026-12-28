@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":22,\"c\":24,\"w\":\"计算依据S1、S2、S3，通过加总恒等式反推得出其余ETF净流入90亿元，支持判断B。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "f8511c38df312f46fb71e1235a41193578f95fefab20040200a7271d6b95193f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:32+00:00",
+  "finish": "stop",
+  "hash": "1f4364023fae80cdb25ebc81966e1a6fb0db47669064fc4e71407853c2fe74b1",
+  "key": "n-XU1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:29+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 1722,
+    "total_tokens": 1808
+  }
+}

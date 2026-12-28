@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出不同成因导致信号变化的差异，能有效区分解释。\"}",
+  "answer_sha": "b9695478f37eacb19ab2b3d838e72d420ec236f1dd31b2f01b072de434868a7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:59+00:00",
+  "finish": "stop",
+  "hash": "88d9beaf2a565561c8cdc2a6604f59634d405110da6259d8d807e02f739e0970",
+  "key": "JV-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:31:57+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 551,
+    "total_tokens": 580
+  }
+}

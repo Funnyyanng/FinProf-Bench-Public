@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"解释1出现u，解释2出现v，解释3不出现u、v，甲的检验有区分力。\"}\n```",
+  "answer_sha": "306544d4444d266e4aefd5334fcf6a73092f5081ea210d9d2ad5c4cadb9a490b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:38+00:00",
+  "finish": "stop",
+  "hash": "e0f2c69b68705468426a1625721b75ee4a8968047fc19e7a6310fcf522e5eb9e",
+  "key": "WS-both-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:22:36+00:00",
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 538,
+    "total_tokens": 592
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":2,\"w\":\"稿件通过假设和分步计算明确现金流缺口，但未区分融资与投资的到账时间及约束力。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "b24514291ba1644bb82f6b51e825902023b7b508261feae0775d95618823cc40",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:36+00:00",
+  "finish": "stop",
+  "hash": "3773aeb3b8a9603f2cda9b5ab90ed9bd54f1f8674c6d15dcdf5ed51096034fca",
+  "key": "PV1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:32+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 939,
+    "total_tokens": 1013
+  }
+}

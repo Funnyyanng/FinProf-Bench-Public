@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出具体提升开工比例的检验方案，能直接验证是否可弥补缺口，更具操作性与分析深度。\"}",
+  "answer_sha": "4696973e0e4c93386f7e46a85c42c2963c1196b587ed370493a29450527a2460",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:48+00:00",
+  "finish": "stop",
+  "hash": "69a39dbef013c9258d4ea46d2efd86b24cfb4450bb2866ae089a75d7a842ab01",
+  "key": "ZI1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:46+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 722,
+    "total_tokens": 759
+  }
+}

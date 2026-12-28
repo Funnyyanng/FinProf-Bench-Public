@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需先核对累计表，提供更严谨的分析路径，甲未涉及此关键步骤。\"}",
+  "answer_sha": "15ac21130eebb0117d9df3d59ee786b15df0cd7f0f75f8dcbd42803554a9636d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:11+00:00",
+  "finish": "stop",
+  "hash": "813cc471e938f6ae827ba2bc8603767d182eddd0c2f479699c8150ea6285fda1",
+  "key": "MC-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:10+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 498,
+    "total_tokens": 533
+  }
+}

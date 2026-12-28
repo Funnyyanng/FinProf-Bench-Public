@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态分析框架，提供可改变行动的检验方法，甲未涉及\"}",
+  "answer_sha": "2f364d156a29e956d273e34770cb2621a5002dddf4d33f0f788a2abe99d741cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:28+00:00",
+  "finish": "stop",
+  "hash": "0658b2b1c9a464a939e1f4f0c5d0bea1d4c1f0f8264b108b5b591574ebbb1e82",
+  "key": "YI1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:26+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 583,
+    "total_tokens": 617
+  }
+}

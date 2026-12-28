@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于实证数据的决策机制，明确在合格率不足时应保留外采，与委托专业核对点一致。\"}",
+  "answer_sha": "e3dfa00d18902d8f0c74d258cbe9644de7f26d8b44f4fe0eae75c848d821d3e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:09+00:00",
+  "finish": "stop",
+  "hash": "cacd005edeb565d2595234768a36649dd90e071eeef25462119e72a5b9be0a31",
+  "key": "ZI1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:07+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 559,
+    "total_tokens": 600
+  }
+}

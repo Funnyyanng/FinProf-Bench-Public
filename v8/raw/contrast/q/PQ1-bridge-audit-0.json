@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用基点统一计算明确区分收益差额，增强分析可信度与实质判断。\"}",
+  "answer_sha": "6ada8952e88b056e4528d485eda1c0dc113217e5a740764e544ae58e43ebf4f2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:23+00:00",
+  "finish": "stop",
+  "hash": "41a587b115ae8cc24f2f81e011e2b54cfbf170a27dbe0472d102e83903d3d176",
+  "key": "PQ1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:21+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 738,
+    "total_tokens": 770
+  }
+}

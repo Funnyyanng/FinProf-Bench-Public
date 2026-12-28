@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出需重算分母以确认经济权益过半，符合委托中区分融资与投资、稀释口径的专业核对点。\"}",
+  "answer_sha": "5c40c74831405e66c1b33205d6803485b9ac874f1bce7933643e880270d06b84",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:35+00:00",
+  "finish": "stop",
+  "hash": "038ceb0353a375e630671ffc5404d9aee4c0d2b8fca8ebf81c48884a7993c0f5",
+  "key": "ZV1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:33+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 576,
+    "total_tokens": 619
+  }
+}

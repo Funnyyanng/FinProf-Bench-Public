@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲对规模信号反转的推算更准确。\"}\n```",
+  "answer_sha": "a318e269aecb11f85c47ac39bc54ae9d1847638af84927a01cfc195b5832e260",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:50+00:00",
+  "finish": "stop",
+  "hash": "957de58a338955b580f1f978f8e0b3ade7f3b7ca81dcd485d639d28ede9e424d",
+  "key": "ZU1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:49+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 638,
+    "total_tokens": 666
+  }
+}

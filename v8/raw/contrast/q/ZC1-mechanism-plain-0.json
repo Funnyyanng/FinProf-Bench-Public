@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿指出订阅收入下滑但客户增长，甲稿未明确区分客户扩张与订阅质量，乙稿更聚焦核心矛盾。\"}",
+  "answer_sha": "3d8654eeeb8b8ddffd0aac2a51f444eefec03a7e97cb8760d87399ff3718782e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:50+00:00",
+  "finish": "stop",
+  "hash": "a676ce6d672b5d38e46c298a96290eed7ee35d56f83e5c539b1dea67a0c66b63",
+  "key": "ZC1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:48+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 709,
+    "total_tokens": 749
+  }
+}

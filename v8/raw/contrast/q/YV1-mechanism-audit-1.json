@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5条提出具体检验方法，能有效验证总募资是否回暖，甲稿未提供\"}",
+  "answer_sha": "1552c9429da37209fd005af0c49d5bac09148b244f5f39705f56813b4f11a039",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:32+00:00",
+  "finish": "stop",
+  "hash": "8601819442d37abcdb93e4b37c883b86251078f9fa41184dd003347d4226fcef",
+  "key": "YV1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:31+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 722,
+    "total_tokens": 756
+  }
+}

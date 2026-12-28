@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲明确指出观察不等于必须降息，且说明实时均值重返8以上移出观察，符合委托要求。\"}",
+  "answer_sha": "d43ac50c41596892601749573bd19a4da1047ad15b5dc8890f6e91a8405ed492",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:26+00:00",
+  "finish": "stop",
+  "hash": "790b700257521dc083039c0797c6700cc1ea4aba0bf1ed807570faa4b97a9ae7",
+  "key": "PM1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:24+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 645,
+    "total_tokens": 683
+  }
+}

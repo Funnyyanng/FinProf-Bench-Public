@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确写出了当期单笔均值为5654÷5944≈0.9512亿元/起。\"}",
+  "answer_sha": "9e1bee1225a617acb73a896032a350ff5a4130dfa2895adb602b0e2c50c39b20",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:52+00:00",
+  "finish": "stop",
+  "hash": "479c9b162f4cfbf101eb8deb9f576a723e80948f2a2cb5f0e97785476cdab223",
+  "key": "2716bfc8ee9a",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:10:51+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 614,
+    "total_tokens": 652
+  }
+}

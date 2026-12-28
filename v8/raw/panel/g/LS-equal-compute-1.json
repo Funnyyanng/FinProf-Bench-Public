@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":1,\"v\":7,\"pick\":\"甲\",\"line\":2,\"why\":\"甲能使事件不成立，乙不能\"}",
+  "answer_sha": "aa4b349a96137879bff54e4bce51f2d68f93cf64229f80104061165b042b0121",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:14+00:00",
+  "finish": "stop",
+  "hash": "751d2395bbeb4bb055367c3d7d83e109cd3d39cfe7c05ae09deddb6048201f11",
+  "key": "LS-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:43:13+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 431,
+    "total_tokens": 460
+  }
+}

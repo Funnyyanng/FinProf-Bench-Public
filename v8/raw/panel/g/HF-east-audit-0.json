@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的质押融资款能改变结论，乙的担保文件不能\"}\n```",
+  "answer_sha": "7b7d520a67a63a092c86d68997b69022e24e40c266f8838f030ac86c3d0c408f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:45+00:00",
+  "finish": "stop",
+  "hash": "0c3a5cb59427dc8eda0f88de6f1b2060fc8817ce9b037474142d9cefe09ae4a8",
+  "key": "HF-east-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:44+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 439,
+    "total_tokens": 470
+  }
+}

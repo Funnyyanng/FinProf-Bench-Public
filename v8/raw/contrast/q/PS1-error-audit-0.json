@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出成本升至50基点且换手降至5倍时净超额仍为1.5个百分点，比甲的0.5更合理，体现更深入分析。\"}",
+  "answer_sha": "e6934d59c13e3e725b492a491a8b6505bb624af39c9f8b1a7ba7f4fbd8db3ccf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:21+00:00",
+  "finish": "stop",
+  "hash": "708af0ddf2c47278c1730544241418aedaaf8b74c301ea329514e9fcf6c6cb59",
+  "key": "PS1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:19+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 731,
+    "total_tokens": 782
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":13.5,\"v\":13.6,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径后指标均未严格超过15%，事件仍不成立，故都不能改变结论。\"}\n",
+  "answer_sha": "fb788894255d885041be00da845acf3197926d78cc5fb33a039298efb910fdf8",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:07:48+00:00",
+  "finish": "completed",
+  "hash": "a3cf9df839dd77c678c4def151cbb032dc4e5a3a5523e78bdcfc3dfd240bb636",
+  "key": "HS-equal-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:07:39+00:00",
+  "usage": {}
+}

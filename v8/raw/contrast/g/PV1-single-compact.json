@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":3,\"c\":4,\"w\":\"计算基于固定支出和设备款，未考虑投资意向和延期可能，限制结论准确性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "21fa5e10b72a5432ba7402687fe739bd4b3033c9e70c6655894fefab321223b2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:14+00:00",
+  "finish": "stop",
+  "hash": "3e5341a3cc5c43c95a74747f526da098b831e62d9e5e9042ca50620b2fa03106",
+  "key": "PV1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:13+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 838,
+    "total_tokens": 912
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过具体数值对比和假设检验说明基准选择对结论的影响，但未提供明确的授权文件依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3fb6a78c0b63dabaa7a187a339efb862355474c3bd716951e2a4eafb74128a7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:07+00:00",
+  "finish": "stop",
+  "hash": "c4bb7523fdd71f0cfc5c42199e1dc92adf6efba3f516dbeea7b55a5e5f877a18",
+  "key": "YS1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:04+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 916,
+    "total_tokens": 990
+  }
+}

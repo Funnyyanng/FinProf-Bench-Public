@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出设想现值需兑现比例，甲未提及，更具操作性和可信度。\"}",
+  "answer_sha": "bc0b8ddd6bda83bf6b7ebb4083115bd0ba5cde4f88446c8fce6c014c9d53c9e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:51+00:00",
+  "finish": "stop",
+  "hash": "cf35d2e159e4695c9bbb8d32a9b70e1c10f9c77bd69146d6bd18c874a6d5a6f7",
+  "key": "PA1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:50+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 655,
+    "total_tokens": 687
+  }
+}

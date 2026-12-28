@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[12],\"why\":\"明确写出了3至5年与1至3年两组的加权发行票面利率差值及单位。\"}",
+  "answer_sha": "cb8b2de209b44a44d8ad2269fb40fb97a98f242fb01f3f7d1876b85b81cf5753",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:46+00:00",
+  "finish": "stop",
+  "hash": "4643612e9ec34068d0e5bea91ed582aa325020b51b2626f6f791856a6c4a9912",
+  "key": "05f832e933e5",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:45+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 720,
+    "total_tokens": 753
+  }
+}

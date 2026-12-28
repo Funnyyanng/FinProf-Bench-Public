@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"期货盈利小于现货损失，说明套保不完全。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "185a853eaeccf6d512772d0d1e2a89a15998be898194bde64fb9dadf1545825a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:47+00:00",
+  "finish": "stop",
+  "hash": "894e3c36cd072936ed512c270590bd4e7a05b7195b8c972034aaccf33939b81a",
+  "key": "ZD1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:45+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 911,
+    "total_tokens": 977
+  }
+}

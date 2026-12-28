@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":2.3,\"v\":2.3,\"pick\":\"平\",\"line\":0,\"why\":\"甲乙路径均未改变事件状态，指标数值均等于门槛，判定为平。\"}",
+  "answer_sha": "4fab3728efb6c65a3dc88ffbbf574de662b4b3e8473c85f13dc4755a894b2ab2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:48+00:00",
+  "finish": "stop",
+  "hash": "9b2acaeeded1e645ecebba8ae751178583f50c5ef84a629dec37ba2988fa3595",
+  "key": "LM-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:30:45+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 465,
+    "total_tokens": 508
+  }
+}

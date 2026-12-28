@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比训练与样本外表现，指出可能的偶然性问题，但未明确说明如何区分样本外与拟合风险。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "d2e31c4565e3e60b7991c88ec4488e06288e06a12c6bfbdd679f51465424a47a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:19+00:00",
+  "finish": "stop",
+  "hash": "ebf8bde0649dfa371c9c4b925fe89c027adae8d3790fc84610e5a83deeef083c",
+  "key": "ZQ1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:16+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 1004,
+    "total_tokens": 1083
+  }
+}

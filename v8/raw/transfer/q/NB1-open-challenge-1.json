@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需按重定价批次判断，与专业核对点一致，甲未考虑重定价时间差异导致结论不可靠。\"}",
+  "answer_sha": "066db10c8c7d0291e811adc4a716fd433cf1099fb0690c9652c1a42028043e7f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:40+00:00",
+  "finish": "stop",
+  "hash": "96cdca14c00f2a8d68b68bb705cede0c8b9b3d9fe42a489ead18ec65e5f41c77",
+  "key": "NB1-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:59:39+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 439,
+    "total_tokens": 479
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出租约确认额与利润的直接关系，而甲未体现这种量化影响\"}",
+  "answer_sha": "0930e367fdbc68486578834ff9ff47405856a6f0013b4e5b83d24d186b0dbf49",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:21+00:00",
+  "finish": "stop",
+  "hash": "af313d50fa860575b5efc33f145806be76e38a338ef03f1f9afca2cc5da9055d",
+  "key": "LC-equal-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:25:19+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 481,
+    "total_tokens": 513
+  }
+}

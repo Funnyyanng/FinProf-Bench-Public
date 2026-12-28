@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了信号来源，专项编号仅在补贴到账时出现，其他情况不出现，更具专业性和可检验性。\"}",
+  "answer_sha": "5aaffabee9ee83523a0665f9603048e60edbb7fb2758c73bd3d93177267f1879",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:09+00:00",
+  "finish": "stop",
+  "hash": "ecc7c56f95b5bde2ac8de2bda9cd5e44a3db7467909784cfb23992d83d2daf9f",
+  "key": "WM-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:07+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 547,
+    "total_tokens": 587
+  }
+}

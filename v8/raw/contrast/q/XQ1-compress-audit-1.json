@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均指出优化策略毛收益高但交易成本影响净收益，且未提供新机制或条件推导。\"}",
+  "answer_sha": "0476b56a0df15d0fc444fdc67df96199aed210917b291cfb00a0c37ec5dda58d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:21+00:00",
+  "finish": "stop",
+  "hash": "8a3dc2e5950d17dc3f832d0e64e4ae7270162dd333fcdab9b55256ef41a50be5",
+  "key": "XQ1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:20+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 649,
+    "total_tokens": 690
+  }
+}

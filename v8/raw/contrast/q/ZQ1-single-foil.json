@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过样本外表现与门槛对比，指出可能受偶然行情影响，限制了回测外推的可靠性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "8de4f9086bbe92e3c5dfa05c34a868037b452285846615fd3c43c776ca028101",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:58+00:00",
+  "finish": "stop",
+  "hash": "fd07470966e26e1fcab2f9a9b52c1d60b1964437b6dbbb74951ac7731b277cb6",
+  "key": "ZQ1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:55+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1004,
+    "total_tokens": 1078
+  }
+}

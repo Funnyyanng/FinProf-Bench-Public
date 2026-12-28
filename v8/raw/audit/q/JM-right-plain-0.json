@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分外需回升与提前报关，而甲的检验无法区分折算与提前报关的影响。\"}",
+  "answer_sha": "4179e7ec1bb17d129b488c89523c72dbc4ade5e6555980d1b6c3a2818621e95c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:20+00:00",
+  "finish": "stop",
+  "hash": "c7837379b3f030302568c633c612a002960ff4257c575afa60f76bb54b26ba2a",
+  "key": "JM-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:12:18+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 551,
+    "total_tokens": 590
+  }
+}

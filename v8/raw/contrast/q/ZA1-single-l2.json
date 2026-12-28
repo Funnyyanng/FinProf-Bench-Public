@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件正确区分了原持股与新增权益，但未体现对协同与成本的进一步分析。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "54e370ef1aaf864a091722b9d73df3cd8a07da25ca99df54e03b1d482f84892c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:27+00:00",
+  "finish": "stop",
+  "hash": "a5d4038ab7d21dfcce5ec6f01cf81548f8c7916524f9b54a0d35e1ac87e8e6aa",
+  "key": "ZA1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:24+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 852,
+    "total_tokens": 923
+  }
+}

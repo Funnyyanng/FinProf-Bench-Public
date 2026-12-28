@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出平均实缴下降20%导致总实缴下降5.90%的机制，甲未明确此逻辑关系。\"}",
+  "answer_sha": "ea848677e5fb88501b6efbfa74de496d381a7fc88c7ec154cefe98ab62f147fe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:21+00:00",
+  "finish": "stop",
+  "hash": "9f534167edbf03b343c8b1acf445b3dfb303e0768830fe0a2d709bb91186b3de",
+  "key": "YV1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:09:19+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 680,
+    "total_tokens": 721
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"报关间隔不变可区分提前报关与外需回升\"}\n```",
+  "answer_sha": "68510d7c0399ce9761c41da0c79a8f1552562d5f29870b5d291e7d39a4b83194",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:19+00:00",
+  "finish": "stop",
+  "hash": "d07a0066621cc2365d144f9fcff312457626ffbd263f9ed09a4007f03966e518",
+  "key": "JM-left-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:18+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 519,
+    "total_tokens": 547
+  }
+}

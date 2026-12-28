@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出毛贡献扣除渠道分成的新机制，直接影响收益计算，而甲未涉及关键的收益调整因素。\"}",
+  "answer_sha": "802ac293d5ad6f450b3445acea1e16564a2bc283b1b79a71e454b05a7c445a2a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:54+00:00",
+  "finish": "stop",
+  "hash": "7dc023f413b98997950df9918aafd692bb51335d08785ddd68c9fc595d904f8b",
+  "key": "HU-east-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:24:52+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 472,
+    "total_tokens": 508
+  }
+}

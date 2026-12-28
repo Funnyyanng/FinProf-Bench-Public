@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明总数变化，无法确认件数方向\"}",
+  "answer_sha": "d23e0b31fc932705341fe19a3c37cd343804b9255bed89f9790dc6a5491797eb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:48+00:00",
+  "finish": "stop",
+  "hash": "1ac285cf22044cfe6ba47cda90c514b0972b4c009218a5c18bdefffcfe542ea7",
+  "key": "TA-given-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T07:56:47+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 418,
+    "total_tokens": 442
+  }
+}

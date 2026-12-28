@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙正确区分了首次可知日期与数值版本，而甲错误认为初报数值可被更正后数值取代。\"}",
+  "answer_sha": "f2597bc42fd5fd61f98f41a9d0a6d8d6e4bc36d92adcb71c653eceb6eec69494",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:43+00:00",
+  "finish": "stop",
+  "hash": "bfd4230a129b0b3a750fbca9798d216b76c3bcca49758b95ab4ea1633eb3f17b",
+  "key": "TQ-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:41+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 486,
+    "total_tokens": 524
+  }
+}

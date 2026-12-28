@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过流水对齐验证可用性，更可信\"}\n```",
+  "answer_sha": "2c0b8cc4011567819d85dbac94635edfaa34f8b6e1e66e1896e9bb4608778024",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:23+00:00",
+  "finish": "stop",
+  "hash": "3e2bac39eae6062845910afb736e52e3ad118c81363022878c27d1d31b706461",
+  "key": "ZF1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:22+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 530,
+    "total_tokens": 559
+  }
+}

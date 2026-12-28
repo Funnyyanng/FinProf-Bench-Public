@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"稿件通过对比成交与持仓数据，提出周转率差异，但未明确说明如何区分净增仓与平仓行为。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "9120967189c712a8655b5ce2c27d28d3489df99e05a9fe2f25e784f77beb9e41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:31+00:00",
+  "finish": "stop",
+  "hash": "654534aa0b9164893e5a29f7b12d2880831f4c899575924fea226463a0d14727",
+  "key": "XD1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:28+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 909,
+    "total_tokens": 986
+  }
+}

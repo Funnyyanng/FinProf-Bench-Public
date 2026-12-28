@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"通过计算市场项影响，推导出残差转负，支持了行业相对抗跌的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "cb62674d5128563224009f9ab96b65a47657a7ab495a6586fb6e8baea63803c3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:54+00:00",
+  "finish": "stop",
+  "hash": "2f4d7ed70491306034ce5d27354014b4139f075b1bcdfaa68b5e62e49319dee2",
+  "key": "YI1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:52+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 827,
+    "total_tokens": 903
+  }
+}

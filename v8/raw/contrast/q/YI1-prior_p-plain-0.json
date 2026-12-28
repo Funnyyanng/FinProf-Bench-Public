@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明扣除市场项后的残差转负，直接支持归因选股，甲仅提出假设未给出具体结果\"}",
+  "answer_sha": "8db9f7a67e16d9e4cb6d48394e273e11db370907765ba91a4491bf366e8c5602",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:40+00:00",
+  "finish": "stop",
+  "hash": "ea5ec7e68c66a900589307ca4a3472f32860e2d25d2ddf74811aaba8942ab242",
+  "key": "YI1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:38+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 536,
+    "total_tokens": 574
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿明确区分毛超额与净超额，更清晰地展示成本扣除逻辑，分析更严谨。\"}",
+  "answer_sha": "d513fd0079ec0e00c21de7ff100d8e4ad0665e11c2e6928fe5ea36cbdfcc4fc6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:38+00:00",
+  "finish": "stop",
+  "hash": "7da59468a10a3de0e6eeed81d138b63abe56c96bab8e62f96ae0ff6fabe5afa0",
+  "key": "ZS1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:36+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 726,
+    "total_tokens": 760
+  }
+}

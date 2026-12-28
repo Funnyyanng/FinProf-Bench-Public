@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分出借收入与费率调整，乙的检验不能区分费率调整与基准调整。\"}\n```",
+  "answer_sha": "20cc65aaca654410d28d23d45ec4b0edeae7cbebaf395685b93d4191f70ff774",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:43+00:00",
+  "finish": "stop",
+  "hash": "011ee7148167c3414887edcaf86a6cdb76004270b30de1c7998ce856e542c063",
+  "key": "WU-left-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:42+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 522,
+    "total_tokens": 564
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[21],\"why\":\"原文明确指出周收益相关系数维持在0.500附近，而日收益相关系数由0.118变为-0.250，因此周收益相关系数比日收益相关系数高0.350，符合题目要求的增量计算。\"}",
+  "answer_sha": "1f13082eed7c8a14d2bab90a3010c2dc7e9d06e763e261a6aef16e34f473ce17",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:22+00:00",
+  "finish": "stop",
+  "hash": "39bf5410364b5477e6beb2e0d2f26e8684f52e1ba2146d6c43e96da93205b45d",
+  "key": "0acbc1ee0f7e",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:19+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 625,
+    "total_tokens": 693
+  }
+}

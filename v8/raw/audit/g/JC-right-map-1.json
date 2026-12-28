@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":1,\"u\":\"001\",\"v\":\"100\",\"pick\":\"乙\",\"line\":0,\"why\":\"乙的检验在解释1不成立时返工件占比下降信号不出现，解释2成立时出现，解释3成立时也不出现，能区分解释2和解释3。\"}\n```",
+  "answer_sha": "2a66d3a6236d190530bcff1108f8d60a5a81d89f48d59564fb5b861ffb123991",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:10:14+00:00",
+  "finish": "stop",
+  "hash": "acd2c58e26380031bfe03adcbbb359138834d72bd94799242c96fd7581b20ba7",
+  "key": "JC-right-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:10:11+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 525,
+    "total_tokens": 592
+  }
+}

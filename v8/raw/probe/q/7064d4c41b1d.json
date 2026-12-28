@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[12],\"why\":\"候选句明确写出投资金额同比增速31.9%和投资数量同比增速14.7%，并指出其算术差为17.2个百分点，符合问题要求\"}",
+  "answer_sha": "0e18dc5e5c9c2a555fe3521f7e08d722344c8c195588ea3ce9668838ae11bb91",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:38+00:00",
+  "finish": "stop",
+  "hash": "958f6f1696ceca2cd4ef5d7343f3d470a96436d88ac799bebd98d1f513bfcfea",
+  "key": "7064d4c41b1d",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:03:36+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 494,
+    "total_tokens": 542
+  }
+}

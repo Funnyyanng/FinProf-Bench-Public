@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出意向融资不能替代确定资金，强调了融资与投资的区别，更符合委托的专业核对点要求。\"}",
+  "answer_sha": "7975223b7e44b8af1edda2b83562cfa7138a961ab25a4032271edbb595193993",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:17+00:00",
+  "finish": "stop",
+  "hash": "ebc7626510527026da6d7fe1f2f91251e4d7e2eeb4dc92a13f2ab0286e6a1366",
+  "key": "PV1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:15+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 683,
+    "total_tokens": 720
+  }
+}

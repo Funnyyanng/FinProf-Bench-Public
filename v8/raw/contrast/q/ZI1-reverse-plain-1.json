@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出系统性分析框架，涵盖归因分解与风险监控，更具专业性和可操作性。\"}",
+  "answer_sha": "7956cc817c537fa29cf74b9ec7ae8a4dd7224c03917d2cc3b5078e9c4cee3229",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:33+00:00",
+  "finish": "stop",
+  "hash": "cb97374e77b62ad0d8e07efeaff89e1be1107dc3b83224fa88c316289b03228a",
+  "key": "ZI1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:31+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 623,
+    "total_tokens": 657
+  }
+}

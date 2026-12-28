@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以55%×85%=46.75%的条件压力测试补充过半判断，乙仅重复既定复核方案。\"}\n",
+  "answer_sha": "7758e6b2dfb47951417e159f62199ff00d0f52bc684c74bc8b9d0498f8038ec6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:02:26+00:00",
+  "finish": "completed",
+  "hash": "c3ec580026189bf787ce25646e47dd61e855e8b7d1c1c33a0224a890cfbd3f8f",
+  "key": "XA1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:15+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过计算持仓覆盖量和补款缺口，明确指出了流动性匹配的关键点。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "dd02e76c36d6a2267158322b44d787256d0b023628ed7756a1b8251e48e55c7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:47+00:00",
+  "finish": "stop",
+  "hash": "c713967d57604e36ef362b0dcd66138539bd640877c07352d1225fffc8992ef5",
+  "key": "PD1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:44+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 939,
+    "total_tokens": 1008
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整覆盖委托要求，甲稿遗漏关键成本扣除条件与压力检验，影响结论可信度。\"}",
+  "answer_sha": "5a0387e2438a0d0ae4a7a3a01655a3056122b004501fca76c0d7eabfc34c08f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:38+00:00",
+  "finish": "stop",
+  "hash": "4ebe7261aa93c92e4dc225b564ef5c107ecb565790589ef997854333f375f71b",
+  "key": "ZS1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:37+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 691,
+    "total_tokens": 726
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出剔除最强首月后余均负，指出正值的脆弱性，乙未分析此点。\"}\n```",
+  "answer_sha": "ac7b9648ca8b939913ddb901c35926e8ed34f5882af3588822237b6173992ebf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:56+00:00",
+  "finish": "stop",
+  "hash": "d0c59d9e60c4f146be1dfcf98627e2443690e98fd8686ed16f2561671e476e12",
+  "key": "ZQ1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:54+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 629,
+    "total_tokens": 669
+  }
+}

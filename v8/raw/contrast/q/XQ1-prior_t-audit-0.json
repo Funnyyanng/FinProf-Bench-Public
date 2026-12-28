@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出成本扣减后净收益变化，提供具体数值对比，更直接关联策略优劣判断。\"}",
+  "answer_sha": "97e33ec7b0e57218f7c923e57b51514310d56668e55e24ca65b2c241f4c2b216",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:50+00:00",
+  "finish": "stop",
+  "hash": "d4f6730e81c9f0948045f99ce77ba80680769751512c829142008ed9ba507d1b",
+  "key": "XQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:48+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 564,
+    "total_tokens": 599
+  }
+}

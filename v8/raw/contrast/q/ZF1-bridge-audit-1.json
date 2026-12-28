@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出意向额度比承诺额度高8亿元，揭示潜在资金来源差异，增强分析可信度。\"}",
+  "answer_sha": "eded2cb5a757512e82b7953f6a82bd6d512d3a5389f9cce8427ceb1ff34f2dec",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:17+00:00",
+  "finish": "stop",
+  "hash": "f34ccea2bc7873882d09880002f7a1b36b05cc8ca14733e8631e6e16167db056",
+  "key": "ZF1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:15+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 706,
+    "total_tokens": 740
+  }
+}

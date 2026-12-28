@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"渠道库存变动计算了动销，但未区分是否为终端动销\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "9e658f7d79ddc47769810380d3baa244bc0092632269201572bd1b4e6c2c7784",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:41+00:00",
+  "finish": "stop",
+  "hash": "d5396e93676ed2426b9c888974803ca33874804064e198ce1c1b616c323f9b36",
+  "key": "PC1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:39+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 892,
+    "total_tokens": 963
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出持续走弱与单月噪声区别，明确不回填，避免误判因果关系。\"}",
+  "answer_sha": "e0da9c1f30f24ed45731556a88f32ed768bfee608b271dbe1be18de555389f04",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:13+00:00",
+  "finish": "stop",
+  "hash": "380767fe09c8fb01790ab7cfaabcab2a9b04b4dc0bd61557488891744163183f",
+  "key": "PM1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:12+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 645,
+    "total_tokens": 679
+  }
+}

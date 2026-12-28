@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出动销计算方式及尾批验收跨年，提供具体分析依据，甲未明确计算逻辑与关键条件\"}",
+  "answer_sha": "87ffe3ec4abcd51a5cf0f75774dbec9320cfe1b0876d12f782c42d851f5f8418",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:30+00:00",
+  "finish": "stop",
+  "hash": "97830b1f5bdb73cba7e8e092469c5e65cb5e81cf5b1216cad63666c0cd610108",
+  "key": "PC1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:28+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 695,
+    "total_tokens": 734
+  }
+}

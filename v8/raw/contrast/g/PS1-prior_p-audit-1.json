@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出需新方案复测净超额与回撤均达标，更强调条件推导与可改变行动的检验。\"}\n```",
+  "answer_sha": "0607d8f092c8bf8360aeb2dfa9b8d80f46fe1de28e9a195af12a2371c1536ff0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:35+00:00",
+  "finish": "stop",
+  "hash": "eafc71983d1b0d1abaed7a046b9d7d0fea6dffa44ee50b4dfd831d3bdd95031c",
+  "key": "PS1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:33+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 545,
+    "total_tokens": 588
+  }
+}

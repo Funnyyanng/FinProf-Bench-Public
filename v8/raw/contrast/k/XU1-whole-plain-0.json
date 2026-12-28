@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":40,\"why\":\"甲〔40〕直接复核两项净流出及90亿元差额，乙〔40〕仅重复内部对冲情景，新增判断价值略低。\"}\n",
+  "answer_sha": "b10437f507c7c39fea0c6fe0afae21b4d8cdd159de65c4fd34466a0d80fe6b3e",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:11+00:00",
+  "finish": "completed",
+  "hash": "ca09c48dc3e5538739cd49379eb384e2d5a1c5e11b7a56a44644e0ac3820740a",
+  "key": "XU1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:57+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出稀释均额的新机制，乙未明确此点\"}\n```",
+  "answer_sha": "482783f7618ecfa7b5f9977b6de7b0c251eb6c52a0267e6ac14781163ebcf5a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:32+00:00",
+  "finish": "stop",
+  "hash": "0739a9831db956dc13e31e6cc37df97ab9d6d2877f6d06538cb5b661873ff91c",
+  "key": "YV1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:29+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 614,
+    "total_tokens": 644
+  }
+}

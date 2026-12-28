@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了退出分配与其它解释，而甲未有效区分不同成因对信号的影响。\"}",
+  "answer_sha": "e4f92458cb3a744f9f30d3ac8b5f89c91457f6b67cc286d7a188e7b6fef386e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:15:30+00:00",
+  "finish": "stop",
+  "hash": "207ed8a56d95dafc3cf6c0eca80c4a458fb7ab499b782c839f987f7dd7fc3db6",
+  "key": "JV-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:15:29+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 551,
+    "total_tokens": 585
+  }
+}

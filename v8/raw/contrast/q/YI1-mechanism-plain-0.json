@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出低市场暴露可能带来相对优势，避免将差值简单归因于选股，分析更严谨。\"}",
+  "answer_sha": "c26e445765f94596159471431bc805bbc2b22107dbd12d62650ff5b7b4802098",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:56+00:00",
+  "finish": "stop",
+  "hash": "d797f58ae3b589c7bc85fdf234fbf1b50aaf8cf96678fd177152799fe9e8e45c",
+  "key": "YI1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:55+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 648,
+    "total_tokens": 684
+  }
+}

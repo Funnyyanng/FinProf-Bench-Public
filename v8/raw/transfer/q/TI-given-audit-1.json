@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接计算出同质单价降幅6.79%，明确触线并提出核查建议，甲仅指出需分层分析但未给出具体数值。\"}",
+  "answer_sha": "653abf0d85627070f081c27a0daa25f852bb4781a8ab40ed040c89d5473bff8f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:25+00:00",
+  "finish": "stop",
+  "hash": "435f29824c7ff950807ce18cad0e33029ebb5e69137147a07031e1dd0f1950aa",
+  "key": "TI-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:00:23+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 472,
+    "total_tokens": 518
+  }
+}

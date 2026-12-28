@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":40,\"why\":\"甲〔40〕新增规模增速10%的条件复算，验证总额提速仍可能单只小型化；乙〔40〕仅重复指数化。\"}\n",
+  "answer_sha": "80f57ebe99400fc87ae75ad07f39c500bf4c0ff5ada3b0f3e11e49a5788fed3d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:04+00:00",
+  "finish": "completed",
+  "hash": "1f1c57d9318feb158ceec4da12bfbc4856c4b858451dfa30fa015e1973abb105",
+  "key": "XF2-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:57+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确写出上季实际占比为2.48%\"}",
+  "answer_sha": "cfea1e290aa0c41e3d76536ac55036623f22ab0a3d9511e373cea62d81a3c5e7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:01+00:00",
+  "finish": "stop",
+  "hash": "af6a98b1e19b436b3bfaec269ac90df02bcaae328f174e96e5af243c1dd1384b",
+  "key": "93b66217193c",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:59+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 738,
+    "total_tokens": 759
+  }
+}

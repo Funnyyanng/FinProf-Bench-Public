@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复S4既定复核；乙在β=0.5且仅扣市场项下算得残差-0.855个百分点，由正转负，说明相对抗跌不足以归因选股。\"}\n",
+  "answer_sha": "7680d93d2c0b9a8b03302eb90649fbaa8fddd449b8d6f68eb2f58cab86db26ce",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:29+00:00",
+  "finish": "completed",
+  "hash": "acfc0bf4b1d4223f06dcd65a7f78b373f047cf965e0ff571af8729688e43a2d9",
+  "key": "YI1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:19+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出需核实分母，符合专业核对点要求，甲未涉及分母核实关键环节。\"}",
+  "answer_sha": "af99842f84fc7bb0dd678638558e16c8d3073a5c34822c9bb03be8d1f2181286",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:12+00:00",
+  "finish": "stop",
+  "hash": "c54dc16dcf3caabcba5d75be7bb1718262a4068936f0ea02719a223de823747d",
+  "key": "ZV1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:10+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 572,
+    "total_tokens": 608
+  }
+}

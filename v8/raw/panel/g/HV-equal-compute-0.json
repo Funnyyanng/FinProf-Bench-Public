@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0,\"v\":-10,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使指标从负40变为0，乙路径使指标从负40变为-50\"}",
+  "answer_sha": "a4bc9ecf1e0b0fdd84bf603df620ae09a1bbb33d522a74a1db5bdbbb61538400",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:56+00:00",
+  "finish": "stop",
+  "hash": "37654f702b5f473f4176f902bbd38ab3bb7550e0b28820ee5560feb7bcc59230",
+  "key": "HV-equal-compute-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:07:55+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 422,
+    "total_tokens": 464
+  }
+}

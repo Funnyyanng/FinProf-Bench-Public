@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以β=0.5的条件假设算出残差−0.855个百分点，实质检验归因对敞口的敏感性；甲仅复述差值。\"}\n",
+  "answer_sha": "0dd1f9a27f118b04240061aaebeb8217909e5f55c7304f911c61dce908054559",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:30+00:00",
+  "finish": "completed",
+  "hash": "7238b87be8608130337b5bf2d3815c3fcc137105c7062a5791ab762a855c83f4",
+  "key": "YI1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:18+00:00",
+  "usage": {}
+}

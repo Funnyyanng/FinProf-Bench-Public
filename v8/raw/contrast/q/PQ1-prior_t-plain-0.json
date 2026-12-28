@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确处理信息可得性问题，符合委托对区分交易时点与成本的要求，更具专业性和可信度。\"}",
+  "answer_sha": "3495bc49afc5c316094f8570db34af4568df6dc2411a5e7176ea190e8fd937cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:41+00:00",
+  "finish": "stop",
+  "hash": "f761dd97d79727e09439d89ff04023fb33000df3ee0c0115089b97861eb1926c",
+  "key": "PQ1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:39+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 569,
+    "total_tokens": 607
+  }
+}

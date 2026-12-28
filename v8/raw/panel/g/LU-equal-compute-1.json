@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":8.0,\"v\":7.0,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能使现金占比从7%降至6%\"}",
+  "answer_sha": "be36b8870812a079ca77f66dea68ddaaf14f6a755f7ff0c88fa1055f0dbe27ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:00+00:00",
+  "finish": "stop",
+  "hash": "d8547e0a6a4606302e3d5baff0eb30faa9b06e4ae2087d039c3a969bbdd0ec56",
+  "key": "LU-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:33:59+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 444,
+    "total_tokens": 480
+  }
+}

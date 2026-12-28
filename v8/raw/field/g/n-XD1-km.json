@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":9,\"b\":17,\"c\":21,\"w\":\"计算准确，但未提供区分竞争机制的关键证据\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "dfbb2ea1123b0958a0701981c43ec8a69a1151d0535209f262fe980c65c69211",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:04+00:00",
+  "finish": "stop",
+  "hash": "67ff14ba07999b500475ce4304b0a95d0b6bbacd0e8db47e6e91c122d0c8b2d0",
+  "key": "n-XD1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:01+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 1678,
+    "total_tokens": 1744
+  }
+}

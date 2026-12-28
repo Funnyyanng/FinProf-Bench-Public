@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"是\",\n  \"b\": \"否\",\n  \"why\": \"甲认为覆盖倍数1.25超过要求，乙认为实际可偿债资金低于1440万元则不达标，且收入不等于自由现金流\"\n}",
+  "answer_sha": "516fc022488a67a54f64ca8b8b55fd36ea7974dcb11100725748232ff32821e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:29+00:00",
+  "finish": "stop",
+  "hash": "8ff544d2037e0512677f9c5fbaefc5eff8f178e8da5265cba0c2bde8be33aa11",
+  "key": "NJ1-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:26+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 280,
+    "total_tokens": 337
+  }
+}

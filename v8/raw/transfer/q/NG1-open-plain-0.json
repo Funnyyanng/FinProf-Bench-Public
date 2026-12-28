@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出抵扣上限为0.3万吨，明确外购必要性，分析更严谨。\"}",
+  "answer_sha": "cec298728876c1b2a1de13162903d533b84d5edf27498c18647a2ad3960cf613",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:01+00:00",
+  "finish": "stop",
+  "hash": "01400e48393f55bb76357f11a0e4509f63be3c86e21b08ffce5009e685042a28",
+  "key": "NG1-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 438,
+    "total_tokens": 471
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":2,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"解释1、3下甲的信号不同\"}\n```",
+  "answer_sha": "353b3ca642467cf6f1f01a97f515e5f8d6e3eacdf52226c44e0a35a7beef144c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:30+00:00",
+  "finish": "stop",
+  "hash": "f3bd5ff67384e0714e1aa952d90a60d412177a813d2a03b7ea69add8f47ed989",
+  "key": "JQ-left-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:46:29+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 546,
+    "total_tokens": 584
+  }
+}

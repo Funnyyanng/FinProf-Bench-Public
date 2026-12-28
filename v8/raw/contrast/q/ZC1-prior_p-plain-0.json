@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出订阅收入未增长但授权收入推高总收入，揭示潜在一次性因素，更符合专业核对点要求。\"}",
+  "answer_sha": "87ceb0dde88b259751497a6d924ba3d1e1431a8f43eb276abe29e954db6f0d48",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:11+00:00",
+  "finish": "stop",
+  "hash": "3bd7ec591d831a51d68036b13138d8dad045c6466264d945ef7af39a0a7dfc18",
+  "key": "ZC1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:09+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 562,
+    "total_tokens": 600
+  }
+}

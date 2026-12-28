@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明推迟交易如何影响净优势，甲提出撤回部署的新机制\"}\n```",
+  "answer_sha": "2010e899f0fc7c511eb6cc3302a9c47078a6c6a961dc748732591757b49bc07d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:57+00:00",
+  "finish": "stop",
+  "hash": "97af320a2b803557cc5fb7350536ad2692930f99c426980f91590d039809b8cf",
+  "key": "PQ1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:56+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 599,
+    "total_tokens": 633
+  }
+}

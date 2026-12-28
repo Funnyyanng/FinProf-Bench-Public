@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":40,\"v\":60,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径下修制造毛额影响净现值，使结果低于门槛，改变结论。\"}",
+  "answer_sha": "1f03ef7cf0e3eec2f95c754d7ab2cc37631ad6ac5ebd445dc8e985a6611e80c3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:55+00:00",
+  "finish": "stop",
+  "hash": "dc8a1d54215edee2423f3c9dff09b9e09b35cb6c87d5042ed3e8ad39979dc967",
+  "key": "LA-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:52+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 475,
+    "total_tokens": 517
+  }
+}

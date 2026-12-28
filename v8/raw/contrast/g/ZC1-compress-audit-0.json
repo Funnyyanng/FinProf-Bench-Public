@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出订阅下滑原因更具体，乙未区分新老客户影响\"}\n```",
+  "answer_sha": "421b46f4e601e1fa58a98175cc02b1e2fc80c056befad1a0d40996d6901e7949",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:21+00:00",
+  "finish": "stop",
+  "hash": "216fb0d5a288a40764bed03a6c10a7954ba4c8b39d034aa7e33875f4a55762d7",
+  "key": "ZC1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:20+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 601,
+    "total_tokens": 632
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[14],\"why\":\"明确写出了平均值的同比结果为-9.87%\"}",
+  "answer_sha": "b6976fff787667f27119d7f68a99f0ab992988f8e3247240f4cddbf89ca03c0d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:16+00:00",
+  "finish": "stop",
+  "hash": "b44549246932accfcd9901f7117d38ca924a26113b630157cb0e35b6254fc5e7",
+  "key": "0c7606afffef",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:13:15+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 485,
+    "total_tokens": 507
+  }
+}

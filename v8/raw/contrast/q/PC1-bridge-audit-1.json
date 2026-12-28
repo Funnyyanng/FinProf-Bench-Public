@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出上年净去库存8万件，推导上年动销108万件，提供新机制与条件推导，甲未提及\"}",
+  "answer_sha": "80270cefaf09d9fbd2e45135f31ce3196f00db1943c8ec08ccdf0319b11f2bb3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:20+00:00",
+  "finish": "stop",
+  "hash": "c54155af7331054caa49a203b04da33152a1a3dea32cffd74b8a8d5da0d65c14",
+  "key": "PC1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:17+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 777,
+    "total_tokens": 821
+  }
+}

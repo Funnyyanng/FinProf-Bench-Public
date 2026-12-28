@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"报关间隔不变可排除解释3，甲乙信号在解释1、2下不同\"}\n```",
+  "answer_sha": "20936c42f9c6a599226be358b83fb61e790103cc8e74d40a55c0cd84779a5214",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:20+00:00",
+  "finish": "stop",
+  "hash": "610e6554a07b34f28bf843f130a23672ad6d823306bd2b17c85f50eadf855189",
+  "key": "JM-left-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:07:17+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 529,
+    "total_tokens": 576
+  }
+}

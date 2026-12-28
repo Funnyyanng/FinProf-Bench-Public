@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":38,\"why\":\"甲稿补充分析了投资款延迟到账对过桥资金需求的影响，更深入。\"}\n```",
+  "answer_sha": "9e19a6b932921929428746ec2e3b8508094bdf2218557aba6f042c33540636fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:58+00:00",
+  "finish": "stop",
+  "hash": "d4bd80d16a52089ed0eb40e42d1a2bdaa07c94a7893eedec774ac8aaa64ff133",
+  "key": "PV1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:57+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2759,
+    "total_tokens": 2795
+  }
+}

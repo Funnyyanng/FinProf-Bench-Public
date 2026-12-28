@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过外部资金净流入区分解释，而甲信号无法排除转投与拆分，区分力更强。\"}",
+  "answer_sha": "f20c497c40a76fd2c1a5b9acd844ce2b64fc64a4351756df52c85b7e70c0242b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:33+00:00",
+  "finish": "stop",
+  "hash": "7ba76a64906544f444ebb42e0e68272a1a96133e242c2d02e0cac1f40cf2b50b",
+  "key": "JU-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:05:32+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 544,
+    "total_tokens": 580
+  }
+}

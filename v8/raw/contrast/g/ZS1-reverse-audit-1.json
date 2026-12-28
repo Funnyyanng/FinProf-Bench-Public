@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出变动佣金费率可达标，乙未提\"}\n```",
+  "answer_sha": "ecd1040660107c9208c8b268088b4bd33f44e71309894204f2467948b25d9bfe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:05+00:00",
+  "finish": "stop",
+  "hash": "199c7658d7f57d0f9605908c437190c9eeeb43df437316dad5768e178ed3fdcb",
+  "key": "ZS1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:04+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 583,
+    "total_tokens": 612
+  }
+}

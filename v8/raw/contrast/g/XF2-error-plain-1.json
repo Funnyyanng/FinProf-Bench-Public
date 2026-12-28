@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设检验更贴近实际增速，结论更可信\"}",
+  "answer_sha": "8ddf7a8118de7d3f052ebb96288a77a99cb0e3ccb340d10601df3f275f6c75de",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:40+00:00",
+  "finish": "stop",
+  "hash": "348412de19e181f167eb20242eef9aadc2e17d8d4912b3c3c6ed4b30f4615401",
+  "key": "XF2-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:40+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 635,
+    "total_tokens": 660
+  }
+}

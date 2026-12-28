@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出具体空头规模与跌幅的组合影响，能直接改变结论，而甲未涉及具体数值与条件推导。\"}",
+  "answer_sha": "d7803d383a7f601e52b421ab8c4e7c68d80372692e5ca057e3aa840ef040a3fe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:32+00:00",
+  "finish": "stop",
+  "hash": "9c86e38f3bf618c8c16f80f24f232a449dc0b2c9a4a7fcd4701af2c7bb720aa3",
+  "key": "LD-west-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:16:30+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 503,
+    "total_tokens": 543
+  }
+}

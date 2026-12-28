@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出了库存变化与动销的矛盾，更深入分析终端需求\"}",
+  "answer_sha": "f17c2626dd6378b4e7997afd1dd965c63f826e578de924281561be5caa7972a1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:22+00:00",
+  "finish": "stop",
+  "hash": "67b37f35086615253afce8856b8a6b0db5ee7ee615ebe02d52eb9953f7f65510",
+  "key": "PC1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:21+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 694,
+    "total_tokens": 727
+  }
+}

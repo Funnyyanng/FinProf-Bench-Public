@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未提供能改变结论的新机制或检验，仅描述了核查路径，实质相同。\"}",
+  "answer_sha": "5010bc5d31d8f76cb6ce2974ddca5176675cfccff0ff9f8596a8192c718e83c2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:48+00:00",
+  "finish": "stop",
+  "hash": "2e206475152cb466940ac7f395f5f55440d5e7b3f56ab88d88b1cfaceb091e63",
+  "key": "LU-west-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:47+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 489,
+    "total_tokens": 523
+  }
+}

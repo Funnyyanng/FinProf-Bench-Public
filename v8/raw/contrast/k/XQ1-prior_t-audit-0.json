@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙在明示扣减假设下复算出3个百分点成本差会令优化版净收益反落后0.63，补足成本压力检验；甲仅重复既定复演与切换规则。\"}\n",
+  "answer_sha": "0907e1284e8f49e29a74254ff04a1ec81a05047e77df205dae90f9be75793255",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:35+00:00",
+  "finish": "completed",
+  "hash": "d4f6730e81c9f0948045f99ce77ba80680769751512c829142008ed9ba507d1b",
+  "key": "XQ1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:25+00:00",
+  "usage": {}
+}

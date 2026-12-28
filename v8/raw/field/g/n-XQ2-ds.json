@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":9,\"c\":18,\"w\":\"计算准确，但未说明样本期一致性对结论的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "4bef566546a06cedd00ca7aefcc1a042a433808845a88575b91b1270993a452b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:50+00:00",
+  "finish": "stop",
+  "hash": "c6efd25297f773909e9f6b600176f8cae8a3daa5bc23f83a92203f88c7aecd9a",
+  "key": "n-XQ2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:22:48+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 1886,
+    "total_tokens": 1953
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出成本上升与换手下降的组合情景，提供更具体的条件推导与检验，增强分析可信度。\"}",
+  "answer_sha": "75e781c2279d492af6c524f192333047e2f52b5e65642f3d343960b9e8067187",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:23+00:00",
+  "finish": "stop",
+  "hash": "59f8cdb763da20afc028b982e23eb42f111933ebc70ce00eb62b311cc48e8e45",
+  "key": "PS1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:21+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 725,
+    "total_tokens": 763
+  }
+}

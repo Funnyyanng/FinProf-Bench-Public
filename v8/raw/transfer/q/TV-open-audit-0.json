@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出应按类别分别查到账，更准确反映实收情况，避免因到款速度影响结论。\"}",
+  "answer_sha": "34eb4a98896193b4e9515f2d1ca8597ca3c39e3620e22bf41dc6a4c03e3ac79f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:49+00:00",
+  "finish": "stop",
+  "hash": "1542e8e8f4b6616c2a1863482ec2324fc1320b1d357e516dfb6e9cde9cd5700d",
+  "key": "TV-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 495,
+    "total_tokens": 531
+  }
+}

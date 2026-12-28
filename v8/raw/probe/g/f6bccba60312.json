@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[4],\"why\":\"原文明确写出了调整后Rank IC绝对值相对调整前减少的百分点数。\"}",
+  "answer_sha": "5bd3b37f3c6ef47b48f5dcd6786f0536aa04c02348eb1ff2a3a69b5eed092de3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:39+00:00",
+  "finish": "stop",
+  "hash": "750d5cd112e5629b988074a2a1c500e1231ac2c83bf6786a0ff40b8b77189192",
+  "key": "f6bccba60312",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:09:38+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 498,
+    "total_tokens": 525
+  }
+}

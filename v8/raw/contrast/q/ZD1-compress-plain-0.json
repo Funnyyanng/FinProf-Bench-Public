@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲明确指出套保量不足导致方向风险，且基差变动影响已套部分，分析更深入严谨。\"}",
+  "answer_sha": "244bb8f6d9c53b95bc8f3698c05b6adc268254b23db55ce7baea915e3f248bd0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:02+00:00",
+  "finish": "stop",
+  "hash": "d1682e632fcfd0c70dd593ed5e0af57ad0f991100ebb0536f993ceaf6e34f264",
+  "key": "ZD1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:00+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 700,
+    "total_tokens": 737
+  }
+}

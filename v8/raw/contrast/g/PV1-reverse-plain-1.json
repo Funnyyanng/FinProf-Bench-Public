@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿计算更贴合委托要求，乙稿分析偏离现金需求评估。\"}\n```",
+  "answer_sha": "df8bfe422a4a6b8a3bd5f68c93d025196ca9508a94d6f92bcadea80b7a58e0cd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:03+00:00",
+  "finish": "stop",
+  "hash": "fcadf372f2cf7f11de21b60b025e163de6c1faa5c9eb0049f17410b612970a62",
+  "key": "PV1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:02+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 578,
+    "total_tokens": 611
+  }
+}

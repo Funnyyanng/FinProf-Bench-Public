@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出上年动销反降，更直接反映渠道行为变化对需求判断的挑战。\"}\n```",
+  "answer_sha": "e85515c38b13bd2013dc3d67c3279174c848ffbbfcbf89bfa46ba7c6967cf76f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:54+00:00",
+  "finish": "stop",
+  "hash": "ccfceba347befc4eb63964a7fda6a7a7c5b684914643f3127c74f6a7f619e665",
+  "key": "PC1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:52+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 620,
+    "total_tokens": 657
+  }
+}

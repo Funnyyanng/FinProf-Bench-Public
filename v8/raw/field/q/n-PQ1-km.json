@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 9,\n  \"b\": 24,\n  \"c\": 37,\n  \"w\": \"稿件通过复算链明确说明了账面净超额的计算过程，但未提供足够证据排除前视问题。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "e67c80e855d165c86cbdb5bf2dbe3d77f47c3285ea22ace66bc06c9bb85cd6bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:00+00:00",
+  "finish": "stop",
+  "hash": "70a788c684afdf6174799303a7bf7ca8ab945a9788899d492d25d47eddb2cd45",
+  "key": "n-PQ1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:55+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1943,
+    "total_tokens": 2062
+  }
+}

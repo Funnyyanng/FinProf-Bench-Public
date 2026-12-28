@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":3,\"a\":3,\"b\":3,\"c\":0,\"w\":\"稿件说明了新线认证时间对全年交付的影响，但未提供具体检验方法或反例。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "cf525ccd7a279b74e6a0e90189aaea326231ad7e05eb9f0415b7bed5424898ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:30+00:00",
+  "finish": "stop",
+  "hash": "3496dd0e0231d042b9165746ea0f075e721c58c9048aad4492ccfc9e9c187ff3",
+  "key": "PI1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:27+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 930,
+    "total_tokens": 1002
+  }
+}

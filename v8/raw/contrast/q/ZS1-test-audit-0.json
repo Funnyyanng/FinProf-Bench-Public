@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出根据实盘冲击账单调整准入决策，提供实际操作依据，增强分析可信度。\"}",
+  "answer_sha": "592f862b4125075037e9739fc05f44b6125ac780e44170a723ec7bf8da4706f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:23+00:00",
+  "finish": "stop",
+  "hash": "7da949e264d53235bf0a860da131fc0bf4a4ecb2c91ac2850b5251ce67ab9599",
+  "key": "ZS1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:22+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 694,
+    "total_tokens": 728
+  }
+}

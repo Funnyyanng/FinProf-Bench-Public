@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲复算成交/持仓并得出2.13倍，补充了周转代理证据；乙仅复述团队已定的开平标记与上日持仓复核方案。\"}\n",
+  "answer_sha": "941fdf9b60c9edd9523d3caae93ece42b3742f41a669908d48acab01e8bd21de",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:17+00:00",
+  "finish": "completed",
+  "hash": "e0d763b85f95c86aeea6b2bd0304dfceef037cb8f223040107252bfe0f428054",
+  "key": "XD1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:05+00:00",
+  "usage": {}
+}

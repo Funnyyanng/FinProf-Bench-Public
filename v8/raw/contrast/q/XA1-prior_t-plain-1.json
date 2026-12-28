@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接针对专业核对点，提出具体核查路径，更具操作性和针对性。\"}",
+  "answer_sha": "27ff3d6107ad4e835bd0f248a5797bd3115351423ad44352411e7f80242a6388",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:11+00:00",
+  "finish": "stop",
+  "hash": "15a9f1e80982840cec314c1a0b8c4101671621afe65588b4dcd61e80d9fc11db",
+  "key": "XA1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:09+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 538,
+    "total_tokens": 568
+  }
+}

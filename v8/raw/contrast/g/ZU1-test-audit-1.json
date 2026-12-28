@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出可检验渠道吸金判断的新机制\"}\n```",
+  "answer_sha": "b42a9925395d9cbbfdae4701b77bbd2590a2b1f68fd17dae3d185e8b5168eca8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:02+00:00",
+  "finish": "stop",
+  "hash": "1cdcbf0b78542feacba0266c3e35345d280a1efc9eb5c8df7b9e8133262a4c68",
+  "key": "ZU1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:01+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 612,
+    "total_tokens": 639
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿条件推导更具体，降本8亿净现值转正8亿，乙稿转正2亿，更易判断行动\"}\n```",
+  "answer_sha": "080aaad42f0fc79fd02e88088cf4dcaa9b90e6236231596d94ded55c8b3e1eb3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:35+00:00",
+  "finish": "stop",
+  "hash": "54313c87e986e846ba0db6b04aafb988917eb0af2779099b391df637b9fee035",
+  "key": "ZA1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:33+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 660,
+    "total_tokens": 707
+  }
+}

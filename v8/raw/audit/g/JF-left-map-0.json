@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":1,\"u\":\"001\",\"v\":\"100\",\"pick\":\"乙\",\"line\":0,\"why\":\"解释2、3的信号均不出现，无法区分\"}\n```",
+  "answer_sha": "4ab2c1999dcdb702a33985f71ffec605435ddc30c92ab810082f087d3315d661",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:38+00:00",
+  "finish": "stop",
+  "hash": "aa80045cfd2b575d0b12a930371e422cc5f046987fe7cfdceab4524fc24b7065",
+  "key": "JF-left-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:36+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 540,
+    "total_tokens": 581
+  }
+}

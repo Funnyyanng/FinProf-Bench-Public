@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6],\"why\":\"候选句6明确指出根据S2，当周供给较上周回升0.01个百分点，反推上周约为50.15%，符合题目要求的反推前一周供给指数的计算逻辑。\"}",
+  "answer_sha": "9b8c84e288881af8a3ebdc2f7e82ad40f5e1f6f7c118dca660cd4bee8de8e128",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:45+00:00",
+  "finish": "stop",
+  "hash": "bdc57c378c95ff504865da55cd4e1d3d29844fc4d7a7b18724808157ac71ad76",
+  "key": "2c0f889c154a",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:43+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 813,
+    "total_tokens": 866
+  }
+}

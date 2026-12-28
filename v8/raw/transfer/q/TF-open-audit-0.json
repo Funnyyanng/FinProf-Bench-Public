@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出费用空间不足，质疑是否能省4万元，更符合全成本约束的核对点要求。\"}",
+  "answer_sha": "021306d126be1cffc5d4bb17959df49760381dfe86ed572cf33e236c4543bd19",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:51+00:00",
+  "finish": "stop",
+  "hash": "44b36b10b0a5dcc864fe8c93be2cc39edbc8dcf310a9d8b2b2f6c1b50c0f89f0",
+  "key": "TF-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:00:49+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 490,
+    "total_tokens": 526
+  }
+}

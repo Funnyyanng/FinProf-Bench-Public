@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲对协同价值的压力检验要求更保守，结论更审慎可信。\"}\n```",
+  "answer_sha": "98999d18a578f653da86989bc0b49ac146034665089a89ea3a63cfb684ed54eb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:52+00:00",
+  "finish": "stop",
+  "hash": "83b34804011bcc881f972e9c1d7a268e54135d33f3cfe123c9a640049ce54c39",
+  "key": "PA1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:48:49+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 670,
+    "total_tokens": 703
+  }
+}

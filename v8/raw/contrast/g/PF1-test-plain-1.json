@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出银行放款时间表假设，更具体地分析了续贷对兑付的直接影响，增强了分析可信度。\"}",
+  "answer_sha": "bdd1f1a5ab1f46a4041793a1bcc2a89515fc7a9cbb51f07ed49446dcef5dc8cd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:17+00:00",
+  "finish": "stop",
+  "hash": "62f0e07e8652e508d4fa851aec36871a5fa443dbf0d520cb3efb48cc70abac8e",
+  "key": "PF1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:16+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 654,
+    "total_tokens": 694
+  }
+}

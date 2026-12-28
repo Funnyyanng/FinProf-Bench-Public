@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少2025年第三季度冲回贡献的具体数值，无法计算改善幅度。\"}",
+  "answer_sha": "556b229a80df82a4e98f39f8ab94780ce2bb176ebf2b98eab44ad605880cfc8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:11+00:00",
+  "finish": "stop",
+  "hash": "08c25b43746c913928701ba901f2defdb8a11c334d4418fb1125a112e4d5ba29",
+  "key": "NC-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:09+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 346,
+    "total_tokens": 372
+  }
+}

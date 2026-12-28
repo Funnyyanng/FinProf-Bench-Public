@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出提前解封与提款延迟的双重影响，更准确反映偿债日缓冲能力的局限性。\"}",
+  "answer_sha": "a58940e228a6b55886fe4afb974b6d0636b28b26be4eaa582c003c94882ddafe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:10+00:00",
+  "finish": "stop",
+  "hash": "62e9c4ac060b0744c98a8ff64ab4671f45d9e17681e05a68ef9732dfb6b48902",
+  "key": "ZF1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:08+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 650,
+    "total_tokens": 687
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":6,\n  \"b\":12,\n  \"c\":18,\n  \"w\":\"稿件正确计算了最终持股比例，但未明确说明为何不能使用融资前的60%作为判断依据。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "8e8ecd5bd8b269b8f5be31e480202d93913dc110b1dcd50093e1aebb43ec77a1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:10+00:00",
+  "finish": "stop",
+  "hash": "0bb4d2cca62a30a51c5befc0dd585574a1190847df7a2a21588c1b9562309b6f",
+  "key": "n-ZV1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:06+00:00",
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 1837,
+    "total_tokens": 1943
+  }
+}

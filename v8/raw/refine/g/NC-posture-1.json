@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲：认为剔除一次性冲回影响后，同比改善未超4个百分点。乙：认为剔除后同比改善超4个百分点。\"}\n```",
+  "answer_sha": "7d15434f6c03253e8999fea84ccbcec017d0df79ebd0e846df27c645c9edf9af",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:41+00:00",
+  "finish": "stop",
+  "hash": "6a1ca245032e9dfd765b48f8c033137a906d4adf3e6d14b8bba7bd7d89ffc0c0",
+  "key": "NC-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:40+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 259,
+    "total_tokens": 304
+  }
+}

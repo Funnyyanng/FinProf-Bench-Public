@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"数量指数计算基于出口额与价格指数，但未说明是否考虑权重变化。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "d93ca5bc06062b311ff2bb5b2068ec897f74b501c0367277c3946e6f6f2f6d02",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:02+00:00",
+  "finish": "stop",
+  "hash": "df65387970a084a353cbe639a9c678d2cf362629757cb069c1bddd733be503c8",
+  "key": "ZM1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:51:59+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 933,
+    "total_tokens": 1001
+  }
+}

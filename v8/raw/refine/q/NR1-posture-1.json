@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为现金流足够覆盖分配额；乙认为需核清实际划转金额后才能认定是否足够。\"}",
+  "answer_sha": "301fdd886c6cc9b7fb7a45ade1dc286921cd6bfb73c31b17772a6947047cf387",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:35+00:00",
+  "finish": "stop",
+  "hash": "c674a535625ff1e203336e7d7a1fcf47140a26c3965c4a9ae38dc661a2e45cf3",
+  "key": "NR1-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:32+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 285,
+    "total_tokens": 320
+  }
+}

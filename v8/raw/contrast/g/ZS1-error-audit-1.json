@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿的22基点成本测算使净超额达0.54个百分点，乙稿为0.74个百分点，甲稿分析更保守可信。\"}\n```",
+  "answer_sha": "2506f549462a86f41f68423d3e35c8d555361e0f949e011de53faf9ec4efd0f5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:32+00:00",
+  "finish": "stop",
+  "hash": "8d0842ab44d378307e0f1051bd9d6a9e6cf5246d2746940ba2ca11e619cbde38",
+  "key": "ZS1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:31+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 673,
+    "total_tokens": 722
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法排除实盘撤单计入成交的可能。\"}",
+  "answer_sha": "82e69b5d0ab22fd73946e35bd6ec650a613a765cfb28fedba3f49a21373ab550",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:01+00:00",
+  "finish": "stop",
+  "hash": "33e7a9fcd5baa42146accdec7312e4ad392f9d00102af986926f34c10288eacd",
+  "key": "JQ-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:59+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 570,
+    "total_tokens": 605
+  }
+}

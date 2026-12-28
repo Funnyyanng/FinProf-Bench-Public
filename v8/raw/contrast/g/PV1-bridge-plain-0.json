@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出压力检验更具体，考虑了七月支出和投资款到账时间，更贴近实际风险\"}\n```",
+  "answer_sha": "c9c259e058acf977fdebf4c2ae75aa8851110a618d1ccd2003b466129c8d5342",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:57+00:00",
+  "finish": "stop",
+  "hash": "71a32ea341a363ff7b78f52070388bf7e6b1d30b350f30d97d61a6dccf98a928",
+  "key": "PV1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 648,
+    "total_tokens": 687
+  }
+}

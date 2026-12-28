@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿考虑了更正对初选信号的否定\"}",
+  "answer_sha": "7270f7467cd5008fd0f676eacc80450d2998f653240abcac2103134f9a996655",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:05+00:00",
+  "finish": "stop",
+  "hash": "12752a5ce4f460363a325f922da33c9ea2418df793dcfec3d5cacdb97a29a567",
+  "key": "TQ-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:05:04+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 444,
+    "total_tokens": 468
+  }
+}

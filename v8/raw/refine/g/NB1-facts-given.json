@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"利率变动在年初落地，但未说明年初净利息收入是否因利率变动而上升或下降。\"}\n```",
+  "answer_sha": "bee237c0b3daccb0e1ca344d85231fdd3a44271940b1745e3b2dd71d2bf0d3ba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:06+00:00",
+  "finish": "stop",
+  "hash": "ae4978a12c2aa26d44bdc09200d464638703c153fe07e4881b8a05bd2e01dabc",
+  "key": "NB1-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:05+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 276,
+    "total_tokens": 311
+  }
+}

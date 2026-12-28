@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件明确区分了成交与持仓数据，指出成交是持仓的倍数关系，但未进一步分析风险敞口的差异。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":2,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "d9ea0db8acd8b9eabc1f0e59f76e37f9947ab1f9eec06e5fc1a0bdefb6e7b7da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:13+00:00",
+  "finish": "stop",
+  "hash": "e11fd361aa734d6565772b7f2d878c57bb167b12aaf2c2118f41fd23429588f6",
+  "key": "XD1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:10+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 840,
+    "total_tokens": 918
+  }
+}

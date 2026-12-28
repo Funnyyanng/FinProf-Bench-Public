@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙计入20%补偿后覆盖率降至113.6%，可推翻事件；甲将额度降至7亿元后仍为117%，不能翻转。\"}\n",
+  "answer_sha": "fde3414aea61865308e8b5653bb257e4d6c0f4a285d56fa2a827f11a1d37cb69",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:04+00:00",
+  "finish": "completed",
+  "hash": "6c88d8c5ed13b48e19e4e0971e30a93d9237642c1e371233cf500f735f114cb5",
+  "key": "LF-west-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:09:54+00:00",
+  "usage": {}
+}

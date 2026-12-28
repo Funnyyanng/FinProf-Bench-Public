@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出数量增加约2.86%，与甲的3.57%存在计算差异，更准确反映价格变化对数量的影响。\"}",
+  "answer_sha": "9525850ae48b5fad48e917dc9cf89a4dbcc63b3b36e78cc2ad624d77191430d3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:01+00:00",
+  "finish": "stop",
+  "hash": "a8b8b8bded7be77a441c8ae790f0f541135746bc401171d3e4d622fc414bfe81",
+  "key": "ZM1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:59+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 707,
+    "total_tokens": 750
+  }
+}

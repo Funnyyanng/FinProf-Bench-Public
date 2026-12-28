@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出反向动销的假设条件推导，乙未提供\"}\n```",
+  "answer_sha": "61376d24757b11decde44cec24161888c509592e40381bd6a12657886c8db09d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:13+00:00",
+  "finish": "stop",
+  "hash": "149a2341764a89985efb608dac575b37f427f98541721bd0993d5c7a48fc7ed1",
+  "key": "PC1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:11+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 652,
+    "total_tokens": 682
+  }
+}

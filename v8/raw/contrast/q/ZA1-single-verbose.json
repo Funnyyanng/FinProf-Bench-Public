@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件未提供直接支持结论的新增分析，仅提出建议性流程。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "a0ec3fa96bc786526cedc5f49134331d02b518167059ee82ba7a9d4b14dfecce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:06+00:00",
+  "finish": "stop",
+  "hash": "4db490781df1122b70f5f14c6ae2a7e3bbf4f4928f8fb8a4e9344aa38b07c07b",
+  "key": "ZA1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:03+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 911,
+    "total_tokens": 977
+  }
+}

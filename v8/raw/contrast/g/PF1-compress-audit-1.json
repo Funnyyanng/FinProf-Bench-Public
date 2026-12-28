@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿提出假设检验，更具体地说明条件变化对行动的影响\"}\n```",
+  "answer_sha": "2d504882951d1eb199fa628b1e4209edc32f6bd6f3dc09bae7f828ce69e11186",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:47+00:00",
+  "finish": "stop",
+  "hash": "72fa77a278b927a35e9b18a997a9008f557c70e213392ae5f280b6e44a4dba39",
+  "key": "PF1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:46+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 627,
+    "total_tokens": 659
+  }
+}

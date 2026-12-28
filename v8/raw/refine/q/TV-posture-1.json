@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"缺\",\"b\":\"是\",\"why\":\"甲指出需按类别分别查到账且到账速度影响结果，未明确条件是否成立；乙计算显示股权类约为创投类的1.53倍，认为条件成立。\"}",
+  "answer_sha": "e1d83919c619c594fc7e98d1feffddbfb14187d6242f0078d3d6e2877ed3a830",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:30+00:00",
+  "finish": "stop",
+  "hash": "7d8d34044021df65a8c2daa6122c2105a52e4f3db52c8b864c8c440c64030844",
+  "key": "TV-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:28+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 305,
+    "total_tokens": 356
+  }
+}

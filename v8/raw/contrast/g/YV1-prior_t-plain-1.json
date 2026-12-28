@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过假设分析，更直接地检验了募资额与基金数量的反向关系，补足团队对募资变化的判断。\"}\n```",
+  "answer_sha": "cf8a1212b8e6dcac07ffbe27b48588e61ae665daef91daa98ab41c9ffd2ea6ef",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:20+00:00",
+  "finish": "stop",
+  "hash": "e0eb857b56e10e154b513a3af8668c07bfaaba9ed2d332fa5ff4384759e25ce1",
+  "key": "YV1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:19+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 536,
+    "total_tokens": 582
+  }
+}

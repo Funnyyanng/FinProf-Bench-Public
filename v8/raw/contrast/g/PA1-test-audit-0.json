@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出根据订单增量现金流调整价格或付款方式，乙未提出此检验条件。\"}\n```",
+  "answer_sha": "4ea790ab0d58f5de12862b3fe1de411b21e5bfe5539e92c4d31baacf91e2970e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:51+00:00",
+  "finish": "stop",
+  "hash": "040978f72fb88aac9a344a7df8ee5538af042d18c7e4ca4b6ab984b6d5a494ac",
+  "key": "PA1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:50+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 645,
+    "total_tokens": 681
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供降低换手对准入问题的直接影响分析，无法直接评估其有效性。\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "7515d3e5dfae3fd653218abf688d328d7ce5463090fc1c438d868f34561b5f05",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:01+00:00",
+  "finish": "stop",
+  "hash": "68f1a87d9c3f7eeaf4259ed63255da0e687cd2d0eae079f5b8748303ec1e21d7",
+  "key": "PS1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:59+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 863,
+    "total_tokens": 936
+  }
+}

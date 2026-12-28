@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":22,\"c\":30,\"w\":\"Rank IC绝对值相对降幅高于多空收益相对降幅，提示收益可能受空头端驱动，而非全截面线性预测能力\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "18f2ecf4f76ffcf8a1f601ab4d81ddd26fd9b6d7ca8342a5233056204a3bbc72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:09+00:00",
+  "finish": "stop",
+  "hash": "36d9119207034714460347907a6e324379709b133994d53da941d55e7cc62203",
+  "key": "n-XQ2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:40:07+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 1894,
+    "total_tokens": 1976
+  }
+}

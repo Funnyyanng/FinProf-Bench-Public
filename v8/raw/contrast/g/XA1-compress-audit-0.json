@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出外部股东分享收益会稀释经济权益，乙未明确此点\"}\n```",
+  "answer_sha": "f51a8703cc239363cd675864ecdf83b82682cd74d51ba11d9270d0ee0144b8cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:58+00:00",
+  "finish": "stop",
+  "hash": "7106a63966e26196bbb7dab753d3fd3757879f72807781480f0dce2f8daaaaac",
+  "key": "XA1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:57+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 558,
+    "total_tokens": 591
+  }
+}

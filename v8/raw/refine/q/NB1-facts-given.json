@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"材料未明确利率变动生效时间，无法判断是否影响净利息收入。\"}",
+  "answer_sha": "c227039a99f806f49ab2718a7aaf805a4f576416fa566f42ca4dcf212b9ee2c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:25+00:00",
+  "finish": "stop",
+  "hash": "ae4978a12c2aa26d44bdc09200d464638703c153fe07e4881b8a05bd2e01dabc",
+  "key": "NB1-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:24+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 300,
+    "total_tokens": 324
+  }
+}

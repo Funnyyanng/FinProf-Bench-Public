@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"三月末余45万元，四月余10万元，五月转负，六月交割前累计缺60万元的计算支持了结论，但未明确设备款延期对现金流的影响.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "b629162dba1b8ac3921af69e1cd03b67838b169f4f9231d35b1501a1c662aa39",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:01+00:00",
+  "finish": "stop",
+  "hash": "3ef2759197e2436ea5bdfb11c01f4042e5aa9e9927ede97445596bc24d5ff451",
+  "key": "PV1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:57+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 883,
+    "total_tokens": 975
+  }
+}

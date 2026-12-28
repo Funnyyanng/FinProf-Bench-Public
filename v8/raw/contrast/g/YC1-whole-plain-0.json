@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":27,\"why\":\"甲稿更深入分析跨期调整对结果的潜在影响\"}",
+  "answer_sha": "c8ca174d4212cc4365d038fc87044bfff9016c69eef29a1933ce97d2694a185f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:56+00:00",
+  "finish": "stop",
+  "hash": "f60b6b9966423a00d6078105f60067b67aeaab6f160871a40fc00783a5cf2a6b",
+  "key": "YC1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:55+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 3337,
+    "total_tokens": 3362
+  }
+}

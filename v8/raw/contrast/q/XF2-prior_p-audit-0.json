@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设检验说明规模变化仍无法改变小型化趋势，提供新机制分析。\"}",
+  "answer_sha": "ca3a1d76e67daa37d86e90db1d03b27ded49a26b7cd18dd853b7a347df4c64d6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:58+00:00",
+  "finish": "stop",
+  "hash": "b40c8ebc2781abfd4040fc64624a7e2aadebed5bb27fc42d9b092cdc39451341",
+  "key": "XF2-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:56+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 541,
+    "total_tokens": 572
+  }
+}

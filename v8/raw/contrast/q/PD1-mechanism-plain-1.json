@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿更准确指出备用金限制对头寸规模的影响，且未混淆基差变化与现货价格波动对最终抵消的影响。\"}",
+  "answer_sha": "3fe4fb2a8d57a1d2d7e3ee1763142eac43346c784f6bf0dd178daf49cafe4867",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:03+00:00",
+  "finish": "stop",
+  "hash": "a6a97207afbe63d958db8058b7ba117b7a0316538883a272f4918c34a0249e7a",
+  "key": "PD1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:01+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 722,
+    "total_tokens": 764
+  }
+}

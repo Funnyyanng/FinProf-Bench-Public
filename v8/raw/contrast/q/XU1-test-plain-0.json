@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙通过核查互斥分类的份额变动，更严谨地验证了资金流向的合理性，避免了误判。\"}",
+  "answer_sha": "fec811e65ac5b1f2a3104b9a719ea8e5996cdd0d06527efec8b12e8738b91406",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:11+00:00",
+  "finish": "stop",
+  "hash": "6d097bc9168dd99d648400fb6cd9fc15328b3769619e7c1f7599905b8945184b",
+  "key": "XU1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 640,
+    "total_tokens": 677
+  }
+}

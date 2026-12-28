@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算推导出净赎回额，并利用反例说明规模信号依赖性，但未提供具体数据支持反例结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "359d50dffe293ef8ba0e9a7f9fa14a855e897e4daa7ecfbde33e82b7116c63f3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:52+00:00",
+  "finish": "stop",
+  "hash": "47f62a3fc83ad440cd13b3e36084ed178b370ebc78025b1ed76f40e568fe9673",
+  "key": "ZU1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:48:47+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 845,
+    "total_tokens": 929
+  }
+}

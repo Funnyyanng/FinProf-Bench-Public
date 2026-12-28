@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出单位指标断定总量下降的逻辑错误，乙未明确指出单位强度与绝对排放的分解关系\"}",
+  "answer_sha": "2a8dc2b1d4a2ea0642438d1ee9942c168a1bbd42f55dfb6840b14c250364c3b3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:31+00:00",
+  "finish": "stop",
+  "hash": "74910357542b0918b056cbe58a975cef295ed4b1cc53aaafee7d7048b177172a",
+  "key": "NG2-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:30+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 431,
+    "total_tokens": 467
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"数量指数计算基于出口额与价格指数，但未说明是否考虑了价格变动对需求的替代效应\",\"f\":1,\"r\":{\"机制\":1,\"推理\":2,\"证据\":2,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "227314c6c00e0947797b26346e97ec9ff3a7a54696d443208b47abd51595c409",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:43+00:00",
+  "finish": "stop",
+  "hash": "06eee02822424d94d4e27a70c109e1b3bdd28dcf0e8886f71e71e103cc7678dc",
+  "key": "ZM1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:40+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 904,
+    "total_tokens": 977
+  }
+}

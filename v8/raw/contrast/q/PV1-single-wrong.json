@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"稿件通过假设和条件说明了融资到账时间与现金流缺口的关系，但未提供反证或后续核查依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "3f058e8d26b558744be5d5c00f9b750240cccbc4f13125ca276f97f42eb9761f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:48+00:00",
+  "finish": "stop",
+  "hash": "3ed54e50a784621d59efada49bfe432534d7710a11c444777beca6e6fa454147",
+  "key": "PV1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:45+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 939,
+    "total_tokens": 1014
+  }
+}

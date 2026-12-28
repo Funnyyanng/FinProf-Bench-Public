@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出更高整合成本下所需协同比例，更深入分析报价压力\"}\n```",
+  "answer_sha": "91fd145bb88adddfc0aa427e1c96654796175b230a99986994cace06f910865e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:40+00:00",
+  "finish": "stop",
+  "hash": "00ff261452d003eda944dbb82b232c3e76a895f2a60229a32fed79c8eac33b37",
+  "key": "PA1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:39+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 669,
+    "total_tokens": 701
+  }
+}

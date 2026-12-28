@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲从备用金角度分析头寸匹配性，更直接回应委托需求。\"}\n```",
+  "answer_sha": "1c2c616c880acf3aeff5a6223bd803dea3bcf7b8235473b3d957f5090b7c986c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:25+00:00",
+  "finish": "stop",
+  "hash": "012666fc7059978246d5bb285c67c9171f93b47189684969cc079f8d899c7d14",
+  "key": "PD1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:24+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 526,
+    "total_tokens": 560
+  }
+}

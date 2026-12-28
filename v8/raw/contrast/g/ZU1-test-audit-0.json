@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用实际申赎数据验证渠道吸金判断，乙未提出验证方法。\"}\n```",
+  "answer_sha": "c535a56c81596e7fe1cd0f9c7f64ad8fe03ae37b81481eebefe9a649a52b5adc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:46+00:00",
+  "finish": "stop",
+  "hash": "f52cb9aeb867448ae5308dddfaad4caef0aef100fe9e829af3ee7b5ad057b71d",
+  "key": "ZU1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:44+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 612,
+    "total_tokens": 648
+  }
+}

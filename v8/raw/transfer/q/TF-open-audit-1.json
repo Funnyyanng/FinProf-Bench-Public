@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出5基点差额对应5万元节省，甲未明确计算方式与节省金额关联\"}",
+  "answer_sha": "b3452a876433c63882dd809751a69a6de80d0b550fcab30611bcacbf25182cb8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:48+00:00",
+  "finish": "stop",
+  "hash": "04c8db7ebd7e7aa323c73d38bce2678f09d6ff7968924a8e968556950de47426",
+  "key": "TF-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:46+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 490,
+    "total_tokens": 524
+  }
+}

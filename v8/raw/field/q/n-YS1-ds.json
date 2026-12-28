@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":1,\"c\":1,\"w\":\"稿件正确计算了超额收益，但未提供成分重叠度数据，无法验证替代解释。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "b9611cda1fb6b0da72056671f6a6692e3d5b628f67b9fae71595448a6f9837b7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:26+00:00",
+  "finish": "stop",
+  "hash": "ec34dcbc2ec69d196958b2ba2da75918498f7031b9253679119b426864529b76",
+  "key": "n-YS1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:23+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 2216,
+    "total_tokens": 2287
+  }
+}

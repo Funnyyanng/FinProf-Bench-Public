@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"检验2能区分行权日提前与风险系统改用，检验1不能区分\"}\n```",
+  "answer_sha": "8772493268821495d66ae0d429c1e72dafc6c4d5dadf47f62927b1913439a6ce",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:11:37+00:00",
+  "finish": "stop",
+  "hash": "610e6a1793179ae2cfdca1acfd5cae0210aa4d033bc1c6863510001b7de28558",
+  "key": "JF-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:11:34+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 525,
+    "total_tokens": 560
+  }
+}

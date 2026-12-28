@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[11],\"why\":\"句子明确指出前三季扣非归母净利润与同期归母净利润相差约3.11亿元，符合所问的量化推论。\"}",
+  "answer_sha": "faedc3e8e4ab15a3fdff206f3f8ba1302395c3fc37fb5ffa4db142391f7aecd7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:11+00:00",
+  "finish": "stop",
+  "hash": "b4864233509ea641eea5176832da3ba2bbd885de6367c6474027d203d5c8da95",
+  "key": "7eca2e5a9f89",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:09+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 836,
+    "total_tokens": 876
+  }
+}

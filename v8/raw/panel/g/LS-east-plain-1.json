@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"核查业绩预告兑现能直接改变净超额结论。\"}\n```",
+  "answer_sha": "c40357a926b5a87813a4ff9b65f4c8506014bc0d531e09d25f939a9444a25e0c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:12+00:00",
+  "finish": "stop",
+  "hash": "2e8dae0b4a8d140cc8c1707fa5c58bc92df94f70af58f309e6a28b520985f6b8",
+  "key": "LS-east-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:08:11+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 435,
+    "total_tokens": 463
+  }
+}

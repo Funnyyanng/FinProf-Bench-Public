@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":22,\"c\":23,\"w\":\"计算准确，但假设情景二可能改变结论，触发条件明确\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "097b610bb0ca3ce5e215b45ce27de1d0b9af4ea5cb6a12acd1647d17cc5a6e18",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:03+00:00",
+  "finish": "stop",
+  "hash": "ef72dbc136f56111c73c76290e3fe1edd732022fa7fe40d91997468319b2b3d6",
+  "key": "n-YC1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:32:01+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1653,
+    "total_tokens": 1722
+  }
+}

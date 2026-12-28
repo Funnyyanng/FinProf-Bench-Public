@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出基数不同导致差额方向不确定，甲未充分说明此关键条件。\"}",
+  "answer_sha": "7cad50082df7d3209bf7382b5ea35ac16f997d8241aa0e570b0c9509c1fd86cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:57+00:00",
+  "finish": "stop",
+  "hash": "b828e86c496e992b61c1a1d0161928c0a51802cd5763209c560f1dddd684c0be",
+  "key": "YM1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:56+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 636,
+    "total_tokens": 667
+  }
+}

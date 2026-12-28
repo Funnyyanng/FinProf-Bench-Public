@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以明确假设计算成本差3个百分点时优化版净收益反低0.63个百分点，直接检验成本排序反转；甲仅复述毛收益排序。\"}\n",
+  "answer_sha": "3c4751fcb3d2154c4de954aa6e15c14fa1614f7649cd28a243524c97eb814cf9",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:25+00:00",
+  "finish": "completed",
+  "hash": "652577ac324d9fd15fbeae7f8e552d94ebece99fbda63dc4e718056fa2944185",
+  "key": "XQ1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:17+00:00",
+  "usage": {}
+}

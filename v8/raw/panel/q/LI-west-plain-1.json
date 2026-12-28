@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出北线投料转化率直接影响库存，能单独改变结论，而甲未明确转化率对库存的影响机制。\"}",
+  "answer_sha": "706ee0083c4e9f7cab73fcb57708a63289c0fc01b2809620edece88d8f5ee558",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:48+00:00",
+  "finish": "stop",
+  "hash": "1e475ae89018b17fe8ed4e0a2e463bce0a1d8cef560877d1481ed0fe2f1221c3",
+  "key": "LI-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:42:46+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 502,
+    "total_tokens": 541
+  }
+}

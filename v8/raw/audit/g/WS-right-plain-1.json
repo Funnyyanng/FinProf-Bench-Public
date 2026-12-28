@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分权重股拉升与成分更换。\"}\n```",
+  "answer_sha": "65c9fe9b930a72faece40564b2ca1fa1fcd59432adb24fb8a343f6b995bed998",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:18+00:00",
+  "finish": "stop",
+  "hash": "af04e5b5806bb98801999166a83fdcbe84add7eb3a0a52369bdf6efe7ec72d71",
+  "key": "WS-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:36:17+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 523,
+    "total_tokens": 552
+  }
+}

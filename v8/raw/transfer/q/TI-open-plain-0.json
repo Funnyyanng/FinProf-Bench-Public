@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需分层固定权重分析，避免面积结构变化误导结论，更符合专业核对点要求。\"}",
+  "answer_sha": "58c905daeba86aef7bc58ab543fc474522f243ed3e3435f100d8154d82d878fb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:58+00:00",
+  "finish": "stop",
+  "hash": "8fe67e9f482d751ea8ad78f20d11dd391fba039bc61b30078995816910fd40ac",
+  "key": "TI-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:55+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 462,
+    "total_tokens": 498
+  }
+}

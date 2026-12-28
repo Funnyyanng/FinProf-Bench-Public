@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲认为落后幅度已超出范围，乙指出需确认行业仓位和权重，信息不完整。\"}",
+  "answer_sha": "4ed716fb67f9fa7ac628f7683ec2600596fc4a43c1e6ff6fba0db254d3804fc0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:42+00:00",
+  "finish": "stop",
+  "hash": "59090925e5692aa4c87e61f3e403d2b1cda95e70c4b180855c575da1d2ddd6cf",
+  "key": "NI-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:40+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 286,
+    "total_tokens": 319
+  }
+}

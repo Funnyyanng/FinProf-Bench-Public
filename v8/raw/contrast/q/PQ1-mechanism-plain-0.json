@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿正确处理了信息可得性与交易时点的矛盾，符合委托要求的前视问题修正逻辑。\"}",
+  "answer_sha": "7e7d8f0cba4d44b6ed01ee16a56d5d3216158338495d11f27dc33568c78a05cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:09+00:00",
+  "finish": "stop",
+  "hash": "026442cab12fff20f7bc7afeff1d355c7003fa0da7323e2c41a43b445551e2bd",
+  "key": "PQ1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:07+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 702,
+    "total_tokens": 740
+  }
+}

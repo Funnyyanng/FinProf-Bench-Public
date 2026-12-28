@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":18,\"c\":22,\"w\":\"稿件通过倒推法计算上半年数据，但未说明为何选择该方法，且未验证数据是否一致。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "36e93cfdc8bcf715021783bee47f892e8a1e35ce067c4dd2454acbfd7a03c1e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:58+00:00",
+  "finish": "stop",
+  "hash": "ef72dbc136f56111c73c76290e3fe1edd732022fa7fe40d91997468319b2b3d6",
+  "key": "n-YC1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:55+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1814,
+    "total_tokens": 1890
+  }
+}

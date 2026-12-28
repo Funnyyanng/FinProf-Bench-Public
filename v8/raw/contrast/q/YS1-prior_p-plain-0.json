@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出结论依赖基准，且与团队现有分析衔接，凸显基准变化对风格判断的影响。\"}",
+  "answer_sha": "4ec6b67dd4107b3b62b2f4397195ed381a2435f9cb952a48c2e9de3b586c5832",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:18+00:00",
+  "finish": "stop",
+  "hash": "b66e52e6c13651861ebbeec8bbfe8bd4265ffa97166c4a8dfe77f1dae4453f6c",
+  "key": "YS1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:16+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 537,
+    "total_tokens": 571
+  }
+}

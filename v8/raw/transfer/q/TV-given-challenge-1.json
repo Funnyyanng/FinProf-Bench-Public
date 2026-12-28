@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲指出实收可能不足，乙直接推算出1.53倍，但无明确数据支持，两稿均缺乏充分依据。\"}",
+  "answer_sha": "e528dbd389afe4f58d79a82b18b2485c964143f9f51041f78677ae6e3bcbf84f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:53+00:00",
+  "finish": "stop",
+  "hash": "86e1f58ec12004253f834821171a896a546b4dd66c36bf8dc11d9442124e27a8",
+  "key": "TV-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:51+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 492,
+    "total_tokens": 535
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件未提供基期数据，无法计算绝对变化量，影响对收支缺口的识别能力。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "ccca8d99645f92e4dd5788bc2c3466d38b0c6f7cf5d30855ce6245696734e0f2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:25+00:00",
+  "finish": "stop",
+  "hash": "9481ac5f930b55b393d08e54a33f30aac18e05e06bbef773e1735830efd853b8",
+  "key": "YM1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:09:22+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 877,
+    "total_tokens": 948
+  }
+}

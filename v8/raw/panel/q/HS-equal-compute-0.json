@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":13.5,\"v\":14.6,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使波动代理值超15%，改变事件结论，甲路径未达门槛。\"}",
+  "answer_sha": "971ab54c783893d5563ec4122a61380f2faab1b69861bec96eca009040028b4e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:33+00:00",
+  "finish": "stop",
+  "hash": "a3cf9df839dd77c678c4def151cbb032dc4e5a3a5523e78bdcfc3dfd240bb636",
+  "key": "HS-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:01:31+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 472,
+    "total_tokens": 518
+  }
+}

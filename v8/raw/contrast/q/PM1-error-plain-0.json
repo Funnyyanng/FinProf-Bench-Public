@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出均值仍为9万人，更准确反映修订对观察名单的影响，甲误算为7万人。\"}",
+  "answer_sha": "74adc79493822a61dbaced24f0a1e43321b063e5db06571700f8b555fe547dfc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:42+00:00",
+  "finish": "stop",
+  "hash": "1b60b8ea57aa04a86c9dbcb79090a120cb495e0f4ebf3417e937a522ed23e4c7",
+  "key": "PM1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:40+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 739,
+    "total_tokens": 776
+  }
+}

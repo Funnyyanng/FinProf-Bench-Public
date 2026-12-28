@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需先查变动表才能判断，更符合专业核对点要求，分析更严谨。\"}",
+  "answer_sha": "ed3417185c59f49e6562ab67429ea71fd11ee9a92c3b8f9d0b66b31e8b248c3b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:39+00:00",
+  "finish": "stop",
+  "hash": "887d7d215ddc64725569935f19e212399a8f3289b2a75bd96ef97b9e757b33bd",
+  "key": "NI1-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:58:38+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 435,
+    "total_tokens": 469
+  }
+}

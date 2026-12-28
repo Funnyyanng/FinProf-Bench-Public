@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出结论依赖基准，甲未明确说明基准选择对结论的影响，分析深度不足。\"}",
+  "answer_sha": "2610a0bbfc9b2cacea25cd5d71784f16cf6b7f5f2b072e2fe963cec4575255f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:06+00:00",
+  "finish": "stop",
+  "hash": "e25f6ed03f69a5c3e14e30c42a7e39ab2608a80d30b6976a3bf89b524d6eba6a",
+  "key": "YS1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:04+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 666,
+    "total_tokens": 698
+  }
+}

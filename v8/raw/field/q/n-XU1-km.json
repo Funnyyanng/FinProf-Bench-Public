@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":15,\n  \"c\":27,\n  \"w\":\"稿件通过算术推导得出其余ETF净流入90亿元，逻辑清晰，但未说明具体分类数据，无法验证内部分化。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "f06cade3f354714afbbb62b7f3aea8be9f97712e893ba7cf8ee28d0da24b0b81",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:13+00:00",
+  "finish": "stop",
+  "hash": "13c6c7cfea8c166e63fc0c4e26aa5eebc0d37c3290bf35d28d9af22d4919d91c",
+  "key": "n-XU1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:08+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1809,
+    "total_tokens": 1926
+  }
+}

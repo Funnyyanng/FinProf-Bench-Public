@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出剔除最高值后均值转负，揭示样本外结果可能受个别月份影响，更具说服力。\"}",
+  "answer_sha": "f7d11ea944b404fde1dbf03e0010bb4db7e97b5c614b0cca7757346824443ea8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:23+00:00",
+  "finish": "stop",
+  "hash": "e7cd59be4e9d8f9fab4608a98e8ccef9f74f25225ae5fb159be5345eeeef720e",
+  "key": "ZQ1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:22+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 810,
+    "total_tokens": 848
+  }
+}

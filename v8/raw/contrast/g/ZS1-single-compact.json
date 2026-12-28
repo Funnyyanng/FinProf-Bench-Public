@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":0,\"c\":4,\"w\":\"句[3]给出不同佣金率下的超额收益计算，支持对执行成本敏感度的判断。句[4]提出检验高波动对收益的影响，但未说明如何区分高波动成因，限制结论的可靠性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "b17e778258d9e03511ee3b131bcd0aa733c249f95aa2a72685e85471c12806a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:42+00:00",
+  "finish": "stop",
+  "hash": "f6975353e2bb4ed7dab1380bc80667b99868e3b7c9fc264d1c6827f82555dd69",
+  "key": "ZS1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:37+00:00",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 827,
+    "total_tokens": 929
+  }
+}

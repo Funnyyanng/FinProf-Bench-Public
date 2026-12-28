@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出续贷意向书可能延迟到账，提出压力情景，更贴近委托要求的动态分析与风险评估。\"}",
+  "answer_sha": "6e6fbe988b35c562f04b934285d7aebfba68b41880798ce1a5b63c34db309c78",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:29+00:00",
+  "finish": "stop",
+  "hash": "b86bc3526daf4c2e564c2d5221c18f33785cc1c36945eaa41b4080a109e580cb",
+  "key": "PF1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:27+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 662,
+    "total_tokens": 699
+  }
+}

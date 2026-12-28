@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出认购调减额的八成影响本期资金，提供更具体的财务影响机制，改变结论的关键点更明确。\"}",
+  "answer_sha": "9b85e3460b38ed9d8e995a2ac340831f3e36835ef24387487639d2797d7e2e6b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:21+00:00",
+  "finish": "stop",
+  "hash": "100530258d987a60112318fcaf43c2d265fe7c615cd447969fd64bbd53f90b0e",
+  "key": "LV-west-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:15:19+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 481,
+    "total_tokens": 520
+  }
+}

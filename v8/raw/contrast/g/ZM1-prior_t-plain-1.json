@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出反向变化需查权重，更深入分析潜在矛盾\"}\n```",
+  "answer_sha": "a59e60d54897233b553ad5296416e48aeac7e79597166fca54be476f5363f5ac",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:48+00:00",
+  "finish": "stop",
+  "hash": "1bc734c0eb45e8e4c77c578b78971ac746a88c678caeefc4bed238b63d542bb7",
+  "key": "ZM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:47+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 508,
+    "total_tokens": 538
+  }
+}

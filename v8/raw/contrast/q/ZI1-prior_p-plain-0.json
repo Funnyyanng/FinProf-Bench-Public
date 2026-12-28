@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出合格产量不足时需保留外采，更符合实际约束条件，分析更严谨。\"}",
+  "answer_sha": "9eed4f583164b52188b09f1fc02baec6a4b5511ff7f3b5c581899761a2a7c078",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:21+00:00",
+  "finish": "stop",
+  "hash": "af685bf94dd19dac56092616490fe96e8d7c6232c88ff20ce73db092435524ff",
+  "key": "ZI1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:19+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 558,
+    "total_tokens": 591
+  }
+}

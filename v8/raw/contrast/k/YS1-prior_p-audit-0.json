@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲新增核查事前授权指数并据此否决的可执行检验；乙仅复述团队已掌握的0.97个百分点反转。\"}\n",
+  "answer_sha": "04181eb13829c2b7034acec58f9c0d5075853162bb8e57e5d226e51d73205f10",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:18+00:00",
+  "finish": "completed",
+  "hash": "f3ce409ba99af5e4798ef07e20ae2b256393afa03c96c888cbe327fbd6323192",
+  "key": "YS1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:09+00:00",
+  "usage": {}
+}

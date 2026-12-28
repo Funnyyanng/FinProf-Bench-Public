@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":23,\"c\":29,\"w\":\"复算链、口径假设与A/B判别边界完整，并给出数值更正后的反转及核查顺序；但仅有题内数据，未实际交叉验证，取整情景也只是示例。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "c1a846158d81ab4f51e0d6ee7eb92d27ff4690123ce26eeb4898d4f505ef4287",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:41:35+00:00",
+  "finish": "completed",
+  "hash": "d280dbd2bf08233816b18a68b727adfa204e7166d4c1af4866b6534df6e8e2da",
+  "key": "n-XU1-ds",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:40:35+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6, 14],\"why\":\"候选句6和14明确写出了科创50与红利指数的简单收益差为2.06个百分点。\"}",
+  "answer_sha": "8a081f5e8c9b75be68e2370213385aa0001b2c99d9c802843f78505deac339b4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:22+00:00",
+  "finish": "stop",
+  "hash": "0c5c3f03a6ac9542d65e4f7f266aab9eb71470f836f687e16a495e1947fa3238",
+  "key": "e7ddab113dc2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:06:21+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 546,
+    "total_tokens": 581
+  }
+}

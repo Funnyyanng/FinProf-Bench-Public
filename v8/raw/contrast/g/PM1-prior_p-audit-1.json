@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出触发观察后实时均值变化决定行动，乙仅说明单月修改不触发，甲更深入\"}\n```",
+  "answer_sha": "3606135ab25a1250771a1805bb3aee470305a2c2bbc724b1c578802354c207fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:42+00:00",
+  "finish": "stop",
+  "hash": "36501912f5df9ebbffffbc29bf2f36a6ee98bf12de23834edcf283336ece43f7",
+  "key": "PM1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:38+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 538,
+    "total_tokens": 578
+  }
+}

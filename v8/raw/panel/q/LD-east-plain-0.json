@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头规模与跌幅的组合对保护余额的影响，更贴近题设核心条件。\"}",
+  "answer_sha": "3bbe0fbca73b663061d0c44ecf4e851de2cee9b27375ef73c2bedbe24f49e768",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:20+00:00",
+  "finish": "stop",
+  "hash": "20e2979f186c096683a3957bf55f21926fcdc3d9b65e821a53e636c6c1e3a0b3",
+  "key": "LD-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:02:18+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 500,
+    "total_tokens": 534
+  }
+}

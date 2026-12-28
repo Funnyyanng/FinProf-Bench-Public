@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出费用现值高于10亿元需重新议价，与团队已知条件直接关联，提供可操作的决策依据。\"}",
+  "answer_sha": "f37b497f14e8cbdea8f90623a222f8701bb09f4b47fb70756bfb34bd00fefd03",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:59+00:00",
+  "finish": "stop",
+  "hash": "1951c3de4b493efee0fc99ed789b9698d98be915f7202415676d178dc93c9771",
+  "key": "ZA1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:58+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 553,
+    "total_tokens": 595
+  }
+}

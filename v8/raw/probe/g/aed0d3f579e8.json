@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[8,11],\"why\":\"原文明确写出了上季度重仓比例低于当季标准行业比例的百分点数。\"}",
+  "answer_sha": "d0457273e4990d70b5ef0eb76894bd9b5224c4fa82ae922bced642d3c6980163",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:11+00:00",
+  "finish": "stop",
+  "hash": "2d813116b4cbc31f231ef06b45535408f583b748e8e74189e106da890f610b90",
+  "key": "aed0d3f579e8",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:14:10+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 535,
+    "total_tokens": 565
+  }
+}

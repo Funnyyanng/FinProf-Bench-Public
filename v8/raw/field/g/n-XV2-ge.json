@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":18,\"c\":26,\"w\":\"计算依据明确，但未说明极端值对均值的影响限制结论可靠性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "8bb9a41431761359d3ade59350a5201552a7a81b5122375de2e10f979bc428cf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:27+00:00",
+  "finish": "stop",
+  "hash": "09bfde1009eb9cbc825bf65718dcdfe36b90a8c36f1c9425cc2b23a4dcbb268c",
+  "key": "n-XV2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:25+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1826,
+    "total_tokens": 1896
+  }
+}

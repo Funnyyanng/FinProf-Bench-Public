@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信用冲击取上限5可推高2.5个百分点，代理值达15.5%超过15%触发减仓；甲至多升至13.6%，不能改变结论。\"}\n",
+  "answer_sha": "aa7f9254ab9570b293535cf598dd8d667c0162b12e28494448e0dcc87e548efd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:35+00:00",
+  "finish": "completed",
+  "hash": "2abbb57992a67406b31aa1032fc3821186f39edbde11a9b5d297d556b39bf507",
+  "key": "HS-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:19+00:00",
+  "usage": {}
+}

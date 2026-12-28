@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 408" width="980" height="408" role="img" aria-labelledby="title desc">
+<title id="title">答对以后，推导也正确吗？</title>
+<desc id="desc">两种主评审各题换序，按三种条件合计。定量组逐层通过数为 [92, 51, 26, 2]，定性组为 [85, 33, 20, 4]，分母各 240 次。</desc>
+<rect width="980" height="408" fill="#f5f9f9" rx="16"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="30" y="46" font-size="27" font-weight="700" fill="#113242" text-anchor="start">答对以后，推导也正确吗？</text>
+<text x="946" y="44" font-size="15" font-weight="700" fill="#006c63" text-anchor="end">FINPROF-BENCH   /   8.0</text>
+<text x="30" y="78" font-size="17" font-weight="400" fill="#476575" text-anchor="start">20 题 × 2 种评审配置 × 3 种条件 × 2 种顺序。每组共 240 次，逐行增加核验要求。</text>
+<text x="30" y="133" font-size="18" font-weight="600" fill="#476575" text-anchor="start">通过条件</text>
+<text x="30" y="185" font-size="18" font-weight="600" fill="#113242" text-anchor="start">选对结论</text>
+<text x="30" y="237" font-size="18" font-weight="400" fill="#113242" text-anchor="start">且自报依据能推出选择</text>
+<text x="30" y="289" font-size="18" font-weight="400" fill="#113242" text-anchor="start">且两条路径的作用都判对</text>
+<text x="30" y="341" font-size="18" font-weight="600" fill="#113242" text-anchor="start">且全部中间量正确</text>
+<text x="297" y="133" font-size="19" font-weight="700" fill="#00766d" text-anchor="start">定量  ·  决策门槛</text>
+<rect x="297" y="169" width="244" height="18" fill="#dce7e9"/>
+<rect x="297" y="169" width="93.533" height="18" fill="#00766d"/>
+<text x="598" y="186" font-size="24" font-weight="700" fill="#00766d" text-anchor="end">92</text>
+<rect x="297" y="221" width="244" height="18" fill="#dce7e9"/>
+<rect x="297" y="221" width="51.850" height="18" fill="#00766d"/>
+<text x="598" y="238" font-size="24" font-weight="700" fill="#00766d" text-anchor="end">51</text>
+<rect x="297" y="273" width="244" height="18" fill="#dce7e9"/>
+<rect x="297" y="273" width="26.433" height="18" fill="#00766d"/>
+<text x="598" y="290" font-size="24" font-weight="700" fill="#00766d" text-anchor="end">26</text>
+<rect x="297" y="325" width="244" height="18" fill="#dce7e9"/>
+<rect x="297" y="325" width="2.033" height="18" fill="#00766d"/>
+<text x="598" y="342" font-size="24" font-weight="700" fill="#00766d" text-anchor="end">2</text>
+<text x="646" y="133" font-size="19" font-weight="700" fill="#af4a26" text-anchor="start">定性  ·  竞争解释</text>
+<rect x="646" y="169" width="244" height="18" fill="#dce7e9"/>
+<rect x="646" y="169" width="86.417" height="18" fill="#af4a26"/>
+<text x="947" y="186" font-size="24" font-weight="700" fill="#af4a26" text-anchor="end">85</text>
+<rect x="646" y="221" width="244" height="18" fill="#dce7e9"/>
+<rect x="646" y="221" width="33.550" height="18" fill="#af4a26"/>
+<text x="947" y="238" font-size="24" font-weight="700" fill="#af4a26" text-anchor="end">33</text>
+<rect x="646" y="273" width="244" height="18" fill="#dce7e9"/>
+<rect x="646" y="273" width="20.333" height="18" fill="#af4a26"/>
+<text x="947" y="290" font-size="24" font-weight="700" fill="#af4a26" text-anchor="end">20</text>
+<rect x="646" y="325" width="244" height="18" fill="#dce7e9"/>
+<rect x="646" y="325" width="4.067" height="18" fill="#af4a26"/>
+<text x="947" y="342" font-size="24" font-weight="700" fill="#af4a26" text-anchor="end">4</text>
+<path d="M30 147H947 M30 361H947" fill="none" stroke="#c1d5d9"/>
+<text x="30" y="391" font-size="16" font-weight="400" fill="#476575" text-anchor="start">灰色底条代表 240 次。定量题核对两项计算结果，定性题核对排除的成因和全部信号预测。</text>
+</g>
+</svg>

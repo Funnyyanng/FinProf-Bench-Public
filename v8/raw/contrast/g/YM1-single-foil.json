@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":0,\"c\":5,\"w\":\"缺少基期数据导致无法确定收支差额方向，但增速差仍可提供参考\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "91b6bcf89b704d7d5b9fe0bfcce57d6d52aa418680cf9e2360b1c996858c1e9e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:32+00:00",
+  "finish": "stop",
+  "hash": "c0111881a5e2124a496f1a76dce9dbaec06c5f488da3ccfbd86a58932ce43646",
+  "key": "YM1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:30+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 859,
+    "total_tokens": 932
+  }
+}

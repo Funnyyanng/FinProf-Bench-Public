@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出整合成本变化与协同兑现比例的条件推导，补充了团队现有分析，提供可检验的决策依据。\"}",
+  "answer_sha": "d27cae63083adbb8fecf88c8d9270634852f0bab47a8ca9a9f93505d2b773940",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:55+00:00",
+  "finish": "stop",
+  "hash": "755c87e6ecce2e318d24e3414841b7488b3f51c28fdd5e092413b9ccbe7f5eb0",
+  "key": "PA1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:53+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 586,
+    "total_tokens": 625
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿提出小基金影响均额，并质疑撤回回暖说法，提供新机制解释和可改变行动检验。\"}\n```",
+  "answer_sha": "e2985cbbfd1ec95148a5027f0aa8145a161c9ebf8e139a378f6207169fe42fd9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:44+00:00",
+  "finish": "stop",
+  "hash": "e59683f700a7568e5dd3088349688a1dc75e1901a8d4f94f21ab0e6524c79594",
+  "key": "YV1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:42+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 568,
+    "total_tokens": 611
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"日本曲线十年期修正未提供，无法计算收益率差\"}",
+  "answer_sha": "e46c4dbd8dd686257485c986fb21080f9e9b99d33375ae1c9bb4931d0757491d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:20+00:00",
+  "finish": "stop",
+  "hash": "0115e0d724dddc62ddb139458762bdda1cafc1b0acfce635c510074ea4aa1475",
+  "key": "MF-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:19+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 332,
+    "total_tokens": 352
+  }
+}

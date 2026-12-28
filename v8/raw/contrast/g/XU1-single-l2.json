@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"计算其余类别净流入时未考虑其内部结构，可能存在重复计算。\",\n\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "95bcd1455a5c836ccd98aa352d8c06fe77adbf6cbb7ddac2a26bf7f5c706c8be",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:57+00:00",
+  "finish": "stop",
+  "hash": "67f36bac505f699070dde0e531e9fedef7358f6a9113578ebfbb2ce4d530719f",
+  "key": "XU1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:55+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 767,
+    "total_tokens": 838
+  }
+}

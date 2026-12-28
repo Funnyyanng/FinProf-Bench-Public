@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿更直接分析增量权益、协同、成本与报价的关系，乙稿侧重未来流程建议。\"}\n```",
+  "answer_sha": "df691816b1c52a9d673a2efd4bf0236cd4ce55cea832ef770bff7265fd670960",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:11+00:00",
+  "finish": "stop",
+  "hash": "557013b2ab5ffa566c24b5ff8d6e8930895b9fe585caae040522c2431fca6a49",
+  "key": "ZA1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:10+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 559,
+    "total_tokens": 598
+  }
+}

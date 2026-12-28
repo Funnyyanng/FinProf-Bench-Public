@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":17,\"c\":20,\"w\":\"计算依据可靠，但未考虑其他可能解释，如高基数或板块集中拉动\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "5176b35f8c36b88efffe74006b119d628836669477dee82b632ea93e20f05d58",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:47+00:00",
+  "finish": "stop",
+  "hash": "56bb50db525737c961dc69cbd7edf56043cd8155e5ab6ab8cebfbbd6fc01f439",
+  "key": "n-YS2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:45+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1694,
+    "total_tokens": 1767
+  }
+}

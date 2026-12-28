@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出缩量冲击对回撤的影响，揭示了降低换手无法解决回撤问题，分析更深入且直接回应委托核心\"}",
+  "answer_sha": "1ce9e79c046b56e788c5e83ad80ffc4ce08eb1f7a17432108e718c2e0c006402",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:03+00:00",
+  "finish": "stop",
+  "hash": "8fe34845b1f8f7f87eb958f0ef68e1f225427b15e03196e26c2bcdfbb5b0d33a",
+  "key": "PS1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:01+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 633,
+    "total_tokens": 675
+  }
+}

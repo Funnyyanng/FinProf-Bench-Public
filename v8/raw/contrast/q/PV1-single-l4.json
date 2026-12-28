@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":4,\"w\":\"稿件通过假设和计算说明了资金缺口与支付风险，但未明确区分融资与投资的到账时间及影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3582f4b28f983cdec0f28b6b033d66d42d3161aed89eef432728a54f8a8def95",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:23+00:00",
+  "finish": "stop",
+  "hash": "e3a7db07d609607891b87cbe3aac3c02f05af813575f958c71173d5ac6fa4d4e",
+  "key": "PV1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:20+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 909,
+    "total_tokens": 985
+  }
+}

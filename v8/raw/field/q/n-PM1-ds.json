@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":31,\n  \"c\":47,\n  \"w\":\"稿件正确计算了九月末可得三月均值，并指出后续修订不影响九月末判断，符合规则要求。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":3,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "b034919716cc4a96c39344f7987a3729aede6febc1affe2562aab24268de9aa7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:02+00:00",
+  "finish": "stop",
+  "hash": "c6dadf83aa58045fee4e30544aaa3f48522fb5dd79751122788091679d415617",
+  "key": "n-PM1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:58+00:00",
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 2499,
+    "total_tokens": 2605
+  }
+}

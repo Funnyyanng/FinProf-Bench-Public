@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出交叉销售需客户签约，乙未提及，更准确区分协同价值与报价关系。\"}",
+  "answer_sha": "418eb19afc3214abb2da3e55f15031098a6d7c5c1056be9af79d91fc8d75d763",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:58+00:00",
+  "finish": "stop",
+  "hash": "35fe0dfe233024f33bfe1baf010fa50acdb29e32e1164deec0e6413342c4e9ea",
+  "key": "PA1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:57+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 721,
+    "total_tokens": 754
+  }
+}

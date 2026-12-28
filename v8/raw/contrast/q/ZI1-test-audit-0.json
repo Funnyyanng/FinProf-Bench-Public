@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出具体检验方法，能有效判断是否需外采，甲未涉及\"}",
+  "answer_sha": "4a86ff5e1fa38563780e5bef98a7738bddf092011de0b544b9f6f6ce0fec798c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:12+00:00",
+  "finish": "stop",
+  "hash": "146e4dee24b0c729d24f9e9b520009d4d216578ae7849bb740d033881d3ecdf2",
+  "key": "ZI1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:11+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 693,
+    "total_tokens": 722
+  }
+}

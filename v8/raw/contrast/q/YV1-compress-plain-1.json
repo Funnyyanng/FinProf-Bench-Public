@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出小基金拉低均额，且用假设验证总实缴下降，分析更深入且紧扣委托核心。\"}",
+  "answer_sha": "58ead58a9a22f6ddeaaab2f64a5880d2b2f19d1269c84a4d6e3883dfb91c6d77",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:30+00:00",
+  "finish": "stop",
+  "hash": "ebe16438b5d41a6a53deeed22b217790b1077a617187a2e1f4138e1ca116f95f",
+  "key": "YV1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:28+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 677,
+    "total_tokens": 716
+  }
+}

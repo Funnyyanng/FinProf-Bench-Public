@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出追加新窗口并稳定方向的条件，更符合复核要求，能补足团队对样本外结果驱动性的认识。\"}\n```",
+  "answer_sha": "b9c4def7d41a84c08eab07569b75ae3b40fc9472eb51138177ef59c77c7d36e0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:45+00:00",
+  "finish": "stop",
+  "hash": "5e573b47abc12780906000c551a97751266846437a4fe9f0edeefea3d0494c42",
+  "key": "ZQ1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:44+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 538,
+    "total_tokens": 583
+  }
+}

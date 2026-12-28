@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"甲检验能区分解释1和2，乙检验仅区分解释3。\"}",
+  "answer_sha": "7a6a1ddeda32e574ac950a3418921037168c37f432778f1008e073859efcde9b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:48+00:00",
+  "finish": "stop",
+  "hash": "7c827e656fd4520402d372c12a9ffd2898a8313505b4d4f416aaf908d95d52e9",
+  "key": "JF-right-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:46+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 570,
+    "total_tokens": 614
+  }
+}

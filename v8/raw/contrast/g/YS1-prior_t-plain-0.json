@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过假设检验，更深入分析基准对结论的影响。\"}\n```",
+  "answer_sha": "456f0318a45c73e42343d2f35f496365bf0b955570694cdead2f9f88aae494b3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:00+00:00",
+  "finish": "stop",
+  "hash": "827ca97e4832e2cc8c8f3e76970203fdb1def315b078aa086ea1287f5134fa02",
+  "key": "YS1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:59+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 481,
+    "total_tokens": 512
+  }
+}

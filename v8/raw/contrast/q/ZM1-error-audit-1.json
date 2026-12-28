@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出数量增加约3.57%，与甲的2.86%数值差异，体现更准确的计算逻辑。\"}",
+  "answer_sha": "ac3ce4144d0dda80d7d73b6cb22e7943d5675bb2cd8d878dd3f7d42f7c738147",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:18+00:00",
+  "finish": "stop",
+  "hash": "785ce27a21851f5bc9a7910a58961302186dcf051d567ec74b8ac18d269023d8",
+  "key": "ZM1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:16+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 707,
+    "total_tokens": 747
+  }
+}

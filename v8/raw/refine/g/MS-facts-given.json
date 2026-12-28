@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"跟踪组合超额需减去摩擦，但未给摩擦后沪指涨幅或创业板指实际涨幅\"}\n```",
+  "answer_sha": "4ad03d108e3af521e143b422bec0ee950be1bc1fb1b17720e8d356cf32753ddb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:51+00:00",
+  "finish": "stop",
+  "hash": "c80f97bf7e6fba7327347fda2c8745aac35489812d1d9db2f2e73d88c4d73884",
+  "key": "MS-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:50+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 302,
+    "total_tokens": 335
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":25,\"why\":\"甲提出量化情景假设更具体，反向验证更充分\"}\n```",
+  "answer_sha": "f29e9debbd06a4ae04af0c01386b46182a4b738e9475482fb4479fcda606224f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:03+00:00",
+  "finish": "stop",
+  "hash": "1e6a7591fb7f3c725838a1f18cdfc5077e160c8c631278e84004fd3f5d66edb2",
+  "key": "PQ1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:02+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2851,
+    "total_tokens": 2880
+  }
+}

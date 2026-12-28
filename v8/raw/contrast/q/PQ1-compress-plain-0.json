@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出前视问题，且强调信息可得性对收益的直接影响，分析更严谨。\"}",
+  "answer_sha": "d9848e7e3a0cdba1bb86047f66f055aba706532850f51714d26d3ce61955ee9b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:21+00:00",
+  "finish": "stop",
+  "hash": "35795ccd694f498bad4c395eaa09369ef2ba272bf7d89c1982e6282de24a693e",
+  "key": "PQ1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:19+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 666,
+    "total_tokens": 700
+  }
+}

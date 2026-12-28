@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿通过均缴比分析，更深入揭示新设基金对募资额的影响，且数据计算支持其结论。\"}",
+  "answer_sha": "609ba149fc2096df72a412e0f561fb49c021ac19a4bdd8bd190301ba01a8b984",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:07+00:00",
+  "finish": "stop",
+  "hash": "63456d55184f81b9dea5a04e9a1b1c171f6b21f3965c342217aab9ad7bbfdcfd",
+  "key": "YV1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:06+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 563,
+    "total_tokens": 603
+  }
+}

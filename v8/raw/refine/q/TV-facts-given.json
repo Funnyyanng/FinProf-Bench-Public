@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"材料未提供创投类与股权类基金的实收金额，仅提供备案规模。\"}",
+  "answer_sha": "07ac6e85f2296fbe639557c4056f9ffd98c7f4d047ac9eb4ad0750811a03f2b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:44+00:00",
+  "finish": "stop",
+  "hash": "ee6b99d694afabb533d19efe2d255d92ff775990fa309b8d539ebc847f393ba2",
+  "key": "TV-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:43+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 342,
+    "total_tokens": 369
+  }
+}

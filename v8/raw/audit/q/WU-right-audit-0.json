@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号明确区分出借收入来源，而甲的信号无法区分费率下调与基准调整的影响\"}",
+  "answer_sha": "208c2fab2e556b2584fda1e65435d22bc237eee30258149e7ecba47fdc606c01",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:08+00:00",
+  "finish": "stop",
+  "hash": "27bf54e2a49201dc9defa658638d512529a625094745341717dd340424387077",
+  "key": "WU-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:44:07+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 549,
+    "total_tokens": 583
+  }
+}

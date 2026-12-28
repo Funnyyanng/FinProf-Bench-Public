@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿第4句指出第60天还本时短10亿元，更明确地揭示了兑付风险。\"}\n```",
+  "answer_sha": "f84d21013ed8ad399c5e9ae51c4de27ae0d49270dd6e7bb37291b88743b114dd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:58+00:00",
+  "finish": "stop",
+  "hash": "c2e925751a5895c60780ac6863385507ff648cccc8a295d22ac6988f4e9d21a4",
+  "key": "PF1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:56+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 687,
+    "total_tokens": 728
+  }
+}

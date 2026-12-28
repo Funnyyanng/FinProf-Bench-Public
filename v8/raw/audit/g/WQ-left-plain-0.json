@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剔除退市样本与其它两种偏差。\"}\n```",
+  "answer_sha": "5d71bfaf0028b2a35eb8f6d3ab49e7c15b4aed7e4c5c4ed7a569e63dcb0351c6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:27+00:00",
+  "finish": "stop",
+  "hash": "56a2a345421ed02a4d379d6ad1073060a8c8dd133a34669888eb34e4fd4ad445",
+  "key": "WQ-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:37:26+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 523,
+    "total_tokens": 554
+  }
+}

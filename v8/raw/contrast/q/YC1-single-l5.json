@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 3,\n  \"b\": 5,\n  \"c\": 6,\n  \"w\": \"稿件通过对比和假设检验指出口径误用可能放大差距，但未明确说明如何验证假设是否成立。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 1,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "66fcd13971abdd6b3f9b8688b248dc3c38eaec9d1681aafeee16472712d39d96",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:38+00:00",
+  "finish": "stop",
+  "hash": "9aa9aff1e2753d98ba52d019032a721e96633bfbd7c294ee9f84ca0af3a4f98e",
+  "key": "YC1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:34+00:00",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 952,
+    "total_tokens": 1067
+  }
+}

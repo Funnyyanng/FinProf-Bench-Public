@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":5,\"c\":4,\"w\":\"稿件通过假设检验说明风格归因误差可能影响结论，但未明确说明如何区分风格与主动收益。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3ea482fa8c0954527db3102657b893dddde2cc2ef0123b7151b323ea4aa977bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:52+00:00",
+  "finish": "stop",
+  "hash": "d46a1ab32a5a1b01636b5a82932dca9a4188e511dc00acbc6b1a37a965b1c9ea",
+  "key": "PU1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:48+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 998,
+    "total_tokens": 1072
+  }
+}

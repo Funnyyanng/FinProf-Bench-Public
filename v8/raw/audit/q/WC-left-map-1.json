@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"010\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验在剩余解释下结果不同，更具区分力。\"}",
+  "answer_sha": "53a5ed0f300782772333f7e8207c4f28b72d17917ecd2e6ccbda3b5ce947d0ee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:21+00:00",
+  "finish": "stop",
+  "hash": "2a330d0f343afb07aaaf37c4b03ebea13320f8dad21c94aeeab6dbe3de436610",
+  "key": "WC-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:19+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 571,
+    "total_tokens": 613
+  }
+}

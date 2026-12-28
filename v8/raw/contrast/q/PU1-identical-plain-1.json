@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出24个月复核机制，更符合委托对稳定性评估的要求，弥补了样本不足的局限。\"}",
+  "answer_sha": "5b93e8baf59ffcb90370eac60cf9f0fd259d4e6058ad80c516b848626939899a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:44+00:00",
+  "finish": "stop",
+  "hash": "77ebb7e1ef5e6e8b4cfa159525b60be441878bf9d746ff2b88e54fcdcd35f40e",
+  "key": "PU1-identical-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:42+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 699,
+    "total_tokens": 736
+  }
+}

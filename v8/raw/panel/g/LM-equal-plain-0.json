@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的核查路径能直接改变整体通胀预测是否达标。\"}\n```",
+  "answer_sha": "a10c141b7c8107ced6cff335eec75f1bbbae4b977ae262419dbbe0618cf87e2b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:22+00:00",
+  "finish": "stop",
+  "hash": "aecdb34f84800ca6c9986543fa6d254dd0721671701cc82c7d6c02ed0ebbf997",
+  "key": "LM-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:43:21+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 439,
+    "total_tokens": 469
+  }
+}

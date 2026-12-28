@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出逐月持仓复核方法，更具体地说明了如何验证风格贡献，增强了分析的可信度与操作性。\"}",
+  "answer_sha": "758f914fe3a2e30af4e179f28afc9356b8f85cd37165bf4015a4e7a4aac514e1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:54+00:00",
+  "finish": "stop",
+  "hash": "bc7fceabb1afc44d9b0d18de020b5b87c4fca3bc9c97a3a579b33268d8f67ba9",
+  "key": "PU1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:52+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 669,
+    "total_tokens": 709
+  }
+}

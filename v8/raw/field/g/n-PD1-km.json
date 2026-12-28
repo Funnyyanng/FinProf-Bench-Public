@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":16,\"c\":22,\"w\":\"结算要求明确且备用金不足，直接支持结论A\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "e6e55ff374bc6e80c8f54fc2010a016e8f9ab12528969b36133ed3541d7faf30",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:07+00:00",
+  "finish": "stop",
+  "hash": "dbfc0741981e9d928d284d02dfa775740eb2d17da6a6cdf2eb97ccccf35c049b",
+  "key": "n-PD1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:05+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 1680,
+    "total_tokens": 1747
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲提出动态监控框架更具体\"}\n```",
+  "answer_sha": "da979afb21c1818b7cb590d8ab4f021b50ba4457ce12e96c6628312d6595aae5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:46+00:00",
+  "finish": "stop",
+  "hash": "1d088a4be1de23d2295100128e49d053c38bfcbaeffdf9002567d1cf9d90b8a6",
+  "key": "ZQ1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:45+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 780,
+    "total_tokens": 804
+  }
+}

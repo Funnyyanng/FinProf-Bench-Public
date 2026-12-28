@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"价格指数上升导致名义出口额增长快于数量指数，说明价格因素影响显著。\",\n\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "677a6ecc41615368809e5c97bc05483e5e90896ff27ed89fed6ce5b6624a6675",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:59+00:00",
+  "finish": "stop",
+  "hash": "1e0013cd59eef76b26d19747ee88b41e90cb58f800de6582b0a7c29e087421cc",
+  "key": "ZM1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:57+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 784,
+    "total_tokens": 857
+  }
+}

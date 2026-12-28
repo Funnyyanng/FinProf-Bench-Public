@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"前提要求分母固定为首保批次，甲指出混入新单违反此前提，乙未质疑分母\"}\n```",
+  "answer_sha": "9264cea785650a303842cb38cf96e3cb5aba29dc59c2275f88c54615ebced120",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:21+00:00",
+  "finish": "stop",
+  "hash": "8de3b0aaa260c16799711f85b5054207eac504e04bb0a1c341e3391e42305f5a",
+  "key": "NI2-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:20+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 417,
+    "total_tokens": 458
+  }
+}

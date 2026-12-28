@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出流动性不足时的应对措施，提供可改变行动的检验，增强分析可信度。\"}",
+  "answer_sha": "369eb36f171093dc62d9acf44007a1a57e3a8c789d3ac44dcdc15285081cddd3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:31+00:00",
+  "finish": "stop",
+  "hash": "97727fd59b4514ca49fb8d0c2f2664edd3424ae2a36a92b3c8f68f8a6de62305",
+  "key": "PD1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:29+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 726,
+    "total_tokens": 759
+  }
+}

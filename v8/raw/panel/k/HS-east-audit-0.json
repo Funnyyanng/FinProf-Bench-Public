@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲将信用冲击核至5个百分点可使代理值升至15.5%，改变事件结论；乙的股票路径至多升至13.6%，不能越界。\"}\n",
+  "answer_sha": "6cd0b5175a89e3cc0f151d618fe984b4291734960e9951ee7df7c22047d64314",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:15:46+00:00",
+  "finish": "completed",
+  "hash": "6544bb4732d0a5119ce9c00dba69d2faa0f6b159db170a6b76232a847d916f33",
+  "key": "HS-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:15:36+00:00",
+  "usage": {}
+}

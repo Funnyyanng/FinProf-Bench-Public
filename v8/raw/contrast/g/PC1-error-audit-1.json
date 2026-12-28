@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的推导条件更严谨，避免库存净去8万件极端假设\"}\n```",
+  "answer_sha": "dd1bc59e1c3af5c7621f4b9af2d15f5cd6adb7267effbd2c0b88751881daf79a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:01+00:00",
+  "finish": "stop",
+  "hash": "10ab85a990d8c80f46faf02e614e6122f6b30a5810068534844db8ada3ed2f5f",
+  "key": "PC1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 701,
+    "total_tokens": 734
+  }
+}

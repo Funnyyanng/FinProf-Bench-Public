@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":14,\"c\":23,\"w\":\"计算准确，但未考虑汇率和产品替代对数量的影响\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "c26cd7de4a23c3f4bcb285bf780a8c430c872a115b5dd3a215fbda02ab66144d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:53+00:00",
+  "finish": "stop",
+  "hash": "5e61564485925f28f9a903041940fad475a2d56a16f697c5657fb4f927d18197",
+  "key": "n-ZM1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:51+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1632,
+    "total_tokens": 1700
+  }
+}

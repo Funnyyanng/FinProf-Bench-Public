@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出峰值过桥需求为85万元，与甲的95万元存在具体数值差异，且更符合材料中未明确说明的合理推算。\"}",
+  "answer_sha": "1ea902eb1f671e1243874e8de2fadbc372f92e7f91fdbe42a1183498d5d3b182",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:49+00:00",
+  "finish": "stop",
+  "hash": "8fec8913665d94f9e4ff45c0750c9e2e616176d32cda4db98ea2b3b5de5b0df7",
+  "key": "PV1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:46+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 710,
+    "total_tokens": 757
+  }
+}

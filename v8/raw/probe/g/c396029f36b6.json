@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[],\"why\":\"原文未明确给出创业板指跑赢科创50的具体百分点数字\"}",
+  "answer_sha": "634ecb11b3bb03879c49af7a6346450204119ba9ac5b1da89a034ca33583d154",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:37+00:00",
+  "finish": "stop",
+  "hash": "050a79db518ad9a49a16d5dbd0d2fbefbc3ca19695d59c15bbfd01b8d139866f",
+  "key": "c396029f36b6",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:00:36+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 575,
+    "total_tokens": 596
+  }
+}

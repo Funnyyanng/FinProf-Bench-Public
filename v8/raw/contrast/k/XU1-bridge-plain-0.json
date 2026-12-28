@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕以明确假设揭示其余类别内部仍可能分化，提供有效压力检验；甲〔4〕仅重述已知差额。\"}\n",
+  "answer_sha": "02751e1f1508dc11bcbfe671695cc9b63dbc5c9991a371f7d55b616f224ae5a3",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:48+00:00",
+  "finish": "completed",
+  "hash": "944b322f69f95c38981f0f7e1bc70b4a076175d09c7186adb1fdb0d82a6ae7e2",
+  "key": "XU1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:41+00:00",
+  "usage": {}
+}

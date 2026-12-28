@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":43,\"why\":\"乙明确假设年化成本直接扣减，示出成本差3个百分点时优化版反落后0.63个百分点；甲仅复述毛收益排名，未新增反转检验。\"}\n",
+  "answer_sha": "54322b35c90bd2568d0d46c4f9149744314c46aaea478d85f368ba447dff6cd6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:43+00:00",
+  "finish": "completed",
+  "hash": "a3cd745fff878aa5ae92051a72f196f5e0510f72169a360c2af33b5578e666aa",
+  "key": "XQ1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:27+00:00",
+  "usage": {}
+}

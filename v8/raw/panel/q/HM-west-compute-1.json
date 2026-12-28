@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":5.6,\"v\":5.0,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使增速达5.6%，超过5%门槛，乙路径仅达5.0%，未达门槛。\"}",
+  "answer_sha": "1347f8e614de894a99e27a08fd8bcccc2f64c82f4544c61f9c8d98e5f0fd4c20",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:14+00:00",
+  "finish": "stop",
+  "hash": "3acb1abb67ecb73e91671f2ef5565d0e6695a1b6e8ad18fdd662d379225df7f9",
+  "key": "HM-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:30:11+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 482,
+    "total_tokens": 532
+  }
+}

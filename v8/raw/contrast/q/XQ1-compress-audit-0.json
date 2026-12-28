@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出交易成本扣减后净收益反而落后，提供关键反向检验，甲未涉及。\"}",
+  "answer_sha": "59981834bbc06be449fd3526edf4f4a963f33159d173c8acd79ea2c5ffc0970c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:22+00:00",
+  "finish": "stop",
+  "hash": "a795702bc8d97eb8a1c97708c2a135cb398b33810b9990f452370499c8d7d1aa",
+  "key": "XQ1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:20+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 649,
+    "total_tokens": 683
+  }
+}

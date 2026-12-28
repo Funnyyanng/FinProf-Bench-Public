@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"4月20日首次披露，4月25日交易时数据未最终确认，无法判断是否符合正增长标准。\"}",
+  "answer_sha": "9644d10f349b5636fa8532bb2c357c51cafb38d4c0e6c63bb653b86d7dd4bd1c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:22+00:00",
+  "finish": "stop",
+  "hash": "29f75ff5b8b7f58efe59bc77578fcfc6f4eca9c2ec31fcf41b4fcf4da6f460bb",
+  "key": "TQ-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:21+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 340,
+    "total_tokens": 376
+  }
+}

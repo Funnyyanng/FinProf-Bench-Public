@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出正负系数分布，揭示潜在偏差，甲未提及，提供更深入的机制分析。\"}",
+  "answer_sha": "5b95ed742d9354ee7732c795935fe3a6832217b63bf703452c9967a3cb34317f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:53+00:00",
+  "finish": "stop",
+  "hash": "2fe99202aef775c59a6d181509dae22b5470001d20ff1e51f40d35d76d00bf25",
+  "key": "ZQ1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:51+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 813,
+    "total_tokens": 847
+  }
+}

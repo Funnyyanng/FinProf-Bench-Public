@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"少数月份对样本外秩相关系数影响显著，剔除最高值后均值转为负值，说明存在少数月份驱动风险\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "b3f08f6ec9eeeb33da545bfd5993e43984192b94c65c081bcae65cb91e963849",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:19+00:00",
+  "finish": "stop",
+  "hash": "35a092ae2f4baab1a05ecfdd941db93e70136c595794e431bba2dca9e0e4429c",
+  "key": "ZQ1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:16+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 988,
+    "total_tokens": 1069
+  }
+}

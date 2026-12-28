@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分发行加价与期权池变化，而甲的信号无法排除币种切换影响。\"}",
+  "answer_sha": "545f1efb7c7d1a2eb7521d61557aea6b856dc476dc97f35decf1ffc8f8c5ee4b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:21+00:00",
+  "finish": "stop",
+  "hash": "db170424f2180cec421d92fea918d1507da74dcf370ae5841f9977169f414be1",
+  "key": "WV-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:19+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 562,
+    "total_tokens": 598
+  }
+}

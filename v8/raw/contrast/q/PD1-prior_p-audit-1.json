@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体操作机制，明确补款不足时的应对措施，弥补了团队现有分析中未涉及的流动性风险处理方案。\"}",
+  "answer_sha": "2d39ad4bf3301bc6f6fa6694b6200068945582a44fe240b96508a2a8f8a0a041",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:41+00:00",
+  "finish": "stop",
+  "hash": "87de5e2f0e5555cba68cbc88ec9acedd21f93328d20fd923cf78cc6abb0a58ee",
+  "key": "PD1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:39+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 577,
+    "total_tokens": 618
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分计量期重估与减值、处置，而甲的信号无法区分减值与处置\"}",
+  "answer_sha": "30ef74dcbdaefa9a6905dae55151747db53b0cbe9d0bbdb94cf569355a06b0dd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:29+00:00",
+  "finish": "stop",
+  "hash": "524e46c9487332bce705f9a76499b5ac3536fe519b3bef626750c47262fde025",
+  "key": "JA-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:41:27+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 569,
+    "total_tokens": 604
+  }
+}

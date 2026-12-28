@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未明确计算净现金流，且乙的1.25倍数缺乏数据支持，分析不可靠。\"}",
+  "answer_sha": "518dae5d218543b3fb26d10e89bac992d5ed97e74be2744c8810c550f411c714",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:01+00:00",
+  "finish": "stop",
+  "hash": "0baa07cfc6341a96afb64b486faf298729ae123edcc03aded876fa657ced91f1",
+  "key": "NJ1-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:59+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 432,
+    "total_tokens": 470
+  }
+}

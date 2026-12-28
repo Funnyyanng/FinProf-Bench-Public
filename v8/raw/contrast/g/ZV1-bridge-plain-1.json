@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出通过团队受让老股维持比例，乙未提此可行方案\"}",
+  "answer_sha": "c64b32018792fbd02a4d92bad5fbdb087536ce92378f9e8906438b0ff1868e72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:20+00:00",
+  "finish": "stop",
+  "hash": "c04fe6eb06a269839d2fbe28a76a97d9e7e4d5d48214967b659be55fc36e6680",
+  "key": "ZV1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:20+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 659,
+    "total_tokens": 689
+  }
+}

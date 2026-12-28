@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙正确区分了维修储备与利息，避免重复扣减，符合专业核对点要求。\"}",
+  "answer_sha": "66adaea03f3d2d4344a00314efc2bbfa22588c68cde9d850e253ad74fb472dc8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:31+00:00",
+  "finish": "stop",
+  "hash": "db9857bb0755bc7b412ce714ad8415bd23fcca8a432d9a355003c74980efbc66",
+  "key": "NR1-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:29+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 443,
+    "total_tokens": 476
+  }
+}

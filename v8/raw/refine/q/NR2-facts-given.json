@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"实收单价为19元，低于价目表20元，但未说明是否调整价目表，信息不足。\"}",
+  "answer_sha": "7fe8ad67b43f2c65be83b979b0c8a5bc89e44446c27196dcf536ff03d3f25791",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:50+00:00",
+  "finish": "stop",
+  "hash": "a634c5c05fa82376b9b6ea086219bfe614bebdf03f2626cfb58d120883133193",
+  "key": "NR2-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:48+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 306,
+    "total_tokens": 342
+  }
+}

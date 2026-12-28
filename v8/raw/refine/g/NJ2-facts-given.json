@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"是\",\"why\":\"追加后总投入1000万，资本金260万，占比26%达标。\"}\n```",
+  "answer_sha": "540d8463b2ec6d84e2d1ec1173f3331cf07a264860cdee6208da63cebaa47407",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:37+00:00",
+  "finish": "stop",
+  "hash": "f288c13010a656261afe59fab05921f93cea4afb64ed2941abc7527b22f54301",
+  "key": "NJ2-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:36+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 304,
+    "total_tokens": 335
+  }
+}

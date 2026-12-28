@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出调仓行为会导致长债数量下降，而其他解释不会产生卖出流水，具备区分力。\"}",
+  "answer_sha": "d48419ffcb4ad44a59d54ace6d5f1c20e992d64b10f02b071c550c97943eac21",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:41+00:00",
+  "finish": "stop",
+  "hash": "1a4c76c647bed2c62868e5069840e18562d0d6ad3cc696be68464fb72c19f876",
+  "key": "JF-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 561,
+    "total_tokens": 597
+  }
+}

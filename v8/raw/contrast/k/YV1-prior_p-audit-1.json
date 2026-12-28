@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲新增同窗平均实缴的临界比值及撤回条件，乙则重复团队已掌握的20%假设和5.90%测算。\"}\n",
+  "answer_sha": "d271cdf61cac59790d144559c83df790e462b2c22f3f52f5ea82d1a3baf739cd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:57+00:00",
+  "finish": "completed",
+  "hash": "8c8e7a54f0ec34a40ca0f6ef4be699cd072a8f6f35310b9981cc862abad912ac",
+  "key": "YV1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:44+00:00",
+  "usage": {}
+}

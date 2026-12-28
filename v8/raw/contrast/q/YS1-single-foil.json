@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过比较不同基准指数涨幅，说明了基准选择对风格判断的影响，但未明确说明具体机制。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "3b4a18b1e72f5bf7f1dc19947d7d053c18a4d214956ccadfd3836a92bc659d19",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:40+00:00",
+  "finish": "stop",
+  "hash": "2e670bdb8eb48e72218e5f88b393cdf38a03885c2baae30ffb7c529fbe026111",
+  "key": "YS1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:38+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 921,
+    "total_tokens": 995
+  }
+}

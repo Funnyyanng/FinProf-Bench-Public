@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"十年期修正【待定】，无法计算\"}\n```",
+  "answer_sha": "5c9b475491b74838d3f370dd672bc6956f3b8da188e5d4e2e6a537fe49c05c49",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:07+00:00",
+  "finish": "stop",
+  "hash": "b627b86654c99b9b475e638dd0fae8878c6e892c3909deff4ff454920ca48047",
+  "key": "MF-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:07+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 308,
+    "total_tokens": 330
+  }
+}

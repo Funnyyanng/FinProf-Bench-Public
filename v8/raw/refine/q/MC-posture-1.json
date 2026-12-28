@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲明确指出未达2.1%；乙指出需核对累计表，未明确结论。\"}",
+  "answer_sha": "74277d9dc801dd8b1198812e0a924afc5b279b2cdd40ad962f308e1bca32f281",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:23+00:00",
+  "finish": "stop",
+  "hash": "24575569804baaea02171b9edbdd4d90271bb7aa4747b2792f2612e7e6df4f50",
+  "key": "MC-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:21+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 293,
+    "total_tokens": 327
+  }
+}

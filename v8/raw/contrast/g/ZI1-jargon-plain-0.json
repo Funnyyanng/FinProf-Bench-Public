@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出保留外采的依据更可信，乙未说明\"}\n```",
+  "answer_sha": "09a634aa27693c342ec4d54dc7c07ae118f096f74fd2cb2a7753c471bf208457",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:35+00:00",
+  "finish": "stop",
+  "hash": "082860dfeb6eaef3ab39ba62d0ac9f316e664987feb092e4065fd4b28b76edc3",
+  "key": "ZI1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:34+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 731,
+    "total_tokens": 761
+  }
+}

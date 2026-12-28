@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接计算加权分并达到30分，提供明确结论；甲未给出具体计算过程与结果。\"}",
+  "answer_sha": "e1ba840c0c33d55a9a4ddcc4cd51851f0c0657fc824386c86616883e2df059bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:22+00:00",
+  "finish": "stop",
+  "hash": "77f7a243ea3921b543552ba319ef7356d6f647632d8d2c404c2b6efc8681bd85",
+  "key": "MQ-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:20+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 494,
+    "total_tokens": 531
+  }
+}

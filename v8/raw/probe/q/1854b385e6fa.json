@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[7],\"why\":\"句子明确指出前三季归母非经常性损益净额为-3.11亿元，与所问的前三季扣非归母比同期归母高的数值相关，且单位为亿元\"}",
+  "answer_sha": "96a50124165235b5dffc05f57822cb24e83a82bae5ae2ef11c29cb1ceadd78ac",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:00+00:00",
+  "finish": "stop",
+  "hash": "c2ef0ba17ae9af05861bc7a042aff1a35616596e0ba18dc094162a5f164f911e",
+  "key": "1854b385e6fa",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:57+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 671,
+    "total_tokens": 723
+  }
+}

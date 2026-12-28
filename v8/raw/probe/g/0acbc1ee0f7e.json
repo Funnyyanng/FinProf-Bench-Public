@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[],\"why\":\"原文未明确给出周收益相关系数比日收益相关系数高多少\"}",
+  "answer_sha": "b1bc79437611c96c7e5cf0d5737cdc523a10864eec344bc7ba7e9d3b1682a84e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:52+00:00",
+  "finish": "stop",
+  "hash": "39bf5410364b5477e6beb2e0d2f26e8684f52e1ba2146d6c43e96da93205b45d",
+  "key": "0acbc1ee0f7e",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:04:51+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 565,
+    "total_tokens": 588
+  }
+}

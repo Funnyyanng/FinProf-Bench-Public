@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿检验方法均能区分解释，但均未明确排除其他可能，资料不足以取舍。\"}",
+  "answer_sha": "ae019e4f7e902d86736b7ed8ca67f140619c333cf5e4b9ead287b00336adbc1a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:38+00:00",
+  "finish": "stop",
+  "hash": "57726e97898f1998b71c448d3b911842370bdc75d5c69faf066195fe2f2c02ee",
+  "key": "JD-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:36+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 572,
+    "total_tokens": 606
+  }
+}

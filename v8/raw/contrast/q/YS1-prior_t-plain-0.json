@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出结论依赖基准，揭示基准变更对风格判断的影响，更具专业性和说服力。\"}",
+  "answer_sha": "a1361ed399def9405e1e3633ccc4a40c154c23d84d5ee5c103870123ab646725",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:30+00:00",
+  "finish": "stop",
+  "hash": "827ca97e4832e2cc8c8f3e76970203fdb1def315b078aa086ea1287f5134fa02",
+  "key": "YS1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:28+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 531,
+    "total_tokens": 563
+  }
+}

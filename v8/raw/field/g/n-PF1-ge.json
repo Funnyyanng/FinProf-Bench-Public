@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":17,\"c\":20,\"w\":\"续贷意向书未签约，不具备法律约束力，故不支持将其计入确定来源。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "88569149ece1e47fbfd2974488296d26ed4bccb38b2804f704be4cc5ab27b174",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:51+00:00",
+  "finish": "stop",
+  "hash": "37e3ebe6ab03df16390760cd45c6ef1f69d4b6162512570906f8092407d98962",
+  "key": "n-PF1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:49+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1796,
+    "total_tokens": 1870
+  }
+}

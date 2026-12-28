@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算并指出比值达到1.53倍，甲仅指出可能不到1.5，缺乏确定性分析。\"}",
+  "answer_sha": "b2b160d28c3898377dc7142701e560d24b6e7443f875b96608d74f4c649c6772",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:55+00:00",
+  "finish": "stop",
+  "hash": "0cac19dc9c823a5de08e728c2b4c61782ac4201cb3a5e68bc4c8693da3acfb77",
+  "key": "TV-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:09:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 495,
+    "total_tokens": 535
+  }
+}

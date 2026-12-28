@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"复算费率40基点，甲稿净超额0.2%，乙稿为0.4%，甲稿结果更符合预期\"}\n```",
+  "answer_sha": "b87612f6987742ce77b8ab361d8a29886525d1859a40aa4ba8520968a9b3fd4d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:28+00:00",
+  "finish": "stop",
+  "hash": "8f0a58cee04bc63f8d885a498c41eb1b319a25273d9ea5d1ed0772354520519e",
+  "key": "PQ1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:27+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 690,
+    "total_tokens": 736
+  }
+}

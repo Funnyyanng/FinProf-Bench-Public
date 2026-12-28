@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复团队已算的7.71元情景；乙给出补取同口径执行表及基期比较条件，能实际检验支大于收。\"}\n",
+  "answer_sha": "75a4a2d1b4ce971ffa2166355129017017437e24ca92bb7ae4dafb347d6b776f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:25+00:00",
+  "finish": "completed",
+  "hash": "3e867e65374f7b5c761a18827022716349bc9a69ae9b1dc523fad371871d01f5",
+  "key": "YM1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:16+00:00",
+  "usage": {}
+}

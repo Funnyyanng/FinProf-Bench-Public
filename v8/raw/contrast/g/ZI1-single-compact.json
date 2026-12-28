@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"计算结果支持结论，但未说明为何提速后仍不足8万吨需外采\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":2}}\n```",
+  "answer_sha": "eb0b96ad40a9522c10349318d2947e8ffd1fc1e999564f1ece705b5272324687",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:52+00:00",
+  "finish": "stop",
+  "hash": "e26ecf22dbd1a35a810e73e6a48c4818733dc44566b18f6bf247b0b46147364a",
+  "key": "ZI1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:50+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 832,
+    "total_tokens": 905
+  }
+}

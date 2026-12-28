@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"提率变化影响费率，失去抵扣不变化费率，能区分解释1与解释2\"}\n```",
+  "answer_sha": "7ce1c0c2af4a8538290eabb8390e8dcd94185c636bfe67f75ff68973c15ec60a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:55+00:00",
+  "finish": "stop",
+  "hash": "3ffd0b833ce88bd4c397e277d77e105adec582fdaa8a6ab859848b6f42fa495e",
+  "key": "WD-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:56:53+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 525,
+    "total_tokens": 564
+  }
+}

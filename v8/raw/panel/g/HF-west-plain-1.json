@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲能直接验证资金是否达标，乙需折算后验证，路径更直接可信。\"}\n```",
+  "answer_sha": "58024c276be17aea6199d2b93e3d20ba4629574fd1fdc102eb1aa5ec4e68a099",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:01+00:00",
+  "finish": "stop",
+  "hash": "bfdc0fde44df4c0d466ba4c563398f5cf0cf88721def3a991ec1590f6a6566b2",
+  "key": "HF-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:45:00+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 434,
+    "total_tokens": 471
+  }
+}

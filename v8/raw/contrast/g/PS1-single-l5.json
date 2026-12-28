@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"降换手虽能减费但无法改变已发生的回撤，且成本上升时净超额可能低于入池要求阈值\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "d00a723f49aed73218c44a103f88424e7f00170554f4a1c0413c5ab3330591a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:58+00:00",
+  "finish": "stop",
+  "hash": "e52b687a3419b1515d0dde63dc5e8bba386da81f499b0b63f31f608d7f5b3b12",
+  "key": "PS1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:56+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 901,
+    "total_tokens": 983
+  }
+}

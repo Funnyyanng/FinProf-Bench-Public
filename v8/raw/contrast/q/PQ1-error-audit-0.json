@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出净超额为0.4个百分点，与甲的0.2不同，体现更准确的计算与分析。\"}",
+  "answer_sha": "c177f3e3729f46ff6f438767e06fcf7332d407d9e41233274bacdabdf8491b3d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:18+00:00",
+  "finish": "stop",
+  "hash": "8f0a58cee04bc63f8d885a498c41eb1b319a25273d9ea5d1ed0772354520519e",
+  "key": "PQ1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:16+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 731,
+    "total_tokens": 769
+  }
+}

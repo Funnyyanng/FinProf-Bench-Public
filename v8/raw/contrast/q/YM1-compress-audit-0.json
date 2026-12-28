@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出基期金额缺失无法确定差额方向，甲未明确此关键条件，影响分析可信度。\"}",
+  "answer_sha": "b75a13a414539e6d93ad36d7a0825fa6a5c3e1634eb483fc28ed74072a45038a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:50+00:00",
+  "finish": "stop",
+  "hash": "7aab6641150dad7d6bf3d797ec44c5541a5c5d46ccb5ef9cda4af98d37473bc8",
+  "key": "YM1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:48+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 639,
+    "total_tokens": 675
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"维修储备是否已从经营现金流中扣除未明确，信息不足。\"}",
+  "answer_sha": "feba0d45d348504201d9f63ed2e4f7478919647444816071abb71e05af334757",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:08+00:00",
+  "finish": "stop",
+  "hash": "08fba52aa2caaf6215712e3b783c3868d4ff25ad235ee19989771d4682eec9a8",
+  "key": "NR1-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:08+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 305,
+    "total_tokens": 328
+  }
+}

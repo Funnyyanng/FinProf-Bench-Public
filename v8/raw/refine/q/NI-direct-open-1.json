@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出行业仓位贡献的相对损失为2.64个百分点，超出允许范围，甲未提供具体计算依据\"}",
+  "answer_sha": "7e1bbfe500b74cd0b7b88bdf445df4ab7ff0bec1865d9c8f85180eb227c987e9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:27+00:00",
+  "finish": "stop",
+  "hash": "a80f8fb9a13fd2c86cfa47ec7d573f37ff4b361b6dc0158c2fa029aa1358cad9",
+  "key": "NI-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:25+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 473,
+    "total_tokens": 511
+  }
+}

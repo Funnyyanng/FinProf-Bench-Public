@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙未提增发重算分母对权益的影响\"}\n```",
+  "answer_sha": "8096dff83c54073fc324b289eaeb9b215e9d1333cb8e337a4edfc5b9b83ab21a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:47+00:00",
+  "finish": "stop",
+  "hash": "cd719a17f539493c76d8fc36b4f216a39320d33493b4c6528fac42081b0d242a",
+  "key": "ZV1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:46+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 634,
+    "total_tokens": 663
+  }
+}

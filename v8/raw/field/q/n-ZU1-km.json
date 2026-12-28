@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":14,\"c\":23,\"w\":\"稿件通过复算和假设情景说明净申赎与规模扩张的关系，但未明确区分各因素对规模的贡献路径。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c9a1215b2f9200e9a2579f97aac9eb21b24c494e5e7cb31a897cf93a79412d5e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:23+00:00",
+  "finish": "stop",
+  "hash": "ae36e29f14bc4a21d75f0e01946688127634812b3c19ca90f1de758afe7bc850",
+  "key": "n-ZU1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:20+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1679,
+    "total_tokens": 1759
+  }
+}

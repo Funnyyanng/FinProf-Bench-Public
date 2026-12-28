@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出优先权影响连乘计算，乙未涉及此改变行动的检验。\"}\n```",
+  "answer_sha": "3a23061078dd7ab3dcf99ec002cfaf4e22519604c2b2fec9d34139dd392f3b34",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:56+00:00",
+  "finish": "stop",
+  "hash": "af01cf8866e9d17b6cd6282cbde5f023e9bae0a42c60879043740a5b507d7cac",
+  "key": "XA1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:55+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 527,
+    "total_tokens": 562
+  }
+}

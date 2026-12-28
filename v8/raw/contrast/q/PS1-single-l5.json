@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过假设和压力测试说明了换手率与成本、回撤的关系，但未明确解释机制。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "d326c9575dba1604fa781a2e1e6e9d4320e9233a856efcba05b9ff2b76542661",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:31+00:00",
+  "finish": "stop",
+  "hash": "e52b687a3419b1515d0dde63dc5e8bba386da81f499b0b63f31f608d7f5b3b12",
+  "key": "PS1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:27+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 956,
+    "total_tokens": 1030
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3点补充了平均实缴下降对总实缴的影响，提供更完整的压力检验逻辑。\"}",
+  "answer_sha": "a059924a55be39b3ae98b6af566d9ae3622577dc375405bc66d6c33c99127982",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:46+00:00",
+  "finish": "stop",
+  "hash": "dba2e6d1d9115eb562229382b0bd1fc3379479f893e212847f1ce8bad61161ab",
+  "key": "YV1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:44+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 722,
+    "total_tokens": 758
+  }
+}

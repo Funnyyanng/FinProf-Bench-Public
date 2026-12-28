@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"分别取最低认购额时，甲路径使储备降至95万元、乙路径降至80万元，均跌破100万元并能改变结论。\"}\n",
+  "answer_sha": "fa4b426d8843d50493789d8371679afd63a5b3cedad2a1fbc4311ce55529c5db",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:14:24+00:00",
+  "finish": "completed",
+  "hash": "80ffbf31e44476e4586826935356ecbea4f8e55b2d959709a7edccafc847bf7f",
+  "key": "LV-equal-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:08+00:00",
+  "usage": {}
+}

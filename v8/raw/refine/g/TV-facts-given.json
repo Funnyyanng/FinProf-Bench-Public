@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"是\",\"why\":\"股权类平均实收=92.63*80%/147=5.01亿；创投类平均实收=108.11*80%/262=3.29亿；5.01/3.29>1.5\"}\n```",
+  "answer_sha": "d8caf6c10a0907f0dc830565dfd128b6ed02e08d54895fd994a6b2f9305ef8a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:35+00:00",
+  "finish": "stop",
+  "hash": "ee6b99d694afabb533d19efe2d255d92ff775990fa309b8d539ebc847f393ba2",
+  "key": "TV-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:34+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 306,
+    "total_tokens": 369
+  }
+}

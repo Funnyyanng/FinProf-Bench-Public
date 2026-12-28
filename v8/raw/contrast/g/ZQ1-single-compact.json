@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"复核门槛仅看后六个月系数均值，但未考虑前六个月表现及剔除最强首月的影响，可能低估了少数月份的驱动作用\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "576bc19d58450a34bcfdf6be2abe3dcf8df5db1d694b81c6d7e1d47cb22fe89f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:41+00:00",
+  "finish": "stop",
+  "hash": "556dbe214ffca263309131c3d5773af8a39c30b793c237c3662469b00db0a873",
+  "key": "ZQ1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:39+00:00",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 860,
+    "total_tokens": 947
+  }
+}

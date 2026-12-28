@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于实证数据的检验条件，能有效区分合格供给与开工率的关系，更具分析深度与可信度。\"}",
+  "answer_sha": "8fa97887d2dd8c282c6715517e1faae37222e446f36b7be5f7fbd62ae35ceb2b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:09+00:00",
+  "finish": "stop",
+  "hash": "eb6b102a6ec72e384662a2240d75ea8e3730d8e645e685f18572e481d6f321ed",
+  "key": "ZI1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:07+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 561,
+    "total_tokens": 600
+  }
+}

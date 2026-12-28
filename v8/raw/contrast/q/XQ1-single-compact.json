@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过对比交易次数和年化收益，指出优化策略在收益上占优，但未明确说明如何区分样本内外或交易成本影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "a395cbc7d6ef4f7f9de5841399cd449539b6e6c4e8fccdd3720464ab93d2c1e7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:46+00:00",
+  "finish": "stop",
+  "hash": "dabbcd58e7d757b72b0166c1c4b41787d410feca94c2e3241798285f9e344622",
+  "key": "XQ1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:43+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 870,
+    "total_tokens": 952
+  }
+}

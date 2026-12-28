@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":40,\"why\":\"乙指出规模增速变化不影响小型化结论，甲未提及此情景对比，分析更全面。\"}",
+  "answer_sha": "750d81322cc37c7c3a5d57f647b4d7c0c85a8903d83baa00e7d2d117480d8f12",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:03+00:00",
+  "finish": "stop",
+  "hash": "6fb780c6acf4e40a657534dcb9b4f272bd2afcaa3dfc7a4f83b2e4a87eb9e431",
+  "key": "XF2-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:01+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2744,
+    "total_tokens": 2778
+  }
+}

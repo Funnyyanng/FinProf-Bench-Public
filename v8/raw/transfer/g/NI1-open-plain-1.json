@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"增量准备金超预期，直接否定了盈利结论\"}",
+  "answer_sha": "edbfa9b375ccc8174f56f428f3ee74f128bdb73788b5846034b454bc4dcf05e7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:19+00:00",
+  "finish": "stop",
+  "hash": "cde59e309b3e0a62a95fd65d4b57b958450ca86fb07c20251c417469c6bd55d4",
+  "key": "NI1-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:16+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 402,
+    "total_tokens": 426
+  }
+}

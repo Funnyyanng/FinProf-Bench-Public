@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"北线投料取14吨时余量为15−6×0.8=10.2吨，事件翻转；南线取18吨时仍余14吨，不能翻转。\"}\n",
+  "answer_sha": "696d7c8f2986a0919b172bde21ca173d1a4c527dd7763d33452533387e190688",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:37+00:00",
+  "finish": "completed",
+  "hash": "a3820ce1d0134ff6588e9d47e428f2b6aa3d7766a8893b1c2a8824445f74d8f8",
+  "key": "LI-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:28+00:00",
+  "usage": {}
+}

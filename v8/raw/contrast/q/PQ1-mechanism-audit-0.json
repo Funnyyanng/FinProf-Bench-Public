@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿第4句提出按实际公告时间延后下单的修正方案，更符合专业核对点要求，且未重复甲稿内容。\"}",
+  "answer_sha": "093caa4aba29885432e6ff68cea1e670ed6144f788865e2afe09ef7393f7a458",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:33+00:00",
+  "finish": "stop",
+  "hash": "b512d6d0d643566354ae003ef961aef36110adc9e90ddf7d9e63eeed0607990b",
+  "key": "PQ1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:31+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 705,
+    "total_tokens": 749
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以0.5市场系数作条件压力检验，算得残差为-0.855个百分点，实质检验选股归因；乙仅重复算术差。\"}\n",
+  "answer_sha": "032347335b7cd26acd48c494fbc4c662f0fc9a6212d59db95ac28098f6a5ab34",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:43+00:00",
+  "finish": "completed",
+  "hash": "6edde417aa3b2eb4533558c7c958dc87458a6b91a90f304cb721b6e43141d2a4",
+  "key": "YI1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:34+00:00",
+  "usage": {}
+}

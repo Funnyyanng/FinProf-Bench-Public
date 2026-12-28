@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为追加资本后占比达标，乙指出需实缴金额但未明确是否已满足，条件不完整。\"}",
+  "answer_sha": "4431728e8a68dc504ff88d99bb017bcef6005dc6b0be23af8478e54f36bdc9c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:03+00:00",
+  "finish": "stop",
+  "hash": "a038afe972c9e3eb09b0224d2ee35de0292dc5bce778136ad5ac0506d6f523a5",
+  "key": "NJ2-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:48:01+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 290,
+    "total_tokens": 328
+  }
+}

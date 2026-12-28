@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[10],\"why\":\"原文明确给出了证券板块相对沪深300的超额为2.51个百分点。\"}",
+  "answer_sha": "8f85a818f2d2774b1bbc7a9b8c8f2ee141745400e842221603e87f66bed8bf89",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:04+00:00",
+  "finish": "stop",
+  "hash": "7670f1b10cb01221ffd255591cec999dce3a2845d16e4f0dab8b9d3e838b6e97",
+  "key": "76fa268495ad",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:15:03+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 443,
+    "total_tokens": 468
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"价格指数上升会掩盖数量指数的下降，说明仅看名义反弹可能误判实物需求恢复\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "11f597829c6b317b2bf5c013129b76a7ccdcfc911dff384e42f9226efd76849e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:27+00:00",
+  "finish": "stop",
+  "hash": "b711bc49f15bc1a52fb493f0800816f5cdfd07763fbb625858879c46268054fd",
+  "key": "ZM1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:26+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 869,
+    "total_tokens": 945
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出按月查持仓，更具体地检验了条件\"}\n```",
+  "answer_sha": "685a3d72238ca45edd4574b9c17d0857b9dd0590620f6fbc34638f9947b51f0e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:52+00:00",
+  "finish": "stop",
+  "hash": "ad2c247acdc21e534d370f2bfb2ad15ea747e97c6dc56b69a9392398807ac016",
+  "key": "PU1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:51+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 599,
+    "total_tokens": 629
+  }
+}

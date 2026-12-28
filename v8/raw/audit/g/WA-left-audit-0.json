@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分采购成本下降与股本减少两种解释\"}\n```",
+  "answer_sha": "78cedf1f131ba659e6f44a570504e5e36f4e971137ce7c8653359af7e1ef9993",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:44+00:00",
+  "finish": "stop",
+  "hash": "5c30a14a2d4ee6782a3c043dafb2cefd7dc7e5bd87c9596d6ea4ba6f85b11654",
+  "key": "WA-left-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:12:43+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 517,
+    "total_tokens": 548
+  }
+}

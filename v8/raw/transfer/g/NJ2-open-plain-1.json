@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"乙未区分认缴与实缴，忽略分次支付对达标的影响\"}\n```",
+  "answer_sha": "5d5b7e0eee81cb9569f44e2604006a54861d06c160a0124ac292faa6e6e030ad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:00+00:00",
+  "finish": "stop",
+  "hash": "7f8b97a5e9e6cf5a14ec8f585426082755d877e2b10f3012df67df7889571ace",
+  "key": "NJ2-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 417,
+    "total_tokens": 450
+  }
+}

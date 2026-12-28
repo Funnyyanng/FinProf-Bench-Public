@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出用逐月持仓复核风格，给出新机制和条件推导，乙仅假设条件变化，未提供新机制。\"}\n```",
+  "answer_sha": "582bd6a7a398f00a4c091c615598d6fc3592115a70f6ff9b4e70a4b10f77705d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:34+00:00",
+  "finish": "stop",
+  "hash": "b6a77c85b7fb523bf137af4f2f11536175eea8ef99c84f1682177b2f6ba19d5d",
+  "key": "PU1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:32+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 520,
+    "total_tokens": 564
+  }
+}

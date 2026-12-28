@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过成交与持仓比例推导出周转与头寸关系，但未明确说明计算逻辑与假设条件\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":0}}",
+  "answer_sha": "6395989a31cc1480fb76142d70efb7f3c12df511b2b9a1a2a6048d4b1d43ff8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:38+00:00",
+  "finish": "stop",
+  "hash": "5db057f61808249fd3ae62789aaf64c5912f6dc9d554373feadf805c7fa24f84",
+  "key": "XD1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:35+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 860,
+    "total_tokens": 934
+  }
+}

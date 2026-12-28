@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的扣除比例影响结论，乙的备货比例不影响\"}\n```",
+  "answer_sha": "97d10d7a1668bb31d82decb99aaf4a9006988c06c261dd53506202e66cd269bc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:22+00:00",
+  "finish": "stop",
+  "hash": "e13c44400fab644184aee3df91c02104966c572360cfad94fdabb60dca477749",
+  "key": "HC-east-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:11:22+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 450,
+    "total_tokens": 480
+  }
+}

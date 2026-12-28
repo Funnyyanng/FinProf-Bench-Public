@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于持仓的月度复核机制，能更准确评估风格贡献的稳定性，符合委托对区分业绩来源与观察期限的要求。\"}",
+  "answer_sha": "810fef9eb8cafeca44f3abf5a9336b8d17c809c694ce98730ac13ac43db2536e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:33+00:00",
+  "finish": "stop",
+  "hash": "d6d6217a0023fb6bdd26227e9fba8d50a5a456ce3104b7319fb638733cc73197",
+  "key": "PU1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:31+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 562,
+    "total_tokens": 605
+  }
+}

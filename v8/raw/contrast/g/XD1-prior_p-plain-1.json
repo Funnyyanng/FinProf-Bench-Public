@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出用逐笔标记检验净增与平仓，更深入且具可操作性\"}",
+  "answer_sha": "357f989ff77d62a74797b67b10465154cb83498f91fd4ef8f9100f4af2ba8d6f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:22+00:00",
+  "finish": "stop",
+  "hash": "92e6693bc751ad5e5a0beba27957c83a53b83e9713c0bcd6e259a13e8ea541c0",
+  "key": "XD1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:21+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 510,
+    "total_tokens": 543
+  }
+}

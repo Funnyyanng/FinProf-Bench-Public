@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分成本漏计与财报提前可见，乙的检验仅针对财报提前可见。\"}\n```",
+  "answer_sha": "b755df8b19c101bbd58ecc124fb22a0de59a1853945dbe54466c4dbe1fef2f16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:13+00:00",
+  "finish": "stop",
+  "hash": "a44bee04150d0502963d8b9fbf35b2253427660aeab0aba89d9db5360cb3033c",
+  "key": "WQ-left-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:35:11+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 528,
+    "total_tokens": 567
+  }
+}

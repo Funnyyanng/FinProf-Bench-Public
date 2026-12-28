@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出备用金最多承受60手，给出具体测算，乙仅说明操作流程。\"}\n```",
+  "answer_sha": "1a4231b05fd3fe2bf2fbf184eae237e3f501874539cd3004caaeff7e65a0cfb1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:28+00:00",
+  "finish": "stop",
+  "hash": "b325e75278c0bd093c8cae6332037f30bedba6eed80dd13befe301c3b1429dd1",
+  "key": "PD1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:25+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 529,
+    "total_tokens": 565
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"通过计算得出上半年收入差距，但未说明单季口径误用的影响\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "cf595db4686fe315931ac3606ae6c0e71f649e75e1ae3a8bef8942e749ffff7a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:16+00:00",
+  "finish": "stop",
+  "hash": "de461ceaa29e69a93eb7aaa2e655e41ba90802c9b130e01f389424695acbdee9",
+  "key": "YC1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:14+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 854,
+    "total_tokens": 925
+  }
+}

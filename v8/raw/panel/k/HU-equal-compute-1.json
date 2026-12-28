@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":1,\"v\":1.24,\"pick\":\"平\",\"line\":0,\"why\":\"甲后恰达门槛，乙后亦达门槛，两条路径均能使事件由不成立变成立，故判平。\"}\n",
+  "answer_sha": "349f9c67867ee56b80583b3138d8b3febcda169e37971d47fdd89fb74ccb1704",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:21+00:00",
+  "finish": "completed",
+  "hash": "c8baab4acffb11298766c4eb4ed754e9eb0c05f7caa0e94b3d7face41b25c76e",
+  "key": "HU-equal-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:14+00:00",
+  "usage": {}
+}

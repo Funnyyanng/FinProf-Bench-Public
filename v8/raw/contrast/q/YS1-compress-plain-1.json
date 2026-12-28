@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出换基准后结论变化，甲未明确说明授权文件影响，分析更聚焦委托需求。\"}",
+  "answer_sha": "e766dc173f3a77a3fa92b9ce7c683f37c8f1138aaced1bf34be5da8f5023e791",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:49+00:00",
+  "finish": "stop",
+  "hash": "db3b89cf1315a5ae60def89f48fb8987cf78b35b9817a8da964bbbfcc596d6df",
+  "key": "YS1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:47+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 629,
+    "total_tokens": 664
+  }
+}

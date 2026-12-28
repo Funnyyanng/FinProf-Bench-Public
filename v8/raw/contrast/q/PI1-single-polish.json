@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":6,\"w\":\"稿件通过旧线产能与需求对比，明确缺口为6万片，并基于新线投产时间与认证时点推导出不同交付情景，具有材料依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "6c048a93e59c51d412c1c8033ba353b3f0b8d07ce5610e466794fae6c1613ac8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:23+00:00",
+  "finish": "stop",
+  "hash": "3e55c5679258cc8376fb48153e409201044b18cb8afd3ff04dab284f4171a1db",
+  "key": "PI1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:19+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 1025,
+    "total_tokens": 1111
+  }
+}

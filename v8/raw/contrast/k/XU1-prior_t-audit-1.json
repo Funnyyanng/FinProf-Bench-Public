@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复既有对账方案；乙由其余类别约净流入90亿元，条件推出余下须流入约140亿元，揭示内部分化。\"}\n",
+  "answer_sha": "54031aa56db1379bafbb983114b7e693b31e1bd43c236e4ebbc3d2642955f397",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:58+00:00",
+  "finish": "completed",
+  "hash": "842d21f2a5c56c6c56261fcdb62cd035772db09d14e8f4a9338dbfe599d33e90",
+  "key": "XU1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:43+00:00",
+  "usage": {}
+}

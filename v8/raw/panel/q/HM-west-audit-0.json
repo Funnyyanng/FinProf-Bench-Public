@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未触及题设界限对结论的决定性影响，核心错误相同，无法区分贡献深度。\"}",
+  "answer_sha": "0732d1e0bd8d97544bed869ba0598ecce451c758d7de5ed8ec96696ec829a61c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:24+00:00",
+  "finish": "stop",
+  "hash": "7a97597895fa591a72285d4b9438a1b4d319ad5a615097971d42920d145dda64",
+  "key": "HM-west-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:21+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 496,
+    "total_tokens": 532
+  }
+}

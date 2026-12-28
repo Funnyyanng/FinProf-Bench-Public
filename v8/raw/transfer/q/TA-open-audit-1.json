@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙直接通过占比变化推导出件数增加，而甲需假设上期总数，缺乏直接证据\"}",
+  "answer_sha": "c5fec5ce8207ca4962c163aa792581d84032361e12d80ecc7d681916efd91f1d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:09+00:00",
+  "finish": "stop",
+  "hash": "c5e0100b895d6f0a1522551a40e3d89912fd898cda98a38562f870ab9086e62f",
+  "key": "TA-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:55+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 462,
+    "total_tokens": 497
+  }
+}

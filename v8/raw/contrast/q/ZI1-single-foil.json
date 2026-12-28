@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算产能与合格率的乘积，指出缺口未被完全覆盖，且提出核查方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "5b9457c596add4c6e37003d17b0ad43acd75c1c0e52b0545c6c7bb8f2e18875e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:33+00:00",
+  "finish": "stop",
+  "hash": "6abcbc40798de46cdc673d3e34c4f3306a898e542b3d4163521b397697a15904",
+  "key": "ZI1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:29+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 937,
+    "total_tokens": 1010
+  }
+}

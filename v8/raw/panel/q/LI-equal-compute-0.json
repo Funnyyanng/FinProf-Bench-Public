@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":15,\"v\":12,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能改变库存是否高于12吨，乙路径无法改变结论。\"}",
+  "answer_sha": "4ec8aee016d9889eb4907c6ea984e2992b396c1593922302e643803d615a18cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:56+00:00",
+  "finish": "stop",
+  "hash": "9ff928b04af6c4a78b66d6bd9f12bfff4f53b2f095c0ec6564a3872669d6ade7",
+  "key": "LI-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:21:53+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 492,
+    "total_tokens": 531
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":3,\"w\":\"单位成本对净超额的影响计算准确，但未考虑交易次数变化对收益的潜在影响限制结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "7447ac4dfb89fbe745a96863e56045414785e2bbaff244938399b1b9a3acbe72",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:47+00:00",
+  "finish": "stop",
+  "hash": "97b9fb009d637d87f26142aac3a6f492e5b81b3f8b2cfa376f7731562741f1e9",
+  "key": "ZS1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:44+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 859,
+    "total_tokens": 936
+  }
+}

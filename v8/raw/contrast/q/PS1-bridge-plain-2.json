@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出成本上升与换手下降的联合影响，更全面评估了降低换手对回撤的潜在改善作用。\"}",
+  "answer_sha": "881e211102545df290f76315750c570e47a3a79e4cfa04b63c7445db1ef1d41e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:35+00:00",
+  "finish": "stop",
+  "hash": "ed02ca3d88409009e8f0124066fbde0cf65fee460caa84fe6ee15151229567f0",
+  "key": "PS1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:33+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 722,
+    "total_tokens": 761
+  }
+}

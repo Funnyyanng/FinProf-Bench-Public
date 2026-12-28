@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出卖出行为会改变清算流水，能有效区分调仓与行权日变化，而甲未明确区分不同解释的信号差异。\"}",
+  "answer_sha": "e0c513b7ab30d3ec41c3a6158b3fee46e676ff5386305ccb7a120f89d28631e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:11+00:00",
+  "finish": "stop",
+  "hash": "9324b25a1b273364a91a0374add2a9e89162fb1ab16179a699fae6274e4fa64d",
+  "key": "JF-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:07:09+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 561,
+    "total_tokens": 604
+  }
+}

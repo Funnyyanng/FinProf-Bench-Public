@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"110\",\n  \"v\": \"100\",\n  \"pick\": \"乙\",\n  \"line\": 2,\n  \"why\": \"乙的检验能区分补贴与存单到期，而甲无法区分不同解释。\"\n}",
+  "answer_sha": "f11a3df6c78937a9b74d10038bffec907ba80d7ee633057ed03c44f7e8a09ba8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:04+00:00",
+  "finish": "stop",
+  "hash": "b11733084ef19eb463f30b048eddbefcccb49d67fd624d787f1d91ee13ca5a55",
+  "key": "WM-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:01+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 559,
+    "total_tokens": 624
+  }
+}

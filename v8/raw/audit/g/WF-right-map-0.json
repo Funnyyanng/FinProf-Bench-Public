@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"经营恶化会打破现金流稳定，被动抛售和换估值源不会，甲的检验能区分解释1和解释2。\"}\n```",
+  "answer_sha": "3da4db6158a8647529edbfc589a2e1c04dd2e2d9730fe135f30e35295e078a00",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:54+00:00",
+  "finish": "stop",
+  "hash": "0b21fd3702b097ac9b2f739c67a1311d11a567a4b34da8fdd32349574fa4169e",
+  "key": "WF-right-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:09:52+00:00",
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 541,
+    "total_tokens": 597
+  }
+}

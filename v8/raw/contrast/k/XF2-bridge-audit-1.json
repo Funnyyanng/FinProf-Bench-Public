@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕以金额增速10%作压力检验，复算单只均值仍降10.03%；甲〔4〕仅指数化，无新增判断。\"}\n",
+  "answer_sha": "00cd6a7a93ab0547dc753f17462aebe1a0f575d9e325d39d9eb5eade62d2daf1",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:57+00:00",
+  "finish": "completed",
+  "hash": "3031f4c3cb2d539d85982dafa2f8715033c6e63870d515abafe69f2c2196c3df",
+  "key": "XF2-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:45+00:00",
+  "usage": {}
+}

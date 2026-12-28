@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出压力检验条件更具体，对决策更有指导性。\"}\n```",
+  "answer_sha": "a4f79101c103dd8888232f67019628f6641aff6d7cb52c8c6e914af5a59cabd9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:51+00:00",
+  "finish": "stop",
+  "hash": "ddf8233d62921ca8dbfe3573ec3b0d75af4565e639512a53dff88471de5eac7a",
+  "key": "ZA1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:50+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 590,
+    "total_tokens": 621
+  }
+}

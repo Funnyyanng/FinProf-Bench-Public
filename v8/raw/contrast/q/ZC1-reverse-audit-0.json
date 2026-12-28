@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出订阅收入下降与客户增长矛盾，提出建立常态化流程和多维分析，提供更深入的机制检验与行动建议。\"}",
+  "answer_sha": "6f4eb351be9d7d1785e60c4c1f3a564b51b428f1fe3383ebc1e40e95ac3a8b33",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:39+00:00",
+  "finish": "stop",
+  "hash": "7ed72f4a91867e55202f03f2283cfb45eca3301ead2966daaece31ccc3aa72ed",
+  "key": "ZC1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:37+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 644,
+    "total_tokens": 685
+  }
+}

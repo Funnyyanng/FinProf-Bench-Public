@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲仅复述团队已掌握的换基准后差0.97个百分点结论，乙新增核查事前授权指数的检验，可直接决定达标口径与否决行动。\"}\n",
+  "answer_sha": "52c5a8ef6ee7a988c8eb29b7da55300816f7144952b073eb83335d371c6d560b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:16+00:00",
+  "finish": "completed",
+  "hash": "c152aa206b0e3a49a3e22643b8b712ba2f4935e3324b5dd653536934031e9d59",
+  "key": "YS1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:13+00:00",
+  "usage": {}
+}

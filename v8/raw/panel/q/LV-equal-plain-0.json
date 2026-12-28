@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出调减额八成影响本期资金，更贴近题设对现金储备的直接影响，分析更深入。\"}",
+  "answer_sha": "56daa98d273831683f4a62a6cfc90edf41c12e7ffdaaa7269119c9470ff7d9a7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:18+00:00",
+  "finish": "stop",
+  "hash": "cf3e42426548b537e2c0daad545cfb8677531468907e58596555fd5484257128",
+  "key": "LV-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:28:16+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 478,
+    "total_tokens": 515
+  }
+}

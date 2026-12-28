@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验无法区分提前入账与赊销放宽\"}\n```",
+  "answer_sha": "1d37c5fda878d197f0f0e36c194354fdefdf77aef06a90fda0e2d6e03bc2e541",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:12+00:00",
+  "finish": "stop",
+  "hash": "ec1272379b67ff1d40c320415d51fedc119fd08892c77a24ed558b78034fdeec",
+  "key": "WC-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:02:11+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 534,
+    "total_tokens": 564
+  }
+}

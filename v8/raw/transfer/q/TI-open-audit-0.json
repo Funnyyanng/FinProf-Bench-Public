@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需分层固定权重才能确认同质单价降幅，避免面积结构变化误导结论，分析更严谨。\"}",
+  "answer_sha": "44f7f63248ed7f5e78cd715b7a4daa74b7162377c1bc19feb57ce2af4f4427fe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:13+00:00",
+  "finish": "stop",
+  "hash": "e60964a4f2362626451f1f584a874b10613d1809b3a10ef08e38b8470abb9030",
+  "key": "TI-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:10+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 465,
+    "total_tokens": 502
+  }
+}

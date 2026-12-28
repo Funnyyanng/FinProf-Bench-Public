@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"风格贡献的修订直接影响残余贡献，进而可能改变选人判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "f1301c19ac0d3259a54f4e6d66cf93e1bac2f0a29da92da44a75872a5f51fb16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:33+00:00",
+  "finish": "stop",
+  "hash": "67f08db5c861661c0ab9de336df62c1ab258a994c10844cd7a9c96234c06cd40",
+  "key": "PU1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:31+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 853,
+    "total_tokens": 922
+  }
+}

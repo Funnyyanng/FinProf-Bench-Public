@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出销售依赖签单，设想现值需兑现45%的条件推导，提供可检验的定价依据。\"}",
+  "answer_sha": "bfddca6ba82e6830e117e4ce6b48c3ffa5bd9ed220f0561d4e3f784e5d4554f9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:43+00:00",
+  "finish": "stop",
+  "hash": "f869f842639c2eb8544d71c500a4978eacb1343f26ccfd90aac85dcf884d989f",
+  "key": "PA1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:41+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 658,
+    "total_tokens": 697
+  }
+}

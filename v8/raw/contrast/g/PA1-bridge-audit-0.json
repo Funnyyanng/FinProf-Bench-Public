@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出溢价覆盖条件，乙仅说明溢价比例\"}\n```",
+  "answer_sha": "dc69e6a299b8de8e54c3e9e590d55daca2b00179ed5f629059c6d7a64051a9a7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:09+00:00",
+  "finish": "stop",
+  "hash": "98b4c4c489c0cb9f6cb4779c6f9c2a07f8d042778d86f356f701dbef0aecb573",
+  "key": "PA1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:08+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 674,
+    "total_tokens": 702
+  }
+}

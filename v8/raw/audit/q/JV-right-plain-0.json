@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了退出分配与借款、分母调整对信号的影响，逻辑更清晰。\"}",
+  "answer_sha": "cf8fe852f49acf9c3bf03118bafdd344203c92f6fdf95d0375ac68bc817f0e2a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:08+00:00",
+  "finish": "stop",
+  "hash": "53d0e640a07ed3566572286785f50e1506a3f5f08e624a468cb83951650b0014",
+  "key": "JV-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:15:06+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 551,
+    "total_tokens": 583
+  }
+}

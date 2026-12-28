@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过对比收入结构变化，指出订阅收入下降可能与客户扩张无关，且提出核查折扣的建议。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "caed58407f62b3dbb6653ae0264d319e87182b9090bf215f3436f60c37d2f941",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:22+00:00",
+  "finish": "stop",
+  "hash": "a2dd7c22204ab7477d63a64a72ab95b5b5ac5bbeb57713c623295cfd4bcfcacd",
+  "key": "ZC1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:18+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 890,
+    "total_tokens": 964
+  }
+}

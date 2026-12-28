@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":44,\"why\":\"乙〔44〕量化混用单季总收入会低估半年营收约0.83%并放大差距，直接检验误用后果；甲仅重述累计差额。\"}\n",
+  "answer_sha": "6386151d63731c6a738aef03a8e8b3aa7e704e743167c0e6a7c6453e10665d08",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:34+00:00",
+  "finish": "completed",
+  "hash": "c80ad05375f6138f51579770027d7e21d500a683cc18702a2299ff0655db3e76",
+  "key": "YC1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:18+00:00",
+  "usage": {}
+}

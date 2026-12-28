@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出优化净收益落后1.37个百分点，更准确地反映了成本影响，分析更具说服力。\"}",
+  "answer_sha": "e8a69d682dfeecd1dd2f20d382e31de987fc17cae044c3e5aa7e78842a245401",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:04+00:00",
+  "finish": "stop",
+  "hash": "140e04c97db6c40aed9eb5180d4a0ed8b1fdd8cd5659dae53bcca004ad5ef773",
+  "key": "XQ1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:02+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 709,
+    "total_tokens": 745
+  }
+}

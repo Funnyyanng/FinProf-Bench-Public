@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件正确区分了原持股与新增权益，指出重复计量问题，但未提供具体检验方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":0}}",
+  "answer_sha": "47aee7335339afb8f75b01ce420d836409ac82e78c4b8a596f7d6022ca6b4620",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:01+00:00",
+  "finish": "stop",
+  "hash": "36fdf43cd0aa8d68d73ac0934630aaee15d3b47a61e205d446f4232402d6c240",
+  "key": "ZA1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:58+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 880,
+    "total_tokens": 952
+  }
+}

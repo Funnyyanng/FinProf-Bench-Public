@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过计算旧线产能与需求差，结合新线投运时间与认证条件，推导出缺口影响，但未明确说明新线认证时间与首批订单安排的直接关系。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "d95f3d0802c5c0d1580022dd8164008d1029b704af5086a4c2fbd51ec4c05782",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:27+00:00",
+  "finish": "stop",
+  "hash": "dd57922d3024093a78c01382c241751418635425041b01641a3ea8618bad6b20",
+  "key": "PI1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:23+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 940,
+    "total_tokens": 1032
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":0,\"c\":0,\"w\":\"将单季总数从累计营业收入扣掉会把两个口径的差异错当成经营变化，说明单季口径误用可能改变收入差距的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "49ecdf5f200b088f5e94a0865562d3ebddfbf562f6fd99e8e0ace49f338f4ef4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:48+00:00",
+  "finish": "stop",
+  "hash": "4b1a0f2a5cf60fea18ab986dc0cb1908fa1e598a370018908dc3fb180ace220e",
+  "key": "YC1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:46+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 883,
+    "total_tokens": 968
+  }
+}

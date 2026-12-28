@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出外部股东分益后母公司的权益下降，提供关键相反解释，甲未涉及\"}",
+  "answer_sha": "7dd51dfba8c4f564cb3c2c1ae0239e7bd1aa9eb88a7ffc4f242d1be5c7a3ef7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:28+00:00",
+  "finish": "stop",
+  "hash": "91073568dfd7d49724a9ae877d078f3fb3238f1ddf2f4d1064843c0ed94c480e",
+  "key": "XA1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:26+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 568,
+    "total_tokens": 600
+  }
+}

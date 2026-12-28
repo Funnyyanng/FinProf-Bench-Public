@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出峰值过桥需求升至95万元，比甲的85万元更准确，体现更深入的现金流压力分析。\"}",
+  "answer_sha": "cb00ee249bb898dacdcb5302cf5879737916140f96866c9cf43ac10272907274",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:49+00:00",
+  "finish": "stop",
+  "hash": "a5b1b15fc42a1c4da681945eef796c6a6fd0430215ceeefcc3e10f65eec3193a",
+  "key": "PV1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:47+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 710,
+    "total_tokens": 751
+  }
+}

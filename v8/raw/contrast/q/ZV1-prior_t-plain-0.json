@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分融资与投资，提出具体假设并说明经济权益恢复条件，更具针对性和专业性。\"}",
+  "answer_sha": "892c38b7ef95d2bb304dfc292d8f30caec622cf0a1551b5c2aee7bcb0974bb3c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:02+00:00",
+  "finish": "stop",
+  "hash": "0186d72097cd27030df8dbe0a80c8e552f19ed05364b2af5336b076a39c04309",
+  "key": "ZV1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:00+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 572,
+    "total_tokens": 607
+  }
+}

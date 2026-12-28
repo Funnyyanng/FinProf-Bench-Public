@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"反推净申购与收益反向关系，提供新检验条件。\"}\n```",
+  "answer_sha": "a3ad3f514bde4885ed2fb793b247efcbe15cbf1a53975c1a296c9881e01398ac",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:59+00:00",
+  "finish": "stop",
+  "hash": "f4de1ff6f30ec10acd3f8b6ec48b12d2925f5b873b2064930cab5a8d05f51969",
+  "key": "ZU1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:58+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 510,
+    "total_tokens": 541
+  }
+}

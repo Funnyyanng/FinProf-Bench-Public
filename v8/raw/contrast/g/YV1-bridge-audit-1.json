@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出平均实缴下降20%导致总实缴下降，与支数增多的方向相反，更深入分析数量与金额的矛盾。\"}\n```",
+  "answer_sha": "892994918a2f54ba506e5c63e1a2ed0744a204bb007bd119bfd958991f18ffb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:39+00:00",
+  "finish": "stop",
+  "hash": "ba88c16df0e897b85b27447090d120b557a1c21525718fe7cc5e254075756986",
+  "key": "YV1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:37+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 680,
+    "total_tokens": 728
+  }
+}

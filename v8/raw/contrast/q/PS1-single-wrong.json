@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过假设和条件说明了换手与成本、回撤的关系，但未明确检验机制或提供可观察的区分性预测。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3eb147d15edfa6936ac5400318f9de40bcf2b5d4cd494a969aa17a353675c313",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:46+00:00",
+  "finish": "stop",
+  "hash": "b975d7cb83fff8c122be242ac6ee3134af5fb53ed785ad04135f36a5540b6de6",
+  "key": "PS1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:43+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 956,
+    "total_tokens": 1036
+  }
+}

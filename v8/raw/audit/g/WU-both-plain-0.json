@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"调取每日计提记录能区分费率下调与其它解释，跟踪托管收入科目仅区分出借业务。\"}\n```",
+  "answer_sha": "26a8b67532ff1493a087f63c2979ff65a6178bc6867bf97357636ee72738b0fd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:45+00:00",
+  "finish": "stop",
+  "hash": "273898e86227508bcf712534c382e9202e503b84456f977e291175ea8143a939",
+  "key": "WU-both-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:08:44+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 517,
+    "total_tokens": 559
+  }
+}

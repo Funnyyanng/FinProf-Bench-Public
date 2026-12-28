@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体资金需求峰值，乙提出条件性延期建议，甲更直接补足现金需求分析。\"}\n```",
+  "answer_sha": "c705969f16227769c11c7baf392c8376decdf898d443e9b79fc6511fb04faa83",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:54+00:00",
+  "finish": "stop",
+  "hash": "e1d8a24175a9df325bd8c66ec099cd564654d2228fcb1e3105a0986d73bb93f2",
+  "key": "PV1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 522,
+    "total_tokens": 562
+  }
+}

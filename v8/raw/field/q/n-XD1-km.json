@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":12,\"c\":21,\"w\":\"稿件正确计算成交量与持仓量之比，但未明确指出关键假设及反例，仅提供敏感性边界。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "fecb1a6c3911e7c4d7ff51bf18121961464f2e2787bc33ae20e8762af371ba3a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:59+00:00",
+  "finish": "stop",
+  "hash": "67ff14ba07999b500475ce4304b0a95d0b6bbacd0e8db47e6e91c122d0c8b2d0",
+  "key": "n-XD1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:56+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1836,
+    "total_tokens": 1914
+  }
+}

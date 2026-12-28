@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙句仅指出误用会夸大差距，甲提出引入多视角和跟踪方法做综合研判，更深入且具可操作性。\"}\n```",
+  "answer_sha": "1c4b4f56e8bea4225d0f3813b4c319f047d196902928c496d062c9686db89708",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:31+00:00",
+  "finish": "stop",
+  "hash": "8a82edeaae4755abd45f349b9516ccf4ce1b73aeb3a79894fe274cdb79856b06",
+  "key": "YC1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:29+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 581,
+    "total_tokens": 628
+  }
+}

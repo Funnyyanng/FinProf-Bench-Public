@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出4月1日使用20日才公布的数据违反研究库要求，揭示信息可得性问题，甲未明确此矛盾\"}",
+  "answer_sha": "50aa3bd0e6f5dca9e5b1bf1a6fd462e4252c92d1964f6d83da3a1fe8b7cb2acc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:11+00:00",
+  "finish": "stop",
+  "hash": "564ee56645338066515814490f554770075c6ef0ebfee30cfd69d0d61eb84d9a",
+  "key": "PQ1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:09+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 637,
+    "total_tokens": 679
+  }
+}

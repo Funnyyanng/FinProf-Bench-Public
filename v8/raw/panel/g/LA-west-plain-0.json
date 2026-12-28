@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接改变结论，乙的路径不能\"}\n```",
+  "answer_sha": "23e45cfa41ad736ba2ec07401ab0916975143dda5eab0a656b26d3d3e48b29ec",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:21+00:00",
+  "finish": "stop",
+  "hash": "463ba1a95a68d8cb74cb3e8c86a4e62dde792e3d6f7d7d423d54e7957f4319f6",
+  "key": "LA-west-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:24:20+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 454,
+    "total_tokens": 484
+  }
+}

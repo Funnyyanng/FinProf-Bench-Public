@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体检验方法，明确原成本下折现增益不足时的应对策略，更具操作性与分析深度。\"}",
+  "answer_sha": "fcb01e9f312d4e85a370fbe38e0e92d54b45960c01905dca61e04fdf60f03677",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:10+00:00",
+  "finish": "stop",
+  "hash": "737475ac47ca11d9204f1030fd4250ea81a3e1fc72d5d33eba7e7aa203802aad",
+  "key": "PA1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:07+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 589,
+    "total_tokens": 628
+  }
+}

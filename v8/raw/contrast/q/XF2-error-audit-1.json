@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出规模下降12.26%更符合实际计算，而甲误算为10.03%，存在核心数据错误。\"}",
+  "answer_sha": "7cd3b450d96b231302a1dc99e322687482b96c79ad7bf2162801fa1679ad4dcd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:55+00:00",
+  "finish": "stop",
+  "hash": "a16921baad10f254c146f0a74368d9303f81996c9f91f39a259621a6a7cb820c",
+  "key": "XF2-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:53+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 689,
+    "total_tokens": 732
+  }
+}

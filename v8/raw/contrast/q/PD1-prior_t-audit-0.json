@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过反推跌幅解释风险敞口，提供具体承受能力，更深入且可信。\"}",
+  "answer_sha": "1a81167340ba6cb8b54f9c68416e26b3b200fba2d1b00bf3049873837a8a6c65",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:32+00:00",
+  "finish": "stop",
+  "hash": "23d84bffc956cfc9ff1c512ae9759414dc479758279d88aa7a0932b6241d9cae",
+  "key": "PD1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:30+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 574,
+    "total_tokens": 606
+  }
+}

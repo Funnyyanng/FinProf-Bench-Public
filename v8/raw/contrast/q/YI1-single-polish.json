@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":5,\"c\":0,\"w\":\"稿件通过假设检验说明市场系数对收益的影响，但未提供反证或后续核查的明确句号。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "8f407db0f2e1a745cc681f4cb021d398fbe3480dccdf6518472c21cfa579e8d2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:53+00:00",
+  "finish": "stop",
+  "hash": "b2b711630da89b1223c0265a7d1dbf3e177d6b5264054b66bf6fc6e7a9276156",
+  "key": "YI1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:50+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 970,
+    "total_tokens": 1044
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6,7],\"why\":\"原文明确写出上季度计算机占基金重仓股的百分比为2.48%，并说明该比例与本季标准配置比例对比，判断B成立\"}",
+  "answer_sha": "efc0e5166a47a0e924ba60bb1983b4ebb1f3de15b76da5505354a3b92585c9aa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:52+00:00",
+  "finish": "stop",
+  "hash": "69dfca9ef7dc051b7fac81b86c4a724271204e55c223d9bdacf52ea0a5cc5d55",
+  "key": "89a419b30191",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:07:50+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 568,
+    "total_tokens": 613
+  }
+}

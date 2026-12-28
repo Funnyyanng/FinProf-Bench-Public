@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为备选样本不具代表性且权重需核实；乙认为高炉权重使合成值达标。\"}",
+  "answer_sha": "a442bf3aa258579781594d57f3999eb999b175fe0c658cbf53c516dabca2607b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:00+00:00",
+  "finish": "stop",
+  "hash": "b6d947545dfebbb53589c82affd96c470b371ce70532e46ed5d6c4afde0f1f61",
+  "key": "NM-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:59+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 279,
+    "total_tokens": 314
+  }
+}

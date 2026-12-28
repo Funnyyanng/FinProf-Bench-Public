@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 5,\n  \"b\": 17,\n  \"c\": 25,\n  \"w\": \"稿件通过多步计算和假设情景验证，逻辑清晰，但未明确说明成本计算是否包含所有费用。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "d3e9833958220a7334c25776417be58998242d734321b00f0ad6bb8b1dc3d4ee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:29+00:00",
+  "finish": "stop",
+  "hash": "396683d517c927d832930183bb24cb8293bcc726ec9c4bab71f38c4439e0d9ce",
+  "key": "n-PS1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:23+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1851,
+    "total_tokens": 1968
+  }
+}

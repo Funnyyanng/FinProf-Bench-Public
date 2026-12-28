@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出规模下降10.03%更准确，甲误算为12.26%，影响结论可信度。\"}",
+  "answer_sha": "d429bbb385f1860f56fe728279d1b034fcbb5f595250fa8ac8142e195c230cca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:50+00:00",
+  "finish": "stop",
+  "hash": "f33ce7e17482a6ad7f12ef718d609e72210b884667500a3587d150632fe40b29",
+  "key": "XF2-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:48+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 686,
+    "total_tokens": 726
+  }
+}

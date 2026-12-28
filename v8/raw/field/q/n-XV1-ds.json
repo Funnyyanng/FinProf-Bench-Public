@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 33,\n  \"c\": 41,\n  \"w\": \"稿件通过算术均值计算得出单笔均值增速15%，并指出统计口径不一致可能影响结论，但未明确说明具体口径差异。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "88dac8f51c7821db71071db0dc031376b813d6dcb012f9a7c2c57621b7da8b8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:02+00:00",
+  "finish": "stop",
+  "hash": "b8bee58756e9b4dadadc170c0a6d42d7421a0ffb593bff7a7f92aa756aea7f19",
+  "key": "n-XV1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:55+00:00",
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 2562,
+    "total_tokens": 2689
+  }
+}

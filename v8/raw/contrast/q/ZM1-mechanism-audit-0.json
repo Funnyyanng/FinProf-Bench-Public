@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3句提供可改变行动的检验，甲稿未明确说明检验条件与结果的关联性。\"}",
+  "answer_sha": "15771aa70acae3f1124d4faf93f4a30936ba04bac22e6a2f3c4ede873dfb1ec7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:32+00:00",
+  "finish": "stop",
+  "hash": "4dfeb407b7481712fbf66ba78f45da9290d702ae42bd335af6bd00e8948d5813",
+  "key": "ZM1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:30+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 682,
+    "total_tokens": 719
+  }
+}

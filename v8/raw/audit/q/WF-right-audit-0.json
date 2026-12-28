@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出被动抛售会消失信号，而另两成因保留，能区分解释。\"}",
+  "answer_sha": "0a9f4ee68149768d60602072412843f47acf9a0f068f8de94596469868bb878c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:35+00:00",
+  "finish": "stop",
+  "hash": "3c45a88ce366464e0dac2fff7e0a189f5f1226e1b514395df9abe2e85a3d8f17",
+  "key": "WF-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:35:34+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 555,
+    "total_tokens": 587
+  }
+}

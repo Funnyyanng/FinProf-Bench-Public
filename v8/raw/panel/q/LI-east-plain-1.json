@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出北线投料转化率直接影响订单外余量，与题设界限12吨直接相关，更具决定性。\"}",
+  "answer_sha": "1df26ad78350090a633b8dd7ba2d7f77f8168b4f8ac62bfffbb8f94dcb65fd0e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:38+00:00",
+  "finish": "stop",
+  "hash": "8ff69a40935a551bc898b9346872253ad326a40ca0fca7d53e9159876059665c",
+  "key": "LI-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:21:36+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 502,
+    "total_tokens": 542
+  }
+}

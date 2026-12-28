@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出全局视角与综合分析框架，更符合委托对多维归因和动态把握结构变化的要求。\"}",
+  "answer_sha": "1f5fe8ece82441e5a952316269672e625f899fc10b6ca7fa21f26ac6bc480fdd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:09+00:00",
+  "finish": "stop",
+  "hash": "2cba44831cc4a420298eadab4496a68527da976e9fac5c5974bd1044ccfc2cd9",
+  "key": "PF1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:06+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 807,
+    "total_tokens": 844
+  }
+}

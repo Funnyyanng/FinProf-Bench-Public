@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出续贷意向书未必及时到账，而甲未强调此不确定性，影响分析深度。\"}",
+  "answer_sha": "c5028482d5cc467d94b83585365e56271f458393566c12a34b1a222f86a4a1f5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:44+00:00",
+  "finish": "stop",
+  "hash": "6d7a395f2b69e58986528d6bd714da1d14160255606b1511f34e513d09afc7c5",
+  "key": "PF1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:42+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 687,
+    "total_tokens": 721
+  }
+}

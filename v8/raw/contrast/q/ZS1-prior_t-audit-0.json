@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确给出成本降低后的净超额结果，直接支持判断是否达标，甲仅说明停止准入条件，未提供具体分析依据。\"}",
+  "answer_sha": "13ba03f5ba99996cc1569804462c3dfc4e20f7bdbd0c206caa0610d4d340c86a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:25+00:00",
+  "finish": "stop",
+  "hash": "290dd63d87f8b0ba8b96dc3c788d4b01aa2db3b3c4a15d6ed4e57155053ab907",
+  "key": "ZS1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:23+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 558,
+    "total_tokens": 599
+  }
+}

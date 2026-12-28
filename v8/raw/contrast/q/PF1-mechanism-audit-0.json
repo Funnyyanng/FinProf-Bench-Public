@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第4句与乙稿重复，但乙稿第4句更明确说明解除预警的条件，更具实质分析价值。\"}",
+  "answer_sha": "94026cecb34f63b613074599e759023a6c85dda5c5d8db7aa22e791d500efabb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:38+00:00",
+  "finish": "stop",
+  "hash": "adb068cdbc1c82ed482ef245839aabeaa797e2da3bb1895fb93ee87fc0ac5c17",
+  "key": "PF1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:36+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 723,
+    "total_tokens": 764
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲能区分循环出资与退出分配，乙不能\"}\n```",
+  "answer_sha": "b35f83979bf81e5a6fb858b21b40368f767de8ed2cef273dffdd8aa7f771a365",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:25+00:00",
+  "finish": "stop",
+  "hash": "aed32678906e40781d397055db6eebc7aa466f0f3bd36c8edce8b9995116ae24",
+  "key": "JV-both-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:40:23+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 523,
+    "total_tokens": 551
+  }
+}

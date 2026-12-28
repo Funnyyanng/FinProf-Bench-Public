@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体成本降低方案，乙提出基于波动日的动态调整条件。\"}\n```",
+  "answer_sha": "555a7a7ab4370f32ce2be7c110f64bddc73a5e9ff00941408fd440e2fcb95dc6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:19+00:00",
+  "finish": "stop",
+  "hash": "007d610822d98dca3d1d9c2f423cdc1263c40dcee3b4267e38bb5d69f63f950e",
+  "key": "ZS1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:18+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 517,
+    "total_tokens": 550
+  }
+}

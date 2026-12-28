@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":20,\"c\":25,\"w\":\"稿件通过计算前周与本周价差并对比，得出价差收窄的结论，但未明确说明标猪口径一致性对结果的影响。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c50ea33c781b112b9d609e7ebd3fff696fbd782918dceab13655453f48d6517c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:04+00:00",
+  "finish": "stop",
+  "hash": "00dc833c0126b2e16e886979ac185184a2625112bff4a38bc1ee3a8e46709b7e",
+  "key": "n-XI1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:01+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 2047,
+    "total_tokens": 2131
+  }
+}

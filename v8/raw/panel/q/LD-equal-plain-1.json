@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头覆盖量与期价跌幅的关系，更贴近题设中保护余额维持非负的核心逻辑。\"}",
+  "answer_sha": "caebb8a48e4fe3fbe9e11d702d7792a10fd79559af5e53ec0f422ec73e996f50",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:12+00:00",
+  "finish": "stop",
+  "hash": "05c910b47b0c38b96981c469596dbd41b0bd6a4a04ff102320b86acfdb5313fa",
+  "key": "LD-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:25:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 500,
+    "total_tokens": 538
+  }
+}

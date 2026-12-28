@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":11,\"c\":29,\"w\":\"用基期变量、缩放反例和两组复算证明增速差不识别金额差，并明确口径与补数条件；情景仅为假设，未实际交叉核验。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "1aa41160ee06594cb92054b513e5f49cdbf4d9826484a399fbe481f3cd12d3db",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:30:38+00:00",
+  "finish": "completed",
+  "hash": "9b214fac0a8b04451742fde32ae01c59c46f1952cd19d90de7a9667d6341751c",
+  "key": "n-YM1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:30:07+00:00",
+  "usage": {}
+}

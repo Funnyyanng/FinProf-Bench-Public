@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确扣除渠道分成，直接关联超额收益门槛，而甲未涉及关键扣除项，分析深度不足。\"}",
+  "answer_sha": "eeecd161c3695ffc937cbac7603ec368c97a2a7227532f333a05e94c6a7ce440",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:56+00:00",
+  "finish": "stop",
+  "hash": "0c482a2b02448b9df9d63993c35e729528995e41821ead70f925d8da31e3368b",
+  "key": "HU-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:54+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 469,
+    "total_tokens": 505
+  }
+}

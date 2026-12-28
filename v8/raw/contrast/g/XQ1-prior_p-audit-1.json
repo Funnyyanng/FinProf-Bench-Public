@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出成本差持续大于2.37个百分点且毛差不变不切换，为行动提供更具体检验条件。\"}\n```",
+  "answer_sha": "307b2f209852b3ae4182c1fb34922f0d24b0b7c09156574d20591438b05675e5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:50+00:00",
+  "finish": "stop",
+  "hash": "7581748bdef2195274e6aa924b10118775bf45f31ac198e019a3f0efe3b91b41",
+  "key": "XQ1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:48+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 512,
+    "total_tokens": 554
+  }
+}

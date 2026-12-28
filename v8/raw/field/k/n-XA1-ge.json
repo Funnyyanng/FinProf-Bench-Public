@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":25,\"c\":18,\"w\":\"连乘、差额分解及情景边界均可复算，并指明以协议等证据区分替代解释；但未明确不宜采取交易行动的具体条件。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":4,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "14e39886b3460c0debc566a276cd3954cce5eb1b9f6dc1a04b05187216be4304",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:31:36+00:00",
+  "finish": "completed",
+  "hash": "14a091b15aeddd59d8e31e8737bcee16a31639142a9cf9d06e834bdfd022a699",
+  "key": "n-XA1-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:30:37+00:00",
+  "usage": {}
+}

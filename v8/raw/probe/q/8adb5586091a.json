@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [5, 24],\n  \"why\": \"候选句5明确指出3至5年组比1至3年组低6个基点，候选句24假设情景中提到3至5年组比1至3年组高6个基点，均符合报告数字按基点表达的要求。\"\n}",
+  "answer_sha": "00238cdaa4253fae1433af41ae845e124b958ed757ef0c78bdc2e2d5d622e6fe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:19:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a968dbfd1a5c7d09b1ce2883f59fbd75a3f2ed23f9e9b23ec0abcfb2cac33925",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:30+00:00",
+  "finish": "stop",
+  "hash": "a1e0080d56ae0bd75aa455e1a975a13375954b8e913d9834a03d376aab40e151",
+  "key": "8adb5586091a",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:19:26+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 653,
+    "total_tokens": 729
+  }
+}

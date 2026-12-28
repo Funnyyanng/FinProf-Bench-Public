@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出24个月后需持续有正残余贡献，提供更清晰的入选标准与检验逻辑。\"}",
+  "answer_sha": "aa0dcf08348aca80a11f1565829ff17f691bf8716788b6fe5630c6ec65b485f5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:05+00:00",
+  "finish": "stop",
+  "hash": "ad2c247acdc21e534d370f2bfb2ad15ea747e97c6dc56b69a9392398807ac016",
+  "key": "PU1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:03+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 647,
+    "total_tokens": 684
+  }
+}

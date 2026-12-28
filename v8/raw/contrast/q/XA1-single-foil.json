@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过连乘计算经济权益，但未说明计算逻辑是否符合专业核对点要求\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c9577f60474aaa2ac0abf78a03cd0e10772a274448e454a7dbb531a72b4c6b64",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:37+00:00",
+  "finish": "stop",
+  "hash": "3b923b1d9bf5007afa619dda685a02e9a1c2e5cfe165f3f6a47f6734900aea3c",
+  "key": "XA1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:34+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 908,
+    "total_tokens": 978
+  }
+}

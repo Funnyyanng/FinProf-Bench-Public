@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"数量指数计算支持结论，但未说明价格测量误差影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "e68d9739dee8c0574b644f5e4a003d4de0389f1ec41161820ddd37140e290e51",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:25+00:00",
+  "finish": "stop",
+  "hash": "06eee02822424d94d4e27a70c109e1b3bdd28dcf0e8886f71e71e103cc7678dc",
+  "key": "ZM1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:22+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 846,
+    "total_tokens": 914
+  }
+}

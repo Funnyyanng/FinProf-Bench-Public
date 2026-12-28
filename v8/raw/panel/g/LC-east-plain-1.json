@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"服务收入下调时成本同步冲回，能直接改变利润是否大于0的结论。\"}\n```",
+  "answer_sha": "549aa5b3ce21bfdfc61b4e396c536b8756ff9c50058855c5cca6fa96819ceeb4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:41+00:00",
+  "finish": "stop",
+  "hash": "02cee84b810f9497ba79e0674e27d8d4ac062909ccd02068f8d6f0dda6562c86",
+  "key": "LC-east-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 444,
+    "total_tokens": 480
+  }
+}

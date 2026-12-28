@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲更强调意向额度对缓冲的补充作用，而乙侧重承诺额度的延迟影响。\"}\n```",
+  "answer_sha": "29927fda5f598dc5e0fd775a2954bc758b5052d0438d9984986b4dfa3cdae679",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:10+00:00",
+  "finish": "stop",
+  "hash": "43ad429edd7899f8ec1fade8d6dfafdffc22e60e37b67c52e36b1fa5f2e19c07",
+  "key": "ZF1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 665,
+    "total_tokens": 702
+  }
+}

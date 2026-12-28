@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙未提及24个月记录要求，而甲明确指出需满24个月再考虑纳入，此为关键区分点。\"}",
+  "answer_sha": "190e3311648e9bc86f625be292eeffa6dde41240e72259e1afad29b5e9d5da47",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:16+00:00",
+  "finish": "stop",
+  "hash": "b60f0e0deb2aaf7ed584eb33e605f765bcbee6104e92ca000a8774319158dcfe",
+  "key": "PU1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:14+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 672,
+    "total_tokens": 712
+  }
+}

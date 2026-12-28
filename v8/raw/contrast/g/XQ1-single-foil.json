@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":5,\"c\":3,\"w\":\"交易次数减少可能抵消毛收益优势，样本外成本差持续大于毛差是切换条件\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":3,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "638a8227479974fb90c4d6ffd8b4c9d35728cb353aa257e465db3be6bc6503c9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:08+00:00",
+  "finish": "stop",
+  "hash": "f5a4b30feeb0bb1b527755a12ce65ceb8aeef25b4f0ed8217efed25bd08d1e31",
+  "key": "XQ1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:06+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 869,
+    "total_tokens": 945
+  }
+}

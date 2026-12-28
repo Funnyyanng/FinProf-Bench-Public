@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[12],\"why\":\"候选句明确指出中小100较沪深300多涨0.91个百分点，符合问题中要求的'跑赢沪深300多少个百分点'的表述，且数字以'个百分点'为单位。\"}",
+  "answer_sha": "bda3890dc029b8ca7846ae17239ddad5b0b07c95149f3aa712642f3f5dabd420",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:44+00:00",
+  "finish": "stop",
+  "hash": "b2df25322794eb8dd1867d7d10726b8948f2330655ac56dd5cb0596f2cc3287f",
+  "key": "a59fc7ed881b",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:00:41+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 571,
+    "total_tokens": 628
+  }
+}

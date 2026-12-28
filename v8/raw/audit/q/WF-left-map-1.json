@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"100\",\"v\":\"010\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在解释3成立时消失，具有区分力。\"}",
+  "answer_sha": "a94d895fb3204e6fefd45d3fc90d9457db2963d76b72cdea50d3eccfd4f515fa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:47+00:00",
+  "finish": "stop",
+  "hash": "b79980c07e29afc7bc549cc3558be3c9821ea9549a1641f1abdfab649e082f52",
+  "key": "WF-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:58:45+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 564,
+    "total_tokens": 607
+  }
+}

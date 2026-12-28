@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分同质普涨与统计变化，乙的检验不能区分\"}\n```",
+  "answer_sha": "71c7fc445b591b478c0dc616968dcfc84b7fb469dce105ef2a8c838bc2994be9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:25+00:00",
+  "finish": "stop",
+  "hash": "865aba48acf006fd579106c6f03dee1617224a15dc135b9c5c90994b06d66191",
+  "key": "JI-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:24+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 522,
+    "total_tokens": 557
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出归因分解与风险监控机制，提供可操作的风险管理建议，甲仅描述结果无分析\"}",
+  "answer_sha": "801ff0e1a7fb52f45283dceb528a4dca2c5000b8b64a422c390e3d69fbf37562",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:50+00:00",
+  "finish": "stop",
+  "hash": "6e860d84e93df3facc141da12a15a4cbada5dcb8b832ad4616994f93654aa600",
+  "key": "ZD1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:49+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 658,
+    "total_tokens": 693
+  }
+}

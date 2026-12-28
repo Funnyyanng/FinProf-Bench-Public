@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"出行权重15%调整后，最低增速为2.1%，刚好越过界限；食品调整后为1.9%，未越过\"}\n```",
+  "answer_sha": "bb9b15fb6184e09a851e64f5b67d4413fe67e7c94ee2070ad278fa6765b1909b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:54+00:00",
+  "finish": "stop",
+  "hash": "fc118fcefe19aac51f748eeb40f6a216925c30978e02a8ac6c08aa79ac8f7566",
+  "key": "LM-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:40:52+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 439,
+    "total_tokens": 484
+  }
+}

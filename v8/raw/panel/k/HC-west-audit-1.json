@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙按4万元边界净增3.2万元，可用现金达101.2万元并翻转结论；甲最多净增0.5万元，仅98.5万元。\"}\n",
+  "answer_sha": "aa62c4ed6ea170cbb11babfe1d6b71562c8d20e28f2d474432bbea705bd792b4",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:26+00:00",
+  "finish": "completed",
+  "hash": "0b97bd3babcef1450b09b254eb9bf152c32bf339015477e57078d5db06c2d87b",
+  "key": "HC-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:15+00:00",
+  "usage": {}
+}

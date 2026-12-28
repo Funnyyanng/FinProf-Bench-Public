@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指明单季误用会夸大差距，乙未分析误用影响。\"}\n```",
+  "answer_sha": "31928449ea1fdbd6fd721ef826c277a4dac3dee43af7b2b328bc4e777dd6aeb2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:59+00:00",
+  "finish": "stop",
+  "hash": "6fb3fa6304472f906b7f017605c1d6037a10d27aa68b3c4039f5b0044807e898",
+  "key": "YC1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:58+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 576,
+    "total_tokens": 612
+  }
+}

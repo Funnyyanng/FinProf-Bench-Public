@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出提前解封与已承诺额度延迟到达的双重影响，揭示了实际可动用资金仍不足的机制，甲未体现此关键点。\"}",
+  "answer_sha": "4e171c41c1de7bf86948cf9f771f01f561cd37a685cf2b7642c77a1059d6fe4b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:07+00:00",
+  "finish": "stop",
+  "hash": "64968dca747eebdb22f77ce67adfbf6652367cb0ab35a5e3e8b365d6a4dc94e8",
+  "key": "ZF1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:04+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 653,
+    "total_tokens": 700
+  }
+}

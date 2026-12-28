@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":18,\"why\":\"甲稿更深入分析差值波动原因，揭示非口径差异可能\"}",
+  "answer_sha": "851d94fc3c35345b0c26bd0f7ea087302b900d3e2dc8a537f1737b47820fee4c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:40+00:00",
+  "finish": "stop",
+  "hash": "e15cf27f3410913f79937280dc71063dee7dc14a5088572e56477ded01bd3b64",
+  "key": "YC1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:39+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 3337,
+    "total_tokens": 3365
+  }
+}

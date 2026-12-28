@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲认为需分层并固定权重才能判断；乙通过销售额与面积比例计算得出单价下降6.79%，超过5%。\"}",
+  "answer_sha": "a95abb0f644f215af002946ef74a2433ba4f8954fd1fc3f0affc77fb58c2b2ab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:14+00:00",
+  "finish": "stop",
+  "hash": "8a049fb4ed3130f0045e4856cf0836e81e437089ca97d9abf9b521315a3f30c9",
+  "key": "TI-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:13+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 302,
+    "total_tokens": 344
+  }
+}

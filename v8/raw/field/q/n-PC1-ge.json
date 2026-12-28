@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":23,\"c\":25,\"w\":\"稿件通过库存变动与出货增量对比，合理推导终端销量，支持判断A。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "a1893d2fae00180454360c6b59ac51526ea70e6811a4ecdb70c0424c908e5a2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:44+00:00",
+  "finish": "stop",
+  "hash": "230760291a83f19044e9e68597934d26fcdfb04584fd50e1c7ab6da2c6cfb660",
+  "key": "n-PC1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:41+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1968,
+    "total_tokens": 2040
+  }
+}

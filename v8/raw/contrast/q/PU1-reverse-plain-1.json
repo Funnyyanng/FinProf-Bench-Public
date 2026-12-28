@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出风格少计可能高估主动能力，提出压力检验，更具专业性和严谨性。\"}",
+  "answer_sha": "d53a88fd792a0dc7d137c26acd5311833536a2f5fcebb4a0625404f5b5a0c89d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:55+00:00",
+  "finish": "stop",
+  "hash": "2cdeaa9faacbb87544dd07170c34b5e472cd4eaff572627738be896ea34414b6",
+  "key": "PU1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:54+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 622,
+    "total_tokens": 655
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲提出成交除期末仓之比约2.13倍，更直接分析周转与新增敞口关系。\"}\n```",
+  "answer_sha": "e62339a919d513c780af87e38e9ee93b01b4cd9ba76eb4c503be55838eddbc8b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:16+00:00",
+  "finish": "stop",
+  "hash": "e5e0b0dc4dc98d629b8dc2950b7e4a7fd8f5c3c64450d79b3853cb30b10746e6",
+  "key": "XD1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:15+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 563,
+    "total_tokens": 604
+  }
+}

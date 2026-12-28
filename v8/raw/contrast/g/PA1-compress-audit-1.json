@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出成本上升后需20亿设想兑现45%才能覆盖报价，乙未明确此条件下的行动方案\"}\n```",
+  "answer_sha": "b96fa5e550574851eeb9226343b0dc60c7b07f847cafcb540948b30d9292ab37",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:21+00:00",
+  "finish": "stop",
+  "hash": "23fcbd027c4557794cf12064648208c97c801b089c4302bc43309d4f3630e588",
+  "key": "PA1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:20+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 613,
+    "total_tokens": 654
+  }
+}

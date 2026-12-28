@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"第4句通过假设检验说明续贷到账时间对兑付的影响，支持结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "86b303cef0c77854354f7c3d975b5381f0ee86ff1ce48a22c6021bf16f0c21c1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:24+00:00",
+  "finish": "stop",
+  "hash": "f75388e91955cb021973df4df3b29aa47593738c18e01060a709659efa17ba73",
+  "key": "PF1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:22+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 939,
+    "total_tokens": 1007
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":112.5,\"v\":80,\"pick\":\"乙\",\"line\":2,\"why\":\"甲后仍高于门槛且结论不变，乙后低于100万元并翻转结论，故仅乙有决定作用。\"}\n",
+  "answer_sha": "047c1b5ec758602e4d5e437896131833f66d9319fc6f73e10d88982dc452f4e7",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:14:46+00:00",
+  "finish": "completed",
+  "hash": "278e618c8910a7d110b712c8ae967b2df4fac0ecb46167ebc28daede4cbe483f",
+  "key": "LV-east-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:24+00:00",
+  "usage": {}
+}

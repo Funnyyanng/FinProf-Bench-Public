@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分调度规则和日志问题，而甲无法排除撤单计入成交的影响。\"}",
+  "answer_sha": "db5ca2cbb34d59f9aeff2006de281b94edc581d64abcd797d01753500bd1246e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:26+00:00",
+  "finish": "stop",
+  "hash": "9cc094559fe164e2cd87bc660d9ae0b3804acd969f357902761b5da208766105",
+  "key": "JQ-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:59:25+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 567,
+    "total_tokens": 601
+  }
+}

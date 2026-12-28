@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过对比毛收益和成本差异，指出优化策略在扣除成本后可能表现不佳，具有可检验性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "dd513c2e690ba0cacaea4021ceca544ac6d08e75aa3c9e6294dbdb13e345d39a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:19+00:00",
+  "finish": "stop",
+  "hash": "c7543df3c2afb6db67de737ea678c203c9e4ccba618a1edca500c515364ba819",
+  "key": "XQ1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:17+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 909,
+    "total_tokens": 984
+  }
+}

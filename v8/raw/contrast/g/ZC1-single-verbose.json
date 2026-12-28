@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"同口径订阅收入下降但客户数上升，说明新增客户未带来预期订阅收入，可能影响经营质量。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "c82d74714940a5e3605a862f328d8da06701da1d53d2fb8d1ad8bccda3717b40",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:03+00:00",
+  "finish": "stop",
+  "hash": "a2f69decc7ae50bd12870036d27a4e1269735b304de3b2b45100b8a3d8d70489",
+  "key": "ZC1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:01+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 848,
+    "total_tokens": 927
+  }
+}

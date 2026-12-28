@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿明确说明产能分配逻辑，使分析更具可比性和材料依据，弥补了甲稿在产能分配假设上的模糊性。\"}",
+  "answer_sha": "e2162559d85e175f25c8d1aace6e84b715f925a9a395bcda91cbbae264de69e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:53+00:00",
+  "finish": "stop",
+  "hash": "28289e0c19b26cae72f87627b9d28251785498d661940480142b9995817bfceb",
+  "key": "ZI1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:51+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 719,
+    "total_tokens": 760
+  }
+}

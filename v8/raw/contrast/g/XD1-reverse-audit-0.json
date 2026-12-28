@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿提出成交与持仓之比，直接检验是否新增敞口主导，甲稿未提供类似检验条件\"}\n```",
+  "answer_sha": "b4c82ede401a8c974eb9ba8cb3a18b0a5ed718e5c74b6411238b7b1bdd61841f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:36+00:00",
+  "finish": "stop",
+  "hash": "ab60d985bd7873489cd8ce0e78a32ea5ff21295dd77e16ee03bf38fb55793c53",
+  "key": "XD1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:35+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 563,
+    "total_tokens": 604
+  }
+}

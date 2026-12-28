@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出结合多维归因等动态把握结构变化，乙未提及\"}\n```",
+  "answer_sha": "bb26f06901e864649ab31871ad4827857d6c9188575f6915c4340c0aad266b0f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:44+00:00",
+  "finish": "stop",
+  "hash": "2a4e556b73ddcce032d346a80e3733cfc0db6823a55bab913aa86b2e6d122112",
+  "key": "YS1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:43+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 696,
+    "total_tokens": 728
+  }
+}

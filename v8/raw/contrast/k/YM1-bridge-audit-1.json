@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕用明确基期假设复算出仍有7.71元余额，提供可复核情景；乙〔4〕仅重述增速。\"}\n",
+  "answer_sha": "fb5ea096edbd5e60c01cb1c5fadf7725047f017f76bad3ae2112485d06316abd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:18+00:00",
+  "finish": "completed",
+  "hash": "b0ffea8405d30e91f1ee87bf8a52f914dbd2d90cffc7c300086955362045cb8d",
+  "key": "YM1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:12+00:00",
+  "usage": {}
+}

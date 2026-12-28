@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分减值与处置，乙的检验不能区分减值与重估\"}\n```",
+  "answer_sha": "405eef47bbc2fb96cb26050c1be9028d511c759d1d2da26d13505652c98acbdd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:55+00:00",
+  "finish": "stop",
+  "hash": "1669d2d3e1c53691f84df54b437b291530ba547af532857e34660652d190892d",
+  "key": "JA-left-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:44:54+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 545,
+    "total_tokens": 582
+  }
+}

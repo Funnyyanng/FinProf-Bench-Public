@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿更深入分析续贷到账时间对兑付的实际影响，揭示60天偿债时的资金缺口。\"}\n```",
+  "answer_sha": "bbf14984b13f777d4b236e5103d654497c661bb44cd159e82685619714107447",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:56+00:00",
+  "finish": "stop",
+  "hash": "ac5eed8b76a61b4813b1927e1b449c38d4ac7504a7df13251d0a7cd788291fa4",
+  "key": "PF1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:55+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 622,
+    "total_tokens": 664
+  }
+}

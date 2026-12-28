@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明基期与同口径变化，甲未提及基期信息，违反专业核对点要求。\"}",
+  "answer_sha": "565c69b9e755605a8cec1e3cb6356b0fbc43c351e66f0eaa0a3e9c8f2427113b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:29+00:00",
+  "finish": "stop",
+  "hash": "3e867e65374f7b5c761a18827022716349bc9a69ae9b1dc523fad371871d01f5",
+  "key": "YM1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:27+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 543,
+    "total_tokens": 579
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能直接验证偿债日资金是否充足，乙仅分析假设情景。\"}\n```",
+  "answer_sha": "edeebd840a3af0332ebf72dec5f4b85670540242cbc6eea7b0b19836c5e7981e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:02+00:00",
+  "finish": "stop",
+  "hash": "450efc98066b99445c5304dddb9c90b054c9178df4a06282d1f5713bb8162845",
+  "key": "ZF1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:01+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 530,
+    "total_tokens": 564
+  }
+}

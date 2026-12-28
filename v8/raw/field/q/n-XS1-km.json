@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 2,\n  \"a\": 6,\n  \"b\": 18,\n  \"c\": 23,\n  \"w\": \"稿件通过复算链明确超额收益计算方式，且指出关键假设变化对结论的影响。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "7840409c73006667dab079e58b0280f91b88042dd4a3587333de095fefde7665",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:14+00:00",
+  "finish": "stop",
+  "hash": "e0e2510fa25f741ea39fed8bcc03244bab0d3392ecb8d5cee3db01fea61fbcb0",
+  "key": "n-XS1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:40:09+00:00",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 1748,
+    "total_tokens": 1861
+  }
+}

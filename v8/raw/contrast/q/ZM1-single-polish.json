@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":5,\"c\":4,\"w\":\"数量指数计算基于出口额与价格指数，逻辑清晰且有数据支撑。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "429047b54d027f6420a72ce458f03c9995f95336101915feb429927c508b7c62",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:01+00:00",
+  "finish": "stop",
+  "hash": "66e73ff0701a588010d0727e8859be96edb26d337381c7d2836b669b960f9ce0",
+  "key": "ZM1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:59+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 997,
+    "total_tokens": 1064
+  }
+}

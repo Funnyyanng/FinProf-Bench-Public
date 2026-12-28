@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为单价下滑超5%；乙认为需分层分析，无法仅凭汇总数判断。\"}",
+  "answer_sha": "0a69fc6abfa6ebab62af124332c46fcd551435d7eb545c973176f74d27fba851",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:39+00:00",
+  "finish": "stop",
+  "hash": "31a311f2b9844c163f74f933d072a837fa212979f9c4e2b9e56bc3ec6dc67bae",
+  "key": "TI-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:38+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 302,
+    "total_tokens": 336
+  }
+}

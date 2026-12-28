@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲指出需实际核销数据，乙直接假设净生成5亿元，与S3中核销计划和实际入账的差异未充分处理。\"}",
+  "answer_sha": "f303548d5668ff8e37dd58ac455376473d9392cee465a30dd9da43466fb2c2d0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:11+00:00",
+  "finish": "stop",
+  "hash": "e2e20fc2327a6f3b6fcce188984a6b954ce970ddb893063cf3e10fc75e87995d",
+  "key": "NB2-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:13:08+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 454,
+    "total_tokens": 499
+  }
+}

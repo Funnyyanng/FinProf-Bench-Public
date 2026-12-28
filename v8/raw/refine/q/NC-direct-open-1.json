@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确给出剔除冲回后的毛利率提升4.4个百分点，直接回答委托核心问题，甲未提供具体数值\"}",
+  "answer_sha": "9e5e63659520ac5e81d09012e6c6e068b5b0769ff32ffb102a9d3656cdd1930d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:04+00:00",
+  "finish": "stop",
+  "hash": "fed6342f9919be0e1e865fe4d2a69d66b99b20800073b39bb77d3cf95c4eebd4",
+  "key": "NC-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:02+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 475,
+    "total_tokens": 513
+  }
+}

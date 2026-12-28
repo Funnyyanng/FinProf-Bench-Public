@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为半年业绩不能保证季度经常性表现，需分季核对；乙根据计算，次季经常性净利率提升超过0.8个百分点。\"}\n```",
+  "answer_sha": "0f239da56d24c68aef998489ef941ea0de9e05b9e6010c60a00c744ae69f83c3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:22+00:00",
+  "finish": "stop",
+  "hash": "d994912e1c479161c7460c7b8bd4368755787ec04f677ea7b362d9b7c68171c0",
+  "key": "TC-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:01:21+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 305,
+    "total_tokens": 355
+  }
+}

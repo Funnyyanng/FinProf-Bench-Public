@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"是\",\"why\":\"1500/1200=1.25>1.20\"}\n```",
+  "answer_sha": "74e55b085572496dd021361accb64592b372bbe9db6bdb36e980ebe2811ee001",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:32+00:00",
+  "finish": "stop",
+  "hash": "dd62785abf0701d3083f4134ba83c6dd370eaf494715b84d5437211be3589fc7",
+  "key": "NJ1-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:31+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 277,
+    "total_tokens": 303
+  }
+}

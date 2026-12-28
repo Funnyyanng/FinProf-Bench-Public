@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":3,\"a\":5,\"b\":3,\"c\":0,\"w\":\"指出误用单季数据可能导致半年数据差异被错误放大，具有针对性的批判性分析。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "7ad410ff65228ac0e83d05cc5f41f7eb878ec9f221e780cc569f6052ecb29bb1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:41+00:00",
+  "finish": "stop",
+  "hash": "b3dae58f0944383a8a07f4b4514137df636aeb9a08d5217df3bfb6eebdbb5a4b",
+  "key": "YC1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:38+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 921,
+    "total_tokens": 992
+  }
+}

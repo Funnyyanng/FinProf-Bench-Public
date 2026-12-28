@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":7,\"c\":31,\"w\":\"计算过程清晰，但原始数据带约数且口径需确认，限制结论精度和普适性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "ddf515bf0d422e54b92690111d413916fb419f185b41221b054f680f79bef9d6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:11+00:00",
+  "finish": "stop",
+  "hash": "13c6c7cfea8c166e63fc0c4e26aa5eebc0d37c3290bf35d28d9af22d4919d91c",
+  "key": "n-XU1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:40:09+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1674,
+    "total_tokens": 1751
+  }
+}

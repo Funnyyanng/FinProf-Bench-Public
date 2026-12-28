@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙多提稀释均额，非核心新机制或条件推导\"}\n```",
+  "answer_sha": "8d260ff5b05db885e3cdd29b9a1d265151c38c2d44d7f93f1abf1e303c569fa7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:39+00:00",
+  "finish": "stop",
+  "hash": "8601819442d37abcdb93e4b37c883b86251078f9fa41184dd003347d4226fcef",
+  "key": "YV1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:37+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 656,
+    "total_tokens": 687
+  }
+}

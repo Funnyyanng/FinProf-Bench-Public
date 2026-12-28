@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出价格修正后的数量变化，提供可检验的替代情景，揭示价格高估对数量判断的影响。\"}",
+  "answer_sha": "97884944666398c2b0f6f3437a8649a992e9fa619b92ba33268ac2b981293295",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:01+00:00",
+  "finish": "stop",
+  "hash": "a5780ee1a2bf543889d23c16d88e468acbebf29f2b4c9872761dbceb04985620",
+  "key": "ZM1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:59+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 616,
+    "total_tokens": 652
+  }
+}

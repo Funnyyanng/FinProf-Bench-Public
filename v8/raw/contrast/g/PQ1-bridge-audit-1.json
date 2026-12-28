@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出费用调整后超额消失可撤回判断，乙未明确此检验条件\"}\n```",
+  "answer_sha": "b5a3f4754b33d86a9de425cae6720cfcfa0d0a3fc53fae62e1253abe50c4a464",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:25+00:00",
+  "finish": "stop",
+  "hash": "352c59e18b3a4619d532bebeebabf57fc49bddeb27f369554508f4ace61700d2",
+  "key": "PQ1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:23+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 691,
+    "total_tokens": 726
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过计算指出正文与图示的环比数据不一致，并提出核查条件。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "75e2a21e737fd8f112c7a7339aad1c51239a31600523eaca0d268d3152d25013",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:30+00:00",
+  "finish": "stop",
+  "hash": "379d5ce00fc6e29ee21b5ce87a59219de9f3e549511d6fbe236aadab3b5698f9",
+  "key": "YV1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:27+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 929,
+    "total_tokens": 997
+  }
+}

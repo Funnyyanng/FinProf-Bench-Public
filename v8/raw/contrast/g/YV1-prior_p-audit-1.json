@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出用实缴比值判断募资回暖，乙用平均实缴下降做压力检验，甲更直接关联图示数据。\"}\n```",
+  "answer_sha": "e0a819bc2aeeafacbe29063dea7e15078d0bfa91140914b212821d230225b52f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:04+00:00",
+  "finish": "stop",
+  "hash": "8c8e7a54f0ec34a40ca0f6ef4be699cd072a8f6f35310b9981cc862abad912ac",
+  "key": "YV1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:02+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 537,
+    "total_tokens": 583
+  }
+}

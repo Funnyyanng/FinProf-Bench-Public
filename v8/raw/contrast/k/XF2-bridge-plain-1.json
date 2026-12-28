@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以条件假设算出总额增速升至10%时单只规模仍降约10.03%，直接检验总量回升不排除小型化；甲仅复述指数。\"}\n",
+  "answer_sha": "de1863adce25efd7f8aa4e67b24c7f71c2dcb3c9ff39a9961506cba96523fce6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:17+00:00",
+  "finish": "completed",
+  "hash": "2a4696c894b0072be6a9e438fe2ee47fc95603ee77f1f9ec056c498bbb27c50c",
+  "key": "XF2-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:05+00:00",
+  "usage": {}
+}

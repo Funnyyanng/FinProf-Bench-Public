@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"日元兑换本币数减少5%与日经225上涨11.77%方向相反，无法确认正收益。\"}",
+  "answer_sha": "8c7982837dda9f1920c0a4d5534686c03226336f6eea47217630695edda78437",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:18+00:00",
+  "finish": "stop",
+  "hash": "17ac8d34f1fb1ab9004c32e9273e591ef5aa0329c640fd7d7fcbddc6df760a3a",
+  "key": "TS-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:16+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 350,
+    "total_tokens": 388
+  }
+}

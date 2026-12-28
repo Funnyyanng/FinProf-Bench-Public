@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":1,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":1,\"why\":\"甲的信号在解释1不成立，解释2成立，解释3成立时分别为001和100，不同，乙的信号均为100，不能区分。\"}\n```",
+  "answer_sha": "c0d30d907c6cd2948940c9acce16584ccbd8f5b3865b72c5d5ce9b452914c8cb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:46+00:00",
+  "finish": "stop",
+  "hash": "8fa6852a53c2c9e5fffa7fea18c94b02b93dc1aa41add69a30f9b58e170fa3a2",
+  "key": "JU-left-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:18:45+00:00",
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 527,
+    "total_tokens": 589
+  }
+}

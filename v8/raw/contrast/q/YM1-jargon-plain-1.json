@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均指出需基期金额判断差额方向，无实质性差异。\"}",
+  "answer_sha": "c8bdd75a41fcba78df6e59b9ca384a124221fdf612ad2a40186032ce3299088e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:35+00:00",
+  "finish": "stop",
+  "hash": "990493f6d6a068472606c9c39e51eedeb42ea4f414e7b832c5627fa5dec4558f",
+  "key": "YM1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:33+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 755,
+    "total_tokens": 788
+  }
+}

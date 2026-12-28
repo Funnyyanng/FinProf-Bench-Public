@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲对换手率调整后的回撤压力有更具体分析\"}\n```",
+  "answer_sha": "560d0df37d50cca5fb2ef8bc8cabe5bee2bc16201941f57e8000e76ccc95b61b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:39+00:00",
+  "finish": "stop",
+  "hash": "c6dd703088f625ca330103f893c96045d6d49adba3617444105a4d1aa8b40f10",
+  "key": "PS1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:38+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 582,
+    "total_tokens": 613
+  }
+}

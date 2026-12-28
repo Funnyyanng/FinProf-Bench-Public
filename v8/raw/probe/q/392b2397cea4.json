@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[11],\"why\":\"句子明确指出大型企业分别高于小型企业2.80点，符合问题中'当月大型企业PMI高出小型企业多少点'的量化推论要求\"}",
+  "answer_sha": "b9f3609d8c1ef9498957e57f0b90a9f001dd61ea69c1205fc45bc06444326880",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:41+00:00",
+  "finish": "stop",
+  "hash": "34077c346a8a9bdf221ad6a1f3de634d8f88e995dc76920775173f827c8fac54",
+  "key": "392b2397cea4",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:39+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 521,
+    "total_tokens": 566
+  }
+}

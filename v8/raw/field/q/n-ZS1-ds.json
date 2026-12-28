@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":10,\n  \"b\":19,\n  \"c\":45,\n  \"w\":\"稿件通过明确的计算链得出成本后年超额为0.30个百分点，低于0.50门槛，结论B成立。\",\n  \"f\":1,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":3\n  }\n}",
+  "answer_sha": "0ba43abdb9c0e2ecc04e2bcadb3c03cf9b675c703509d576b2465987098d9ec9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:08+00:00",
+  "finish": "stop",
+  "hash": "cec254150dc957aedfdaf77128cbaf17ceffb0284d5f9428f85c85815baf1357",
+  "key": "n-ZS1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:03+00:00",
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 2282,
+    "total_tokens": 2393
+  }
+}

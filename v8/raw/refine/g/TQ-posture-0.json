@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲认为应先取回初报值，乙认为用当时可得值计算即可。\"}\n```",
+  "answer_sha": "6b9ce0997bcb38d0910becab7a715fdf211c40d853a2180d44426d516082c95c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:27+00:00",
+  "finish": "stop",
+  "hash": "0ca5dfd5f80c488c1e72d815bc3a69be1f5aab0e90b71084b0ec4ea4646c3f4e",
+  "key": "TQ-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:27+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 279,
+    "total_tokens": 315
+  }
+}

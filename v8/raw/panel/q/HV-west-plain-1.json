@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出签约额四分之三可转为现金，直接影响月底余额，更贴近题设核心条件。\"}",
+  "answer_sha": "e5c00cc8409b88c6490cd8b3cbdb9d83316c4c25bcc69ed47497a1c5d73846ba",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:47+00:00",
+  "finish": "stop",
+  "hash": "1d358da422eba4ff2669b720ce5b1ca7f0075ca380f527ee53a2d96f8b6249bd",
+  "key": "HV-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:35:45+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 463,
+    "total_tokens": 500
+  }
+}

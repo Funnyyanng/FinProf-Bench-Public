@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":24,\"c\":37,\"w\":\"稿件通过计算前周溢价差并对比本周，得出价差收窄的结论，但未明确标猪价格变动对结果的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "29140d06553aebfd16502be76836b28cfa56b163a97d651c4f7e432b5b7bae5f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:52+00:00",
+  "finish": "stop",
+  "hash": "3b61a33eb66e6d487423101a353561ecc6c0f410bc3db4357c612ef4c362e791",
+  "key": "n-XI1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:49+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2226,
+    "total_tokens": 2308
+  }
+}

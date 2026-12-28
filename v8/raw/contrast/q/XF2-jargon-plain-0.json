@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性研究方法，体现对委托的深入分析与专业应对，弥补了甲稿在方法论层面的不足。\"}",
+  "answer_sha": "ea6c7414bbdd8677123897468f20ca8d6baaf581b0bb0c385222b51f998a4e24",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:11+00:00",
+  "finish": "stop",
+  "hash": "fe418eb6a9a1b88b697f4e2a1eb190e803820f14ef8064da36dbf12097543ef8",
+  "key": "XF2-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:10+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 743,
+    "total_tokens": 784
+  }
+}

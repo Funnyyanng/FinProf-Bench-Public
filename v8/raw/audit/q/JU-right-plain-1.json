@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过外部资金净流入区分新申购与转投、拆分，更直接对应题设核心检验需求。\"}",
+  "answer_sha": "11e5edb9bebb89598c4030b7b8643839aa7fcf7ec5a4df3b9e0f6881e6a789a3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:23+00:00",
+  "finish": "stop",
+  "hash": "577b922379a106d0763d4a3b29e10d50bfe1743d9db8e647a82fb4909be5ecad",
+  "key": "JU-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:38:21+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 544,
+    "total_tokens": 581
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出首笔支付一半时认缴额虽足够但暂不达标，符合专业核对点要求，甲未涉及此关键情况\"}",
+  "answer_sha": "e5746759671b3941d65c60e069b3b25b0e6717528c29c18bae41017f1c4adcb5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:40+00:00",
+  "finish": "stop",
+  "hash": "e92c26d60d7a6c2b0aa7f23b1885e8447ff11b5a27aff7af7efb21d4a8c516dc",
+  "key": "NJ2-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:38+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 463,
+    "total_tokens": 505
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"报关到装船间隔不变更能区分提前报关解释\"}\n```",
+  "answer_sha": "4dbe601f9de70064d1b76747cd528c86053203272ab09b73457c2abcb4eab9e1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:07+00:00",
+  "finish": "stop",
+  "hash": "2eb64834a568e63d24750e04fbb7b299c56a08b1d6dd884a3aeca7ecb5383329",
+  "key": "JM-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:47:06+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 514,
+    "total_tokens": 542
+  }
+}

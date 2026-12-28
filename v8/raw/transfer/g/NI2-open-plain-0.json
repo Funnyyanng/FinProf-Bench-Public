@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿指出渠道实缴数含新单，直接质疑了甲稿继续率的准确性。\"}\n```",
+  "answer_sha": "112bec47fa9a45cc17b09fa3fb7fb06b824f1fd6b92b541738e576cad1bcc656",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:13+00:00",
+  "finish": "stop",
+  "hash": "6df3042d0ce01ae05a08fda6ebc59f54ba164a902c2715d6640663243a40faf2",
+  "key": "NI2-open-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:10+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 424,
+    "total_tokens": 461
+  }
+}

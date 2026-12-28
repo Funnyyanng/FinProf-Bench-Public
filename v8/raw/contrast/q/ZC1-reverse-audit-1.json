@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出订阅收入下降与客户增长矛盾，提出流失或降价可能，提供新机制与相反解释。\"}",
+  "answer_sha": "e113816e0cd5de3b64d545520c1f83f641aa180613e8d10c09fbcaf8250fc801",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:13+00:00",
+  "finish": "stop",
+  "hash": "789eda7dcde079195ccedda698ffeefd8df88573dd45244886e13336d14928e0",
+  "key": "ZC1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:12+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 644,
+    "total_tokens": 679
+  }
+}

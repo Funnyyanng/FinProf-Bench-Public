@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出超额收益对基准敏感，明确说明结论依赖基准，甲未体现此关键检验。\"}",
+  "answer_sha": "96412ea3aaa895c165f7860b888505b6d3fedb76c262af1a8dedaa3ecf11dfe9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:12+00:00",
+  "finish": "stop",
+  "hash": "8199fc42ca0cd85fc2fcca460f3850f3fca4e27d3a6b0015c392cc8cd8303c2a",
+  "key": "YS1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:11+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 701,
+    "total_tokens": 734
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 2,\n  \"b\": 4,\n  \"c\": 5,\n  \"w\": \"稿件通过计算补款缺口并提出应对措施，支持了流动性匹配的判断。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 1,\n    \"批判\": 1,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "6db0337f36292e04d45a8fc63fe8f42c2fbcb647f34fd73a4baf7794374338e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:09+00:00",
+  "finish": "stop",
+  "hash": "37139fce0981b4e4846ef7c7dfdb07b1b76d7973e19af37d4467416997c47e2f",
+  "key": "PD1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:03+00:00",
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 972,
+    "total_tokens": 1081
+  }
+}

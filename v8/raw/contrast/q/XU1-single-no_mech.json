@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过相减法推导其余类别净流入，但未说明为何股票型ETF净流出能被其余类别抵消。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "a04ac4321e82e40a4b1495e855274bac7719bf88e5b93674033ca561226c35bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:20+00:00",
+  "finish": "stop",
+  "hash": "3129959cb634a3e3082847cfec0689040378517567bd7032e563ccf7dd0e4a7f",
+  "key": "XU1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:17+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 878,
+    "total_tokens": 956
+  }
+}

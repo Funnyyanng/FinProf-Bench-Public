@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出新机制，通过买入存量股权维持总股数，提供可操作的检验路径，而甲仅提及核对点，未给出具体分析。\"}",
+  "answer_sha": "e050fdac43e476520922afd6525555f31b0262751f51852c9fe1d2130cb022bc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:06+00:00",
+  "finish": "stop",
+  "hash": "871ebf156ace49d5f91cbbc68a5ac1e70368ad7b21021618b7182683cf542194",
+  "key": "ZV1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:03+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 576,
+    "total_tokens": 622
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出降本可改变交易判断，更贴近委托要求的整合成本改善分析。\"}",
+  "answer_sha": "7cbd754e0afffef390e99d78ff63fa2147521cf96fab37c2357cfc4c668cec21",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:59+00:00",
+  "finish": "stop",
+  "hash": "f2c1bb2fb15b2d5f9638e023928ac39eeb26cd577192807a9ebbe19c3a8dbbdb",
+  "key": "ZA1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:58+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 717,
+    "total_tokens": 748
+  }
+}

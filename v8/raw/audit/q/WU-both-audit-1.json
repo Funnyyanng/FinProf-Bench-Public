@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分费率下调与其他成因，而甲的信号无法排除基准调整的影响。\"}",
+  "answer_sha": "f14a519ed8da5797bde5394525a87b21d6c79521605e180e8e4facc6ec1fcf37",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:51+00:00",
+  "finish": "stop",
+  "hash": "6e7bc21d8b43d694873ab3fa279a5012087e74a12cd4a5214a43f27df7db1f20",
+  "key": "WU-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:49+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 549,
+    "total_tokens": 582
+  }
+}

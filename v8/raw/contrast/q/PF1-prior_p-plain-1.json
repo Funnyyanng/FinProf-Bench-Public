@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设检验明确区分了资金到账时间与还本时间，揭示了关键时点的流动性缺口。\"}",
+  "answer_sha": "26a363fd52a5ddd104a2370cad301c527db502e19afbfa2d2186170499e9cff9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:12+00:00",
+  "finish": "stop",
+  "hash": "32f5e77e955dbdf280feb43332c50baa5435d90906228dd9128def9849765b32",
+  "key": "PF1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:10+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 583,
+    "total_tokens": 619
+  }
+}

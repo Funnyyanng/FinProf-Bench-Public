@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[9],\"why\":\"原文明确写出了2025年单只基金平均募资额为约3.27亿元，符合要求。\"}",
+  "answer_sha": "b7d1bc0cd53ea677cb1e76d6894114286ad0a4216c52c8fa3478f5e910d08968",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:05+00:00",
+  "finish": "stop",
+  "hash": "56a6f3a84a512761b727531d01bdab5f3a2c12b20af8399c43892e60f0a87375",
+  "key": "7b9ea0b2b815",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:04+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 488,
+    "total_tokens": 521
+  }
+}

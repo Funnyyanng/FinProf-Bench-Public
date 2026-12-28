@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设情景更贴近实际兑付压力，结论更可信。\"}\n```",
+  "answer_sha": "3b800bb9d5ab5c80f53bed6596a5c05c9da3f9410bb287c5c84c8b6e439d3aeb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:31+00:00",
+  "finish": "stop",
+  "hash": "d9578e40ecdc2f7303a42f6e1487f7192a7ddcac4e19273b755d0111f50ad869",
+  "key": "PF1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:29+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 682,
+    "total_tokens": 714
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[5,6,7],\"why\":\"候选句5、6、7明确表达了科创50减红利指数的收益差及红利指数相对于沪深300的落后幅度，符合问题要求的'红利指数落后沪深300的幅度'及'百分点'表达方式。\"}",
+  "answer_sha": "9b29dd4869c5092dbc3f1e499be7356f9b75b0fc98139ab42258cbe8855bfc50",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:01+00:00",
+  "finish": "stop",
+  "hash": "ffb08bfc20410e326e83aa74f0382264b6172ed0b9ec3d94fd645c8f81045062",
+  "key": "bdc42566e595",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:58+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 593,
+    "total_tokens": 658
+  }
+}

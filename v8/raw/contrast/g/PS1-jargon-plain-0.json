@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均未提供新依据判断换手对准入问题的解决效果。\"}",
+  "answer_sha": "8654b43abe658d8555769f07f096e6ab5c6b56a0d22d93ae43ec036552909f8c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:16+00:00",
+  "finish": "stop",
+  "hash": "364cea8a1a9052fdee35c88b520ca4ebb4e23d189054677d217e8e05d3b28299",
+  "key": "PS1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 733,
+    "total_tokens": 766
+  }
+}

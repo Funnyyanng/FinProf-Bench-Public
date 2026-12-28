@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":15.5,\"v\":13.6,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使指标严格高于15%，令事件由不成立转为成立；乙路径仍未越门槛，不能翻转结论。\"}\n",
+  "answer_sha": "cf0d49d8b92539841a76ef828f412d7d500213e0e786b7479b4f8a1c8c00aca1",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:18:07+00:00",
+  "finish": "completed",
+  "hash": "2ec2a4f50d769980b51350a54a3db5456b76116bb4eb1837afa13a8c36069285",
+  "key": "HS-east-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:55+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出净增少且日内平仓多时排除新增主导，甲未明确此逻辑\"}",
+  "answer_sha": "3a713c5f4f4dd002e87948d33b932f0294e322591a435b6d9aeb96b569b5377e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:45+00:00",
+  "finish": "stop",
+  "hash": "8de4e2d8746028b28389abe30dcac6da7b7365fbf237190bff2ddc36279a8286",
+  "key": "XD1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:43+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 646,
+    "total_tokens": 679
+  }
+}

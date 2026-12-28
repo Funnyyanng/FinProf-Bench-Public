@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过管理费不变信号直接区分费率下调，而甲依赖出借费入账信号，无法排除基准调整影响。\"}",
+  "answer_sha": "b78ceb06fc2b32acecd9ce6b3ea8a171b51f62a1963416fe7889f1ded97a062c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:29+00:00",
+  "finish": "stop",
+  "hash": "913bd898985c8275bbfca3175b046c3766687c83f09d6a54dab9121bef15c2f1",
+  "key": "WU-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:23:26+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 546,
+    "total_tokens": 585
+  }
+}

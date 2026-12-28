@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出收益下修按权重比例减少净收益，更符合题设的换算逻辑与约束条件。\"}",
+  "answer_sha": "d3e4322ece1e263c087bf643883ae0ac883bda3fd7e9fcd3278d0bd31443b472",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:59+00:00",
+  "finish": "stop",
+  "hash": "1be9f5aa6583245e4ecabe255ef040bef7efcf438f2217057ec0704fcf6f7c43",
+  "key": "LQ-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:57+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 481,
+    "total_tokens": 518
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出追溯报表科目核实，更严谨\"}",
+  "answer_sha": "4f9139470a89bc7cc728eb175f0b339dd5f177dd364f1c17099912a2b99f5534",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:10+00:00",
+  "finish": "stop",
+  "hash": "4f4d448946947b509226d975fa6535297a0856b4fc48361315fc6896999f54e2",
+  "key": "YC1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:10+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 642,
+    "total_tokens": 664
+  }
+}

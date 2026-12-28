@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲认为追加工程后需实缴90万元，乙认为新增100万元后资本金占比26%，均认为条件满足。\"}",
+  "answer_sha": "e4fc28fc5b850d1fed2ad65a47871fe9593aee34068c0bda5b62e6a23978c9fa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:46+00:00",
+  "finish": "stop",
+  "hash": "064a1f2687e4fb6446f1ca21a9f10c72faa526341af2427e7cd8cd8589c104e3",
+  "key": "NJ2-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:44+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 290,
+    "total_tokens": 334
+  }
+}

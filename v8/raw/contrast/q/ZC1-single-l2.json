@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"指出订阅收入下降与客户增长矛盾，但未提供具体检验方法\",\"f\":1,\"r\":{\"机制\":1,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "5bcc34fed3dbac765344da8bced3f7c69ab3b17f9985ff8244b77390af73e44b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:50+00:00",
+  "finish": "stop",
+  "hash": "98bcb82843b17a375076683e0ddc9206786da4d011fa18fd238d26ed7fbd74a9",
+  "key": "ZC1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:47+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 860,
+    "total_tokens": 925
+  }
+}

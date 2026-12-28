@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"期货盈利未完全抵消现货损失，存在基差风险和敞口不足风险\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "28c1f0f9276f50e2cae0792d5848ce3c58ffd0a55ab6ec4df8cc6f9508fc0c8f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:56+00:00",
+  "finish": "stop",
+  "hash": "7d75d193e264f2d6d4a5b24dafcb29a2f9e69c582ffeda55d13bdaef42bcaa2e",
+  "key": "ZD1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:55+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 876,
+    "total_tokens": 949
+  }
+}

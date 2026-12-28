@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算持仓覆盖量和补款缺口，提供了明确的财务依据，但未涉及专业核对点中的关键概念如风险敞口。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "07d14d7e4f556588e6461db53d880dfd1f65cef9891d8c6e35ba6781d9e89580",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:47+00:00",
+  "finish": "stop",
+  "hash": "543d30ddd79adbbca1c4be9e4b5ef4d3b8f24b21c9dcd4fb1baa3dedbfa9d8ce",
+  "key": "PD1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:44+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 937,
+    "total_tokens": 1019
+  }
+}

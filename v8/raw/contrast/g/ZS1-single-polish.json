@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"单位成本30基点带来0.9个百分点摩擦的结论直接支持了成本敏感度评价，但未说明此数字的来源和准确性，限制了结论的可靠性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "cbfebb068c507b9d10f97d4a4f8f45b21e31719f27f4b3e66473df0591cf8cfb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:31+00:00",
+  "finish": "stop",
+  "hash": "6cafd4c0fd36d15d259714a777bb9c79655b50ef0e6ffe0cc666d4ae5183720e",
+  "key": "ZS1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:29+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 944,
+    "total_tokens": 1035
+  }
+}

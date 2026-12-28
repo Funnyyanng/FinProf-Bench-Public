@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出认证时点与产品可售性的关系，提供具体缺口测算依据，甲未涉及认证时点对可售的影响\"}",
+  "answer_sha": "09abceaeb44b4aa3f5a3ba187679c87f4235e4558c213d857c600dff90f18a5b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:57+00:00",
+  "finish": "stop",
+  "hash": "f66be3614307303c743008dac25f670f4ceaaa88fbd225582af4c241d31214d7",
+  "key": "PI1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:55+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 581,
+    "total_tokens": 622
+  }
+}

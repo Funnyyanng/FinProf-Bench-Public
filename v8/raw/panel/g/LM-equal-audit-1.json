@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的加权调整能直接改变2%的界限，乙的追踪低于原估仅说明拉低，未明确能否过界\"}\n```",
+  "answer_sha": "c6b9ecb52771346f1280ad8bca72c74cae317244bf1d5f36bc3b04aa605e8099",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:47+00:00",
+  "finish": "stop",
+  "hash": "67566f5136bd428b3d3c2282056672d87a9ea0930309835afcee6abf94245a26",
+  "key": "LM-equal-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:28:46+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 444,
+    "total_tokens": 489
+  }
+}

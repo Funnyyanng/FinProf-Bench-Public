@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"稿件通过计算指出图示与正文数据存在差异，且提出核查条件，支持结论的可靠性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "ef0064eecbc3c515a5b6c61b4af2bc7490660f0a261ae7654b2c016c2e598918",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:43+00:00",
+  "finish": "stop",
+  "hash": "b1b485c162caccc039c51ff7f5a71f2477af08ba007f1cbd5e379c5dd3b418b3",
+  "key": "YV1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:40+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1018,
+    "total_tokens": 1090
+  }
+}

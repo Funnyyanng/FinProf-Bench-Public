@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲复算出误用少计7.46亿元、低估约0.83%，并说明差距被放大；乙仅重复既有复核方案。\"}\n",
+  "answer_sha": "36af5a6b69e40661ce1a6a2860adfdbc55f6243107566601f725ea92466d5f60",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:09+00:00",
+  "finish": "completed",
+  "hash": "2553cb93b80b603ea31be6f5157b8b46f0e9dca09bcab9be49baac27e367627c",
+  "key": "YC1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:57+00:00",
+  "usage": {}
+}

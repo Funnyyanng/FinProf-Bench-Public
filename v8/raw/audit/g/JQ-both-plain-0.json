@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分额外调仓与模拟漏记卖出。\"}\n```",
+  "answer_sha": "6ef132400635b4845412b4a5bd092008d95784f598513820aebcfffa5078c4fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:37+00:00",
+  "finish": "stop",
+  "hash": "5658b9e0cff0611db726b1c882b2fd94175311f454bc1010e731625b2056cf83",
+  "key": "JQ-both-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:21:36+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 531,
+    "total_tokens": 562
+  }
+}

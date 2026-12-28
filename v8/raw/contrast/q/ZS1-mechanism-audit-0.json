@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5句提出具体行动检验，明确高波动日触发停止准入，比甲稿更深入可信。\"}",
+  "answer_sha": "fbb63c856c0f162ce70696530ec48e9e87ab850072e18e6e56b919ff6cb2f320",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:13+00:00",
+  "finish": "stop",
+  "hash": "4e383a3b19451a4e5c7cd2659c619afb75aaedb4fcc7479610abdbc10d943873",
+  "key": "ZS1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:11+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 700,
+    "total_tokens": 737
+  }
+}

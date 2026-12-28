@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿明确指出未完成耐久测试的新线产品不可按可售，更符合行业基准要求，分析更深入可信。\"}\n```",
+  "answer_sha": "9b2656b01751ca0947a8d1e899b23730ca09e4bd278cff8f421277774df08936",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:49+00:00",
+  "finish": "stop",
+  "hash": "7f0b6bf857ca53a1898c3bd44b94d18c49cf51e6a5bb1b8e88e6181b352f82b0",
+  "key": "PI1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:48+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 595,
+    "total_tokens": 640
+  }
+}

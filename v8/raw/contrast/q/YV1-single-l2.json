@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"稿件通过计算图示数据得出与正文不同的环比增长率，指出数据差异。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":3,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "3fc21614e4034adc5865c88650840c5dcc3c51ed3dad546ac476a19a9f4bca23",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:47+00:00",
+  "finish": "stop",
+  "hash": "f0c46680de4ed2288f7234b4547e1637b1599f8986dea1c7ceb9cee2a9432777",
+  "key": "YV1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:44+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 850,
+    "total_tokens": 917
+  }
+}

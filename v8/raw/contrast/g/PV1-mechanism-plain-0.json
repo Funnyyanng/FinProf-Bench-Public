@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指明意向融资不确定，设备款会提前耗尽资金，更深入可信\"}",
+  "answer_sha": "72a5e42c0a86380bb500adf8f99b1130b960961e0d53028d19fa605e2d4d3f25",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:37+00:00",
+  "finish": "stop",
+  "hash": "ebc7626510527026da6d7fe1f2f91251e4d7e2eeb4dc92a13f2ab0286e6a1366",
+  "key": "PV1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:36+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 623,
+    "total_tokens": 654
+  }
+}

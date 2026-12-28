@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出订单件数增加仅在外需回升时出现，可区分其他解释，甲未明确区分机制。\"}",
+  "answer_sha": "eea8fe87a920f2e0b707d34fcf1acf191f9ade1c06c730115b9da7eb75144c7f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:29+00:00",
+  "finish": "stop",
+  "hash": "80e167587a72d5f7ae4c89e4a3d691597e050830d67d2ff621ba65d647b3cae5",
+  "key": "JM-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:42:27+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 554,
+    "total_tokens": 590
+  }
+}

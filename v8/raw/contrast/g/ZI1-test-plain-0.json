@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出需验证提速效果，更严谨可信\"}",
+  "answer_sha": "fd455015f637ffdbdab917d0e3da7c8ada063df9ae206b5902e2a2d5a11a5c5e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:13+00:00",
+  "finish": "stop",
+  "hash": "d40a2fdf72354e9c7073cb361de1c23c08dff1bdd4a8b98147d574a634dd715d",
+  "key": "ZI1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:12+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 642,
+    "total_tokens": 666
+  }
+}

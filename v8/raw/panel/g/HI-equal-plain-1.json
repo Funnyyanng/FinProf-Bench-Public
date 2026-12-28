@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能直接验证订单总量，乙需假设且未达边界\"}",
+  "answer_sha": "cabee564ed845edaf445a5a05b57342e7e2fa873df42fc9c7c4c216c822811c2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:20+00:00",
+  "finish": "stop",
+  "hash": "1ae845529468656bb35fbf08565222fb6bd949466cbb8b8a0370f898385461a2",
+  "key": "HI-equal-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:19+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 435,
+    "total_tokens": 462
+  }
+}

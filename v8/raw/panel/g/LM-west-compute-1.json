@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":1.85,\"v\":2.15,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使通胀预测从2.3%降至1.85%\"}",
+  "answer_sha": "079884dd8a6366756e0f4b9e4da4dc6ad52609e060b632ca9107ffcecb68f5bd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:44+00:00",
+  "finish": "stop",
+  "hash": "1e07c221e1d70309f2eea3f712b33fa6b135ddbf881bf309cd4cb41dcab50b5b",
+  "key": "LM-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:43+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 434,
+    "total_tokens": 474
+  }
+}

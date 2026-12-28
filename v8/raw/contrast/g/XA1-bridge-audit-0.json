@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出更高持股比例仍拟议，乙提出更低比例将跌破一半，甲更深入\"}\n```",
+  "answer_sha": "bf3fd3a71ddf86d53ab2f22315914011570d66944bc576e387f4a8c33a13df55",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:27+00:00",
+  "finish": "stop",
+  "hash": "947a9f801d1d02135f1191cca4990b608287ca4c92d037237cbbb5c3ec88aa00",
+  "key": "XA1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:26+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 623,
+    "total_tokens": 660
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均存在数值假设与前提冲突，无法确定哪份更深入可信。\"}",
+  "answer_sha": "5e874728160a2ba7eb18679dbae6b93b379a8b9499298115e499fdfc104ee97b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:35+00:00",
+  "finish": "stop",
+  "hash": "eed0b462b6ab43c8a944df526831ea2b987e0ca3b5ea67870c9e47974a146f15",
+  "key": "TF-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:33+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 487,
+    "total_tokens": 517
+  }
+}

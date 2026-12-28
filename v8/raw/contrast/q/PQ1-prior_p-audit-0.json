@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出按实际公告时间延后下单，解决信息穿越问题，符合委托对信息可得性的要求。\"}",
+  "answer_sha": "bcc66e4ed0c6fac87fb1272a8fef5a153f2be5237dfdd3203bf581c5270cef71",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:26+00:00",
+  "finish": "stop",
+  "hash": "ab7c5bf77651b7a88da0ecbaa38f041a38cce5cfeb2288b74fc6c3dc835599ee",
+  "key": "PQ1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:24+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 575,
+    "total_tokens": 611
+  }
+}

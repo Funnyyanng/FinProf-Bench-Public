@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[5],\"why\":\"句子明确表达了以期末总数为分母，新增占比的计算，即8÷61=13.11%\"}",
+  "answer_sha": "743696267dfa66670f73ab6e364a801d1e03d0c2206816b618afa6560581f903",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:46+00:00",
+  "finish": "stop",
+  "hash": "f0e78052f79de91ab4681ae109d54e45c5c745b77d627b05ea85b42c22b0eef4",
+  "key": "863df9546e01",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:09:44+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 483,
+    "total_tokens": 518
+  }
+}

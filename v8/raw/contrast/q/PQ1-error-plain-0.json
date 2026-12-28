@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出净超额为0.4个百分点，更准确反映成本调整后的实际表现，而甲的0.2存在计算偏差。\"}",
+  "answer_sha": "f6233db3598d28c80185e54f005a880ea7b6183e9bd82abdf82103ef4086a138",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:24+00:00",
+  "finish": "stop",
+  "hash": "8e86f2cf8124c8e3da0cc61689691219a1bb7335788206f2c33c39e3939b12c0",
+  "key": "PQ1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:22+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 728,
+    "total_tokens": 769
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出基差变动与敞口不足的相反解释，提供可改变行动的检验，甲未涉及\"}",
+  "answer_sha": "26667dc39c68fcebb68c178b92df9f4d1d71cded2a295271b20cb5cbe90d3173",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:46+00:00",
+  "finish": "stop",
+  "hash": "9125a93142b8dccba8881be45d06e9537b43f58cb6bc3271e4077d7d4a909fa3",
+  "key": "ZD1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:45+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 658,
+    "total_tokens": 693
+  }
+}

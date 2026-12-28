@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲明确说明入池条件需新方案复测净超额为正且回撤不超过15%，乙未明确此条件。\"}",
+  "answer_sha": "e445a4c0ca431a4d5baea80fb26187786c5c66710a3d0f26112e527bde26fb9e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:17+00:00",
+  "finish": "stop",
+  "hash": "ab04799e0741e219c2c192b7a134c72216da24fd42985763083312c7960a2130",
+  "key": "PS1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:15+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 669,
+    "total_tokens": 709
+  }
+}

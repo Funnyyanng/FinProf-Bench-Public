@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":2,\"c\":4,\"w\":\"S3说明未计入未履约订单，S2和S3数据矛盾，S4提出检查合同细节，但未给出具体结论或检验方法\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "adef6a17dc2e1070a3321d33fbdcc0461f2cdc44ef4db156527c18af5c134fe4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:51+00:00",
+  "finish": "stop",
+  "hash": "a2dd7c22204ab7477d63a64a72ab95b5b5ac5bbeb57713c623295cfd4bcfcacd",
+  "key": "ZC1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:49+00:00",
+  "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 822,
+    "total_tokens": 910
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"经营恶化会打破现金流稳定，赎回和换估值源不会。\"}\n```",
+  "answer_sha": "63a36184ac1e7eb0d85ca3270354ccd5afd0d503b8323ead16e564421ca32816",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:14+00:00",
+  "finish": "stop",
+  "hash": "0820f10591d14cf0ad67ab1081a0459b8c4ada3b7415e914d5c0f8cb3aefe3be",
+  "key": "WF-left-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:28:13+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 541,
+    "total_tokens": 585
+  }
+}

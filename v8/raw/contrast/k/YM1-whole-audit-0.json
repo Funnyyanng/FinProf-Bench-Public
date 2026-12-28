@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":32,\"why\":\"甲以基期收入100、支出90复算出本期仍盈余7.71元，提供可复核反例；乙仅复述已知增速。\"}\n",
+  "answer_sha": "f5dc80e1fc657f603935f6db8b6f8e68fbd81068607dc1d4b25a12ec9860001b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:08+00:00",
+  "finish": "completed",
+  "hash": "70d8031fdc71220b561364291c2b3dc8ec8626cc97c363b1deda18a3cf6f7ef7",
+  "key": "YM1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:59+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出检验开工率与合格率组合的有效性，乙仅陈述该组合结果。\"}\n```",
+  "answer_sha": "8fb14f99fe383de4e43135409f5bf45bd639898ffecba208fb04e653efd565e8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:04+00:00",
+  "finish": "stop",
+  "hash": "f926a72f023884da97fe00f2b2e96bbe748a907d354c44f66bfc87666a854cc5",
+  "key": "ZI1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:03+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 522,
+    "total_tokens": 558
+  }
+}

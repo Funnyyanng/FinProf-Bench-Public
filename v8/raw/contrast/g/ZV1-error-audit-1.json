@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿指出买入80万股后持股52.91%，乙稿为50.91%\"}",
+  "answer_sha": "752bca6c03825141e863ab2b92aa314c50f37931396b25ab9126027e5cd5dfe7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:50:24+00:00",
+  "finish": "stop",
+  "hash": "290337c10f533957608248186321097265b96e3f64d6f90b0d8d56fa65bea21d",
+  "key": "ZV1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:50:22+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 664,
+    "total_tokens": 699
+  }
+}

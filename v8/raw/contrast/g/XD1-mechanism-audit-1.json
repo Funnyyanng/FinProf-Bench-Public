@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出用开平标记及上日持仓检验净增量，乙未提及检验条件\"}\n```",
+  "answer_sha": "6244bf046d7118e232d42dc92305661a3f72e4ebf28acefc67f423c7b6f0298c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:40+00:00",
+  "finish": "stop",
+  "hash": "7fd2faf59807645f3731916c285e0ef0e720a78de58323299f2b15bf001fad82",
+  "key": "XD1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 641,
+    "total_tokens": 677
+  }
+}

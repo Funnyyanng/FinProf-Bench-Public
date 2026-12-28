@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的加权调整能改变结论，乙的追踪不能\"}\n```",
+  "answer_sha": "8e2a8660903c004543eb80d457376c9b59a2f731f1fafe2969da4a6e42e325d9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:32+00:00",
+  "finish": "stop",
+  "hash": "915f8f9fe2781e26150425458bfcd5534d8651d850ad8d71be68644adaec3d87",
+  "key": "LM-west-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:32+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 444,
+    "total_tokens": 473
+  }
+}

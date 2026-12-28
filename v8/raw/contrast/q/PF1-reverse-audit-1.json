@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态结构分析，提供可操作的后续工作框架，更具系统性和前瞻性。\"}",
+  "answer_sha": "2350cd4a41d348483c46d75cc2f53cf7565d7ae5c9df4d51f7165a1ec892f74d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:07+00:00",
+  "finish": "stop",
+  "hash": "38e181b5900e9a75ec2fe3f5cdfd1964b4d66f7b4ecf7b391d85c5bbceab9687",
+  "key": "PF1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:06+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 665,
+    "total_tokens": 701
+  }
+}

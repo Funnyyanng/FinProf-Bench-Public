@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":5,\"c\":5,\"w\":\"稿件反复确认计算逻辑，但未明确区分样本外与拟合、交易成本等限制条件，仅聚焦于数值计算。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "39ef725f4e3e2573efecf0b0b4452d85ff836274be2da9c73e6a98790a4e3bad",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:10+00:00",
+  "finish": "stop",
+  "hash": "409c30f82065f42147c3164915d66a8df9f7fac2578440fb1ee6a0621c90e16b",
+  "key": "n-ZQ1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:05+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 4285,
+    "total_tokens": 4363
+  }
+}

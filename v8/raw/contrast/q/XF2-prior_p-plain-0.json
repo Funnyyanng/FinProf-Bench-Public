@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设验证说明规模变化与小型化趋势仍一致，更直接支持委托判断。\"}",
+  "answer_sha": "2b8903d972813838d560015b3e82ebdbcc1749bad7dd9f1d376ac94659fe0db1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:10+00:00",
+  "finish": "stop",
+  "hash": "1a85a66118db7eac09223203cdb2d6833fc696e4647fb94b9b545ea05e85664a",
+  "key": "XF2-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:08+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 538,
+    "total_tokens": 570
+  }
+}

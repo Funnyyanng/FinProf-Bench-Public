@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出停牌处理会触发旧价沿用，而其他解释不改变定价日期，能有效区分未排除的成因。\"}",
+  "answer_sha": "b7aac19d2f1c071255e8fa048ec0fc17298c4e67cd75b1562049db2666262406",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:09+00:00",
+  "finish": "stop",
+  "hash": "11a4434bbf0d0d9875ab73d3ba2565bd30ac1665eaab3cb24f1bf2ef8519deb8",
+  "key": "JS-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:17:07+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 556,
+    "total_tokens": 597
+  }
+}

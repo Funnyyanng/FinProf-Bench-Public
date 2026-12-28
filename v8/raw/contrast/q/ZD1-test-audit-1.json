@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出按批次核对价差并重估对冲比率的动态调整机制，为判断套保效果提供新检验方法。\"}",
+  "answer_sha": "647cafb6856021c573d7350d169fe26f05419a345f69018c53a4f368c7fe003f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:17+00:00",
+  "finish": "stop",
+  "hash": "beefbffc04b69477bab2c4f1b9e9eda78830500233f2e366c97ec5cec3d29864",
+  "key": "ZD1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:15+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 741,
+    "total_tokens": 782
+  }
+}

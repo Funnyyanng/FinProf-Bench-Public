@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲：根据条件（2），若本期合计35亿元，三笔占比超六成。乙：直接给出三笔合计21.85亿元，占比43.70%，不到一半。\"}\n```",
+  "answer_sha": "11f54775ed9210f3bd843596bba69405adf376fad4203f412adc94df8c38351c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:13+00:00",
+  "finish": "stop",
+  "hash": "0b1ee860449762117d131532f3291fbce83a624aa5dc324b29d7a661717939e0",
+  "key": "MU-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:12+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 260,
+    "total_tokens": 317
+  }
+}

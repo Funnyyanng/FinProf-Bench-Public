@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲更清晰展示资金缺口过程，乙仅提及风险未量化\"}\n```",
+  "answer_sha": "3ee88948a69a8330c40cd97698c31a32c44178003ac157e35e646b3bda30ff2f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:04+00:00",
+  "finish": "stop",
+  "hash": "18e9278fcff384c3aef7c17b8d1406d2970f519abf49713d7a9016ebc28d663f",
+  "key": "PV1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:03+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 578,
+    "total_tokens": 609
+  }
+}

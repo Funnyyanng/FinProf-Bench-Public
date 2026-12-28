@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算净生成率并指出关键差异，甲未体现核销与净生成的正确关系。\"}",
+  "answer_sha": "b430c46f16980b787c686179e614d257433ef33ba4ba4a06305b1f70cfde1852",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:20+00:00",
+  "finish": "stop",
+  "hash": "52455eb5d93d644dd18693ed8f3c2cce4370c114dc97108cd06afcd2b6c1ea0a",
+  "key": "NB2-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:18+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 457,
+    "total_tokens": 492
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":2,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算得出净赎回，但未提供证据支持该结论\",\"f\":1,\"r\":{\"机制\":1,\"推理\":2,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "3efdb624041eb95b797584f3afa5f47e82f8747e3bce3034a6e0908ed31da6d6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:31+00:00",
+  "finish": "stop",
+  "hash": "48fbe8d9c1675ac7bdb7ac508d6caff1d0b15025aa069dcf8e4513fc2636c050",
+  "key": "ZU1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:28+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 820,
+    "total_tokens": 884
+  }
+}

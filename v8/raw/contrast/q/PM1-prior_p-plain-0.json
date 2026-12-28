@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分实时均值与修订影响，避免误用因果，分析更严谨。\"}",
+  "answer_sha": "59f25702b3d6108fd6b60549c42363ace5b9c9011e237d7a6e013f6c03e8e94f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:33+00:00",
+  "finish": "stop",
+  "hash": "4032ef821ce5ca53ef557f0da24df98a342ff13abc6f9ba9c7ced0fcad3304e0",
+  "key": "PM1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:31+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 584,
+    "total_tokens": 615
+  }
+}

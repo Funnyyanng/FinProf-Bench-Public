@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出交易成本影响结论的检验，甲未涉及成本对结论的影响\"}",
+  "answer_sha": "9ff4243e01e9ca732b3de6517bf0a9bf0b7a1791be1789a6b580f28455d1849f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:39+00:00",
+  "finish": "stop",
+  "hash": "ad4db399634d38126944d86fc64c8b3a891519bf35c8f9b2f183579793df3ff6",
+  "key": "XQ1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:37+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 616,
+    "total_tokens": 644
+  }
+}

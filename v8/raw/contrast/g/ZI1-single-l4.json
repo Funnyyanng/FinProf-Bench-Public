@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":0,\"w\":\"计算显示单季度合格品供给不足缺口，但未说明是否为瓶颈及如何检验假设\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "85fe0dfa74f9d0a3a7d2721d16c2ff371cc36c930e65129bdc564ad027f06de9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:34+00:00",
+  "finish": "stop",
+  "hash": "c1df61d42710a3f0bc7cea03d0c5d9b80a423771084396a4fe6b4fc7902703d6",
+  "key": "ZI1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:31+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 859,
+    "total_tokens": 934
+  }
+}

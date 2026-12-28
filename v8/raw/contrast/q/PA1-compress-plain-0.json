@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿结构清晰，逻辑完整，涵盖关键核对点，甲稿虽有分析但缺乏对交叉销售设想的明确处理。\"}",
+  "answer_sha": "241923be1584c3fc47303432c38fd3fe11b8ae6c79af58564b422434a1039b8c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:45+00:00",
+  "finish": "stop",
+  "hash": "fb7dc21c0ec7ec9c3a28d781f54368fd2b25e0d901adb04a055402682bb2abdb",
+  "key": "PA1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:43+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 680,
+    "total_tokens": 721
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更深入分析基差变化对最终抵消程度的影响。\"}\n```",
+  "answer_sha": "953a10e7b95362cf05dea8924500f6d415b2033dfaa5091b94f8aa66dfb2b9bf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:42+00:00",
+  "finish": "stop",
+  "hash": "9d4c60c43fe66dddcc5985cc285fe33ffe06b673d789c67d5a30a85c670088a2",
+  "key": "PD1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:41+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 616,
+    "total_tokens": 647
+  }
+}

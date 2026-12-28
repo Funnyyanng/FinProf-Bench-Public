@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿提出反向解释，检验宽信用刺激进货或先备货，可改变行动判断。\"}\n```",
+  "answer_sha": "da4085eec70c6aba38568f55efe693ee906e103ed78c9bf15cd7e23619e5bb48",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:59+00:00",
+  "finish": "stop",
+  "hash": "7e9da0306519c4d6ae17d0e840260643b65c5193c6928cb6cb72cdbd1bb281fb",
+  "key": "PC1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:58+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 625,
+    "total_tokens": 663
+  }
+}

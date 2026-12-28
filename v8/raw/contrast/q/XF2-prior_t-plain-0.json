@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设检验说明规模变化与小型化关系，甲未涉及金额与结构的综合分析。\"}",
+  "answer_sha": "ccf03f45a04d6fd09f951834facec6d2525c9ae497875d745e263e19553e5277",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:39+00:00",
+  "finish": "stop",
+  "hash": "d4ab4621e34945dcb2fc28b6c6f8fff97cffbcb4da2c813e9da11bb4eaadc6c1",
+  "key": "XF2-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:37+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 536,
+    "total_tokens": 570
+  }
+}

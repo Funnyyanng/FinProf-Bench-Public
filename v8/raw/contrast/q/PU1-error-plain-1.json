@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿在风格贡献修订后残余贡献仍满足收益门槛，而甲稿则不满足，显示更强的分析严谨性与结论可靠性。\"}",
+  "answer_sha": "3f1e4bfbe72da09cb396d5279a19dd2d07923d393b2d4813c133a2ae8fc8fb42",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:40+00:00",
+  "finish": "stop",
+  "hash": "f554adf4da19d7952edec7d7ff8ed9a7fc276edabe4cc708516de07f72200e20",
+  "key": "PU1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:39+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 698,
+    "total_tokens": 742
+  }
+}

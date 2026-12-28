@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出团队未参与两次发行，甲未强调此关键点，影响对经济权益过半的判断。\"}",
+  "answer_sha": "a681fef26f4d268c657d1f5cd169d2eca33b30a4bc00012d2dbde154c4961088",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:36+00:00",
+  "finish": "stop",
+  "hash": "c04fe6eb06a269839d2fbe28a76a97d9e7e4d5d48214967b659be55fc36e6680",
+  "key": "ZV1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:34+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 738,
+    "total_tokens": 775
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":30,\"why\":\"甲提出情景一，强调风格模型选择对残余贡献的敏感性，更深入分析核心变量影响。\"}",
+  "answer_sha": "1c4aa0b5e7c9cac19ad94baf9167a3a4167b78e8c5ee7e0fbc042292aae15656",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:06+00:00",
+  "finish": "stop",
+  "hash": "e4b84b34f9a2572f79bc081e3908a27029d90b2b9f0c998b567ed23e1928e4f9",
+  "key": "PU1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:47:03+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2982,
+    "total_tokens": 3017
+  }
+}

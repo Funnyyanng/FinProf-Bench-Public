@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号明确区分波动率曲面变更与其他解释，而甲未有效区分隐含波动率与收盘价修订\"}",
+  "answer_sha": "f7646f09a0ad8c94b16fdb8007fd6bef063c3fd3ac2ea6c288e3b9b9eaefa2c3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:11:21+00:00",
+  "finish": "stop",
+  "hash": "06abe7da7a34ab44e6798788c82d9dcbfea6e6b22cdd7c5f06f97444d02a8acf",
+  "key": "JD-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:11:19+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 575,
+    "total_tokens": 613
+  }
+}

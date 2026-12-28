@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出结论依赖基准，提供具体检验条件，甲未明确说明基准敏感性及检验逻辑。\"}",
+  "answer_sha": "84af336163bd5f11504e6d2f9ed3f437fda6bca2273e8bd5c60171a0d423ccaf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:18+00:00",
+  "finish": "stop",
+  "hash": "aae9c456fa1e389f2c5d5166fbf2ae2d7e176102a09389e2257344cce23d3765",
+  "key": "YS1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:17+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 632,
+    "total_tokens": 666
+  }
+}

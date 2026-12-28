@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算差值为0.97个百分点，更准确反映基准替换后的影响，甲稿数值有误。\"}",
+  "answer_sha": "ef2b4b8e31a16ded4ae3e863dc0ce54d3e105df1dc045d1aba774b243d197663",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:55+00:00",
+  "finish": "stop",
+  "hash": "2ca590bfcec3f9cfc883e205d7771e235d0704e750ab18514792cc31df94b748",
+  "key": "YS1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:54+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 693,
+    "total_tokens": 731
+  }
+}

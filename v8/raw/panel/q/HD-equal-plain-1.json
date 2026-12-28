@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出每吨跌幅乘数量计算损失，更符合题设中专业核对点的换算逻辑。\"}",
+  "answer_sha": "253073f32c7648560d3bb434c4a14975adc475d61c89b23e8090e842d906850a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:50+00:00",
+  "finish": "stop",
+  "hash": "8265bf0b66622a96e77091da0074efa56b25fe124927fb66bfd98a373a7e694a",
+  "key": "HD-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:48+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 487,
+    "total_tokens": 524
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙句3提出新机制，甲句2用假设做压力检验，更符合要求。\"}\n```",
+  "answer_sha": "7d898429fb582059c507ee4703d6b8cd72bbf7151b9dc4bc48d64b4db9718cc1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:44+00:00",
+  "finish": "stop",
+  "hash": "a795702bc8d97eb8a1c97708c2a135cb398b33810b9990f452370499c8d7d1aa",
+  "key": "XQ1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:42+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 586,
+    "total_tokens": 623
+  }
+}

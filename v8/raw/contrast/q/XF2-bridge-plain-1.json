@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙通过压力检验说明金额增速变化对小型化趋势无影响，增强结论的严谨性与可信度。\"}",
+  "answer_sha": "0cd419ef7956b1f44e4c824b3b4ece28d24781b733c93a129f47d24f16eaca03",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:34+00:00",
+  "finish": "stop",
+  "hash": "2a4696c894b0072be6a9e438fe2ee47fc95603ee77f1f9ec056c498bbb27c50c",
+  "key": "XF2-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:32+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 693,
+    "total_tokens": 729
+  }
+}

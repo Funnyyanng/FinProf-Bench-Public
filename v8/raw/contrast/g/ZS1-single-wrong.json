@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"单位成本对净超额的影响计算明确，但未考虑高波动日对实际净胜的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "6bb7641e3e98772cf23e02e3ef64a2da77d8305a9c7c7c0105600219122cbada",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:14+00:00",
+  "finish": "stop",
+  "hash": "bc6dae67f714dc8c8fb5335aefe99c50fb59e2ac7f1807accf3c303ae4eb6638",
+  "key": "ZS1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:11+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 888,
+    "total_tokens": 963
+  }
+}

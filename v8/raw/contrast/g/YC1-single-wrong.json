@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":5,\"c\":6,\"w\":\"第4句直接指出单季口径误用会放大差距，第5句给出具体放大比例，支持结论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "26d15c370d5aaca1c22c435a19ba35b6ce7826e2f13cc1dfb77c4dbd893575e5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:49+00:00",
+  "finish": "stop",
+  "hash": "832afe583edc474ce0894c6757be74d624348cfc4d7e984b341c79c72d6966ae",
+  "key": "YC1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:47+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 883,
+    "total_tokens": 963
+  }
+}

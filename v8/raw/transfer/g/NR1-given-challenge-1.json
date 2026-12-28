@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲未考虑新增受限维修储备对经营现金流的影响\"}\n```",
+  "answer_sha": "72735e6f5512e7f5cac978db976a5c83b890d2839da77035d32d62229c218299",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:02+00:00",
+  "finish": "stop",
+  "hash": "076e23090d92a73bb1c6ffe07059eab239a218c15eb80711db58976d6320466b",
+  "key": "NR1-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:01+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 408,
+    "total_tokens": 436
+  }
+}

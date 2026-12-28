@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设更具体，外推计算支持其结论，乙仅定性描述。\"}",
+  "answer_sha": "e658831f03c583f69eae82e0477a3a7671633df82e103ecda44db55cbef3ecd0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:49+00:00",
+  "finish": "stop",
+  "hash": "66a827565a0beb77cc18e0cb1587a8de1e09c876dc664c784483a57f0cb9fafd",
+  "key": "YM1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:48+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 637,
+    "total_tokens": 668
+  }
+}

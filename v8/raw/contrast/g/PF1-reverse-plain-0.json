@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿对续贷意向的时效性压力检验更具体可信。\"}\n```",
+  "answer_sha": "dbf41304b4b073e0c79b0d805f335a8b12c70b8cb54a46bcc8131b1749c1f021",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:24+00:00",
+  "finish": "stop",
+  "hash": "b86bc3526daf4c2e564c2d5221c18f33785cc1c36945eaa41b4080a109e580cb",
+  "key": "PF1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:23+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 601,
+    "total_tokens": 633
+  }
+}

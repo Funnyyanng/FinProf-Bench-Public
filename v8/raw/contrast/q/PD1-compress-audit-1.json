@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出备用金承受手数的反推逻辑，提供明确压力检验条件，甲未涉及。\"}",
+  "answer_sha": "9972d59161a84dce1d3cf9490db1f62f0670aa5c7b5f21355f6e0a3c7ba22196",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:57+00:00",
+  "finish": "stop",
+  "hash": "b7dd1280d9759ff84b9aa89c0d0f6511e9d95698b7b09bd2b1cfeb9dff38f0f7",
+  "key": "PD1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:55+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 682,
+    "total_tokens": 716
+  }
+}

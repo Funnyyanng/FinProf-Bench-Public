@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用明示的基期假设复算出7.71元余额，证明支出增速更快仍可有盈余；甲仅复述已知增速。\"}\n",
+  "answer_sha": "358367709d467cc2ce7a9f378705bde6a20155ce38507f2b54d96df355fae895",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:19+00:00",
+  "finish": "completed",
+  "hash": "c4d6d0776a5455028acc673e4a644680a202979c45216595652cbe97d369aa28",
+  "key": "YM1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:11+00:00",
+  "usage": {}
+}

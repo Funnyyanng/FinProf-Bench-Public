@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均正确区分了股票型与其余类别的资金流向，未出现核心错误。\"}",
+  "answer_sha": "b00044bd91bb50fb232ba44edac1b7a5e6d2456590fa8e9952ddb62ecefa17b4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:33+00:00",
+  "finish": "stop",
+  "hash": "77f4949c96a9a33c80e7b6bfd0c59b1da47ccbf9eedd1d15ffb36984ea80bda5",
+  "key": "XU1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:32+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 730,
+    "total_tokens": 766
+  }
+}

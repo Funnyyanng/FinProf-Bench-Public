@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均指出单季口径误用会放大差距，并建议追溯核实。\"}\n```",
+  "answer_sha": "a13ba20f9d0eda9d1afdf78195dc1ce1d639545bb12cb31e7ae48879df497c8b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:42+00:00",
+  "finish": "stop",
+  "hash": "79ad3ded202412b0ad341e6c687e0267b844f95af649f5cc981d499e5638ef46",
+  "key": "YC1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:40+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 677,
+    "total_tokens": 716
+  }
+}

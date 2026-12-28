@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出红利转投会消除信号，而新申购与拆分保留，能有效区分解释，甲未明确区分机制\"}",
+  "answer_sha": "3657d7a6b76055bf0ec7fcc93e11bd49b3282029171c1806a3af7963a82282ed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:38+00:00",
+  "finish": "stop",
+  "hash": "f4248befe76630bba4cf66d40d932134a73d725e9d8bf812f586201384c636e6",
+  "key": "JU-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:37+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 547,
+    "total_tokens": 586
+  }
+}

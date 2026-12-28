@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料S1和S2提供了修订前后的就业数据，但未说明修订的具体原因或政策反应，限制了对修订重要性的判断。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "a28378ad85ac64bd422d2f97b50a5e38bc77722a5a110a0f75ca1f98255cfc80",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:20+00:00",
+  "finish": "stop",
+  "hash": "eef551a3311b7b023d541c98ed418601d5c3ab915c102d8b957f3bdfc5435140",
+  "key": "PM1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:18+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 902,
+    "total_tokens": 987
+  }
+}

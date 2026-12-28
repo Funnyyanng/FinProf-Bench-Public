@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分原持股与新增权益，且提出具体降本情景，更符合专业核对点要求。\"}",
+  "answer_sha": "9092573fa109c3dd9d9413fe650ca60fa109158c7f8a3da728fa78b71b6815fb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:56+00:00",
+  "finish": "stop",
+  "hash": "60184736b8f0961ba134500ae8b3a223558dd6949595aac79fcd634c3833e857",
+  "key": "ZA1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:55+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 550,
+    "total_tokens": 586
+  }
+}

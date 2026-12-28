@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出追加新窗口并设定方向稳定条件，提供更明确的后续行动依据，增强分析可信度。\"}",
+  "answer_sha": "fdd2b19362a840b3dc6ee844c1b498f8f6361cd91161c2c55504d9509de49583",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:49+00:00",
+  "finish": "stop",
+  "hash": "bee7b32419401e40b12f25f1998e8178058d2c9a9e0e26bf14577b0c4d152fde",
+  "key": "ZQ1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:48+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 783,
+    "total_tokens": 820
+  }
+}

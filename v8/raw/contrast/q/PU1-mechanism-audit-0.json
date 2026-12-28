@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出风格贡献变化对收益门槛的影响，甲未提及此关键检验点。\"}",
+  "answer_sha": "7a20963a82d646c95bd3c7b8ff5f6bf267ff2779f6b137922e382f667e9be042",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:02+00:00",
+  "finish": "stop",
+  "hash": "c5b5854e6c94576aea2b24593384e92f138c38e174021bbfcafd42fcc68fa18a",
+  "key": "PU1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:00+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 676,
+    "total_tokens": 707
+  }
+}

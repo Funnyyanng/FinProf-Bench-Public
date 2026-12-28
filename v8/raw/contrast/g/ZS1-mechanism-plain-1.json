@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提及改变信号暴露，更深入分析策略影响。\"}\n```",
+  "answer_sha": "f20527f553837dd49a647593eb4dee3b78b8a6c249ce197f2d3058cd6acc507c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:29+00:00",
+  "finish": "stop",
+  "hash": "099275d6b86255ac3210fd6b34aa12f4458e20c037de6b450b101167115fb3c8",
+  "key": "ZS1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:28+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 644,
+    "total_tokens": 673
+  }
+}

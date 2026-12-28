@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"扣除成本后仍存在超额，说明信号本身有价值，但提前使用信号导致的问题无法通过成本调整解决\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "b210bd2dbe5dddd7b9db7315457f032242c1eb9ccb8caa9fb8b2e1eede945be1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:44+00:00",
+  "finish": "stop",
+  "hash": "0a7a7a8db18679fd0d542d409ddfc530ba94bf6397247d197a1264bd8451cfbf",
+  "key": "PQ1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:42+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 877,
+    "total_tokens": 956
+  }
+}

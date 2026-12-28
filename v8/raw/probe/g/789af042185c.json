@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6],\"why\":\"原文明确写出了非银整体与多元金融的同期收益相差1.37个百分点。\"}",
+  "answer_sha": "49a435635c8b3de65c174ae47552f45ddac7e9235fe38c630d0657e17608ddce",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:10+00:00",
+  "finish": "stop",
+  "hash": "d23cebedd4a6c30520fb832af574e5f6dfa4a39218dbf0b49153f0a37616b6b8",
+  "key": "789af042185c",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:05:09+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 552,
+    "total_tokens": 580
+  }
+}

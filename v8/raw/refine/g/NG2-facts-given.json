@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"材料未说明当年产量与去年产量的关系，无法确认总排放是否下降。\"}\n```",
+  "answer_sha": "4e709316e6b5a1455f4e74e5349240dbb0d7d5a049a43314b69b52a210ae6df1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:56+00:00",
+  "finish": "stop",
+  "hash": "add969a971f3bcf314e2b178b0345a817ce361adf7671aa602efe664a2d84f87",
+  "key": "NG2-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:55+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 270,
+    "total_tokens": 301
+  }
+}

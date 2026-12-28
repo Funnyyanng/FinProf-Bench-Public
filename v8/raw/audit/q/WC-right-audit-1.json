@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出早于验收确认收入的信号能区分提前入账与其它解释，而甲的信号无法区分\"}",
+  "answer_sha": "5df01856af07d5977b74bbe8f5b550a76ef0b607270ccd66f39fade67576adf9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:59+00:00",
+  "finish": "stop",
+  "hash": "32632f06b82d24998e107bbf1dd40bdaea56bed653b996fbe7d3652800a2eceb",
+  "key": "WC-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:13:57+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 562,
+    "total_tokens": 598
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲明确指出需同日可用资金达68亿元才解除缺口，乙未强调同日可用性，分析更严谨\"}",
+  "answer_sha": "1b4dcbc5800c09b34d5d37b9c5f1c066f8b67fa8d381d345ce2e16ff67ed5d7d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:21+00:00",
+  "finish": "stop",
+  "hash": "d5d2143c6f9af4bc7f7b74a7c5f1600c2681bfe60ae64f0b2525f4f43347b51c",
+  "key": "ZF1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:18+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 2758,
+    "total_tokens": 2798
+  }
+}

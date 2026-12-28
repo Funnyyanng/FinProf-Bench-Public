@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"报关间隔变化能区分提前申报，订单件数变化不能区分折算与订单回升\"}\n```",
+  "answer_sha": "540a1c59c715e0a5944d314caa2d599392959a181fd1eb2d62be995fb9d8be4c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:15+00:00",
+  "finish": "stop",
+  "hash": "8183c35c94fd8914919724f72a12f41946cdeeaa86b18478d4e89afb46c837b8",
+  "key": "JM-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:40:14+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 514,
+    "total_tokens": 550
+  }
+}

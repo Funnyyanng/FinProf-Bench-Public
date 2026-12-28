@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过假设检验说明归因需控制市场风险敞口，但未明确说明如何区分不同机制的贡献。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c70be2f1e32457f2ee33c7c28f6b49c30b1bc8a3544537d29188da15e94e652f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:01+00:00",
+  "finish": "stop",
+  "hash": "8facedf9d91e26ce60b7aaf84b7f37c459ee8c203cea00ed616ca60679b93bb5",
+  "key": "YI1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:58+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 906,
+    "total_tokens": 981
+  }
+}

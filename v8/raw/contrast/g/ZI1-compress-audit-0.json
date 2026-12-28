@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出提速后仍不足8万吨则外采，乙提出合格产量仍不到8万吨则保留外采，甲方案更明确可改变行动的检验条件。\"}\n```",
+  "answer_sha": "39594507e35e1405fbd37d3c70091f02c93bddaa8df050db2ffe6fdd6d313170",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:15+00:00",
+  "finish": "stop",
+  "hash": "5c75c318f5d08f3b5c72701d07c2c3ae3f3ddb0441fbb148fc857198e327688f",
+  "key": "ZI1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:13+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 620,
+    "total_tokens": 673
+  }
+}

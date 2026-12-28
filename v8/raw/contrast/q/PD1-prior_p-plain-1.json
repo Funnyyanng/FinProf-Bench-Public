@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分现金流与头寸，提出应对措施，更符合委托对风险敞口的分析要求。\"}",
+  "answer_sha": "554b7cbe33eb6c65fd088469fcb1b9565125e9ac704c79f104477dd348ebc46e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:36+00:00",
+  "finish": "stop",
+  "hash": "012666fc7059978246d5bb285c67c9171f93b47189684969cc079f8d899c7d14",
+  "key": "PD1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:34+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 574,
+    "total_tokens": 609
+  }
+}

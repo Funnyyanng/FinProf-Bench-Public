@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件正确计算了现货与期货损益，但未区分基差变动与价格错配的影响。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":2,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "1aa2abf02a7ca53ca815531b38b45f02908ea25cb878d0e5171460980d4a5668",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:20+00:00",
+  "finish": "stop",
+  "hash": "5ff5c19098405b297d8c4c6d22e998d2da9deceffcd735608a30bf7c4fa6dd3f",
+  "key": "ZD1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:17+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 875,
+    "total_tokens": 947
+  }
+}

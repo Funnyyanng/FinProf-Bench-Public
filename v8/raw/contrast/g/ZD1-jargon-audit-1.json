@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出套量不足也可能盈利，乙未提\"}\n```",
+  "answer_sha": "a3aff8d3af658b84ce94318f10b5583cbf8d04db69ece247afcc53dcc4600b11",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:43+00:00",
+  "finish": "stop",
+  "hash": "5ef8a46e2ab4a776affd3985b9b6ec33410f86cd433613aa83287cc53151af2f",
+  "key": "ZD1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:43+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 761,
+    "total_tokens": 789
+  }
+}

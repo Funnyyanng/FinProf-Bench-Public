@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确考虑样本外成本差与毛差，更符合委托对成本排序和外推限制的要求。\"}",
+  "answer_sha": "67aa6a84b5cdc25c37f5c90cbf3f2586974765df85fe466008d79caf954f4031",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:02+00:00",
+  "finish": "stop",
+  "hash": "40fa457a2990953884d3c8e1ca9ca7b954b7145c4385e52895888069867a238c",
+  "key": "XQ1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:01+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 561,
+    "total_tokens": 596
+  }
+}

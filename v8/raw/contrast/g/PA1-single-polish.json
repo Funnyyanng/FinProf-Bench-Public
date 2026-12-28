@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"交叉销售设想现值20亿元，尚无客户协议，但假设其能填平溢价，支持报价合理性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "e99a8300fdebf1db696518c54b9711588a1b8dfd4b37c00f993fc19502fe58e2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:10+00:00",
+  "finish": "stop",
+  "hash": "710c07ed54b9d15e85f959680f644f33e66d4b100561517ee6f4e8bbb5e1a96e",
+  "key": "PA1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:05+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 961,
+    "total_tokens": 1040
+  }
+}

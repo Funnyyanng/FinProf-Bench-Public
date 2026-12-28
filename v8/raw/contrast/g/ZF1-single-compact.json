@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"计算显示当前可动用资金不足以覆盖兑付本息，但未考虑意向授信的潜在作用或提款时点差异的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "407f715ec0f432e8631dbfcc557744bff7a62b7e7afc4d372e0d22215cbf2878",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:17+00:00",
+  "finish": "stop",
+  "hash": "4a3a4d24b87775cb83b8893e3117c46da6ae026d76bcc2ce34712afe24eff206",
+  "key": "ZF1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:15+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 841,
+    "total_tokens": 926
+  }
+}

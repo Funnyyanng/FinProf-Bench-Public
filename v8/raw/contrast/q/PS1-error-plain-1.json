@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出成本上升至50基点后净超额仍为0.5个百分点，更准确反映成本敏感性对结论的影响。\"}",
+  "answer_sha": "2d0344a175206b2165c6a5341ac992769ee8e2b4ce373cb7d38555a8785b8987",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:19+00:00",
+  "finish": "stop",
+  "hash": "d7f732a09eb4d23cd613c4630e07ea35cd9069af3e1b9de56ecadad7ce1dcb59",
+  "key": "PS1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:17+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 728,
+    "total_tokens": 769
+  }
+}

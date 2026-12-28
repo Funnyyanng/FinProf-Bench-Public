@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出团队持股约52.91%，更准确反映经济权益过半条件，甲计算有误。\"}",
+  "answer_sha": "5614e45c8dda908b4d0bf21325bb2ed04492fd69bddd4c1c21a07d41dcbaadfc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:33+00:00",
+  "finish": "stop",
+  "hash": "290337c10f533957608248186321097265b96e3f64d6f90b0d8d56fa65bea21d",
+  "key": "ZV1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:30+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 741,
+    "total_tokens": 778
+  }
+}

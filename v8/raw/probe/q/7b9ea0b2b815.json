@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[9],\"why\":\"句子明确指出2025年单只基金平均募资额为约3.27亿元，符合题目要求的'当期平均每只基金募集多少'及'报告数字须按亿元表达'的条件。\"}",
+  "answer_sha": "ab5575c2bd1dbfad7923785b75b135a924ddbddc26a23e80bf2c87ea8bdd1853",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:56+00:00",
+  "finish": "stop",
+  "hash": "56a6f3a84a512761b727531d01bdab5f3a2c12b20af8399c43892e60f0a87375",
+  "key": "7b9ea0b2b815",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:05:52+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 523,
+    "total_tokens": 578
+  }
+}

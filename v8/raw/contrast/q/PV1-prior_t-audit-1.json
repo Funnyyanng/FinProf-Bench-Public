@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出七月支出与投资款到账时间的假设，明确区分融资与投资，符合专业核对点要求。\"}",
+  "answer_sha": "4c858266f9e809486b8f2449614401d397258d15649458343766a8a6d92f5195",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:10+00:00",
+  "finish": "stop",
+  "hash": "51cbe4a1f430ffef25ebd50eb2ae70fe2d8f4907b396109197e9d4e09d62874c",
+  "key": "PV1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:08+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 560,
+    "total_tokens": 597
+  }
+}

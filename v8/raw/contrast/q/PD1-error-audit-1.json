@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出备用金最多承受60手，更符合实际压力测试逻辑，甲的75手推导存在计算偏差。\"}",
+  "answer_sha": "0df844b6662c10bd82c0c6af4ac831bbde610eb040823ae25ea5461d5db3c896",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:19+00:00",
+  "finish": "stop",
+  "hash": "059030061263d815ca4a0f8e578c7ec3df7cc5ef3c6f5ac77c4ad51cf1ff61e3",
+  "key": "PD1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:17+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 755,
+    "total_tokens": 795
+  }
+}

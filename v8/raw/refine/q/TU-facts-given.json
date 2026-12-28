@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"材料未明确个股收益中位数与中证1000收益的比较基准，无法判断是否跑赢。\"}",
+  "answer_sha": "3c3092041b532cb3597f981a24395e0573bf08cbc7ddb3208f241d5fe5980b8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:45+00:00",
+  "finish": "stop",
+  "hash": "8e7128a338d0053600ec7d954b9cec137852a2937e1ff53b41c2b119f9abd117",
+  "key": "TU-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:43+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 335,
+    "total_tokens": 369
+  }
+}

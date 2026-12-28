@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"101\",\n  \"v\": \"010\",\n  \"pick\": \"甲\",\n  \"line\": 2,\n  \"why\": \"甲的信号在解释1和2下会变化，乙的信号仅在解释1下变化，甲区分力更强。\"\n}",
+  "answer_sha": "4ec9a8ae5e45675f05677becd4325c0b55641777f269e32e17d5c6fd75010132",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:00+00:00",
+  "finish": "stop",
+  "hash": "3e5e56d9a4e058034e49937e26bb2a4d4b552d940cce22f36ac1b68b825f0a3f",
+  "key": "WQ-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:23:57+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 568,
+    "total_tokens": 642
+  }
+}

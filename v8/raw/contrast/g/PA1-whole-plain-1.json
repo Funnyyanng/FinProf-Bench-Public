@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":27,\"why\":\"甲更强调交叉销售证据核查优先级\"}\n```",
+  "answer_sha": "4b09bce7967d025e364f7adf092d2af2f3b645cde6132fb7f167d20d391b058a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:31+00:00",
+  "finish": "stop",
+  "hash": "826f4a90125bc1729cd38884bcb1d2b501f9acb47c02eb71116ce67b73a00271",
+  "key": "PA1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:30+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2390,
+    "total_tokens": 2416
+  }
+}

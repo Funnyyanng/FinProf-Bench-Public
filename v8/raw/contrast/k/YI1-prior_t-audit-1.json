@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以β=0.5复算出−0.855个百分点残差，揭示相对抗跌不等于选股获益；乙仅重复既定复核方案。\"}\n",
+  "answer_sha": "983c5273b0b130d91c90be0d154aa03bc69e84a34ef8c35957fe671afe141c82",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:24+00:00",
+  "finish": "completed",
+  "hash": "8cdd4a63b8b66b97fbf68c042f26f709d6cf4fe360c99b335e15927ef2b507e6",
+  "key": "YI1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:09+00:00",
+  "usage": {}
+}

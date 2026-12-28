@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿更深入分析提前解封与额度延迟的叠加影响，揭示核心风险。\"}\n```",
+  "answer_sha": "0dc800e34337f431afd61311f7df5551fa43ab711f299b9d2d7e5f55d0d0c70e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:07+00:00",
+  "finish": "stop",
+  "hash": "62e9c4ac060b0744c98a8ff64ab4671f45d9e17681e05a68ef9732dfb6b48902",
+  "key": "ZF1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:06+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 612,
+    "total_tokens": 648
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出十月认证及产品不能补售的条件，使分析更具针对性和可信度。\"}",
+  "answer_sha": "ed039be840946c067413e30d897d3bdf76815e0fb39d17bd7fede5328b220c43",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:10+00:00",
+  "finish": "stop",
+  "hash": "eb5a4100e66ee7798023956dcb561eb52af171edb4397152daefeed2f4a38fd1",
+  "key": "PI1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:09+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 748,
+    "total_tokens": 781
+  }
+}

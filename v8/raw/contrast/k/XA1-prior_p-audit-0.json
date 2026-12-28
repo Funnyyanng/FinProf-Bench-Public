@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"乙仅重复团队已有的46.75%测算，甲新增优先分配条款可推翻连乘收益推断的条件及核查路径。\"}\n",
+  "answer_sha": "1573b4505e5a6b410f1fe04593dd78b2b8e0ae868510d05a9eb698b7053dbdfe",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:07+00:00",
+  "finish": "completed",
+  "hash": "7766e1b0befda535ce16efa9092f8bf6284c0469762663531ceee74ee110e96c",
+  "key": "XA1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:02+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":3,\"w\":\"未扣交易成本无法判断实盘优劣，大单集中可能抵消毛优势。\",\n\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "efb04196b6b51a3c5578e9df7a200aae95590a64bf938a218951cf0c58c6ae2d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:03+00:00",
+  "finish": "stop",
+  "hash": "0d948f327e9714eecce046f870732d6bbfd181ac620f903aae51723f9dad1a0e",
+  "key": "XQ1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:01+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 803,
+    "total_tokens": 876
+  }
+}

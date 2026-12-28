@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":9,\"b\":17,\"c\":32,\"w\":\"计算基于估算增速，未使用原始明细数据，存在结构稀释或普遍下降等未区分的解释\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "e18a09e980ced1eb3c145d296268c5ca93ff5de61649c1b2508ec2c9ad0b8ae6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:55+00:00",
+  "finish": "stop",
+  "hash": "152d14b7a9510a615cd10cbc1ac075c351f4b2b7db2dde65dfae76a20b6f7a45",
+  "key": "n-XV2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:53+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1688,
+    "total_tokens": 1764
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出利率调整时序影响净利息收入，乙未分析此核心机制\"}\n```",
+  "answer_sha": "ead5d290e9e8b2d77e1d144451f1a176bdd83c9d48d7a6a2afc1e48c8f2f3866",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:45+00:00",
+  "finish": "stop",
+  "hash": "326485708e0ecee5f6096d1dfc68eff2715cf1052f1997c2ab3f4a2eb7307630",
+  "key": "NB1-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:27:43+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 407,
+    "total_tokens": 441
+  }
+}

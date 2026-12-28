@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分信号与成因，指出只有终端需求回升会改变终端销量，其他解释不改变该信号。\"}",
+  "answer_sha": "35bb8db5b27efdd8e5c2e62be8f8288055b376be60986741a02f488d006ae57f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:10+00:00",
+  "finish": "stop",
+  "hash": "89fea2e7b98d578fbba19ee2f9f411ff3a1bdc969363be5b8bfc2d9717a3d362",
+  "key": "WI-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:26:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 550,
+    "total_tokens": 587
+  }
+}

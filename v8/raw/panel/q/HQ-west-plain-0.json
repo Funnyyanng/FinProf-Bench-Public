@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确扣减单位滑点，与题设界限直接相关，更符合核查路径要求。\"}",
+  "answer_sha": "594775a6d456559cfd1d3b4a32b4833c5d787df0e0b5e00909236796e02b9cfe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:41+00:00",
+  "finish": "stop",
+  "hash": "aa0c5f0281b0fffdee0f1c1fa7a7cb3bce15b05b5400b7061ecbc6d89a3cf727",
+  "key": "HQ-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:40+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 480,
+    "total_tokens": 513
+  }
+}

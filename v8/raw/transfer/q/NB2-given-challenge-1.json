@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未正确计算净生成率，乙错误使用余额增量，甲未说明核销与净生成的关系。\"}",
+  "answer_sha": "1f60a40148b6301c9b8491f8b89be4fccfedf9e5c9c81176539662709e98c7e6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:03+00:00",
+  "finish": "stop",
+  "hash": "2b9d474685a5e91c7d6cc28f0dc5568652ee5e9527073581f366cf6f42732b1a",
+  "key": "NB2-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:01+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 454,
+    "total_tokens": 492
+  }
+}

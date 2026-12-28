@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":13,\n  \"b\":26,\n  \"c\":25,\n  \"w\":\"稿件通过逐月计算首次断点，并结合[S3]的约束说明融资时点不可用于前期支出，支持结论B。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":3,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "e7b578fe5b1775dc40eca5d759fc56c1a3fa81dacde1ccef399d6b7c4c094905",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:16+00:00",
+  "finish": "stop",
+  "hash": "5d44b1b822a660f2211cedb29341a1706e5c5ebe24a1a12434643f385e7095a6",
+  "key": "n-PV1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:11+00:00",
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 1973,
+    "total_tokens": 2083
+  }
+}

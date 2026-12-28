@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"000\",\"pick\":\"甲\",\"line\":0,\"why\":\"解释3被排除，甲的检验在解释1出现信号，解释2不出现信号\"}\n```",
+  "answer_sha": "e3d0a77b35319f53b8f267fd4fe03cba0df6e422929689dc6420b97bede9a5c6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:15+00:00",
+  "finish": "stop",
+  "hash": "319762b08105384abab6d1dc2d083b2ea6ba0814da3f4db79903364f0e4c3fad",
+  "key": "JF-right-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:18:13+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 540,
+    "total_tokens": 588
+  }
+}

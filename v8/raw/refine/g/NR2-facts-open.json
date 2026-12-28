@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"是\",\"why\":\"上期收入1000万，本期收入2090万。\"}\n```",
+  "answer_sha": "afffde30f1616b5f901e8664dde8803d3e3073ea5e32172adfe3eb297fa3f506",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:27+00:00",
+  "finish": "stop",
+  "hash": "3a9589e2be49dedd3c09a5898d3027e52f81fb2eafdeb4d180b61c7128255551",
+  "key": "NR2-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:27+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 282,
+    "total_tokens": 308
+  }
+}

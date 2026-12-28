@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑与结论高度一致，仅在第39条对上年动销假设存在细微差异，但不影响核心判断。\"}",
+  "answer_sha": "db369ea653f93f794869e696a0f4b4b4ce2f0ff303033284e0d502b083ef3f4d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:48+00:00",
+  "finish": "stop",
+  "hash": "9bf4a08b5a532f7c6750bbe8c58bfa9e33d95addf53cd145daaa48e7d07de6d4",
+  "key": "PC1-whole-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:45+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2668,
+    "total_tokens": 2709
+  }
+}

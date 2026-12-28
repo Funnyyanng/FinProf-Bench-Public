@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出具体检验方法，通过扫码记录判断动销趋势，提供可操作的行动依据。\"}",
+  "answer_sha": "f8307402b0ee5e2636b8b199ac448b164cee74da530596eb8c1b073d47a16e85",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:52+00:00",
+  "finish": "stop",
+  "hash": "c0b34c24d0bab72d41b9bdc579a63c9eb596600d9e208c9da0b745cd57f3c125",
+  "key": "PC1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:50+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 746,
+    "total_tokens": 780
+  }
+}

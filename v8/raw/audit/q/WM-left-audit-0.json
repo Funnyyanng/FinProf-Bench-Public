@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出补贴与存单到期时信号均成立，而甲未区分，能更有效区分剩余解释\"}",
+  "answer_sha": "438940a2a462159a1ad9af178369cafd94453eaff6e8032170fa30d93cdcccc7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:10+00:00",
+  "finish": "stop",
+  "hash": "cb1a17c6d04202b06b51cb3182e1af220c7a315defd19e636e27c65a633f8390",
+  "key": "WM-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:40:08+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 550,
+    "total_tokens": 585
+  }
+}

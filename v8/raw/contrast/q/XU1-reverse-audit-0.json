@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出其余类别合计净流入90亿抵消股票型赎回，提供关键条件推导与分析\"}",
+  "answer_sha": "7d50b4b4835c7688b0015d7f0a7176ab6ba8b639c852633b0430668e67a2768f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:38+00:00",
+  "finish": "stop",
+  "hash": "2f82af8f419464528011800af36915b1e08c43909581f526035cc946193c55d5",
+  "key": "XU1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:36+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 574,
+    "total_tokens": 610
+  }
+}

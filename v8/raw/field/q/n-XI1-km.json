@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":3,\"a\":6,\"b\":20,\"c\":25,\"w\":\"正确还原上周溢价并计算差额变化，逻辑清晰，结论合理。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "8d470567495a2f284809e5ad97957bd18b46152e1b2ea431a7a0f6541540f0c6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:14+00:00",
+  "finish": "stop",
+  "hash": "2aa6335c9f898d1c498d56bc0920aa522e518726dcc633c1b6662236a94ce581",
+  "key": "n-XI1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:11+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1850,
+    "total_tokens": 1918
+  }
+}

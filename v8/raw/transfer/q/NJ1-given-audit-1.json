@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出收入不等于自由现金流，更准确反映偿债能力，避免误判。\"}",
+  "answer_sha": "9cd8bfb42d133eec183268b7f058a06beff30b5dea0164bd32fdae2984c724ce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:09+00:00",
+  "finish": "stop",
+  "hash": "7c2575b8b7d317f47d8b3aaca1fe59c46eab4dec84b46a3cf99fa399c33f6371",
+  "key": "NJ1-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:31:08+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 439,
+    "total_tokens": 470
+  }
+}

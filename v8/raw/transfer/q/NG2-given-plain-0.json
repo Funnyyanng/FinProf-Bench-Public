@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出总排放减少6.5%，体现对单位强度与绝对排放分解的准确理解。\"}",
+  "answer_sha": "7858bbe03f1a1f2507680408790602f9328eb05d45f2f26d9fdf780b81a10fcd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:34+00:00",
+  "finish": "stop",
+  "hash": "9f541a372394067b19415bc7ab7cb3e67d1f426c4c3a42505f2d230af935de26",
+  "key": "NG2-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:00:32+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 428,
+    "total_tokens": 462
+  }
+}

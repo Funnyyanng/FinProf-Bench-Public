@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的信号能区分补库与转运，乙的信号无法区分补库与终端需求\"}",
+  "answer_sha": "e6d4da5cc85f477107b9b9d8c46e163ea4682c0ef0f7d8b09ea35b5f20e3982f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:24+00:00",
+  "finish": "stop",
+  "hash": "f5a4e3f07902a35974f5cab668662e9c3fb39c1d561b8699fbb1d66807b13d0a",
+  "key": "WI-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:22+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 550,
+    "total_tokens": 582
+  }
+}

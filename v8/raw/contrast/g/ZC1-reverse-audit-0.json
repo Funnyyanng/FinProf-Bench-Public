@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出订阅收入与授权收入合计超实际收入，提出续量稳定但新客价降的新机制解释\"}\n```",
+  "answer_sha": "9447c1bc92cbc84eb3d0ba1ab6f4a59daddbdf4e57d81e5a3e1d75b9412fa90f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:22+00:00",
+  "finish": "stop",
+  "hash": "7ed72f4a91867e55202f03f2283cfb45eca3301ead2966daaece31ccc3aa72ed",
+  "key": "ZC1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:21+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 568,
+    "total_tokens": 609
+  }
+}

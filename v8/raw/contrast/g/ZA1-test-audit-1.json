@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出约束性报价检验成本，乙未提及\"}\n```",
+  "answer_sha": "9c687558581781b0b038814119c7613e6aad860c8e4bf6e52ef6e0439b69272c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:14+00:00",
+  "finish": "stop",
+  "hash": "3da7b68534087e675783432b2c24ca27a6e65499b3fd22d42537a790eb68957c",
+  "key": "ZA1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:13+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 634,
+    "total_tokens": 662
+  }
+}

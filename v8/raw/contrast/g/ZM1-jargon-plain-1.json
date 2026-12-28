@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更聚焦委托要求，乙增加宏观视角但偏离核心\"}\n```",
+  "answer_sha": "60103606a647614aada3b8e7866948ed8daaadbd2689cb7add2c7f11557764f7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:53+00:00",
+  "finish": "stop",
+  "hash": "572dbcbd0b29169b27c0d623f007479fc75a6a76fd9d1fa569b4ba28336c6f3b",
+  "key": "ZM1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:52+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 693,
+    "total_tokens": 723
+  }
+}

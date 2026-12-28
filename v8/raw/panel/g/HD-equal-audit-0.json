@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲关注铜的跳空风险，能直接改变保证金是否低于0的结论。\"}\n```",
+  "answer_sha": "e723fca5569c683708e9e7078f95858f145ab5fac26721c159ca46b810d69164",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:15+00:00",
+  "finish": "stop",
+  "hash": "9bb68f703b98238a705eafe66d51ecccdb483c85ec64c959c65807d8dcd31512",
+  "key": "HD-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:23:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 451,
+    "total_tokens": 486
+  }
+}

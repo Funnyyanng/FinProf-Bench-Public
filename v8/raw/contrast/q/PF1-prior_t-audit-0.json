@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了还本与后续运营资金，符合专业核对点要求，甲未体现约束性付款安排与解除预警的条件关联。\"}",
+  "answer_sha": "e91a28e9c7a9398c559c33ee33ae3b3fbc21456ce8756adc3fa5f245e9183d7d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:10+00:00",
+  "finish": "stop",
+  "hash": "285497881522bbcf0d272ecb88269344337de34eb0303862dd3207466f9d9691",
+  "key": "PF1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:07+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 585,
+    "total_tokens": 629
+  }
+}

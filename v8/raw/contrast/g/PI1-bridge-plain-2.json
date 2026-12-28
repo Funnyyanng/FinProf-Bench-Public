@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙对认证延迟的假设更具体，分析更深入\"}\n```",
+  "answer_sha": "dcf8dc234398bf55b769852b88d795a7a426cd6b90d990039f80394ea0dddab2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:13+00:00",
+  "finish": "stop",
+  "hash": "eb5a4100e66ee7798023956dcb561eb52af171edb4397152daefeed2f4a38fd1",
+  "key": "PI1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:12+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 688,
+    "total_tokens": 717
+  }
+}

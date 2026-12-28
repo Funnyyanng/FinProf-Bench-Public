@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":21,\"c\":36,\"w\":\"稿件通过基准错位和统计口径差异解释了周度与月度变动方向不同，但未明确说明是否考虑了所有可能的解释路径。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "2504808a85e3cbcfe64c393d2c901e9ffeec2237c5af7209fdbbeb9d1ff253b2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:03+00:00",
+  "finish": "stop",
+  "hash": "a39483faa014695790755227bcbded4b2b567d9b5cbeb3df47b3247e6ace687e",
+  "key": "n-XM1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:59+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 2513,
+    "total_tokens": 2598
+  }
+}

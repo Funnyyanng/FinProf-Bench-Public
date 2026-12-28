@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":2,\n  \"b\":4,\n  \"c\":3,\n  \"w\":\"稿件通过动销计算和跨年验收说明出货增长不等于终端需求增长，逻辑清晰且有材料依据。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "c2308214a94a282bbb9fa408a28a0657d2f149fb87cd944da166ca9a87576098",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:41+00:00",
+  "finish": "stop",
+  "hash": "16bda6c53f65ab9e344853688bdb002864ca32a60dfc1c41408be095324eee9f",
+  "key": "PC1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:36+00:00",
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 959,
+    "total_tokens": 1064
+  }
+}

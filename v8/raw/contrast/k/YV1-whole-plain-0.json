@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":41,\"why\":\"乙以同窗口、平均实缴降20%的条件算出总实缴约降5.90%，直接量化支数增长不保证募资增长，甲仅有定性提示。\"}\n",
+  "answer_sha": "8ad70e67e7aaeffead7894cdad6f989ed7c935891710adf77f64663e9f62ce22",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:02:13+00:00",
+  "finish": "completed",
+  "hash": "723680f8fe39c90676ecf6a534ae2bab9c0bd4b79770d5715817e92d2199c536",
+  "key": "YV1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:03+00:00",
+  "usage": {}
+}

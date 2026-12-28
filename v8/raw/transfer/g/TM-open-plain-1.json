@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿指出缺少权重无法保证达线，更严谨\"}",
+  "answer_sha": "7aa966b356a5f37aa873539ab1888f42923bc5a35ea8888b307bfcba3c8fc223",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:36+00:00",
+  "finish": "stop",
+  "hash": "8e5dd9d25dfbe08bcd73f717b42b81cc3bb2afabde8f8bb760e61818f117f1eb",
+  "key": "TM-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:02:35+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 436,
+    "total_tokens": 461
+  }
+}

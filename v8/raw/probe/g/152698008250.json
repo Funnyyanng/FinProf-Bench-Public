@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[11,12],\"why\":\"第11句明确给出了前周两规格溢价之差，第12句确认了该差值为0.39元/斤，并用于判断价差收窄。\"}",
+  "answer_sha": "fced823d42f72b86f63bb7d1b8fed12d581f6d433f8e0c9c0c21ce8536ebab1d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:10+00:00",
+  "finish": "stop",
+  "hash": "7322de5a1805e95f7b503c9e149de5cfe88a8c82012435ea1e73c4de7316eb4d",
+  "key": "152698008250",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:08+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 486,
+    "total_tokens": 533
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"材料通过计算得出半年收入差距，但未说明是否考虑单季口径误用的影响。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "d4a89cffedea26c95b714600ea3085df22b2d243944583ec2e0a88c81472da94",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:14+00:00",
+  "finish": "stop",
+  "hash": "de461ceaa29e69a93eb7aaa2e655e41ba90802c9b130e01f389424695acbdee9",
+  "key": "YC1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:59+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 918,
+    "total_tokens": 988
+  }
+}

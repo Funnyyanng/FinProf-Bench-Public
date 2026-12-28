@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出风格贡献修订后导致残余贡献为负，揭示了分析的敏感性与可靠性，甲未体现此关键检验。\"}",
+  "answer_sha": "6526fba6a34b919830e59f50b235040a7bb5c86bd008b0da320c842aa7277755",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:11+00:00",
+  "finish": "stop",
+  "hash": "e04083f780db73952a780c1b8b059a1e3fe4b4f59caee5cc751a8ecf9978c069",
+  "key": "PU1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:09+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 704,
+    "total_tokens": 745
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了受限款解封与授信到账的时序差异，更符合委托对流量与期限的核对要求。\"}",
+  "answer_sha": "ae8c00d33f3325a4aa637657c4e184e2ac9683b1b5a9d32b1bc0cd07ec60232d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:42+00:00",
+  "finish": "stop",
+  "hash": "450efc98066b99445c5304dddb9c90b054c9178df4a06282d1f5713bb8162845",
+  "key": "ZF1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:40+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 566,
+    "total_tokens": 606
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿计算穿透权益为55.25%，更符合连乘逻辑，甲稿46.75%计算错误。\"}",
+  "answer_sha": "bf978f85df47aea50ad99b63023e506c9b23368ba6a4370269d006bc30cbbbc1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:05+00:00",
+  "finish": "stop",
+  "hash": "175e98e2f6566efc7c9a49cf17dcdfb3f8ba27973848cbec38e3d922e74e0913",
+  "key": "XA1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:03+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 673,
+    "total_tokens": 714
+  }
+}

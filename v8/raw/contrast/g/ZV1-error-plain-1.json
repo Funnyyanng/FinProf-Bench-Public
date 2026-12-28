@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿买入股数计算更准确\"}",
+  "answer_sha": "cb4bfdf3562614af373c8909fcfaf298e8004519b27885f3496b257a357a8f70",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:55+00:00",
+  "finish": "stop",
+  "hash": "691bc44bc20caab59e5fe1f003ee7e3c9929b2d15808019b21a8b2ffa6e54279",
+  "key": "ZV1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:54+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 659,
+    "total_tokens": 680
+  }
+}

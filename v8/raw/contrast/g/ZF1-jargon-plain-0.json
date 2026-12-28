@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出持续评估各类扰动对核心指标的潜在影响，更深入可信。\"}\n```",
+  "answer_sha": "c306f904b2d629688a84a49d0a1e7d9d5ed90517e33023902a12a9ddfacb6729",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:02+00:00",
+  "finish": "stop",
+  "hash": "0a01348f503763c1a870aed3fff991ca44f36a422cfd8d9e3034402e6a2c81cf",
+  "key": "ZF1-jargon-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:01+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 724,
+    "total_tokens": 757
+  }
+}

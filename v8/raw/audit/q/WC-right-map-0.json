@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"100\",\"v\":\"011\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分解释2和3，而甲无法区分。\"}",
+  "answer_sha": "649499ef4f1167a4b559ab8058b9a3a9030326acb8925c31d2e9945c85296bad",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:17:25+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e4d2e1d76c54edb4638559fc7ece77fc8abba67123e8d7b89deb8153646d2525",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:17:37+00:00",
+  "finish": "stop",
+  "hash": "4aa2212b0d805c8e3146704d8415f32f3a5bbd535396fb437751a8350bfb2576",
+  "key": "WC-right-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:17:35+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 571,
+    "total_tokens": 614
+  }
+}

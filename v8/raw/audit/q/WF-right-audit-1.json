@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出唯一信号变化对应唯一成因，甲未明确区分不同成因对信号的影响\"}",
+  "answer_sha": "d622fd7004915781f374095ed1ac0ab58492372dbe6cfb4e50c76a3a6c916f7d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:31+00:00",
+  "finish": "stop",
+  "hash": "5fdb6438feba0686786edfa6e23966f3f81b2d6da006e193b5634d235f2d2865",
+  "key": "WF-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:30+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 555,
+    "total_tokens": 587
+  }
+}

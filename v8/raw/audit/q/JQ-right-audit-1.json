@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号特指双边漏记，能唯一区分解释2，而甲的信号无法排除其他解释\"}",
+  "answer_sha": "3423cfa16652fc0609e9e861c9a2281ecba6f77bbc4c94ccac7de02cec6cdc0c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:32+00:00",
+  "finish": "stop",
+  "hash": "3dbfb48b77eb68d9a530099eface2be6639b6899a3e28076f8aba43ac847b5fd",
+  "key": "JQ-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:09:30+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 570,
+    "total_tokens": 605
+  }
+}

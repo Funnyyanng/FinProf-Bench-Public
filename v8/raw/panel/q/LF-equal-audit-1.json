@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出关键核查路径，直接关联结论变化，而甲未明确如何影响结论\"}",
+  "answer_sha": "922dbf658e808fe4f82fdba3002d0350a6c3bb957ce4a438fc4bc1dd650d5392",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:06+00:00",
+  "finish": "stop",
+  "hash": "72ad3e142a4f919dcc0337fb1ee9fc9293f6028b7e77b4a902fa617b6bc83202",
+  "key": "LF-equal-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:05+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 490,
+    "total_tokens": 520
+  }
+}

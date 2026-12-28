@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指明误用单季总数扣减累计营业收入会放大差距，更深入可信。\"}\n```",
+  "answer_sha": "3bd13a5f3ddb6bacdc1cc666966861deee70c975ae7f046ebb01fea8e30667ee",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:52+00:00",
+  "finish": "stop",
+  "hash": "69f1329f52c507562b3845b8f6092f826bf6effb6e4e4ee495b494dd4b5d0347",
+  "key": "YC1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:51+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 605,
+    "total_tokens": 642
+  }
+}

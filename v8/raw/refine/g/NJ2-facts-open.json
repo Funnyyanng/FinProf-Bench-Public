@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"追加后总投入1000万，合同承诺新增100万，但未说明实缴多少\"}\n```",
+  "answer_sha": "f514d73030884a546d3f868649238c68ce00e49cfb8a3fcdeef1d321e367b8a8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:45+00:00",
+  "finish": "stop",
+  "hash": "9b3385a8de52ea2b38c114daaa7aea26d904aa96a2d4929a88303ec17e35b125",
+  "key": "NJ2-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:38+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 295,
+    "total_tokens": 328
+  }
+}

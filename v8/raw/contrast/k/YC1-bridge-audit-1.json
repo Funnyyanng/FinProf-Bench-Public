@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙量化误用使半年营业收入少7.46亿元、差距由17.04扩至24.50亿元，甲仅重复前三季差额。\"}\n",
+  "answer_sha": "0f8e587fc20e1e0059b82e1b5da7fdde2418c152d429c5064193531a4ad4e246",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:05+00:00",
+  "finish": "completed",
+  "hash": "fa60fb6e57878d236a5611f3780817ac58972522485880633222a4be5e04c1c6",
+  "key": "YC1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:55+00:00",
+  "usage": {}
+}

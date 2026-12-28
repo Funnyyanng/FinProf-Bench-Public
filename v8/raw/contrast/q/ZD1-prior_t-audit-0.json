@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出动态重估对冲比率机制，揭示套保策略需灵活调整，而非机械补足，更深入解释风险敞口管理。\"}",
+  "answer_sha": "0a10da61cab42cd6fa40d53f23a7ba6f64bdcb68ec0a2f6686f07dc8c040f1ee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:18+00:00",
+  "finish": "stop",
+  "hash": "2fd73fb2f427b94c0f04b8e9644b6ca93ea6a1dd7100be9f0266691a171620d4",
+  "key": "ZD1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:15+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 592,
+    "total_tokens": 635
+  }
+}

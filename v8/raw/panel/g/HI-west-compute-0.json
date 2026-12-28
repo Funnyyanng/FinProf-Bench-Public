@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":46,\"v\":50,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使合格品降至45万件，低于50万件\"}",
+  "answer_sha": "1a2718da5d803757225b193a33335f0b1042dad8baeae1bbfb0c1eb0fe18a244",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:11+00:00",
+  "finish": "stop",
+  "hash": "823d19d75d9c7ba834bcb9b3a2af6c422f66bd08a40337b24d426588182bffef",
+  "key": "HI-west-compute-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:32:09+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 432,
+    "total_tokens": 467
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙提出的新机制未说明如何改变行动，甲的敏感性复核更直接检验条件有效性。\"}\n```",
+  "answer_sha": "65e520d22e76a7e2286ac48d19f1d143e185c9c5a54484cb2f99d79d7719a3f2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:48+00:00",
+  "finish": "stop",
+  "hash": "bee7b32419401e40b12f25f1998e8178058d2c9a9e0e26bf14577b0c4d152fde",
+  "key": "ZQ1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:47+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 695,
+    "total_tokens": 732
+  }
+}

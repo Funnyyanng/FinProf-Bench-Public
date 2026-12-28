@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出动态归因框架，乙未提\"}\n```",
+  "answer_sha": "83652b3181f169865775806d1ba1bd679c6367bcd65a138581cc0e4a66306b82",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:21+00:00",
+  "finish": "stop",
+  "hash": "470736a2195472e3a943067b2995e5ed0fad7e22569ef34f00b618c83f062589",
+  "key": "YI1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:19+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 699,
+    "total_tokens": 726
+  }
+}

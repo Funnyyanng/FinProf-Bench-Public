@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 9,\n  \"b\": 20,\n  \"c\": 28,\n  \"w\": \"稿件通过复算链明确解释了平均单只规模下降的计算逻辑，但未提供直接证据验证计算假设。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "7ac7012cdf4298ba24da77f769ecfcdf3dcf237ad8c0f5767a594cb7878c8b24",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:55+00:00",
+  "finish": "stop",
+  "hash": "35d66e7b895ac9afd71ef6ac9a353e24d350e3037055aa5dc632cf0ff6306c50",
+  "key": "n-XF2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:49+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1931,
+    "total_tokens": 2050
+  }
+}

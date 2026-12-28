@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过计算单位成本影响，得出结论但未说明成本扣除方式与基准选择的依据\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "2fb0e2d82c28f43b0a694a2a86a372a99350cb45d712952f4ba79798b57e5ca0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:35+00:00",
+  "finish": "stop",
+  "hash": "556e0139f57797a055a8254320da2827f35825aed59794fa4b5b42657bfdc2fa",
+  "key": "ZS1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:32+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 878,
+    "total_tokens": 948
+  }
+}

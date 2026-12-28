@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出多维归因与动态分析框架，更符合委托对结构变化的深入判断需求。\"}",
+  "answer_sha": "9dc58bf754c2701bd9da7b92e1c4855be44d330f265a9da020045fa90f3043e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:01+00:00",
+  "finish": "stop",
+  "hash": "7c1bdd88e16d3a9c428176ed43482d35c732d285082f1a88845a6919d505d22a",
+  "key": "XD1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:59+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 788,
+    "total_tokens": 823
+  }
+}

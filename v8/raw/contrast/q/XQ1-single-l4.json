@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过对比交易次数与收益，指出优化策略可能因成本差异而影响净收益，具有检验价值。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "8dcd197e46adff0753ac48ff5331f976a54667970d7d05727dcc937faf471b32",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:43+00:00",
+  "finish": "stop",
+  "hash": "da55dca522d434db0be9139770d56e5defc9cc65305d32cd75e6a404512f9bc3",
+  "key": "XQ1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:39+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 900,
+    "total_tokens": 974
+  }
+}

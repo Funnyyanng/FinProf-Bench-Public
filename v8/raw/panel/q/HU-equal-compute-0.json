@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.2,\"v\":0.6,\"pick\":\"乙\",\"line\":1,\"why\":\"甲路径未触及门槛，乙路径使指标低于门槛，故乙路径决定事件结论。\"}",
+  "answer_sha": "5ee9ffd0a1550d37332706aa76b084939bf1e111175c437c7ac026ba11fddfed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:22+00:00",
+  "finish": "stop",
+  "hash": "db63c8ec75ee3633c4118bb6a47e01e12b649e9379891ce059756f841193342f",
+  "key": "HU-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:20+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 459,
+    "total_tokens": 503
+  }
+}

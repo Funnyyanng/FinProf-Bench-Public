@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"跟踪组合成本未提供，无法计算超额收益是否超过0.5个百分点。\"}",
+  "answer_sha": "5b30f8a38b1e4c0033e702fb1e380213cc7666d0bb15bfce942c44246bcb584b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:54+00:00",
+  "finish": "stop",
+  "hash": "0cb6ca2d6484d7a79cdcd1bef831fa77f050e296e79e766f2233ce5b84db7c25",
+  "key": "MS-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:52+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 325,
+    "total_tokens": 350
+  }
+}

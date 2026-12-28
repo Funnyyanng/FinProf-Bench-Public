@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕以明确假设演示同一相对领先在5个百分点考核线下由达标转为未达标，乙〔4〕仅排序基准，未检验结论敏感性。\"}\n",
+  "answer_sha": "4e19e44259b4f819fc4bb295d0bb49e02571d04ac54dfb0e935c6aaa1e3122cc",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:13+00:00",
+  "finish": "completed",
+  "hash": "b5d0dd34d7ba5cbd08cb629c0c02549cd716cb8845700d4127f34b24ca0d8670",
+  "key": "YS1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:03+00:00",
+  "usage": {}
+}

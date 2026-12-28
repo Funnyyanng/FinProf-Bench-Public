@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出补偿机制可改变结论，乙的提款条款分析未提供此功能。\"}\n```",
+  "answer_sha": "c11065e7c0ead625533c0bab9be7911c0846482c5703230db643d77cff055e3a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:29+00:00",
+  "finish": "stop",
+  "hash": "f7505334071627fe0cda1313231d69b7c1a0fa148b017cd83b7d12ff9eb950eb",
+  "key": "LF-east-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:24+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 452,
+    "total_tokens": 488
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两份意见信号均与解释1、2、3相关，无法区分。\"}",
+  "answer_sha": "ece53a6488a52f0cd18f442c7007708818fda10e772a332c89cf469f4f151501",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:23+00:00",
+  "finish": "stop",
+  "hash": "19bf95e985047be02cfaab825e14149a034f6890277e9dd1edcf6ac2dee01fbd",
+  "key": "WI-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:21+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 562,
+    "total_tokens": 607
+  }
+}

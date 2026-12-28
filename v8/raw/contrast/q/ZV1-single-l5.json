@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":3,\"w\":\"稿件通过分母变化区分新发与老股受让，逻辑清晰且有具体计算依据。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "503a7c4d53c0df179b2094ecd26639ec431db5eb6254e5a83fc09c1c24c8833b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:09+00:00",
+  "finish": "stop",
+  "hash": "8260f9debeda319c6ee776ce4fa22966e1bfd9ba89c06645f555c18113fc312e",
+  "key": "ZV1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:05+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 959,
+    "total_tokens": 1031
+  }
+}

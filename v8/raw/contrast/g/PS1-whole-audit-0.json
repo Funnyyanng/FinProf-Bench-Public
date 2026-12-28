@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":12,\"why\":\"乙未说明样本内区间是否为历史序列\"}\n```",
+  "answer_sha": "098e8f0e8d23645ad80431b6fd665dca917cb790e864e3ca80b049887fa0999f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:13+00:00",
+  "finish": "stop",
+  "hash": "143998b4694cba08808289b9072ac2280b9a7f633c1ad75fec20f98ccb8769b6",
+  "key": "PS1-whole-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:11+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2556,
+    "total_tokens": 2583
+  }
+}

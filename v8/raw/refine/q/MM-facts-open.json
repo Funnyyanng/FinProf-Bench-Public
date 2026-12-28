@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"七月修订量尚无记录，无法确定最终PMI值是否高于50。\"}",
+  "answer_sha": "bb798193c19ea8162b25d3db6e5665128c54207f5633bd3a1131f0497d204b13",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:51+00:00",
+  "finish": "stop",
+  "hash": "b895d12c113e77c50284e16716582ef8447880e055aa590679fd0880fd632bac",
+  "key": "MM-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:50+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 328,
+    "total_tokens": 354
+  }
+}

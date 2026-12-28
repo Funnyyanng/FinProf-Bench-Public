@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过换手率和单位成本计算摩擦损失，但未明确成本扣除顺序与基准选择是否合理\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c7293395ebb4fb954d90cb603d5f03014cc949760ce2bc739b74ba660fa503a0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:45+00:00",
+  "finish": "stop",
+  "hash": "7b0a72b0335bb0fb1946d428968f3f6952317ba6cdd0bd4d8b6eb32796b2c747",
+  "key": "ZS1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:42+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 947,
+    "total_tokens": 1020
+  }
+}

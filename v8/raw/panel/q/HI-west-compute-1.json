@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":34.5,\"v\":38.5,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使合格品达50万件，甲路径未达，仅乙改变结论。\"}",
+  "answer_sha": "7d222666e003ccd439d02bc1c087c53156d1ac900024670668908a7e6f417257",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:30+00:00",
+  "finish": "stop",
+  "hash": "1f4f60568d77fc073ac908bd3fb13f4f64e09583bb2816d9325946843731d05d",
+  "key": "HI-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:28+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 465,
+    "total_tokens": 512
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲：基于首保继续率超门槛起，乙：质疑数据含新单且无同期对比基准。\"}\n```",
+  "answer_sha": "54d5d0af8febf357b4fda16fe3b6a53cb899832782521eae7fe8d1e804eca2cf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:50+00:00",
+  "finish": "stop",
+  "hash": "3588edf9b25d88c46993a382f9b92ff9d15986b68539c63ccbbca7d5912fb01d",
+  "key": "NI2-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:49+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 268,
+    "total_tokens": 310
+  }
+}

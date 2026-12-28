@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号明确区分发行加价与期权池变化，甲未明确区分不同成因对股数的影响。\"}",
+  "answer_sha": "3ffda8cb1e13247f79334f15a178e35cd9596a4475f2d8057382aca1e8141e2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:59+00:00",
+  "finish": "stop",
+  "hash": "78f2a18e30655a47929cdc5cf372baa7a8517a7e6f295c33071eb617a2f9831b",
+  "key": "WV-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:57+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 565,
+    "total_tokens": 602
+  }
+}

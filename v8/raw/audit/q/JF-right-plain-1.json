@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分行权日提前与交易行为，甲的检验无法区分风险系统变更与行权日提前\"}",
+  "answer_sha": "10d8e0e76014c1687fd372e7f52bba6911bb0438903175fdc3893f677b37a3dd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:01+00:00",
+  "finish": "stop",
+  "hash": "610e6a1793179ae2cfdca1acfd5cae0210aa4d033bc1c6863510001b7de28558",
+  "key": "JF-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:11:59+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 558,
+    "total_tokens": 596
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 6,\n  \"b\": 31,\n  \"c\": 49,\n  \"w\": \"稿件通过基期规模差异的反例说明增速差无法确定金额差，支持结论A。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "542052fe15652d1cee071e64613283473a2635cb8c9d391f64441ded47dddb02",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:03+00:00",
+  "finish": "stop",
+  "hash": "be8fdaa7456e48344b6f11934a546f1782f050a74225fa61fdb9f77e44cec682",
+  "key": "n-YM1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:59+00:00",
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 2478,
+    "total_tokens": 2592
+  }
+}

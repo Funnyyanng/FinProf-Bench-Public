@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲明确指出归因分解、情景建模与风险监控应统筹推进，体现系统性分析，乙未体现。\"}",
+  "answer_sha": "99b5c86071be978931c41c17fb4b53e91a5c96c934d141e3e4de74261d54d36c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:35+00:00",
+  "finish": "stop",
+  "hash": "a36e1f64f466b4b97a74a47ab5879dc9b8674dbfff9957e55af06eb6c3bd58a6",
+  "key": "ZD1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:33+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 655,
+    "total_tokens": 692
+  }
+}

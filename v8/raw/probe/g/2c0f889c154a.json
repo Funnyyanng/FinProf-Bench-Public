@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6],\"why\":\"原文明确写出了反推上周供给指数的精确数字\"}",
+  "answer_sha": "ef8fcadf42a619966f97ea42d0e0227298838df48e6db6f6dea8b0b6d583db9f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:16+00:00",
+  "finish": "stop",
+  "hash": "bdc57c378c95ff504865da55cd4e1d3d29844fc4d7a7b18724808157ac71ad76",
+  "key": "2c0f889c154a",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:16:15+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 701,
+    "total_tokens": 722
+  }
+}

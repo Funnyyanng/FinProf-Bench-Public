@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕以明确假设复算55%×85%=46.75%，直接检验稀释会否跌破过半；甲〔4〕只比较两层比例，未回答委托。\"}\n",
+  "answer_sha": "3714ab4314b215bf160c38280d3668d8c54ad6232ec87864fd6ba40b04b86070",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:47+00:00",
+  "finish": "completed",
+  "hash": "947a9f801d1d02135f1191cca4990b608287ca4c92d037237cbbb5c3ec88aa00",
+  "key": "XA1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:37+00:00",
+  "usage": {}
+}

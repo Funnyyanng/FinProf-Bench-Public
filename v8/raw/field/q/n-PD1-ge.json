@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":5,\"a\":7,\"b\":23,\"c\":25,\"w\":\"稿件通过逐日盯市机制计算追保金额，但未明确初始保证金比例和维持保证金阈值，导致计算存在假设性。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "072e485f34159fb5510b1bb5e9a2e3633b3c3e9ebf53529b4144461229cfbe2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:16+00:00",
+  "finish": "stop",
+  "hash": "7b0be187af11ac2c68996e72d95dfc259b89144f9eda3641aca69759c6b91b74",
+  "key": "n-PD1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:40:12+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2032,
+    "total_tokens": 2114
+  }
+}

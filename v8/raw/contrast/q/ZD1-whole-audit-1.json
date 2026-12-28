@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲明确指出基差改善影响已套部分，乙未提及基差变化对结果的影响，分析深度不足。\"}",
+  "answer_sha": "d6307758fae588ec2747d23b8d5ca243bc7fef38af319357c4d48c723574fd71",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:22+00:00",
+  "finish": "stop",
+  "hash": "7c3604d8862abbc054417441ea26b5ca94e3bbc37b29904bfe8717b8d5bb4480",
+  "key": "ZD1-whole-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2754,
+    "total_tokens": 2792
+  }
+}

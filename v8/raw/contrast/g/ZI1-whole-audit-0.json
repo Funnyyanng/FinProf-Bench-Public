@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":37,\"why\":\"乙稿提出提高开工率至85%即可补缺，但未说明此为假设或实际可行条件，分析深度不足。\"}\n```",
+  "answer_sha": "72ee39bd1a096e0ee7e2bca6389adf4ac6dcd8df54341d3fc17313cfcb667ff7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:21+00:00",
+  "finish": "stop",
+  "hash": "e65f2d5327c47b0188440e468de2158ebdd62ba1d788ea5865e00c4b5fe1dee4",
+  "key": "ZI1-whole-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:19+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2643,
+    "total_tokens": 2688
+  }
+}

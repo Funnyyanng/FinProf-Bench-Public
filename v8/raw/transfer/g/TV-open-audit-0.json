@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿给出具体倍数，乙稿仅推测条件变化影响\"}\n```",
+  "answer_sha": "b737a10a65a9d4cfdad002e1e142507792b6ff39bffc6cde6a8c441677a147ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:56+00:00",
+  "finish": "stop",
+  "hash": "1542e8e8f4b6616c2a1863482ec2324fc1320b1d357e516dfb6e9cde9cd5700d",
+  "key": "TV-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:55+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 453,
+    "total_tokens": 484
+  }
+}

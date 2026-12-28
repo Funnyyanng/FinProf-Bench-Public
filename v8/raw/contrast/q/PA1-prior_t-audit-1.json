@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体条件推导与压力检验，揭示协同价值需覆盖差价的关键机制，甲仅提及复查现金流未明确条件关系。\"}",
+  "answer_sha": "cc6af5b639ba590158720efa900d22605e074073b7adf6f1d106ef308ae807ab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:26+00:00",
+  "finish": "stop",
+  "hash": "9ea25cac17ee2e5041e3cd3163e1607fca23441d20c8d3597a9ab4d314ee13b7",
+  "key": "PA1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:24+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 589,
+    "total_tokens": 631
+  }
+}

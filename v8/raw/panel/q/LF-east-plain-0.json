@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确说明补偿机制，能直接改变结论，而甲未涉及关键补偿路径。\"}",
+  "answer_sha": "13fb9663222d1762a03e0cac70b547b5eb3e23200b28c61f287e336558e047e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:25+00:00",
+  "finish": "stop",
+  "hash": "9d60ef88fe90f63100033c64c9d85435895e99bcdba3bbe932b735270bca66d8",
+  "key": "LF-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:32:23+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 487,
+    "total_tokens": 518
+  }
+}

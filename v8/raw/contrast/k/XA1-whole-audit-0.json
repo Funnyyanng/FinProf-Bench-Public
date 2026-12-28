@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":35,\"why\":\"乙以55%×85%=46.75%的条件压力检验，直接证明载体份额下降可令穿透权益跌破50%；甲仅复述两层比例差。\"}\n",
+  "answer_sha": "c1cfa38a72dbe18e5d0949f24b14c498add17aeecea2f8e2184b6404fb0f5e71",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:16+00:00",
+  "finish": "completed",
+  "hash": "b2fd2649a0199fbfe488b44c82152f2c17653b100e789bff80ac8555564f22ca",
+  "key": "XA1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:04+00:00",
+  "usage": {}
+}

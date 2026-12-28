@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出提率与失去抵扣不改变合约数，能有效区分解释，而甲未明确区分信号与成因的对应关系。\"}",
+  "answer_sha": "7f26fc4ea07b16e9bdc64044ef1bd2cb3f1eca701a7821f6ccf1a89d8564e315",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:09+00:00",
+  "finish": "stop",
+  "hash": "97a07927287b97c4e408ccd0573ec841214131fa2fd8f460ad64c0abfbb29acc",
+  "key": "WD-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:31:07+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 556,
+    "total_tokens": 600
+  }
+}

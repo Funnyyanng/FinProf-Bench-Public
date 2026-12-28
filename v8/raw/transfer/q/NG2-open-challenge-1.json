@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲稿未说明单位排放下降与产量变化的关系，乙稿提及生产量变化但未明确数据支持，资料不足以取舍\"}",
+  "answer_sha": "4e5b4b76c9bc7c6058b83182fab42888df9557e328942985b9525861f1100537",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:26+00:00",
+  "finish": "stop",
+  "hash": "5d4c5eed71d87ab9b0b9b8db7a2b798e7a99d2f5528ca263df7eeff3395fd633",
+  "key": "NG2-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:24+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 426,
+    "total_tokens": 466
+  }
+}

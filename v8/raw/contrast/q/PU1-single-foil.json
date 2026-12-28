@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":5,\"c\":0,\"w\":\"句2提供关键中间量，说明扣除风格贡献后的残余收益，支持推论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "fc7e1693dafc07f309beabec0205bc5a0eddd025ac1621859534ce24208711dd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:37+00:00",
+  "finish": "stop",
+  "hash": "323ec57a419f5e3820cc1d3d3784c80ffdbacc41a0b937f341cdd86d38cc14f2",
+  "key": "PU1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:34+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 936,
+    "total_tokens": 1006
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙稿未提及实际划转金额核清前不宜认定覆盖，甲稿更深入且可信。\"}\n```",
+  "answer_sha": "e819e667ec5c390c8a5c2a5578609888dbc77e6908dfafa36a7877743727d1b8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:00+00:00",
+  "finish": "stop",
+  "hash": "13023652021bd628dfaae2bcee188011cb8ea7ebcb951ff93cd11fcbf8b3fd46",
+  "key": "NR1-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:59+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 414,
+    "total_tokens": 453
+  }
+}

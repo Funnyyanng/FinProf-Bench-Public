@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用基点统一表述更清晰，凸显收益差额，增强分析可信度与专业性。\"}",
+  "answer_sha": "4aa138448d87a03b5284d72ad0506ccdec9c3b11632eb1e03172df4029c0cf54",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:36+00:00",
+  "finish": "stop",
+  "hash": "0a471ef58871a951b277900ea6cff3e807bc9689d56d369c8762a86218bf7bc4",
+  "key": "PQ1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:35+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 735,
+    "total_tokens": 769
+  }
+}

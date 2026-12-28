@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿指出了利率调整时机的实际影响，更符合业务逻辑\"}",
+  "answer_sha": "e49a3be80736024a311c6b2a2255c9527907faf4048d3c29f210ccdc7ff2b88b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:44+00:00",
+  "finish": "stop",
+  "hash": "854478234d65907b0a10ac0eec11653a0e1243ef035a261798fb858b52f034b3",
+  "key": "NB1-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:11:44+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 402,
+    "total_tokens": 430
+  }
+}

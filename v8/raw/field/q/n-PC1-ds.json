@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":29,\"c\":0,\"w\":\"稿件反复纠结于是否剔除未验收的尾批，但未明确给出可检验的切换条件或边界，导致结论缺乏确定性。\",\"f\":2,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "7365c0b1a5955de9c6522469ebf18f553e61b0f2998b62acb6b843d050294c30",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:25+00:00",
+  "finish": "stop",
+  "hash": "479a5df893e696b278c41709d69b15295655b5f97f821c934d0033efe8a10f71",
+  "key": "n-PC1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:54+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 4107,
+    "total_tokens": 4189
+  }
+}

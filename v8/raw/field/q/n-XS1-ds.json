@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":8,\n  \"b\":10,\n  \"c\":25,\n  \"w\":\"稿件正确计算了超额收益并得出判断B，但未对归因因素进行深入分析。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":2,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":1,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "dfc797fa945f614b553ae25a821fccbf086f32e299ba54e079e7480d60642a2a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:12+00:00",
+  "finish": "stop",
+  "hash": "4dc1f603e9babc8d035586d0b610fdd7280e5f212fabeef218940c6b2a3a0ca3",
+  "key": "n-XS1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:07+00:00",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 2238,
+    "total_tokens": 2340
+  }
+}

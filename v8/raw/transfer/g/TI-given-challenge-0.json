@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿指出面积结构变化影响均价，甲稿未分析此核心前提。\"}\n```",
+  "answer_sha": "52d2da2b5b0b78a4adf31fdb63f4ffc90a4950a75ea1075f18a1e34f63d75bfb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:44+00:00",
+  "finish": "stop",
+  "hash": "c0e985f3c37a1d0cef6fa3ba63f2cb5610b2c64fefde4ede032f1f5149d43ef5",
+  "key": "TI-given-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:43+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 431,
+    "total_tokens": 465
+  }
+}

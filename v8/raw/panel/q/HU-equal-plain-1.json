@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出毛贡献需扣除渠道分成，直接关联超额收益门槛，分析更贴近题设核心\"}",
+  "answer_sha": "d11261e72d9eadaef747da26c4d78578e9f3e5dc68022f08b9384b1a3dbca6d2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:58+00:00",
+  "finish": "stop",
+  "hash": "c2dca2fc18c6c3c14e8ffcb2bb91e733089650b072655b1f3c94ece0f061bc9f",
+  "key": "HU-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:56+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 469,
+    "total_tokens": 503
+  }
+}

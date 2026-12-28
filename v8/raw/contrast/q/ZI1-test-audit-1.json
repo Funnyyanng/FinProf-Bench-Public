@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出通过查停机日志及批次合格证来验证提速效果，提供具体检验方法，增强分析可信度。\"}",
+  "answer_sha": "3d094fa81ace41609ad684b76ca51c082dd89b00d530802994942ed342557b28",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:48+00:00",
+  "finish": "stop",
+  "hash": "6876e2e9770a2a233abaf656b1d494b0340cb1db88df5110f2c7c05451269195",
+  "key": "ZI1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:46+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 693,
+    "total_tokens": 732
+  }
+}

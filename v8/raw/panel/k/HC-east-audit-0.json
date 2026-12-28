@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径按最高4万元核实可净增2万元，使98万元恰好达到门槛；甲路径最多净增0.8万元，无法翻转结论。\"}\n",
+  "answer_sha": "b6fa99f28c35dfe7ec933d00bb86942c625e9f0936facc802a6d6782342c0df6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:17:07+00:00",
+  "finish": "completed",
+  "hash": "e13c44400fab644184aee3df91c02104966c572360cfad94fdabb60dca477749",
+  "key": "HC-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:16:57+00:00",
+  "usage": {}
+}

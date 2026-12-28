@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"产业方边界使本期减少40万元、储备降至80万元，能翻转结论；财务方仅减7.5万元，不能。\"}\n",
+  "answer_sha": "5825d03c0d20cd04a5cd6091c9d1165a5e6276e6121aaeb168027d386ae039d0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:09:28+00:00",
+  "finish": "completed",
+  "hash": "b1b419b32ce7f6037eedbc3260f3b34a7872ca5fe946f165d2f2d42a1b7da97a",
+  "key": "LV-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:09:16+00:00",
+  "usage": {}
+}

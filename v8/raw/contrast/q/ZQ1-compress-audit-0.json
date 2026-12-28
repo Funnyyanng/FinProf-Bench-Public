@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿更清晰指出样本外均值仅达门槛一半，且剔除最强月后转负，直接质疑策略可靠性。\"}",
+  "answer_sha": "5227376fc9fcddfa97d24f7ed37bd8459ee5f384727d9f1b4e2657c0608b54d3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:33+00:00",
+  "finish": "stop",
+  "hash": "116b6c62412e341ed1dc34673c7d8e45b356b677092aae7f99b0961c394f103e",
+  "key": "ZQ1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:31+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 733,
+    "total_tokens": 773
+  }
+}

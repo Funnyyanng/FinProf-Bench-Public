@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过残差计算说明低暴露可能影响抗跌性，但未提供具体系数或数据来源\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "1025fc5e9d2ee91b3521e8490183a533d547ce1417b4a9516989590dc12060e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:55+00:00",
+  "finish": "stop",
+  "hash": "371b478bbafaa1226ad7bd7cebd39ef81dddb72981083838f5281d49486ebe42",
+  "key": "YI1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:51+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 843,
+    "total_tokens": 915
+  }
+}

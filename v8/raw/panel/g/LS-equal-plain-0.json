@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"空头收益抵消估值贡献下修，直接改变净超额边界条件。\"}\n```",
+  "answer_sha": "a874076128500acbf2e961b3e453ce5ac671a40bfb4992e58a77daab072226e4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:34+00:00",
+  "finish": "stop",
+  "hash": "a8e428b7633a9985d9393808c9462c86f64cea7112ccbe63f032189b32b3a33d",
+  "key": "LS-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:36:33+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 435,
+    "total_tokens": 468
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分补库与转运，甲的信号无法区分补库与转运对终端销量的影响\"}",
+  "answer_sha": "a6ac53ebb96c1e7036de275c1ad60433d5be193f6dcf06ab86dcb96bc2b83b60",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:12+00:00",
+  "finish": "stop",
+  "hash": "025401ef862ca0223031371ee70db29ef5bc324b95f6ce56f976f11e7a9db801",
+  "key": "WI-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:25:10+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 550,
+    "total_tokens": 585
+  }
+}

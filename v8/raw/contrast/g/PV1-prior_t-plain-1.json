@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过假设压力条件，更具体地量化了推迟融资带来的额外现金需求。\"}\n```",
+  "answer_sha": "c52daa15dd8d057acc4c96c34e691ca7648d1e3ad13d68e759e7c878ac7b1c56",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:43+00:00",
+  "finish": "stop",
+  "hash": "b56db3635c60db4a881902b161533275fd552244b8140d3ac83f258c2398ddc3",
+  "key": "PV1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:41+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 514,
+    "total_tokens": 550
+  }
+}

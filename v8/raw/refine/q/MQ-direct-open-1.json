@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接计算并得出30.36分，符合委托要求，而甲未提供具体计算过程与结果。\"}",
+  "answer_sha": "93d791728216eb25793026d339c1e9d8a9eb1ac85c2d08a532f3ea2bf82c9376",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:35+00:00",
+  "finish": "stop",
+  "hash": "446d11b12b72074c5af552c568f2a0659baa1e8c9441650f972333cb7c92716e",
+  "key": "MQ-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:33+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 494,
+    "total_tokens": 532
+  }
+}

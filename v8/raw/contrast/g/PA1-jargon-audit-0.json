@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，无新机制、条件推导、相反解释或可改变行动的检验。\"}\n```",
+  "answer_sha": "a88b80166b496a554d39a50b0c8fddb5f4f76fc5646ce6ba6082359f8f5ab8bf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:25+00:00",
+  "finish": "stop",
+  "hash": "aeb7b833651a788adbb553ccc651a5db85f79e82a748c603fe537e0365411c31",
+  "key": "PA1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:24+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 737,
+    "total_tokens": 775
+  }
+}

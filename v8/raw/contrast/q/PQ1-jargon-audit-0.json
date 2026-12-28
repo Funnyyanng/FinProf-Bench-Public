@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿未提及归因分解、情景建模与风险监控的统筹推进，缺乏对研究管理层面的深入分析。\"}",
+  "answer_sha": "fb1a5f6c8b31b4f4be0537405c0b5aad50fc723245a06985b153088f93fe4a4b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:48+00:00",
+  "finish": "stop",
+  "hash": "e0e1e3e6a7a2dd9c6a2ee3a6b5e122ee2aaca525ae0698b0fd6418512c864bf1",
+  "key": "PQ1-jargon-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:46+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 788,
+    "total_tokens": 826
+  }
+}

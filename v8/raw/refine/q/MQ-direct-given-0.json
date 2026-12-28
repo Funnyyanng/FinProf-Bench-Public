@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接计算加权分并得出结论，乙未提供具体计算结果，仅提出疑问。\"}",
+  "answer_sha": "95af2b42c129b529f8bdffe90f116d3bf3cf5c0e945aa2f33244eeb751e3718d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:01+00:00",
+  "finish": "stop",
+  "hash": "92f220321d3f28a435f49d82b3de2c0fdad1057d915935038a70d5d3272b8ad3",
+  "key": "MQ-direct-given-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 494,
+    "total_tokens": 527
+  }
+}

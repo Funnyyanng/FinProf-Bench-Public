@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲仅重复既有周转比率；乙新增开平标记与上日持仓核验，可在净增有限、日内平仓多时否定新增方向仓位解释。\"}\n",
+  "answer_sha": "c85f70e1f407fb6c0c894f743aba3bf51c0606f35d6e9c956ba7678cfe5424c9",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:19+00:00",
+  "finish": "completed",
+  "hash": "5c5f6baeeb27d8995af81c9b5f450715b0231f6a05ef203480c55ac9205c84f8",
+  "key": "XD1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:11+00:00",
+  "usage": {}
+}

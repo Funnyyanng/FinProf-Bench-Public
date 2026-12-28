@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出追加新窗口的条件更具体，有助于判断策略持续性。\"}\n```",
+  "answer_sha": "3f2c16d219741117141775cb97e6898b4fd29a16c68e549d85d891fc25b0f5e9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:53+00:00",
+  "finish": "stop",
+  "hash": "6d7c7d239eebd6dcb917c92e59a1e2d7102174583c4ed3943e3000911b1e15bd",
+  "key": "ZQ1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:52+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 690,
+    "total_tokens": 721
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[4,5],\"why\":\"S2明确给出两组利率，S4明确计算出差值并按基点换算。\"}",
+  "answer_sha": "876a3d0020317af3919538a6dacb67e4855d0893392a54aa24512c060069ad59",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:04+00:00",
+  "finish": "stop",
+  "hash": "a1e0080d56ae0bd75aa455e1a975a13375954b8e913d9834a03d376aab40e151",
+  "key": "8adb5586091a",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:03:03+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 603,
+    "total_tokens": 634
+  }
+}

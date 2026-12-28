@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"否\",\n  \"b\": \"是\",\n  \"why\": \"甲认为暂不能确认达标；乙认为利差差异可节省5万元，符合题设条件。\"\n}",
+  "answer_sha": "48e5582dd75461afbf21ae55df221716374c1f5979da19a4258eed86790361c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:16+00:00",
+  "finish": "stop",
+  "hash": "e33a446eef92b523b9a5e170471fb54269d94a598b01d59eaa9d3b8709122f1b",
+  "key": "TF-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:13+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 306,
+    "total_tokens": 350
+  }
+}

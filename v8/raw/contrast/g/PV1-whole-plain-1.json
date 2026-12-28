@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":27,\"why\":\"甲更深入分析设备款展期情景对现金流的影响\"}\n```",
+  "answer_sha": "3265ae19c55837a9e490cbb7d9ad261dbf2b9bb9cb2a0354d2d8b760f1daa11f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:38+00:00",
+  "finish": "stop",
+  "hash": "53a233b7f920d5218ae65e378a0acf89c0acebc3bc8d65ec3e3ded12a5f8f954",
+  "key": "PV1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:36+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2759,
+    "total_tokens": 2788
+  }
+}

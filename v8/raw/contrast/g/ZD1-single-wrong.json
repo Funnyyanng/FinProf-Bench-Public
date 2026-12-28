@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"期货盈利小于现货损失，说明套保效果未达预期，与基差走弱或覆盖不足相关\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "8c9e4772ca671bccc586a2991f36d280e8d9fb0d45b3f6cb5e656e1a375f407a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:48+00:00",
+  "finish": "stop",
+  "hash": "5445e1adedf34fe353552d6b89c92d3ce831f3c6ee122ca997772f1a7b1e3e28",
+  "key": "ZD1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:46+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 911,
+    "total_tokens": 989
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出母公司份额降至55%时穿透权益跌破一半，更深入分析稀释影响。\"}\n```",
+  "answer_sha": "92cdcb4ce4a97547fd26ef0109b21ae2e059479e61a8ca72e1463875f826443f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:30+00:00",
+  "finish": "stop",
+  "hash": "0dd42368ef9b98e2f01c51dc8c10ad8adcad48327ce3670a84a9fa1882b0f602",
+  "key": "XA1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:27+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 618,
+    "total_tokens": 656
+  }
+}

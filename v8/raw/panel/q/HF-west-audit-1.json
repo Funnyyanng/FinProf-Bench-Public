@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均无法改变兑付结论，均未触及关键变量，实质相同。\"}",
+  "answer_sha": "f7f119d0827de59f674f7d61772322afb3fe5d0680bb4595034ca91066cda0e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:27+00:00",
+  "finish": "stop",
+  "hash": "ff44667d87d34a69d6f67cec83c731cc53abee9b4f133dddedf61c32ff01c18a",
+  "key": "HF-west-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:58:25+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 466,
+    "total_tokens": 498
+  }
+}

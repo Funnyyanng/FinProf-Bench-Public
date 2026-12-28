@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":16,\"c\":24,\"w\":\"扣非归母净利润同比下降，归母净利润同比上升，说明非经常性损益对归母净利润的影响较大，但无法确定具体原因和可持续性，需要进一步核查非经常性损益明细、现金到账及跨期重复情况，以及毛利率、期间费用、减值、税率和后续扣非增速等信息。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "f7b03ec05015b8c96c14567bd4aa8039875838a2f334e020845e9c51d4340ac7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:56+00:00",
+  "finish": "stop",
+  "hash": "78e04154fc7f5e969e0bbc139d85ab5af3ffaef25da65287457ff10e63cc724c",
+  "key": "n-YC3-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:53+00:00",
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 1626,
+    "total_tokens": 1752
+  }
+}

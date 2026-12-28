@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙以成交/期末持仓构造分品种周转代理并明确非净增仓，较甲的跨品种差值更直接区分周转与新增敞口。\"}\n",
+  "answer_sha": "d1bb1ef3de00f54d444b0d0028bf04f902d181e893d34677bd7342104d7187e7",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:51:55+00:00",
+  "finish": "completed",
+  "hash": "f5a1ecd956b27120b9a9375f04722c73bc1330c5bfbac019b639258c36517708",
+  "key": "XD1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:47+00:00",
+  "usage": {}
+}

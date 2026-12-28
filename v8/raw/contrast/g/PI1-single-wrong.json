@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"新线投产时间影响其全年有效供给，假设条件下的计算支持了结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "f95fd61dac20fb7f3d32cf9d69761eaa6a3e47b18b7a4ad19c430708ecc9360d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:53+00:00",
+  "finish": "stop",
+  "hash": "e272a47e08b4b87cf63a29e23828c96ef8c4838fc50565f8681ffdd5f9671876",
+  "key": "PI1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:51+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 909,
+    "total_tokens": 981
+  }
+}

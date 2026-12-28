@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算单位成本对超额收益的影响，明确指出成本扣除后的净超额收益低于门槛，支持结论。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "5a174e661991a0bc287f3d670d073f24b7d506b5b69f2170c36c5590e4343351",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:55+00:00",
+  "finish": "stop",
+  "hash": "97b9fb009d637d87f26142aac3a6f492e5b81b3f8b2cfa376f7731562741f1e9",
+  "key": "ZS1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:52+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 912,
+    "total_tokens": 986
+  }
+}

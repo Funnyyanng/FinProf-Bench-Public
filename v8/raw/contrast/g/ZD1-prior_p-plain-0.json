@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出动态调整对冲比率，更符合实际基差变化情况。\"}\n```",
+  "answer_sha": "7308abc2fbf14a0b21939e51896122a26c8f94fa2565cde648ac6742eb2f4aec",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:45+00:00",
+  "finish": "stop",
+  "hash": "644261343bd6ea8317abd42885a847fb2a49a167600646995ae49d31388e55d4",
+  "key": "ZD1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:44+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 537,
+    "total_tokens": 570
+  }
+}

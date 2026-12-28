@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算和假设检验，说明风格归因误差对残余贡献和选人判断的影响，但未提供足够证据支持结论的普适性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "730fef28461a7af84eedd6913d7492b193ab5946ca1cbb98932b7cf681414d7d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:47+00:00",
+  "finish": "stop",
+  "hash": "d7b1944ee3356f1fe2a654f37608daea6fdb3b64efd94ac6a90310f406d24b28",
+  "key": "PU1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:45+00:00",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 881,
+    "total_tokens": 968
+  }
+}

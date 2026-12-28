@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"降换手虽能减费但无法改变已发生的最大回撤，这是限制结论的关键原因\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "1a63932c68ec7f78ad1f1815b053d51e05febce6aa930e1b9122a5b482bd324f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:56+00:00",
+  "finish": "stop",
+  "hash": "399c5617dc3c4400a97d27fb64ba5a6c25f3812f51893cd64bef57f27a4225bb",
+  "key": "PS1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:53+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 870,
+    "total_tokens": 946
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出若另锁资金仅够分配35万元，更严谨地避免重复扣减，结论更具专业性和说服力。\"}",
+  "answer_sha": "2ab99381d6eff6602ef97eb2e3c8d6ec449b26fa56df24d68fdff7bdffc7e92d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:46+00:00",
+  "finish": "stop",
+  "hash": "32c34d92c19f093d32b98fcb09f58afe77c405fa16da752298e1fc453109e8b7",
+  "key": "NR1-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:09:44+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 443,
+    "total_tokens": 483
+  }
+}

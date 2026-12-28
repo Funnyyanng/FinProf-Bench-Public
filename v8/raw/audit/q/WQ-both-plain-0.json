@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号消失仅由剔除退市样本导致，而甲未清晰区分各解释对应的结果差异。\"}",
+  "answer_sha": "369fb84e4b678feed165b0a06957d281bee1917e7ce0df1ca722a36f15f4669a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:01+00:00",
+  "finish": "stop",
+  "hash": "1f4f987177c8dc1b557c7c1cf3808ae02fccab34a5e69fe2e936b3ec87e1c311",
+  "key": "WQ-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:21:00+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 556,
+    "total_tokens": 592
+  }
+}

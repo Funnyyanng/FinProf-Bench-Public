@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出凭证未超上限且可多覆盖500吨，与S2、S3条件相符，甲未充分结合条件分析。\"}",
+  "answer_sha": "87166817114771e98409cb0c9b659d05e1ddc35a1c31351f3c33015bd2a5f132",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:22+00:00",
+  "finish": "stop",
+  "hash": "e49181ac2f1c0763c6b0de19039a285286c0466a4b0767bf6bdbe0e5284fb743",
+  "key": "NG1-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:20+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 439,
+    "total_tokens": 483
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分卖出与行权日提前，乙的检验不能区分\"}\n```",
+  "answer_sha": "2ee537cfe5d61758debf11ec09428ca3c1b9dcb3552b89cdda972f4176ec2379",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:04+00:00",
+  "finish": "stop",
+  "hash": "3d5936f2023f2662905e93d4092de2facb9a64d3d8b2082cda1345b2d8d3794b",
+  "key": "JF-left-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:03+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 530,
+    "total_tokens": 564
+  }
+}

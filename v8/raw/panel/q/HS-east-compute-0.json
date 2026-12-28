@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":13.5,\"v\":14.6,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使组合代理值超过15%，改变事件结论，甲路径未达门槛。\"}",
+  "answer_sha": "35926883180aa3643a6d7473cce89a5db23d9f4e557bf458803f204b92cbdd90",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:04+00:00",
+  "finish": "stop",
+  "hash": "2ec2a4f50d769980b51350a54a3db5456b76116bb4eb1837afa13a8c36069285",
+  "key": "HS-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:42:01+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 472,
+    "total_tokens": 518
+  }
+}

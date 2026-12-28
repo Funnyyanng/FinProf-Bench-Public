@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出具体压价机制，增强报价合理性分析，弥补甲稿未涉及的决策依据\"}",
+  "answer_sha": "22a0df39409e8edfa027208d677d9733d2d68ff21df25c17a968eb386394696e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:40+00:00",
+  "finish": "stop",
+  "hash": "d90197baf9dcd2fcc1cb5f48f6145b6c6dab0e47ddd09b8fb7e22b1050d69288",
+  "key": "PA1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:39+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 713,
+    "total_tokens": 746
+  }
+}

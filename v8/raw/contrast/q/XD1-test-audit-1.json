@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出通过核对逐笔数据验证净增仓，提供更严谨的检验方法，增强分析可信度。\"}",
+  "answer_sha": "0318dc4ffc55fc20301fe347ff233c992af0efc4ae5071798ea193521a6e0d2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:07+00:00",
+  "finish": "stop",
+  "hash": "4c531f6ef1b40d238bdbbdd36a9f49d34ce1131530da4c08553d3dcedf09a230",
+  "key": "XD1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:05+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 693,
+    "total_tokens": 730
+  }
+}

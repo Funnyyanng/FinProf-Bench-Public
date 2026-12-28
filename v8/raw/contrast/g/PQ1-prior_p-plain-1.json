@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲考虑了信息可得性对超额的影响，更符合委托要求。\"}\n```",
+  "answer_sha": "dd6e476f6a167095fa7c6749a2489268d6f265c5e9166b130d6bec226ca39265",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:44+00:00",
+  "finish": "stop",
+  "hash": "1fee50aa9113b711e9a1c136055c3a78572a995e5ecd696e332f00cff2615c18",
+  "key": "PQ1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:42+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 533,
+    "total_tokens": 565
+  }
+}

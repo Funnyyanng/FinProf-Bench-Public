@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接改变最低现金储备是否达标结论\"}\n```",
+  "answer_sha": "5f42649d4d47a6b601fcaf0aff8f90cd3c01d064bc2673fb477058d60316afd9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:04+00:00",
+  "finish": "stop",
+  "hash": "8f3d986e1b8a3962a9ec7ae95c2f581571e1079ae45f6e2765afa836e1d229b3",
+  "key": "LV-east-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:20:03+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 442,
+    "total_tokens": 472
+  }
+}

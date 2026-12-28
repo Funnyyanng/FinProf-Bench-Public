@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙句4未区分增量与存量，甲句4通过增量对比更深入分析收入增长来源。\"}\n```",
+  "answer_sha": "b3c0ed7082735fe69ebb833d9a7d258e01f10a207363a3851cf313f4f26e6f5c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:00+00:00",
+  "finish": "stop",
+  "hash": "05caafd728c8537936c789653489814e69d825f9d353da073a3356bc295a201f",
+  "key": "ZC1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:59+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 658,
+    "total_tokens": 697
+  }
+}

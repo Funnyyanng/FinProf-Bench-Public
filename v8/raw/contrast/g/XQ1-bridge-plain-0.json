@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出扣减成本后优化策略收益更低，更深入分析成本影响。\"}\n```",
+  "answer_sha": "50704e1a245cee4ebf1b1c3064b0b1e6a2e9b47acbafa0f7f892ac4488cc8c16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:21+00:00",
+  "finish": "stop",
+  "hash": "49b57f6309880e8d85772ce33b5d4bac8897a4368e2cf0b620ea6e7a1490bf00",
+  "key": "XQ1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:20+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 643,
+    "total_tokens": 677
+  }
+}

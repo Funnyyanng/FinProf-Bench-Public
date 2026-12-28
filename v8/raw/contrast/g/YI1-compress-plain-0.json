@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿明确指出低市场暴露会带来相对优势，避免混淆风险敞口与选股贡献。\"}\n```",
+  "answer_sha": "325c4a1704ab5881a374fcd4e145a55bfd0583a89bbd09048a241214fe69fe9c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:01+00:00",
+  "finish": "stop",
+  "hash": "657b308f969a39fde9b58bf51489435b609ff07633ed924bd6abbab80e2b3aef",
+  "key": "YI1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:00+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 570,
+    "total_tokens": 609
+  }
+}

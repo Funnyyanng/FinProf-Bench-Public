@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"100\",\n  \"v\": \"010\",\n  \"pick\": \"甲\",\n  \"line\": 1,\n  \"why\": \"甲的信号与解释1、2对应，能区分不同成因，乙信号仅对应解释1，区分力不足。\"\n}",
+  "answer_sha": "ecb39bf5af06f40a1209c0fdd200f3dbe4a067f7205a886ab6a909e4df044e4d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:26+00:00",
+  "finish": "stop",
+  "hash": "c5e9ad1f03ae241ccc0238579a4592667c54bb9cf55d6f8d75ebfd6d0b52a666",
+  "key": "WV-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:46:23+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 574,
+    "total_tokens": 648
+  }
+}

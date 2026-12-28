@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出资本形成增量边界检验可改变结论，乙的出口订单检验不能\"}\n```",
+  "answer_sha": "df293a248003d86afe92f74e8d0c9d44ec3bcc76672e898ef578ce9c456cc3e1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:10+00:00",
+  "finish": "stop",
+  "hash": "98511114400e53f88c2594aa75fed78336b093ca0c71e6d19ea8418123accd94",
+  "key": "HM-east-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:33:09+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 462,
+    "total_tokens": 496
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出价格偏高会夸大数量跌幅，且提供复核后数量变化的假设情景，更具分析深度与可信度。\"}",
+  "answer_sha": "cf29ca3380d902b4c989d803c6653e2238c0b88d9c8810c150ef3932f7c756ef",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:45+00:00",
+  "finish": "stop",
+  "hash": "9190c2e072903aebc0a4615757e2f836ba4a09ec3890fdac2793dc0dbc125a18",
+  "key": "ZM1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:43+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 642,
+    "total_tokens": 683
+  }
+}

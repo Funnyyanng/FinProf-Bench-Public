@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":33,\n  \"c\":39,\n  \"w\":\"稿件通过拆解收入结构，明确指出订阅收入下降与总收入增长的矛盾，且提出多种假设情景进行分析，具有较强逻辑性。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "963268afad8feeaa5531dc769f7ab23a7ae7bbc399b575ea28e5dd212d73e2d4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:01+00:00",
+  "finish": "stop",
+  "hash": "cbfe7b07d1b744c3f0dffa4fbf523467aada713cdbc7351e6ec20eac3211e3c3",
+  "key": "n-ZC1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:55+00:00",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 2303,
+    "total_tokens": 2421
+  }
+}

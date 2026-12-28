@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿明确指出修正后基点不足50，甲稿未给出明确结论。\"}\n```",
+  "answer_sha": "41445412f369babb394823757dfc698b098c0e87b1793fc2499666464b718430",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:59+00:00",
+  "finish": "stop",
+  "hash": "d97f0340c0643d9a7af6b7580367a7b3fd1fb62c2c2b2ec3d222d5d980cc17bf",
+  "key": "MF-direct-given-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 427,
+    "total_tokens": 462
+  }
+}

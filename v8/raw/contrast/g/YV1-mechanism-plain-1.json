@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲未提及平均实缴下降20%的假设，分析更直接\"}",
+  "answer_sha": "e49fc0dd04d81e553785b7438f041e645d740c30041140894e8ceee5737399f9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:13+00:00",
+  "finish": "stop",
+  "hash": "fa8f1181bcc0b7b39b7cbddf46a5ecb80884f4f254f63d285ae0a733d90976a1",
+  "key": "YV1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:10+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 651,
+    "total_tokens": 679
+  }
+}

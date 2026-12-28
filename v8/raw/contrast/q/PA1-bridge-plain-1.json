@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出整合成本上升对协同兑现率的影响，更贴近实际风险分析，增强结论说服力。\"}",
+  "answer_sha": "c4390d5b94a9c096101fda28d7ff965f8acfb8ef80d45896aaf5d336f70dbe41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:23+00:00",
+  "finish": "stop",
+  "hash": "48ce4c292aec7a6c9fde1a3f69bb35c9a4d9bcbfbdd14f7bb3e313573d663de9",
+  "key": "PA1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:21+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 746,
+    "total_tokens": 780
+  }
+}

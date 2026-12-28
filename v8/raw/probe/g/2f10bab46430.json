@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[9],\"why\":\"原文明确写出了非经常性损益占归母净利润的百分比\"}",
+  "answer_sha": "33aaa77f22f17af210582d01318616cfe0a81f606a41b2c08913f7cc5dc75143",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:23+00:00",
+  "finish": "stop",
+  "hash": "e66c75f17f4869ba0ad0b5af82862c2a1e15a80d96eb706adcbc6ed39e2add6d",
+  "key": "2f10bab46430",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:22+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 468,
+    "total_tokens": 492
+  }
+}

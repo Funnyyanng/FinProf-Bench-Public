@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":12,\"c\":24,\"w\":\"稿件通过非经常性损益计算和净利率变化说明了归母与扣非利润的分化，但未明确指出具体原因或检验方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "7266a4b8b71e246353af65ba7e881fe30ebcf07c85026c9b3a91a29174b31964",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:23+00:00",
+  "finish": "stop",
+  "hash": "4383b300a06b5204c12ad44cc865aa36a9b4410cfd7c953742732ddab33fd990",
+  "key": "n-YC3-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:20+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 1854,
+    "total_tokens": 1939
+  }
+}

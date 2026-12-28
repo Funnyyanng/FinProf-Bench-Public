@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确区分融资与投资，指出设备款延期需优先协商，体现对专业核对点的深入理解。\"}",
+  "answer_sha": "2403a1ef26755e333041538d52aa0ff13d67ce5582fcca8f462ff23fcf6fed5d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:04+00:00",
+  "finish": "stop",
+  "hash": "ad634cab7a45a4238c192e37e32b052fd86285dfeb48c1462968416e773026a9",
+  "key": "PV1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:02+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 664,
+    "total_tokens": 701
+  }
+}

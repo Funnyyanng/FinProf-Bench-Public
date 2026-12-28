@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"稿件未提供新证据或分析支持降低换手能解决准入问题的结论\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":0,\"洞察\":0,\"批判\":1,\"决策\":0}}\n```",
+  "answer_sha": "86e63859b40118c19ef465c66e4847da8af25b799b281a817aa0c2501b8ee075",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:39+00:00",
+  "finish": "stop",
+  "hash": "f9af27263d058cadd2ab00e7a9d8112738c7666e627b7a91a68a8565a6b515ae",
+  "key": "PS1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:37+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 835,
+    "total_tokens": 906
+  }
+}

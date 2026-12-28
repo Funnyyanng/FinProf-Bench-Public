@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙句3强调设备款优先，甲句3假设七月后才到需桥资，改变行动检验\"}\n```",
+  "answer_sha": "c8bbf105cf1fb5d8a9cfeabb98ab6750753164d92e8415f2ce42422e6eb4a1b0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:51+00:00",
+  "finish": "stop",
+  "hash": "ad634cab7a45a4238c192e37e32b052fd86285dfeb48c1462968416e773026a9",
+  "key": "PV1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:49+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 608,
+    "total_tokens": 647
+  }
+}

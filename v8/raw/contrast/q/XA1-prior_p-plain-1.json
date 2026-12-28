@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出穿透权益计算结果，乙未提供具体计算依据，分析深度不足。\"}",
+  "answer_sha": "039555bda0d3cde7197650c778a9dd21d322299a29a174e3a613864d05e5b6ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:01+00:00",
+  "finish": "stop",
+  "hash": "2ad0d71318fb739499aada7b155279ffe0ccb1db1d8054389e4ee80429ebb506",
+  "key": "XA1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:59+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 541,
+    "total_tokens": 572
+  }
+}

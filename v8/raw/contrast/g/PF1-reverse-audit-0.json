@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿明确指出期末缺款18亿，乙稿未明确指出期末缺款金额\"}\n```",
+  "answer_sha": "49df6c578906a3fe5ae49c4e937447e9d87bf15d0514c88e98ccc62336c00e33",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:48+00:00",
+  "finish": "stop",
+  "hash": "b10b1075904f3f9fa12e4c2a5f5d2631fc0b51a1eab8dfbd8c2eccd8a5482c23",
+  "key": "PF1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 606,
+    "total_tokens": 642
+  }
+}

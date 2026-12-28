@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确写出了上季度实际重仓占比为2.48%\"}",
+  "answer_sha": "9c3092be54d327504ca3c164cb3e9f6955d1ed1f6254e90a56c71edb514f9c6a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:53+00:00",
+  "finish": "stop",
+  "hash": "ba7714e539196e183cc1e8812392a95de0db9b4fa824fd9bfd900a3bac304d0c",
+  "key": "5f4d3c480028",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:13:52+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 936,
+    "total_tokens": 960
+  }
+}

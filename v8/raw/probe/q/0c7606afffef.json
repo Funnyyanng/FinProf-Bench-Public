@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[14],\"why\":\"句子明确指出26.6%与14.1%相差12.5个百分点，并说明-9.87%是平均值的同比结果，符合题目要求的‘只数增速比总额增速高出多少’的量化推论。\"}",
+  "answer_sha": "a0c81a88bbae5e65e987898061cabba99d2317cd93c35926b2c6ac4920ae3ae4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:19:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a968dbfd1a5c7d09b1ce2883f59fbd75a3f2ed23f9e9b23ec0abcfb2cac33925",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:50+00:00",
+  "finish": "stop",
+  "hash": "b44549246932accfcd9901f7117d38ca924a26113b630157cb0e35b6254fc5e7",
+  "key": "0c7606afffef",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:19:47+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 519,
+    "total_tokens": 582
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出解限与提款时点差异的检验，揭示了潜在的3亿缺口，甲未涉及此关键机制\"}",
+  "answer_sha": "6a064df1e7c4da2f7367524aacb572693240f3b441a434d79c89cb923b9ed847",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:39+00:00",
+  "finish": "stop",
+  "hash": "eb9ee85c0b9e6428ce3a2281944f9f56d58d717c3615863b5a5b3de2567b5b20",
+  "key": "ZF1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:37+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 626,
+    "total_tokens": 664
+  }
+}

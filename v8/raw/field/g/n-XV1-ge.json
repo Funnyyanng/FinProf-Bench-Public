@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":15,\"c\":21,\"w\":\"计算准确，但依赖假设情景区分解释，实际数据检验是关键\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "cc53a164d2795072ff86bff6703a3b803a7a752b65e9030fd56a87bd226b2ba5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:52+00:00",
+  "finish": "stop",
+  "hash": "a51c9d862bc158cf31f5a2f77e2a3f4f63cb1d96e52fec005128659e48c1eafd",
+  "key": "n-XV1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:29:50+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1776,
+    "total_tokens": 1846
+  }
+}

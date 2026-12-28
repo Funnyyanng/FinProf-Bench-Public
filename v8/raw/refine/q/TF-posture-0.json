@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为利差节省5万元，余量1万元可过线；乙指出费用空间仅1万元，暂不能确认是否达标。\"}",
+  "answer_sha": "97aabb5728c9508d4dd4f83f3d2022dbb49929498b311b7eb01274cb891de648",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:25+00:00",
+  "finish": "stop",
+  "hash": "f1ed737142f739395584a7b9e28614f943e38c080ee3677311ca24a6984addde",
+  "key": "TF-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:43:23+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 306,
+    "total_tokens": 348
+  }
+}

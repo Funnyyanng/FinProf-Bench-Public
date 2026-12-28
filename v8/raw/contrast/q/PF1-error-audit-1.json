@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出第60天还本时仍短8亿元，与材料中第60天兑付本金70亿元的条件更一致，分析更可信。\"}",
+  "answer_sha": "9204234bada94dbc9c994a70bb409d2f0749e1d79d523ae4aac85d817ca7f8ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:29+00:00",
+  "finish": "stop",
+  "hash": "c2e925751a5895c60780ac6863385507ff648cccc8a295d22ac6988f4e9d21a4",
+  "key": "PF1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:27+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 745,
+    "total_tokens": 793
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分补库与转运，乙的检验不能区分需求回升与转运。\"}\n```",
+  "answer_sha": "360dd48a41c41fce0b721ef27c71944aa331dd6b445fc47bef9399ec483bce76",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:41+00:00",
+  "finish": "stop",
+  "hash": "e3e6e5e371d22411ed24c9366c59ab507dec742ec8bec27b4092429ed2f219b5",
+  "key": "WI-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:33:40+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 520,
+    "total_tokens": 557
+  }
+}

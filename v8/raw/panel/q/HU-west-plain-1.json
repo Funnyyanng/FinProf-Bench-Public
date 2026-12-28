@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确扣除渠道分成，直接影响超额收益判断，而甲未触及核心核对点。\"}",
+  "answer_sha": "15e0f46ec3bc6bdd328f52ed787481b6a88a4c2a5781922e48ac85a6912f939e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:51+00:00",
+  "finish": "stop",
+  "hash": "725a603809b91662b434c4de34d8ed134118f0586d3cc35fc4886f7d34c2441c",
+  "key": "HU-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:32:50+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 469,
+    "total_tokens": 502
+  }
+}

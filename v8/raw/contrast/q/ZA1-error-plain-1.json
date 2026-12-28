@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿在整合成本降至8亿元时净现值为正8亿元，比甲稿的正2亿元更具说服力，体现更深入的分析。\"}",
+  "answer_sha": "b2f21319f41c39442c211de392c3d96ff68a3425ed4cdb64a86a613624260606",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:30+00:00",
+  "finish": "stop",
+  "hash": "7bc892b52fd083964b4874fb7bcd539616e5b672023827ba272abd34b6959c15",
+  "key": "ZA1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:27+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 716,
+    "total_tokens": 762
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出库存主动增加可能使终端需求下降，更深入分析渠道行为对需求的影响。\"}",
+  "answer_sha": "dbb5802ed66761c2e521174075d5f0cd5563b75c249e3356f60d4792a5f94281",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:26+00:00",
+  "finish": "stop",
+  "hash": "b7a9a2953c064648c93488259a9dd2fa37cddbfe0b2dff3d9eea3f11ef950c3b",
+  "key": "PC1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:24+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 647,
+    "total_tokens": 680
+  }
+}

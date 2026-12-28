@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为备选样本不具代表性，且四分之一高炉导致合成率不足75%；乙认为四分之三权重高炉合成率已超75%。\"}\n```",
+  "answer_sha": "680766a4f77759613fdb99a09b119203eca0aaf1e30554701915beb06b3b06e9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:23+00:00",
+  "finish": "stop",
+  "hash": "b6d947545dfebbb53589c82affd96c470b371ce70532e46ed5d6c4afde0f1f61",
+  "key": "NM-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:21+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 255,
+    "total_tokens": 307
+  }
+}

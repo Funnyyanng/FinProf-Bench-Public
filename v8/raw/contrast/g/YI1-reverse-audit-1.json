@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出调整系数后优势消失不归功选股，乙未给出类似检验条件\"}\n```",
+  "answer_sha": "db023026c89af45b13c634395780f306c248af13aeb107b98754093225089ab2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:47+00:00",
+  "finish": "stop",
+  "hash": "0658b2b1c9a464a939e1f4f0c5d0bea1d4c1f0f8264b108b5b591574ebbb1e82",
+  "key": "YI1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:44+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 540,
+    "total_tokens": 576
+  }
+}

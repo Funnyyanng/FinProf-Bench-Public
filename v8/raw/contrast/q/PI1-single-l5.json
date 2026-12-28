@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":6,\"w\":\"稿件通过计算旧线产能缺口，并结合新线认证时间与交付条件，合理推导了对全年缺口的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "71828b42638eb61422bd9d1969e354ba7acc97f878dfab24880c0c8e7df5a0e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:51+00:00",
+  "finish": "stop",
+  "hash": "888d78b9a0c77e68370844d6483ad4f958990b066b5b72a01ea57054a797a0a9",
+  "key": "PI1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:47+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 966,
+    "total_tokens": 1042
+  }
+}

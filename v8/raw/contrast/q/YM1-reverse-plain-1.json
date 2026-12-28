@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出系统性分析框架，涵盖多维变化与持续评估，更具专业性和可操作性。\"}",
+  "answer_sha": "1ee2d45daed2bc8a413a1ed852833c2af292244407f19755dff6a5fd3cd5fb6a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:29+00:00",
+  "finish": "stop",
+  "hash": "7476aa604fd6dea659323bfea1533351bd8f77b9cfc933b516e88e5ab419e7b6",
+  "key": "YM1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:28+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 596,
+    "total_tokens": 630
+  }
+}

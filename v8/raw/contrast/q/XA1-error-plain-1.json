@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙正确计算了55%×85%=46.75%，而甲误算为55.25%，导致结论错误。\"}",
+  "answer_sha": "e652357c176f18e3c23be54dc81534b8d0e5af9ad986189d93fbe8bb27b2ad0b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:06+00:00",
+  "finish": "stop",
+  "hash": "e1b723b3a61036ab6b8cca28e949512c218e20dc4b41e9d9934a0483d6c6a1ad",
+  "key": "XA1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:03+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 670,
+    "total_tokens": 714
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲明确指出扣除成本后剩余超额0.30个百分点，低于0.50门槛，乙未明确指出此点。\"}\n```",
+  "answer_sha": "a9e7563e71583b87d8c6f5dbafa67b56cfb82eb4a4d163cc94b447c4b92fa037",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:30+00:00",
+  "finish": "stop",
+  "hash": "53875187350ec967cf041b6ab8a452460b401fc91891b32ee01add8d72d74df7",
+  "key": "ZS1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:29+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 583,
+    "total_tokens": 626
+  }
+}

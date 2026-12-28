@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过连乘计算并提出压力测试，但未明确说明计算逻辑与假设前提。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "4954419d4573dd9495784aafa41fbea65ad725fa7f031dfbd7ddc22a526d3283",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:27+00:00",
+  "finish": "stop",
+  "hash": "93ec733fe373e9b34627f2f4c0dbc52c25dfea4030a68dca5eeec9dda42e0db3",
+  "key": "XA1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:24+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 877,
+    "total_tokens": 947
+  }
+}

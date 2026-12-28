@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":5,\"c\":0,\"w\":\"句4和句5通过解释口径混用如何放大差距，支持了结论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "036ebf3329505c734bc25c38648d20dd18b728de20261e36061668a4dcfe2f16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:19+00:00",
+  "finish": "stop",
+  "hash": "b3dae58f0944383a8a07f4b4514137df636aeb9a08d5217df3bfb6eebdbb5a4b",
+  "key": "YC1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:17+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 853,
+    "total_tokens": 926
+  }
+}

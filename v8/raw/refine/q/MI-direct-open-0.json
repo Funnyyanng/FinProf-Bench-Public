@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出合同与风险简报基准不同，明确超额收益计算需按合同选择恒指，分析更严谨。\"}",
+  "answer_sha": "edda6d6a5c2f2f5f765dc714ff9913898746915a1bd04f27ed21ec1d0b854e40",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:15+00:00",
+  "finish": "stop",
+  "hash": "b29a42bd026722b0865610761cb590b5e2248dafcab0a23ab689c2c87ed30379",
+  "key": "MI-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:12+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 471,
+    "total_tokens": 508
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出逐月持仓复核机制，提供更具体的检验方法，增强分析可信度与实质区分能力。\"}",
+  "answer_sha": "0da020ede06d23132e898821e16f68ceb6985403a629626ff93070ec418e3c1a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:41+00:00",
+  "finish": "stop",
+  "hash": "81410a37e7aa5ad05ef27a5ba2a677e68e5d1a246e9c3765df145cdd48d83964",
+  "key": "PU1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 672,
+    "total_tokens": 708
+  }
+}

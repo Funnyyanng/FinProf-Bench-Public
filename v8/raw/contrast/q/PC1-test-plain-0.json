@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更完整，包含甲稿所有要点且无矛盾，而甲稿缺少对尾批验收跨年影响的进一步说明。\"}",
+  "answer_sha": "efa23127162c33e6b1b585c63923b78f231c8dc7daee911923dde6cf76e8f8b5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:25+00:00",
+  "finish": "stop",
+  "hash": "396924f053ac09fd04efdb94cdaf8ea4d3d51dc857fc8185b27cad2683944d0c",
+  "key": "PC1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:22+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 743,
+    "total_tokens": 785
+  }
+}

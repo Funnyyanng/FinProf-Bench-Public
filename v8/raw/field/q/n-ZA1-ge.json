@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":17,\"c\":22,\"w\":\"稿件正确区分了收购路径与原持股，但未明确说明为何独立股权价值不包含控制权溢价\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "da31a3162c12651e0cfd247e0ce3c6cb82a035538d935b9223112cb805f2fcc4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:40+00:00",
+  "finish": "stop",
+  "hash": "0b12c3facd6566fbe74c547f3881c600bed82cfd14a71a6fb6a1085a5373c2b1",
+  "key": "n-ZA1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:22+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 2150,
+    "total_tokens": 2225
+  }
+}

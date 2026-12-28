@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"收入与现金流无直接关联，无法确认。\"}\n```",
+  "answer_sha": "0f7084b1acd718fcd0f8f9c67563d07f4522654512b51faea6f98e29f51517bf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:34+00:00",
+  "finish": "stop",
+  "hash": "b2b332a7425e7c557f5b543a3468fed79538282dd9cdeabe8f881e5ec36e8838",
+  "key": "NJ1-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:33+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 271,
+    "total_tokens": 294
+  }
+}

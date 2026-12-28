@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"110\",\"v\":\"101\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号在解释2和3下会消失，而解释1下不消失，有区分力。\"}",
+  "answer_sha": "a5a71367d8a49aad4a268821baee9c2a901fd31ecd2d1bdbfce37834bcbe17ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:19+00:00",
+  "finish": "stop",
+  "hash": "58be3570f976aefd6177dc487e881c131db67a388c41286ef4b2f4ca2bb60b2b",
+  "key": "JI-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:17+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 567,
+    "total_tokens": 618
+  }
+}

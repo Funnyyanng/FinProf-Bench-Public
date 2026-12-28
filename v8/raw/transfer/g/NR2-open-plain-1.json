@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿指出单车实收价可能低于标准价，更深入分析潜在因素。\"}\n```",
+  "answer_sha": "201e7fc31b80664e66f12342892f2e230ad56e406ca61d2311a0e4d51d55225a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:22+00:00",
+  "finish": "stop",
+  "hash": "83bca5716ee88cad3002eb9a0f3d88acfd0895f9618f46593e10f11cb5681519",
+  "key": "NR2-open-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:21+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 415,
+    "total_tokens": 450
+  }
+}

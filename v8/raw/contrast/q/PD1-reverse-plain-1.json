@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出敞口与跌幅关系，揭示风险控制逻辑，甲未涉及敞口管理核心问题。\"}",
+  "answer_sha": "6a83c0305b31b21e205e4ce0257ca4191c87193c7d2b5db289e1861db37e31c8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:09+00:00",
+  "finish": "stop",
+  "hash": "a8c8e501203b050a69df319f94fb371c8030f5c21cf9bc096b930b5dc5be4d1b",
+  "key": "PD1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:07+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 648,
+    "total_tokens": 683
+  }
+}

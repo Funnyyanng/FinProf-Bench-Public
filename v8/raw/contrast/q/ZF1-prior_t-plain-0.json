@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了解封与授信到账的时序差异，更贴合委托对提款延迟的分析需求。\"}",
+  "answer_sha": "19b3b2d9ae6fefe7c908d201ce53799671bc2441a6655cbf44d2b75d9e8f4762",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:39+00:00",
+  "finish": "stop",
+  "hash": "a2256b9309b0da1df1d334ff6b24e8f4f3bc374969aaceca47fde2ab96a758b8",
+  "key": "ZF1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:37+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 568,
+    "total_tokens": 605
+  }
+}

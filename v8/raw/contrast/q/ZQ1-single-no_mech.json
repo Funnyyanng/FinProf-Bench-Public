@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比训练与样本外表现，指出复核门槛的局限性，支持决策的合理性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "c160a3338a7c514cf7c777153a57cb51dd07963126bbafb6e077f1f195506edc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:48+00:00",
+  "finish": "stop",
+  "hash": "7576704e08fffb0c52f88f13fcf273e81ca9696bddeaa147391545514975f122",
+  "key": "ZQ1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:45+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 973,
+    "total_tokens": 1044
+  }
+}

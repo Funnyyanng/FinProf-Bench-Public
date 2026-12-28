@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":54,\"c\":54,\"w\":\"计算依据明确，但未考虑付息日新增流入和受限现金解限的可能性，限制结论的全面性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "5d92a36a44d78e6f4e8b1cb9320c66b6c9ddb54aa19bbd1069b7d496101c64e2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:45+00:00",
+  "finish": "stop",
+  "hash": "5dd758be150dc7835ff9f65cd667c0be6abdeb4ceb8c0c299520c04777362927",
+  "key": "n-ZF1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:22:43+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 2679,
+    "total_tokens": 2758
+  }
+}

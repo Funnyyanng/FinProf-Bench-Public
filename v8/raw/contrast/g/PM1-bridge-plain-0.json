@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲更深入分析单改八月对触发观察的影响\"}\n```",
+  "answer_sha": "4a6df744a7729180a0b5b8687afc149066be49bc782b88f6ccc03e9502abfd4b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:06+00:00",
+  "finish": "stop",
+  "hash": "50a5f800bf09fb1069f9b0df9bfbd285277866b9d7a43cc4602179bd0c268cf8",
+  "key": "PM1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:05+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 679,
+    "total_tokens": 707
+  }
+}

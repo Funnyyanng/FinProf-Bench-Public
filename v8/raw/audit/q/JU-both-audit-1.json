@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分转投与拆分，因转投不引入外部现金而拆分可能涉及，而甲的检验无法区分\"}",
+  "answer_sha": "a84c30299849b1cf73dadec6be5bdab667e00e7cf18100dc4402db4a102dff36",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:36+00:00",
+  "finish": "stop",
+  "hash": "07d5e77341b24168d70419121959ed4c40c645b2a714f900c58eb8960f23fe88",
+  "key": "JU-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:57:33+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 547,
+    "total_tokens": 589
+  }
+}

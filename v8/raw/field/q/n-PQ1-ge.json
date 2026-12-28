@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 23,\n  \"c\": 29,\n  \"w\": \"稿件通过[S2]和[S3]指出前视偏差，但未明确说明如何验证该偏差是否真实存在。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "6f9f56da8a712036b588f6a18262789e415cfb69fd13b85074a2b661d4526480",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:53+00:00",
+  "finish": "stop",
+  "hash": "79eb63f446b9f6bc43241a53d98613b64fa8d4e643ed5be00c6c39c11269c6e7",
+  "key": "n-PQ1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:23:48+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1992,
+    "total_tokens": 2111
+  }
+}

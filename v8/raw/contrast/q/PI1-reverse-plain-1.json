@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出新线十月放行及前货禁售限制，对全年缺口影响更具体且符合委托要求。\"}",
+  "answer_sha": "87cb47d9cb4da2afee64893cd2f76180d1ab26aac23963798e0dd9494577b827",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:42+00:00",
+  "finish": "stop",
+  "hash": "8dfcd8d0b72046db5fe09dabf613cb3e080be64c82f62ec381a7257c6c3c2f84",
+  "key": "PI1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:40+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 649,
+    "total_tokens": 687
+  }
+}

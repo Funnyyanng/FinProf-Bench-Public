@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿实质相同，均指出继续率计算需区分首保批次与渠道实缴，无明确差异句影响判断\"}",
+  "answer_sha": "7d95a01db15396b26cfe6443e41c15468d9f2a21f4372e9e8213541b175c0b98",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:14+00:00",
+  "finish": "stop",
+  "hash": "9c67780a704fceca4d5e3543ae896b9ab047a65f55c3529743653f201809453f",
+  "key": "NI2-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:59:12+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 469,
+    "total_tokens": 507
+  }
+}

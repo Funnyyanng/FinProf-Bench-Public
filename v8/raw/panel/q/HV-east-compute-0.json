@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":30,\"v\":40,\"pick\":\"乙\",\"line\":1,\"why\":\"甲路径未改变现金余额，乙路径使现金余额达门槛，改变结论。\"}",
+  "answer_sha": "6c8c08d621c45d13e3847588b6a492113eb94d8068d5798c6b58ad0deb196283",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:06+00:00",
+  "finish": "stop",
+  "hash": "47b424f6eba65be5492585b481f894cec9ad856097dab6611b6dcbcf941656fc",
+  "key": "HV-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:04+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 453,
+    "total_tokens": 493
+  }
+}

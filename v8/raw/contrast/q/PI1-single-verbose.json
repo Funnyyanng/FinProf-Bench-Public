@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"稿件通过旧线产能与需求计算得出缺口，但未说明新线何时能填补缺口，缺乏具体时间点与机制分析。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "99a714dee978c6fc9c531c38bbb4c05139bd3e8acf30b01b420505159521146c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:27+00:00",
+  "finish": "stop",
+  "hash": "84cca9effef3dac5ff86623616e8413426b23d5395b2e0e315002be98745acb9",
+  "key": "PI1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:23+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 931,
+    "total_tokens": 1010
+  }
+}

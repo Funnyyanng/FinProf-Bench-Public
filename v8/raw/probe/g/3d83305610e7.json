@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6,7],\"why\":\"候选句6和7明确给出了科创50相对沪深300的超额幅度为2.06个百分点。\"}",
+  "answer_sha": "502b2da9dfb914ff5840925a6fa9c68106bef52a278924ab4002cd11c3043c46",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:28+00:00",
+  "finish": "stop",
+  "hash": "2e6fffc49cbc6ccf262117cd76bf5a76a8a9fd5e9c0c335a03df706cce61f928",
+  "key": "3d83305610e7",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:27+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 550,
+    "total_tokens": 582
+  }
+}

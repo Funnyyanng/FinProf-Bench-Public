@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"说明股票型ETF包含宽基ETF，避免重复计算\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "015231ccc26e26486485afd6c377ea5dd58146058922f6ed8b0e1963e157030a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:53+00:00",
+  "finish": "stop",
+  "hash": "f36c6fa2555730eb7d069be33b52df522add64885655a2e8bc3f4e30d23fa65e",
+  "key": "XU1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:50+00:00",
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 788,
+    "total_tokens": 850
+  }
+}

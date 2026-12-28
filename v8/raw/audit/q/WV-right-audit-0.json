@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出新增未行权期权计入分母的信号，能区分期权池扩大与其他解释，而甲的信号无法有效区分\"}",
+  "answer_sha": "a0460ff421862b0863e4b444a25132e466f9eac4dc4595d58ac2d11449b84e44",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:08+00:00",
+  "finish": "stop",
+  "hash": "3e73b58789893c592396d4164e8e9290dbefd3212dbb051e830bc8c2d0756e5b",
+  "key": "WV-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:06+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 565,
+    "total_tokens": 605
+  }
+}

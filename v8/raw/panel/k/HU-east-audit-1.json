@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲将返还1.2折半为0.6，恰好使0.4升至1.0达标；乙扣除三成后仅0.28，最高0.68，无法单独翻转结论。\"}\n",
+  "answer_sha": "27da1c814e966531613547e5c0d175beb4a9e766481b2469788fb905ef6df91d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:40+00:00",
+  "finish": "completed",
+  "hash": "7dc023f413b98997950df9918aafd692bb51335d08785ddd68c9fc595d904f8b",
+  "key": "HU-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:26+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出订单件数增加仅由外需回升导致，而甲未明确区分不同成因对信号的影响。\"}",
+  "answer_sha": "44834be91578087caa478b27d670cd757ef6151e368a9c7ede85917c3aee1f84",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:43+00:00",
+  "finish": "stop",
+  "hash": "6e07570a2ef26336d94817cc18eda0259ecaf75d6d8e72e236933f7c8b4b0aa0",
+  "key": "JM-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:37:42+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 554,
+    "total_tokens": 591
+  }
+}

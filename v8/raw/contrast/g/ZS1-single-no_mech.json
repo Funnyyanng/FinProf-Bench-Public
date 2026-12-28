@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"单位成本对净超额收益有直接影响，但未考虑换手率变化对成本的影响，也未说明高波动日如何影响实际净胜\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "66d50544b13a0f60e10e71271c507114ec71375affa4f5a2209b5eb2a3537888",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:40+00:00",
+  "finish": "stop",
+  "hash": "216f60307795eacd6ca90c3326ff680fafe14e7d002de5bcccc7bc0239f8f061",
+  "key": "ZS1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:38+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 864,
+    "total_tokens": 949
+  }
+}

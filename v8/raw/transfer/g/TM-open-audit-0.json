@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿指出末季权重为三分之一时加权结果不足5%\"}",
+  "answer_sha": "c7c74d6a54fde5e58a7cc91f480070fd66c94d9e27a4cb809e91b90d35ea73ec",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:58+00:00",
+  "finish": "stop",
+  "hash": "e99087471ca378bb35d37540a8d21755571e5928e550771d732b1996405b9da9",
+  "key": "TM-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:06:57+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 441,
+    "total_tokens": 471
+  }
+}

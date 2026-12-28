@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"目标账户行业权重未归档，无法计算落后幅度是否控制在2个百分点以内。\"}",
+  "answer_sha": "c231ce971dd2c4ab9f4e8b31eb6118e53bed53374521b65ef8411991a7eae134",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:38+00:00",
+  "finish": "stop",
+  "hash": "8c20ea41883c9a75c1372c26c64701ba94afae27491f47f732044a47dc034312",
+  "key": "NI-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:37+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 338,
+    "total_tokens": 365
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"降换手虽能减费但无法改变已发生的回撤，且成本上升时净超额仍可能达标，说明换手并非解决准入问题的唯一因素\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "dbbe828ad6a4d39db76439f6147c2729eab3ca6bad14f469f7d7d7b4f87ea610",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:18+00:00",
+  "finish": "stop",
+  "hash": "b4f77251f6c83097cc36a23bb881bb761de9a001bf84b2e9c39b6c874d4c706a",
+  "key": "PS1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:16+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 956,
+    "total_tokens": 1045
+  }
+}

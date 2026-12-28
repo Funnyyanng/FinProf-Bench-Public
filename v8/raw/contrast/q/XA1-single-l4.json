@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过连乘计算经济权益，但未说明是否考虑其他路径或特殊安排，存在信息缺口\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "20b0a0b38bb518f27cf5447abea3eed774212da35daf57c3a88661881e245f01",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:07+00:00",
+  "finish": "stop",
+  "hash": "0bc9f8b5c8ddc45397bead210a25b6fb179e482dea28959ab75768db502c14a7",
+  "key": "XA1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:03+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 871,
+    "total_tokens": 943
+  }
+}

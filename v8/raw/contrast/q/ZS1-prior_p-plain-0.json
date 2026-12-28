@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明成本降低后的净超额，直接回应委托核心要求，更具针对性和可信度。\"}",
+  "answer_sha": "d45c9875a32d50066c9948a4903bffee458c59e05fe609b60606d479be4c79cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:09+00:00",
+  "finish": "stop",
+  "hash": "da9aa7fb14ddedbae215cb57a45eecfc61915fc823b928908a20ff05d230507d",
+  "key": "ZS1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:08+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 558,
+    "total_tokens": 591
+  }
+}

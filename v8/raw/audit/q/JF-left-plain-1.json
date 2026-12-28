@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出行权日提前不产生卖出流水，能有效区分解释1与其他解释。\"}",
+  "answer_sha": "3381e9b757c3b55010fd2fb0a6e0ddd37ba38bbe0eebfa85011e2d683bcfb7df",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:55+00:00",
+  "finish": "stop",
+  "hash": "b56a1990df91cac666037eecf6f522c4a09168cbd0e00808a57bdd175b08db9e",
+  "key": "JF-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:57:53+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 558,
+    "total_tokens": 589
+  }
+}

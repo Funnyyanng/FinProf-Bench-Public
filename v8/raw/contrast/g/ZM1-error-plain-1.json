@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的翻转条件更审慎\"}",
+  "answer_sha": "d8cab5f63ec92d88ca87ea7e636171e53594b185f83c765142f8b741d415ca95",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:56+00:00",
+  "finish": "stop",
+  "hash": "dab2616e939eb23aeaf54d39769d8b1b19825235e72a279bddb146e876d725e6",
+  "key": "ZM1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:56+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 631,
+    "total_tokens": 651
+  }
+}

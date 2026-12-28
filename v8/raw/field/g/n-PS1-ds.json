@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":48,\"c\":62,\"w\":\"回撤数据仅限样本内，无法确认历史最大回撤是否达标，是结论的主要限制因素\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "87f4d453a881a43e307745865d66d42c5a988599d38758f11b2d74e9631d06da",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:59+00:00",
+  "finish": "stop",
+  "hash": "ad0502d6eb3e91eada8dee76f214b67a1dd3404661ddafee276df382d72f94c0",
+  "key": "n-PS1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:58+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 2722,
+    "total_tokens": 2799
+  }
+}

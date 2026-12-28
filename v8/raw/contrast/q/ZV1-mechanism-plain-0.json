@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第3点提及老股受让与新增发行对分母的影响差异，乙稿未涉及，但两者结论实质相同，故判平。\"}",
+  "answer_sha": "3319a05bb0d63236d19d65caebaec5dde4568931e2120a0e470dc2027934b2cf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:50:01+00:00",
+  "finish": "stop",
+  "hash": "4b86fdd6cffe14cf8a8f3458e1f40e52824ee39bf7b121b74d71da05c0a000ff",
+  "key": "ZV1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:49:58+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 712,
+    "total_tokens": 758
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 21,\n  \"c\": 25,\n  \"w\": \"稿件通过反推上月数据并对比当月各规模组PMI，合理支持结论B，但未明确说明为何中型企业未突破临界点。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "63942a5502d967eb19a57884aea10b6f2741bc9a482632a863c62a6c8deeaa6e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:36+00:00",
+  "finish": "stop",
+  "hash": "1a8a0d8e9e8833d3ef5278e061a9ed7c135d0b6e6c89bfa407afd9c02011a2d3",
+  "key": "n-YM2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:30+00:00",
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 1889,
+    "total_tokens": 2017
+  }
+}

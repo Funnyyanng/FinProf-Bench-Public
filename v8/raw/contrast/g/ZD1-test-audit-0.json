@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出提高套保量可能盈利，乙未提及\"}\n```",
+  "answer_sha": "23d5f24532bceb1166cbbd358571002a70e397082ee8354369494f571f3cfb06",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:14+00:00",
+  "finish": "stop",
+  "hash": "b52deaae4c982124d533cd0e65cf3e62b182a2048d25e73b7ae11a7685fa1c0d",
+  "key": "ZD1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:13+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 670,
+    "total_tokens": 699
+  }
+}

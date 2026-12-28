@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出成本扣减后净收益反而落后，更符合委托对交易成本的检验要求。\"}",
+  "answer_sha": "a19b1f7056d8336721e5e89b7262c0ba434f203cf10a134b6d84d65139bd5a6f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:17+00:00",
+  "finish": "stop",
+  "hash": "652577ac324d9fd15fbeae7f8e552d94ebece99fbda63dc4e718056fa2944185",
+  "key": "XQ1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 713,
+    "total_tokens": 746
+  }
+}

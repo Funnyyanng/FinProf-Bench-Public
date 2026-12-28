@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出新线全年可售仅8万片，比甲的4万片更合理，体现更深入的产能与良率推导分析。\"}",
+  "answer_sha": "5619fe0755d8a5a2c04b0f37c9387b6b431ecb618f0e8934908ce9e491db9c85",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:00+00:00",
+  "finish": "stop",
+  "hash": "312d545d159e8e945c209d945ed433176902c530edccabf09663acffed9c5660",
+  "key": "PI1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:58+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 750,
+    "total_tokens": 795
+  }
+}

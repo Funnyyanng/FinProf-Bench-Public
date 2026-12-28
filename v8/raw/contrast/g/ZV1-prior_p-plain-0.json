@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲关注增发对分母的影响，更贴合稀释条件分析。\"}\n```",
+  "answer_sha": "0d33a2ad97f61825ca8d804abd171eae0fe3ec4afdc6cbe68b336b3ee2aae728",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:24+00:00",
+  "finish": "stop",
+  "hash": "729698ed4a2f023aa27652928865cc9fb68f7e06189736347a70d8aa3dd35f7e",
+  "key": "ZV1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:23+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 520,
+    "total_tokens": 552
+  }
+}

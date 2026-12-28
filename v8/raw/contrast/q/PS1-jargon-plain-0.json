@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性建议，增强研究的可持续性和应用价值，弥补了甲稿在方法论拓展上的不足。\"}",
+  "answer_sha": "1bd69a616a6dad5156e349560b7c55d90726cce6cb3897fbb42b0a2bec24d87e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:42+00:00",
+  "finish": "stop",
+  "hash": "364cea8a1a9052fdee35c88b520ca4ebb4e23d189054677d217e8e05d3b28299",
+  "key": "PS1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:40+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 787,
+    "total_tokens": 825
+  }
+}

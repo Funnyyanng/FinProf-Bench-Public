@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分头寸与现金流，提出具体操作流程，更符合委托风险控制需求。\"}",
+  "answer_sha": "e8261746bf52ffd643197586412667e2c0e3d802ec8735e4a8de564ba1b4215e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:33+00:00",
+  "finish": "stop",
+  "hash": "51d667f6c0ad87c3b7cb0b4ba664b3d5f266b4fd736138fd6c23184bb4a50115",
+  "key": "PD1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:31+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 571,
+    "total_tokens": 603
+  }
+}

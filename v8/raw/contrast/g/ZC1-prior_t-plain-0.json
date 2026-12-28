@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体复核方向，乙仅做收入对比，甲更利于区分客户扩张与经营质量。\"}\n```",
+  "answer_sha": "90239282b610f650f2b13823ab3e281c2c67687d0aa167fc5ee5d50ba76136c4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:35+00:00",
+  "finish": "stop",
+  "hash": "95a4d7370601164fe6f0eb0ce11c740c134f1e7c2cc5b58f063a46f095bff70d",
+  "key": "ZC1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:34+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 515,
+    "total_tokens": 554
+  }
+}

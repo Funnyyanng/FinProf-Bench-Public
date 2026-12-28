@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供关于偿债日缓冲能否抵御提款延迟的具体分析或推理过程\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "7b4cbb5cbd7840f4719859fe9413128dda91d2c5a28aa1f9ff406e5ca116b9d3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:34+00:00",
+  "finish": "stop",
+  "hash": "096e3198c70f83a5c66d58309a00304f0e284fd0ff53d11a705f4006baf9ccb0",
+  "key": "ZF1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:33+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 836,
+    "total_tokens": 909
+  }
+}

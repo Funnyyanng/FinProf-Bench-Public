@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为风险简报不能替代合同基准，且未超过2.1个百分点；乙指出超额收益领先2.3个百分点，超过合同观察线。\"}",
+  "answer_sha": "c6ccdcf62ff3a4bfd2b54c9682f5bdcfc5324f9f4673add3845f152ebb250e98",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:53+00:00",
+  "finish": "stop",
+  "hash": "7833ec9a92cfc83a1d639c3190bc22e86c282b0fb24c7ff640864572255f5303",
+  "key": "MI-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:51+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 276,
+    "total_tokens": 321
+  }
+}

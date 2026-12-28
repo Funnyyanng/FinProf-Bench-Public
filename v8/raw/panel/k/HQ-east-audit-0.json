@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"收盘冲击上限为24×2.5=60基点，可使净超额降至0.9个百分点而越线；乙仅扣24基点，仍为1.26个百分点。\"}\n",
+  "answer_sha": "ddb40272c6e901eca564d7c43269316e4a30045a96be64f44d5e9db2cc7f9032",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:58+00:00",
+  "finish": "completed",
+  "hash": "13d8bce81a4ae2d91e268606a7d0e6f4c15d85802c796352de5c3f63f6a84fb1",
+  "key": "HQ-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:49+00:00",
+  "usage": {}
+}

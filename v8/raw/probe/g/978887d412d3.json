@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[11],\"why\":\"候选句11明确写出了调整后多空年化收益相对于调整前的降幅百分比。\"}",
+  "answer_sha": "7fb40d4b8fca09c4034369487574b945707d039133c0e3ebfe1f297c56db4525",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:51+00:00",
+  "finish": "stop",
+  "hash": "841f08c32dc9e663965284799754835625e59ea3661722952499422d56cd6ea5",
+  "key": "978887d412d3",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:16:51+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 473,
+    "total_tokens": 501
+  }
+}

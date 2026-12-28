@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙以明示β=0.5的压力检验算出残差-0.855%，直接检验抗跌能否归因选股；甲仅重复已知差值。\"}\n",
+  "answer_sha": "721ebd8d9882df59311e469f9a45b9c37e5bc05fd960355811611fd8ede97f1f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:13+00:00",
+  "finish": "completed",
+  "hash": "ac3c6b2983be519009daddb2a692b733f4038e20c20f2b9eddc75a9731560927",
+  "key": "YI1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:59+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":2,\"c\":0,\"w\":\"稿件说明了修订前后数据变化及均值差异，但未提供关键假设或检验方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "a04be98172271b3234e69a6d7cb698e5fdc0ef0cc6fad3cc7f2f31f48f976685",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:23+00:00",
+  "finish": "stop",
+  "hash": "1b1671a21906be0ccadded6549f9cf36c78438cd9b70debcaab0a88cb024344d",
+  "key": "PM1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:20+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 869,
+    "total_tokens": 940
+  }
+}

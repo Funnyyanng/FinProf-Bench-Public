@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":2.3,\"v\":2.3,\"pick\":\"平\",\"line\":0,\"why\":\"甲乙路径均未改变通胀预测数值，均未触及门槛，判定为平。\"}",
+  "answer_sha": "036c324138621ca24c87ec8dcd9a7c42b0b80c59876971641b1ad67fbda3987e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:09+00:00",
+  "finish": "stop",
+  "hash": "db52b07a1b5020239187a4f34b7c10d42c30a5bfeb74c3d8904c1d503718eb5a",
+  "key": "LM-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:33:07+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 465,
+    "total_tokens": 508
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"110\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在解释2成立时消失，而甲的信号在多个解释下均可能消失，区分力更强。\"}",
+  "answer_sha": "27eceb2a35f18a57f4e6e03e535f109690206c1338e5edc49612201ddccb96de",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:15:10+00:00",
+  "finish": "stop",
+  "hash": "f4306a3952771bbab896aa3f94ddc2ead991a2eb3719266528ab579ff61d2f96",
+  "key": "JQ-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:15:08+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 579,
+    "total_tokens": 634
+  }
+}

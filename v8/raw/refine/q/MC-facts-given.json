@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"第三季非经常净额未知，无法计算前三季度扣非归母净利率。\"}",
+  "answer_sha": "671139d70927f0089c4f0de8d2adf3018a48beb395b125ee64cd657ecfdaab19",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:25+00:00",
+  "finish": "stop",
+  "hash": "111c20e8ddb88f357db4a8a76cd3e982bd6e4d326f59f35a931d0d2106b6ae7e",
+  "key": "MC-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:24+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 352,
+    "total_tokens": 378
+  }
+}

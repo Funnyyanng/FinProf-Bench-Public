@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件指出交易次数减少不必然带来成本下降，但未提供具体数据支持此观点\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "f92cbcba769807817224d51513cc7219c7387db8240ef84737b9775f2f72b596",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:20+00:00",
+  "finish": "stop",
+  "hash": "0d948f327e9714eecce046f870732d6bbfd181ac620f903aae51723f9dad1a0e",
+  "key": "XQ1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:17+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 865,
+    "total_tokens": 934
+  }
+}

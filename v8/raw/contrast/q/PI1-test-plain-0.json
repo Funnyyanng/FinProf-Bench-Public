@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿补充了首批放行单对订单安排的影响，增强了结论的可操作性与决策价值。\"}",
+  "answer_sha": "9d0ba644ba9630053f1a3af608b956bc52b55cb2cdf37b83616b93a050f2e713",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:51+00:00",
+  "finish": "stop",
+  "hash": "aed5b2f3ccb80b25f4c7aa4330a8081f9361bb5d38deee7655f98fc875bd3bec",
+  "key": "PI1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:50+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 711,
+    "total_tokens": 746
+  }
+}

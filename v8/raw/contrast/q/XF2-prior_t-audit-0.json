@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设检验说明规模变化与小型化关系，甲仅描述分析框架，未提供可改变行动的检验。\"}",
+  "answer_sha": "d7247e7c61150472d720780ed2d6b0d6fe38f52162223976be2b08e454853ad0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:22+00:00",
+  "finish": "stop",
+  "hash": "8a1786eadd3658f773979c413d6e2f73a752f62d69ff41138d9d154f37013db7",
+  "key": "XF2-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 539,
+    "total_tokens": 577
+  }
+}

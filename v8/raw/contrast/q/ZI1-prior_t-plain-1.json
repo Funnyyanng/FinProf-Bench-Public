@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过计算明确指出提速后可补足缺口，甲仅提出保留外采的应对措施，缺乏量化分析与结论\"}",
+  "answer_sha": "1a7b8378d8d2bb79daf10d3bda1f1017a71520cdaeddde821408027e8a766bd8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:46+00:00",
+  "finish": "stop",
+  "hash": "36aad11d1e3912e25014564130beaf234d58facf1d8db9dddca6299efebb6624",
+  "key": "ZI1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:44+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 556,
+    "total_tokens": 595
+  }
+}

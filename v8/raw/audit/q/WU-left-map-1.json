@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在费率下调时失效，能区分解释2与其余解释。\"}",
+  "answer_sha": "cb0a9e5dfd312b3e72281069f3d178b00d38a2fee9639e2942f08c455d39aba6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:28+00:00",
+  "finish": "stop",
+  "hash": "04f38e9bd9870d84b76f75110f2b454f4217876ce41f8445d641ec3da6ccf6f1",
+  "key": "WU-left-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:15:25+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 558,
+    "total_tokens": 604
+  }
+}

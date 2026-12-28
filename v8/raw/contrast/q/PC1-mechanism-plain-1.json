@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出赊销放宽可能推高提货，需还原上年动销以判断库存变化原因，更具分析深度。\"}",
+  "answer_sha": "3af88b8e4df76f0a302cce9ef66bd23b23c4e4eeedee118488e2fd919811ab16",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:50+00:00",
+  "finish": "stop",
+  "hash": "46e8fc1381d090466e753abc207fa33bebecbeef1bd38cebc6ac4df2b8428f2f",
+  "key": "PC1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:49+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 746,
+    "total_tokens": 784
+  }
+}

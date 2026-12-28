@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"核销3亿，但未说明期初/期末不良差额及当期核销对净生成的影响\"}\n```",
+  "answer_sha": "558e7ef9f810c9bec417572991750e1fca1a848d5864242e931024fae4715a81",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:13+00:00",
+  "finish": "stop",
+  "hash": "2265ff65d376a95d5df34ad03adf12ac3955925f47a45e0c2ad01f480d598b36",
+  "key": "NB2-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:12+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 292,
+    "total_tokens": 328
+  }
+}

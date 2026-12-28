@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出成本差导致优化策略净收益反劣，乙提出成本差持续大于某值不切换，甲提供新机制和条件推导。\"}\n```",
+  "answer_sha": "c7e92e2826fab88615476192464acfeb0f8fbd23c74b6e89bb3443c6991be304",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:05+00:00",
+  "finish": "stop",
+  "hash": "62c654ac9a30153beeb9b13856b3a8adb4e5498f06f07746cf6c2eabd334b0ed",
+  "key": "XQ1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:03+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 515,
+    "total_tokens": 563
+  }
+}

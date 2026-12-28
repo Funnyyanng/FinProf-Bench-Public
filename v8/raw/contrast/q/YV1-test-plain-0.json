@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出核对逐支到账流水的验证方法，更严谨地支持结论，弥补了甲稿未涉及的实缴数据核实环节。\"}",
+  "answer_sha": "09ead41ef55963210a6bc6899eac0669ed543f4af54682d369b3e9f244ba4d49",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:24+00:00",
+  "finish": "stop",
+  "hash": "f2f9c5796aad9c802f2cf1fc71969a71ddfe0cb99695cfe567243cff3984d550",
+  "key": "YV1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:08+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 712,
+    "total_tokens": 756
+  }
+}

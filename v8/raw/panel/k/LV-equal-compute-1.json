@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":80,\"v\":95,\"pick\":\"平\",\"line\":0,\"why\":\"原事件成立，甲、乙路径分别使指标降至80和95，均低于100门槛并翻转结论，故判平。\"}\n",
+  "answer_sha": "26e16ecacc58625ece560c6629ff1d92ed6b96f3de025ffaa8861a44d9b27b15",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:06:45+00:00",
+  "finish": "completed",
+  "hash": "d10d99ffa394b5a528d4e8947dd26d3bb0fac52806b6a64e56f5804609fd9b52",
+  "key": "LV-equal-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:31+00:00",
+  "usage": {}
+}

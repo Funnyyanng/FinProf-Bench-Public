@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出反向动销假说，乙提出后续验证方案，甲更直接挑战现有分析基础。\"}\n```",
+  "answer_sha": "dfd3cf1ba5123647296f9eb8654d2e7c57b1ec831a2bb5f128ba7aab340c01b2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:55+00:00",
+  "finish": "stop",
+  "hash": "d530dec41608f2ee03c1adeced836f4ee9b77799f9bea81240a67a37ca82f31a",
+  "key": "PC1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:54+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 556,
+    "total_tokens": 595
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分履约与协同收入，更贴近题设中净协同的定义，分析更具针对性。\"}",
+  "answer_sha": "b50e86c425f5ca89d4f72834e1669e8d81371656657ec0f749f6a82a9ac172b4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:42+00:00",
+  "finish": "stop",
+  "hash": "d301e1acf025650602b6172d4728edfbdf159a0b947c688c3478e99d45d043e5",
+  "key": "HA-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:23:41+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 461,
+    "total_tokens": 495
+  }
+}

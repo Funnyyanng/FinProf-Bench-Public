@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出预设考核线为超额5个百分点时，改用深证成指后结论反转，乙未说明条件推导\"}\n```",
+  "answer_sha": "1954d5274bf3d29d201a8bb5afe4174270985265030f3b8604af9d0c3f965b4d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:47+00:00",
+  "finish": "stop",
+  "hash": "b2011f1c05c7ec197cbc16796cb3e0050d31872d90ee9f582dcb9cb40d7816d5",
+  "key": "YS1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:46+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 637,
+    "total_tokens": 680
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":12,\"b\":15,\"c\":38,\"w\":\"成本计算准确，但前视问题明确，限制结论有效性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":4,\"决策\":3}}\n```",
+  "answer_sha": "ab273e8c89a2e3eddf7e8e1fb7dd33e2ff6a827a89b59217ab163096f6b1c2c3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:49+00:00",
+  "finish": "stop",
+  "hash": "70a788c684afdf6174799303a7bf7ca8ab945a9788899d492d25d47eddb2cd45",
+  "key": "n-PQ1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:21:47+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1819,
+    "total_tokens": 1887
+  }
+}

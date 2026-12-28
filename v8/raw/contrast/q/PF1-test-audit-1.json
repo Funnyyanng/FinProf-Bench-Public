@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出取得银行不可撤销放款时间表的检验，提供可操作的预警解除条件，增强分析可信度。\"}",
+  "answer_sha": "3ffde406e6db1dfd45519378b3b9a8c057dab10c6b67cd8b84ae1067a36ffb16",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:11+00:00",
+  "finish": "stop",
+  "hash": "b7afb64782f446e09b8245b0b756debeff6b3cbaf78513d577ab5e02bb9d02cd",
+  "key": "PF1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 718,
+    "total_tokens": 756
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出成本扣减后的净收益变化，与委托要求的优化成本影响分析直接相关。\"}",
+  "answer_sha": "f1d932ed1842c57e4627c21a7fd1ca161522e1c88518e2adb071b2c8828fce9c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:28+00:00",
+  "finish": "stop",
+  "hash": "5505e40e2d6b93badbbd4a2375231ca4ad47115fe82baac7ec0b2fd424a58b6f",
+  "key": "XQ1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:26+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 561,
+    "total_tokens": 595
+  }
+}

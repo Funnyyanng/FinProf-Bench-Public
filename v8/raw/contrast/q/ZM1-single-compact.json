@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":3,\"c\":2,\"w\":\"指出价格变化对数量变化的掩盖作用，符合委托要求\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c94092d89558ed2117469795a0797f79e6917827ca4f475f976a8ff86eb42a59",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:57+00:00",
+  "finish": "stop",
+  "hash": "e17c11a59db5451df781a510c7243f8f16b62a984d016a9b8da1361c1d30d885",
+  "key": "ZM1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:53+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 871,
+    "total_tokens": 934
+  }
+}

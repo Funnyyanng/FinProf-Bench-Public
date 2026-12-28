@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出原持股份无需重复计入，避免了重复计量错误，使分析更准确。\"}",
+  "answer_sha": "a1ba41c877cc907218a984a28d5a074212f2484afa6f97c6a0c041524ea9bfa4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:39+00:00",
+  "finish": "stop",
+  "hash": "268f5bdee59fc6eb722cd02594e2eb62d00212ec7b6fe216ffc951abddc5ff21",
+  "key": "ZA1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:38+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 691,
+    "total_tokens": 723
+  }
+}

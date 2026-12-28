@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲净增0.84、乙净增0.60个百分点，均补足0.60缺口，乙恰好达到1.0，故两条路径都能改变结论。\"}\n",
+  "answer_sha": "052c150ef6bf2e1b105c2b3b6d32d959ae6e1fd3495b09e92bb8c3c142050190",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:53+00:00",
+  "finish": "completed",
+  "hash": "5b266405cac4a1582b7fcd15332be5ff6505c0be9adb33eaa57d8516a0de3e17",
+  "key": "HU-equal-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:35+00:00",
+  "usage": {}
+}

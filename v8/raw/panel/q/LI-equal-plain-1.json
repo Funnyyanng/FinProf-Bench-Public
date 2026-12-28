@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出短投直接影响订单外余量，与事件定义直接相关，能改变结论。\"}",
+  "answer_sha": "c95e5eb7480a24ab26bbaad567a02aaa2da4f5fbabc016c55f2a299775be3d19",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:20+00:00",
+  "finish": "stop",
+  "hash": "15439b08a5cab4766c5b4d4099ec8c06f847d40f15305439ae768447958c753a",
+  "key": "LI-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:18+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 502,
+    "total_tokens": 534
+  }
+}

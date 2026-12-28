@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":14,\"why\":\"甲更深入分析基差走强对部分匹配的正面影响及不足弥补敞口\"}\n```",
+  "answer_sha": "22279fb7b96ebb96ed301f4ac3ed85901120eec722d6b95696214a557cab1af1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:24+00:00",
+  "finish": "stop",
+  "hash": "d4d026958ce359b266dcfa2e274b9ec1e8ab401eb3b64ec7bcb0e6e5101584ea",
+  "key": "ZD1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:23+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2434,
+    "total_tokens": 2470
+  }
+}

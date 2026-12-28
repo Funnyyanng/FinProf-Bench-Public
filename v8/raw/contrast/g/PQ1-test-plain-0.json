@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出按实际公告时间延后下单的检验方法，更深入且可信\"}",
+  "answer_sha": "eccd0dbe61d5b5683590d4bffd58ba71567fb9b0b68a613489393b2ccdb2dd0a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:10+00:00",
+  "finish": "stop",
+  "hash": "15404ccee43defa4f8d89ec963785598cf1d3acf1feaa962f8b82bd52f7b3373",
+  "key": "PQ1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:10+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 657,
+    "total_tokens": 687
+  }
+}

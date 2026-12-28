@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过对比交易次数与收益，指出优化策略在收益上有优势，但未考虑交易成本，因此结论受限。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "da80f91311ee3b268c0d6274990c91001b12557c941d94ccfe9d8f2f41198f9d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:59+00:00",
+  "finish": "stop",
+  "hash": "f5a4b30feeb0bb1b527755a12ce65ceb8aeef25b4f0ed8217efed25bd08d1e31",
+  "key": "XQ1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:55+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 937,
+    "total_tokens": 1013
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出若订阅维持则总收入达1450万，与实际1380万差距更小，更符合数据逻辑。\"}",
+  "answer_sha": "439768cf30dc2706c5c3b950d491cd9d4488a78411bdd72eece0c47fea3a5548",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:15+00:00",
+  "finish": "stop",
+  "hash": "df0763c2f44fbf2f1d9a7c1117571597c62ef21ffda42e672e0ea0e15f8b7c58",
+  "key": "ZC1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:13+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 734,
+    "total_tokens": 776
+  }
+}

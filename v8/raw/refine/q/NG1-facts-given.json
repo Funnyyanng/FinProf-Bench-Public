@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"凭证0.25万吨不足抵扣所需0.3万吨，缺少足够凭证抵扣外购配额\"}",
+  "answer_sha": "25c8fb98cf180c3caf13fad07a836194bf38a4033e07debc867eb2d0ad4e63f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:49+00:00",
+  "finish": "stop",
+  "hash": "3aca831295107c42f311690268902d596d8862c1609c7f539f6efcfd1fa9d2b0",
+  "key": "NG1-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:48+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 303,
+    "total_tokens": 335
+  }
+}

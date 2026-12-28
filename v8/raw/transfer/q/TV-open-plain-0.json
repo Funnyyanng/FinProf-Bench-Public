@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需按类别分别查到账，更严谨地分析实收均值之比是否达标，避免单一口径误导结论。\"}",
+  "answer_sha": "0f0973d3a991e18245f8b1ebadee1142ce29d21769bc51081b406fd02b0217c7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:57+00:00",
+  "finish": "stop",
+  "hash": "5d3a64f73b17c805cf11d11a515e0b28219e6f26540ea0a63f667f1e6f93c61a",
+  "key": "TV-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:14:54+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 492,
+    "total_tokens": 532
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙更强调意向融资的不可靠性及设备款对现金流的实际影响\"}\n```",
+  "answer_sha": "2d4ff2c8539b36e7d6538cfdd9b7f1264d85036a10328e195254aee1aed3c8b1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:48+00:00",
+  "finish": "stop",
+  "hash": "a9f88bd16866a72679843bbfeacbdfac8b35fca163da1dccbe001b307174fbbe",
+  "key": "PV1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:46+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 603,
+    "total_tokens": 636
+  }
+}

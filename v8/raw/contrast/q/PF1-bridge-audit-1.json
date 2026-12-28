@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确将本金与利息归入债务支出，更准确区分偿债压力与运营需求，符合委托中对兑付影响的分析要求。\"}",
+  "answer_sha": "5e0c9ccb8b90f54e61a56950dd0757c2be2eba2d56ff332eac84076539dd8798",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:18+00:00",
+  "finish": "stop",
+  "hash": "60c8bba371a914ccdc4a956479a90a7ef2a66eb7c69c2801708bbde6493d1a36",
+  "key": "PF1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:15+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 742,
+    "total_tokens": 786
+  }
+}

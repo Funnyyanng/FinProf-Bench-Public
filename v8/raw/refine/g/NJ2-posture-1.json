@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"是\",\"why\":\"甲：追加实缴90万即达标。乙：追加100万计入后占比26%达标。\"}\n```",
+  "answer_sha": "5772c0a57fffb0540a4d3d4035778ed8a842e8889a7e1562226c717f58309bfc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:10+00:00",
+  "finish": "stop",
+  "hash": "064a1f2687e4fb6446f1ca21a9f10c72faa526341af2427e7cd8cd8589c104e3",
+  "key": "NJ2-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:08+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 268,
+    "total_tokens": 307
+  }
+}

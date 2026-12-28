@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出成本差影响收益，乙未提及成本对收益的具体影响，缺乏直接分析依据。\"}",
+  "answer_sha": "7d6aa217821ef5c10addad9e69c9441872c4f33d52962ea80dbf73af51ef0406",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:54+00:00",
+  "finish": "stop",
+  "hash": "7581748bdef2195274e6aa924b10118775bf45f31ac198e019a3f0efe3b91b41",
+  "key": "XQ1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:53+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 564,
+    "total_tokens": 598
+  }
+}

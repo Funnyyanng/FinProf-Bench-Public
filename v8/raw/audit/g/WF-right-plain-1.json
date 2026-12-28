@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分被动抛售与另两项解释，乙的检验不能区分赎回与换估值源。\"}\n```",
+  "answer_sha": "c1d34fe427bdb3b3ded33b64309683fc2e1a0fa4c8ed4b3f0af37ca5b21ad946",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:10+00:00",
+  "finish": "stop",
+  "hash": "2585217ae64ab18c509e84b419481b2aa4ce34f876fa5ab36e4b057c8a87de3d",
+  "key": "WF-right-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:09+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 526,
+    "total_tokens": 568
+  }
+}

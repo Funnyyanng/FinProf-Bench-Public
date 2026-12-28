@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"缺少近两周行业指数和沪深300的具体涨跌幅数据\"}\n```",
+  "answer_sha": "1c732e313c349ea7480a38cd13851b542237f09572742bd82ff10a8e9734849c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:10+00:00",
+  "finish": "stop",
+  "hash": "940779231a7937972a16d9879ab5e3bd87034a1d85a1bf48e701456c06e6d63b",
+  "key": "NI-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:09+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 307,
+    "total_tokens": 332
+  }
+}

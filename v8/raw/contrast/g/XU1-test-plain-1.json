@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出验证普遍承接的假设，更深入可信。\"}\n```",
+  "answer_sha": "d8816defb675b415100fc7aafe91df352ed53c0aa1ddafd0385797f1196efd37",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:50+00:00",
+  "finish": "stop",
+  "hash": "2cd9e8d715997d7eff330b3f5d3e504c5a037e9aaf19240df98da1f9a69ff08c",
+  "key": "XU1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:49+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 598,
+    "total_tokens": 627
+  }
+}

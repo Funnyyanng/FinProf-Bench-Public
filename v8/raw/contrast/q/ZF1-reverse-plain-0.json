@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出多维分析框架，涵盖外部环境与内部执行，更具专业性和前瞻性。\"}",
+  "answer_sha": "f1c1aaf6e2c42411c9704df532ae9e35e2339cb1f2d2feb7c14de69161b79947",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:15+00:00",
+  "finish": "stop",
+  "hash": "fbe6994beefd7985b59c20b1e7e525fc70986da0730e0717cda72542465c50e7",
+  "key": "ZF1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:13+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 623,
+    "total_tokens": 654
+  }
+}

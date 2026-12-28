@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件指出样本外秩相关均值低于门槛，但未提供具体计算过程或数据来源。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "d5a7c23a74b338c7dbc51dc656d074264e94da97e8d1082d6ee08e4df6724968",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:46+00:00",
+  "finish": "stop",
+  "hash": "664e1c55d841eecbcd287885e430592935d27b81ed17753f10691d89469ca4cf",
+  "key": "ZQ1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:43+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 902,
+    "total_tokens": 973
+  }
+}

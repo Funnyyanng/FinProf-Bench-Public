@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[5],\"why\":\"原文明确写出了上个月制造业整体PMI为49.4点。\"}",
+  "answer_sha": "5d259f818f4207efb4e196afa0a9dfd42cdd82543fdee2c196639cc4c060a30b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:28+00:00",
+  "finish": "stop",
+  "hash": "99e431d564558a1303c7d9a8de26d60a6c503b65695fccfad279d77bf6c8d66b",
+  "key": "7ed80df1e891",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:27+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 449,
+    "total_tokens": 474
+  }
+}

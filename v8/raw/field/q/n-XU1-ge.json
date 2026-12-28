@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 19,\n  \"c\": 21,\n  \"w\": \"稿件通过加总恒等式反推其余ETF净流入，逻辑清晰，但未明确说明分类互斥性假设是否成立。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "18203ad39f5a153460fc850a9cafb91841f64a955102675a501c4b9f9ae6f7cf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:08+00:00",
+  "finish": "stop",
+  "hash": "1f4364023fae80cdb25ebc81966e1a6fb0db47669064fc4e71407853c2fe74b1",
+  "key": "n-XU1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:40:02+00:00",
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 1846,
+    "total_tokens": 1968
+  }
+}

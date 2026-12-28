@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 17,\n  \"c\": 21,\n  \"w\": \"稿件通过复算和增速公式推导单笔均值增速，但未明确说明计算中是否考虑了披露率变化对均值的影响。\",\n  \"f\": 1,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "2fe10f254fce5128f4fbc2f1604f897726cbf127cc5a9c989e8a1e64e867c4d0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:26+00:00",
+  "finish": "stop",
+  "hash": "a51c9d862bc158cf31f5a2f77e2a3f4f63cb1d96e52fec005128659e48c1eafd",
+  "key": "n-XV1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:21+00:00",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 1941,
+    "total_tokens": 2066
+  }
+}

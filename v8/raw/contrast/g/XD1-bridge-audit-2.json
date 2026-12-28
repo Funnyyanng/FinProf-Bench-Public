@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均指出成交活跃不代表新增敞口，并建议核对开平仓标记及上日持仓。\"}\n```",
+  "answer_sha": "ce5b35ed560dec17e527c941c2520710aa2f45586d4768720bf0bd78dec322f5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:08+00:00",
+  "finish": "stop",
+  "hash": "33fda0682f1cd85c5cf36faef617168b77d1ca08f9b8daa253442fa0db01e309",
+  "key": "XD1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:05+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 666,
+    "total_tokens": 710
+  }
+}

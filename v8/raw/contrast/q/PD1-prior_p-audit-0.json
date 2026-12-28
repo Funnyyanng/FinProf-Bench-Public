@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出跌幅反推与备用金关系，明确风险敞口与头寸调整逻辑，甲仅描述操作流程，未触及核心分析。\"}",
+  "answer_sha": "931fd2ed451953886bcf9ff0a7281cb794d9a59d64be78b70fc32c40c465e100",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:48+00:00",
+  "finish": "stop",
+  "hash": "efdb174c4925d8ddf0e6c5fda684f8ce86f9f8c775aa6abff600003c7f9efc3a",
+  "key": "PD1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:46+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 577,
+    "total_tokens": 620
+  }
+}

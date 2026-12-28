@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕以明确假设复算出均额降20%时总实缴反降约5.90%，乙〔4〕仅重复支数环比。\"}\n",
+  "answer_sha": "c69540bd62e2ef4d82442144e00ba0a1f944912f24bfc2f29e77a3f33f48f10f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:44+00:00",
+  "finish": "completed",
+  "hash": "ba88c16df0e897b85b27447090d120b557a1c21525718fe7cc5e254075756986",
+  "key": "YV1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:37+00:00",
+  "usage": {}
+}

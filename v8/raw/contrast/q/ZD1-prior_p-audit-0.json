@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出价差异步需重估对冲比率，揭示风险敞口动态变化，甲仅重复已知结论\"}",
+  "answer_sha": "d661b58bb1a360d58a593e8c5df40173f9156fad848966b03255c44894a71c81",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:45+00:00",
+  "finish": "stop",
+  "hash": "3a466aac3446bb3decbde66eaad4d95de73dbf338c3efab23a320bd60dca64df",
+  "key": "ZD1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:43+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 587,
+    "total_tokens": 625
+  }
+}

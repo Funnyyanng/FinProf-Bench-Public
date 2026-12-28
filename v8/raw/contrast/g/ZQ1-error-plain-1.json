@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的敏感性复核结果更符合随机性预期，增强分析可信度。\"}\n```",
+  "answer_sha": "e9ac3348c14a04b952465c251c0f607942cb0aaff0d19a2be5da55285c6da108",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:29+00:00",
+  "finish": "stop",
+  "hash": "feafe379010fc5bd76548a0d15dfababb5b5906853eac76373c4938f58b49d8f",
+  "key": "ZQ1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:28+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 717,
+    "total_tokens": 750
+  }
+}

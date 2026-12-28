@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分两种剩余解释，而甲的信号无法区分期权池和汇率展示的影响。\"}",
+  "answer_sha": "8b2db17799f091e7dc2b6821dd16b53686258f383f06b7e3ee45399b66f6eeed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:00+00:00",
+  "finish": "stop",
+  "hash": "b588b58c3d0dbfc4397d1e38070708a74b676ab42c9fd1f89d14893e985e5a85",
+  "key": "WV-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:17:59+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 562,
+    "total_tokens": 596
+  }
+}

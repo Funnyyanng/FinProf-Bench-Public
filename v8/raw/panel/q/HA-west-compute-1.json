@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":9,\"v\":10,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使净协同达10亿元，超过0亿元门槛，改变结论。\"}",
+  "answer_sha": "c0c13c6ac8dda61b7417079297f2799b383af44f50a96a113be4322c1d3eed0c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:18+00:00",
+  "finish": "stop",
+  "hash": "1ec9ecc50b4497aefa6b67eca6e5b287b14fac57bb360a762004fd4f12d1af92",
+  "key": "HA-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:33:16+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 451,
+    "total_tokens": 490
+  }
+}

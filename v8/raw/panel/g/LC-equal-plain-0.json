@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲能直接改变利润正负结论，乙需综合调整后判断\"}\n```",
+  "answer_sha": "8d1fd51b4846ab88fd87579449b338cee23cab0a966df74d264e54ff16e9c15f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:44+00:00",
+  "finish": "stop",
+  "hash": "e631779d178abb29bfad923e30ac9992d4fd0699f0c363ccd57c0153ac577787",
+  "key": "LC-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:43+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 444,
+    "total_tokens": 476
+  }
+}

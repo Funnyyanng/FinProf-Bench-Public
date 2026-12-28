@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出按评级匹配同一发行人，组内单只规模稳定而低额组权重上升时优先归因发行结构，提供更清晰的分析框架。\"}",
+  "answer_sha": "a8709b328d5ee2da24cf53ad59b09eb2f7dae204b8cd2d7221d0575eaaad687a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:58+00:00",
+  "finish": "stop",
+  "hash": "5e745fc32615bd157473c5a7b4e4c3e192b90c83a9f45773a8b822a06bd689a9",
+  "key": "XF2-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:55+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 628,
+    "total_tokens": 675
+  }
+}

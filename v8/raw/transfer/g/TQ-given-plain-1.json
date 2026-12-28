@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙更严谨，考虑初报数据修正可能否定原信号\"}",
+  "answer_sha": "dff6458579a781f0744b5623e41c36f7bb8f63191b40dfe4f47b9ccdfaeaf3e9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:54+00:00",
+  "finish": "stop",
+  "hash": "33e32cafbe227dee29e260f083cdb077d22d7c3b1355593e551ceb4df03598e1",
+  "key": "TQ-given-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:53+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 442,
+    "total_tokens": 468
+  }
+}

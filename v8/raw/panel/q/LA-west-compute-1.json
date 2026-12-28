@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":8,\"v\":8,\"pick\":\"平\",\"line\":1,\"why\":\"甲乙路径均未改变净现值结论，均未达到改变事件状态的条件。\"}",
+  "answer_sha": "5634d6c1a11ac34be5b039c081bcded72f4205bb576290fb56271b4bf136260a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:08+00:00",
+  "finish": "stop",
+  "hash": "495f495a9485b282c887ae98f491d93ce16d25064441cb7fab259d82d2618118",
+  "key": "LA-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:06+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 475,
+    "total_tokens": 515
+  }
+}

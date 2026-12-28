@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":5,\"c\":0,\"w\":\"稿件通过计算规模与只数的比率变化，说明小型化趋势，但未提供反证或后续核查依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "025cfb779b4d5f095fe291bf6fd5a82b914b178d36e08c59dd267e7ff54a568f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:26+00:00",
+  "finish": "stop",
+  "hash": "65d0d8900727abaf17b282e089a713a81294ee2e7ec34e07315a39d38acb828b",
+  "key": "XF2-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:23+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 969,
+    "total_tokens": 1045
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出订阅收入维持时总收入仍高于本期实绩，揭示订阅经营质量可能下降，与委托核心错误直接相关。\"}",
+  "answer_sha": "7ea31a133efefa747295984c908df68373d6bf2d62083f6ce4ea7c3cc92533b8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:27+00:00",
+  "finish": "stop",
+  "hash": "8ac77810a479d05949bdadd4ee84bd5da29a65bfea072489f590fb4e54722935",
+  "key": "ZC1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:25+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 565,
+    "total_tokens": 604
+  }
+}

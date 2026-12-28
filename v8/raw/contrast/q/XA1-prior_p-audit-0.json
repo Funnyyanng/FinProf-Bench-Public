@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出穿透权益过半的条件变化，与委托核心问题直接相关，甲未明确说明穿透权益是否跌破一半\"}",
+  "answer_sha": "b8cb3e86d4721ca4e967321188e8dd497adf7bd87c6d974a44a271b371391a69",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:55+00:00",
+  "finish": "stop",
+  "hash": "7766e1b0befda535ce16efa9092f8bf6284c0469762663531ceee74ee110e96c",
+  "key": "XA1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:54+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 544,
+    "total_tokens": 583
+  }
+}

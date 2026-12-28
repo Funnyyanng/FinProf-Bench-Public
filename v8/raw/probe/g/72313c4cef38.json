@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6,7],\"why\":\"候选句6和7明确给出了红利指数与沪深300的相对收益差为2.06个百分点。\"}",
+  "answer_sha": "475d6d8307d5677b873b575d90dd838824b1318c70a74c8c9804e8bdd1e78335",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:16+00:00",
+  "finish": "stop",
+  "hash": "0792a01c6d217ddb7003b63d7c42449f9e060aade646e11e3f96bd3e9c1132c2",
+  "key": "72313c4cef38",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:12+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 549,
+    "total_tokens": 582
+  }
+}

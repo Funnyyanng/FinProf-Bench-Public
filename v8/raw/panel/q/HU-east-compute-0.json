@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":0.4,\"v\":1.2,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使指标达到门槛，甲路径未达。\"}",
+  "answer_sha": "f16ba5f67baf5896bcedc0e62d47bdbb04636a75b41c036938d889a4dcf787e8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:09+00:00",
+  "finish": "stop",
+  "hash": "d9177bbe4460ba5dfc578806fe78faf46f03a9ef60151fc8d57df2958aedc2fc",
+  "key": "HU-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:58:06+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 459,
+    "total_tokens": 495
+  }
+}

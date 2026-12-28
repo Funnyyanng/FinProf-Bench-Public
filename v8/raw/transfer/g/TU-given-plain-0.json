@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指明依赖基准条款，乙未提及条款约束\"}",
+  "answer_sha": "605671abf9f17b30913ecacffb49d0f5721d51c57d8ed1e3de599a60ccb4ee27",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:24+00:00",
+  "finish": "stop",
+  "hash": "ac474f93b11f9e22d04054e7cf20293ec92730c47a8c0498516abb8b32e4c060",
+  "key": "TU-given-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:23+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 431,
+    "total_tokens": 456
+  }
+}

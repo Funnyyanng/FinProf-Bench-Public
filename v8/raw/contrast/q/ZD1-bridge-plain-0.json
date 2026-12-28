@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出期货覆盖仅80%，存在敞口不足，而甲未明确说明覆盖比例，分析深度不足。\"}",
+  "answer_sha": "dd09cf46401c0419945823e8439f4acc2ee1db627e4ba932276e97f65f58d651",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:04+00:00",
+  "finish": "stop",
+  "hash": "6448ca9946abaeea3a6b5149bed89797b7f0bd429a53b30bf51ea36687e2af2a",
+  "key": "ZD1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:01+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 770,
+    "total_tokens": 807
+  }
+}

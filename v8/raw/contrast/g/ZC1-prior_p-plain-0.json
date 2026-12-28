@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能区分客户扩张与经营质量，乙仅说明收入与实绩差距。\"}\n```",
+  "answer_sha": "278147147d8706b533be4e8d19d09cdd3f903631f4b021630735cf1a659ecded",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:46+00:00",
+  "finish": "stop",
+  "hash": "3bd7ec591d831a51d68036b13138d8dad045c6466264d945ef7af39a0a7dfc18",
+  "key": "ZC1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:45+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 514,
+    "total_tokens": 549
+  }
+}

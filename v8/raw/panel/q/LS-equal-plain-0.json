@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出盈利贡献与净超额的直接关系，更贴合委托核心问题。\"}",
+  "answer_sha": "7963879b0be383e51b9170c6e4069d87e6f96409cba62e544777df4e38d9e233",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:51+00:00",
+  "finish": "stop",
+  "hash": "a8e428b7633a9985d9393808c9462c86f64cea7112ccbe63f032189b32b3a33d",
+  "key": "LS-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:50+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 468,
+    "total_tokens": 499
+  }
+}

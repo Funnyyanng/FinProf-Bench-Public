@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分停牌沿用旧价与合约保护，乙的检验不能区分\"}\n```",
+  "answer_sha": "6e6b4e137118bbd9c55be28229750bb127338648c17a949e091f5f19d17df006",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:15:19+00:00",
+  "finish": "stop",
+  "hash": "d68ad7454423ddfd2eebc10a2cfbe5edbdb531742bb07b26464c442c9d1a12a2",
+  "key": "JS-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:15:18+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 525,
+    "total_tokens": 561
+  }
+}

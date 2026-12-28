@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":36,\"why\":\"乙稿未区分第60天还本与第61天到账的差异，分析不够深入。\"}\n```",
+  "answer_sha": "044506eac9185f84bd579671b0e38375bd38330a22d4e89f006e2ad719405f47",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:38+00:00",
+  "finish": "stop",
+  "hash": "999785c7c4ccd3284c6bc68b2047aeb58dbcf8fe78b605613894a553dda98944",
+  "key": "PF1-whole-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:37+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2706,
+    "total_tokens": 2744
+  }
+}

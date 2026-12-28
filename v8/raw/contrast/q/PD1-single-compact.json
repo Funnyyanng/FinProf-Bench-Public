@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":2,\"c\":3,\"w\":\"稿件通过对比期货头寸与实际采购需求，指出套保规模与流动性匹配的关键在于补款能力与敞口控制\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":3}}",
+  "answer_sha": "2572cf3e61f7653a4993ce712a9036b0677d83c5605bfb6342db3b715d85ca12",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:13+00:00",
+  "finish": "stop",
+  "hash": "8890a651c00625b589aa5d8ea531a15a9dd246c8b101e599b2e8c780e3ccdb2a",
+  "key": "PD1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:10+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 895,
+    "total_tokens": 972
+  }
+}

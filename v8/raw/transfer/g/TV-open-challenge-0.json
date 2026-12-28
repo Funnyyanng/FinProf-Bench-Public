@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿指出需分别查到账，甲稿未说明是否分别查到账\"}",
+  "answer_sha": "d863492d148b5ffbb8426207642c27dee8264ca1e529e0d027835d0a2929b06f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:55+00:00",
+  "finish": "stop",
+  "hash": "82303ae506fb61a6d2aeddf667bf327058761a544a12a415e2bfe845f3e16364",
+  "key": "TV-open-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:53+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 446,
+    "total_tokens": 477
+  }
+}

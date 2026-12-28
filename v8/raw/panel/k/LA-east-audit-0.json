@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"制造协同取下限使净现值降至-4.8亿元并翻转结论，销售协同取下限后仍为5.5亿元。\"}\n",
+  "answer_sha": "701821a12e9a38c9f27f146df0e3e74c9a27dca49b18d24281f8af256c757fd6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:10:15+00:00",
+  "finish": "completed",
+  "hash": "33a4d08a6b215c9e63a7247356a9cb97c9b5d1dbba78e73f3de6d2e1c59b4768",
+  "key": "LA-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:04+00:00",
+  "usage": {}
+}

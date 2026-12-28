@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分尚未排除的解释。\"}\n```",
+  "answer_sha": "a470b76c98288771df53c875302a5c625527d4899c9068977bf1274779740ce9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:54+00:00",
+  "finish": "stop",
+  "hash": "972cd145b002db32e275e047ce69feb227dbab744b8e3051f9b71e23a1ff9d89",
+  "key": "JA-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:08:53+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 540,
+    "total_tokens": 566
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"铝夜盘风险边界核查能直接决定保证金是否低于0\"}\n```",
+  "answer_sha": "aea5e8c1b85658036bfe22cf969a56f64b33f4fb3c35cd61b1e7270c211b3526",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:29+00:00",
+  "finish": "stop",
+  "hash": "2d93129766709d77bab99422311e02b127ba9f2ab548ee1b0dd5ef68567e30ba",
+  "key": "HD-east-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:24:28+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 446,
+    "total_tokens": 476
+  }
+}

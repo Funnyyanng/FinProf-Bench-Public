@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件未提供直接支持或限制结论的明确句子。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "e014439712bdfb12c45a24d223577bdf2836605a2a4864280694eb87ecaf5812",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:52+00:00",
+  "finish": "stop",
+  "hash": "68f1a87d9c3f7eeaf4259ed63255da0e687cd2d0eae079f5b8748303ec1e21d7",
+  "key": "PS1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:49+00:00",
+  "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 920,
+    "total_tokens": 982
+  }
+}

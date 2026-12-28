@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接分析单季口径误用对半年收入差距的影响，更符合委托要求。\"}",
+  "answer_sha": "b1ae8683d293d9582b65d673a7f311eca354611ce55968ecc7229b63b5e1b09a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:55+00:00",
+  "finish": "stop",
+  "hash": "845e3c86912a9e0ce76b156c09c2e54c9392f21224194cd1a2fa66e231e2069f",
+  "key": "YC1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:54+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 510,
+    "total_tokens": 542
+  }
+}

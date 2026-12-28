@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":44,\"why\":\"乙正确量化误用会使半年营业收入低估7.46亿元、约0.83%并放大差距，较甲仅列累计差额更直接回应委托。\"}\n",
+  "answer_sha": "ec94bd145c6fc21b93c110427de56decc0d518322bb0e518ef961fa74a29d305",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:09+00:00",
+  "finish": "completed",
+  "hash": "f60b6b9966423a00d6078105f60067b67aeaab6f160871a40fc00783a5cf2a6b",
+  "key": "YC1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:47+00:00",
+  "usage": {}
+}

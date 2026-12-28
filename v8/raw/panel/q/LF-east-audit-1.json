@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出关键核查路径，明确若备用额度无法全额提取则需从分子剔除，直接影响结论。\"}",
+  "answer_sha": "374fbe544131ac76ff4784e77dd42d6e7de9a996ba2ec37720569769c4637cde",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:38+00:00",
+  "finish": "stop",
+  "hash": "f7505334071627fe0cda1313231d69b7c1a0fa148b017cd83b7d12ff9eb950eb",
+  "key": "LF-east-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:36+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 490,
+    "total_tokens": 525
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿指明前视问题无法通过调整费用解决，更深入且可信。\"}\n```",
+  "answer_sha": "b3fb7adbe038f2c866aa27c4f04d808ac0d13277803ba8aa377e4c05f1ef7f59",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:31+00:00",
+  "finish": "stop",
+  "hash": "35795ccd694f498bad4c395eaa09369ef2ba272bf7d89c1982e6282de24a693e",
+  "key": "PQ1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:29+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 626,
+    "total_tokens": 661
+  }
+}

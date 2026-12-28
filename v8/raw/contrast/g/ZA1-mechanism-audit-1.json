@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙句3强调原持股价值不应计入新增权益，但未提出新机制或条件推导。\"}\n```",
+  "answer_sha": "7577e440800216ce9ae8c8ff0c6eb7742249508569cf7a31dbb078bd33b63735",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:16+00:00",
+  "finish": "stop",
+  "hash": "268f5bdee59fc6eb722cd02594e2eb62d00212ec7b6fe216ffc951abddc5ff21",
+  "key": "ZA1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:15+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 632,
+    "total_tokens": 670
+  }
+}

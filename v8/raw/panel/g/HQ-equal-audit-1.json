@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的滑点扣除比例更高，可能改变结论。\"}\n```",
+  "answer_sha": "ebf36d3d5ce31d7f2d8c89ff014b438941cb701641ff48ea44a4984e1f57026e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:07+00:00",
+  "finish": "stop",
+  "hash": "1c36ede30c964ec010bb5cdc5da57b3402261c340db995fb19e35ea3e7f6ec6f",
+  "key": "HQ-equal-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:19:06+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 450,
+    "total_tokens": 479
+  }
+}

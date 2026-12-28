@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":10,\"b\":21,\"c\":23,\"w\":\"计算准确，但未考虑品种结构变动对单只规模的影响\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "e6024239656a52bebe21ed4cd9f0d0b733a904e395232e8062ab8b3e95566dbe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:53+00:00",
+  "finish": "stop",
+  "hash": "4a730f8babcae7ed52c253c11d179863c55853928c9ee73fa453c3d518523ef6",
+  "key": "n-XF2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:51+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 2031,
+    "total_tokens": 2100
+  }
+}

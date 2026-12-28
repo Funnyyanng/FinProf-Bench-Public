@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":27,\"c\":24,\"w\":\"依据公式计算数量指数并指出其低于基期，直接支持数量减少的结论。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "66adc15d9f5bb06a05fab872016ccd48169a423a11ec8f65dc0315db01e4adfb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:08+00:00",
+  "finish": "stop",
+  "hash": "ca0d4e35a2ec602daf4259551ea57606092c58dfd68e140310c90afa1c8c4f60",
+  "key": "n-ZM1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:04+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1835,
+    "total_tokens": 1906
+  }
+}

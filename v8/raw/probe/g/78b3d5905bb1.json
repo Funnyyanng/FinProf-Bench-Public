@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确计算了上周两规格溢价之差为1.06元/斤减去0.67元/斤，结果为0.39元/斤。\"}",
+  "answer_sha": "b66ff2745b8792e69ea86cecacbaaa76b9255177debd6657ae6fa870ef8abc2a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:34+00:00",
+  "finish": "stop",
+  "hash": "b844ed06e865b2c4e799449efe8046641f01fcc74a60d3272d702dc1982d5460",
+  "key": "78b3d5905bb1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:07:33+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 527,
+    "total_tokens": 571
+  }
+}

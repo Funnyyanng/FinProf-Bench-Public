@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿明确区分毛超额收益与净超额，更符合委托要求的业绩来源与观察期限分析。\"}",
+  "answer_sha": "0a330a565004f35149abd38855480c8f7e9147c132cb1521f23573e2ec8f3276",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:50+00:00",
+  "finish": "stop",
+  "hash": "e61cf7b7aaed8b5fc91a636a7ceecd95569bdce7eda787c8876b006aa3cdb1af",
+  "key": "PU1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:47+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 701,
+    "total_tokens": 736
+  }
+}

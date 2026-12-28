@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出新线设计产能与旧线的相对规模，提供更明确的可比性分析，增强判断依据。\"}",
+  "answer_sha": "c1554635d71450fc33e93cd4cb1e17c6ddc2d6f02dfd926a317e6482343d06fd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:07+00:00",
+  "finish": "stop",
+  "hash": "3fe46e510dc533ae85e3ace94edacdc963b87a19456f557d6f5b5cf4f17c590d",
+  "key": "PI1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:05+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 751,
+    "total_tokens": 789
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出自有库存天数仅在主动补库时上升，能有效区分解释，而甲的信号无法区分补库存与转运\"}",
+  "answer_sha": "1d75590cfe9a49ed558a587f806b272d6f315e5660e5394851bd3b5f710b4135",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:01+00:00",
+  "finish": "stop",
+  "hash": "b6c14a386394f84185599a33bba6c2dbf06b3cee40c7438c61f5670df97a40ff",
+  "key": "WI-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:59+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 553,
+    "total_tokens": 594
+  }
+}

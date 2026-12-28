@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体检验方法，能有效区分单一品种影响，避免重复计算，更符合专业核对点要求。\"}",
+  "answer_sha": "91bf126ad1197581fed93ad7a0c36626dfd530fcadf27aab719197123b89cf7b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:55+00:00",
+  "finish": "stop",
+  "hash": "49e76f59b771a04ab6026c60918883a8d4840cf26f1fdd49b37aa51c26c4cc9a",
+  "key": "XU1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:54+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 535,
+    "total_tokens": 572
+  }
+}

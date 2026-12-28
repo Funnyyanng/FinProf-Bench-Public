@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号仅由财报提前可见产生，区分力更强，而甲未明确排除其他解释\"}",
+  "answer_sha": "dc5a8c38e457fea7ffd7e0519ac16deb303307f1d5a206a2bdc252ca8ada0d0a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:27+00:00",
+  "finish": "stop",
+  "hash": "a44bee04150d0502963d8b9fbf35b2253427660aeab0aba89d9db5360cb3033c",
+  "key": "WQ-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:34:25+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 559,
+    "total_tokens": 593
+  }
+}

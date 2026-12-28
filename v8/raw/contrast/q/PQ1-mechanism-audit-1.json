@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出按实际公告时间延后下单的修正方案，解决了前视问题，而甲未提供此关键检验。\"}",
+  "answer_sha": "cab43ecc8a22ad56ed01703c8686ea74e996c3e8018d7e985a919c20c15c7c0e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:57+00:00",
+  "finish": "stop",
+  "hash": "b8fb76e41322f6e5cc63f0d9d44ff88d1a0b024820abdf0209ce2ac39d20ab02",
+  "key": "PQ1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:54+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 705,
+    "total_tokens": 743
+  }
+}

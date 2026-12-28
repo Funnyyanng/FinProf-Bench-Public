@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":9,\n  \"b\":36,\n  \"c\":41,\n  \"w\":\"稿件通过复算链得出前周成交金额，但未说明为何选择沪深300作为基准指数，且未验证估算值是否合理。\",\n  \"f\":1,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "dddc8f92d67d1229e14816e2d678f349d5a1cbc4ff30658936a4ebe2cab764e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:48+00:00",
+  "finish": "stop",
+  "hash": "2a858627954e390a17ec93619a30366d51e00c317cf027eab4fb995b4eb7d05a",
+  "key": "n-YS2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:43+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 2420,
+    "total_tokens": 2539
+  }
+}

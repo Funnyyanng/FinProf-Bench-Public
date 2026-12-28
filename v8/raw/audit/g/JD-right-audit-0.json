@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验在波动率参数上移时，收盘价与模型更新可能仍会改变该参数，无法区分。\"}\n```",
+  "answer_sha": "5effc7778fc9e6794f9020742db3367a7d17c590edda11c3431ae58a35119088",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:51+00:00",
+  "finish": "stop",
+  "hash": "23706e01cdfc091edfc7b07c2ee9f42f3fec3ee95a4d559f2c53a7dbb3f4d6af",
+  "key": "JD-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:49+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 539,
+    "total_tokens": 582
+  }
+}

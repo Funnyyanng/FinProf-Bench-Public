@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙对差异影响量化更具体\"}",
+  "answer_sha": "356df26942b8f4895829341f000c91582b5b2a85288a6319cd7ec564516f7d16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:04+00:00",
+  "finish": "stop",
+  "hash": "4a89f426c73987b6d3147295ed19b1a9bdccc24c69d174430df5ebc9a2579d70",
+  "key": "YC1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:52:03+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 672,
+    "total_tokens": 692
+  }
+}

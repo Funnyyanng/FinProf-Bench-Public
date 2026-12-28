@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少业绩合同基准指数的具体数值，无法计算超额收益。\"}",
+  "answer_sha": "2cc5a7d630e26f90c08e93921675a6c69b4deb49cf1819e1fb5d0d627e585836",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:24+00:00",
+  "finish": "stop",
+  "hash": "c2f0e753aba854dc05f2df6b40ce8959f8cf883732f47ae0ce386e0b945015cb",
+  "key": "MI-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:22+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 344,
+    "total_tokens": 365
+  }
+}

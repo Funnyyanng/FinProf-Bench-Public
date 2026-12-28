@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用逐月持仓复核风格，乙未提出\"}",
+  "answer_sha": "37eb609bb29b0578943c47a358ae5daeb806a6cf7ee669cbfae1662889aa40ab",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:17+00:00",
+  "finish": "stop",
+  "hash": "b60f0e0deb2aaf7ed584eb33e605f765bcbee6104e92ca000a8774319158dcfe",
+  "key": "PU1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:16+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 627,
+    "total_tokens": 652
+  }
+}

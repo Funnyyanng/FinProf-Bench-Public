@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出成本差阈值判断，乙提出成本影响量化，甲更侧重条件推导\"}\n```",
+  "answer_sha": "fa135e860b5621a7620bdcb1fee8470497aa642cecee74ec2e4aa7d487ce6d80",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:56+00:00",
+  "finish": "stop",
+  "hash": "d4f6730e81c9f0948045f99ce77ba80680769751512c829142008ed9ba507d1b",
+  "key": "XQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:55+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 515,
+    "total_tokens": 550
+  }
+}

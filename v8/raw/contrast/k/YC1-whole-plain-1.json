@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":44,\"why\":\"甲〔44〕量化口径混用使收入低估约0.83%并放大差距，乙仅列累计差额，未直接检验误用影响。\"}\n",
+  "answer_sha": "8409319c2d208a9983b1f254669ac2d68e5ced3cbdca47be4650017e04c23fdd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:25+00:00",
+  "finish": "completed",
+  "hash": "e15cf27f3410913f79937280dc71063dee7dc14a5088572e56477ded01bd3b64",
+  "key": "YC1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:13+00:00",
+  "usage": {}
+}

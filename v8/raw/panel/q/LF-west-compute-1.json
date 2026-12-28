@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":115,\"v\":115,\"pick\":\"平\",\"line\":0,\"why\":\"甲乙路径均无法改变事件结论，指标均等于门槛值。\"}",
+  "answer_sha": "ee922fdd4d949caf609a87a96be1749c102167da129978150fb77de85d86bfa8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:38+00:00",
+  "finish": "stop",
+  "hash": "129f4090c6a5403bd5bf27c0acf0ce70cdd00baea4ba89c0cbaa2cf2acf79aca",
+  "key": "LF-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:59:36+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 476,
+    "total_tokens": 515
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":34.5,\"v\":34.5,\"pick\":\"平\",\"line\":1,\"why\":\"甲乙路径均未改变合格品数量，均未达到50万件门槛。\"}",
+  "answer_sha": "58b8afe835e57de5ae1ced2609e0998a5e4c8eccea17712b13142d6b2e52ca8f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:57+00:00",
+  "finish": "stop",
+  "hash": "f066133d73fb3484ef7fbd7c9b6bb5fb5875a2c1a5172a2839b1c7f511b07e24",
+  "key": "HI-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:00:55+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 465,
+    "total_tokens": 510
+  }
+}

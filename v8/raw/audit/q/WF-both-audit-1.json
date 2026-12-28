@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出唯一信号变化与经营恶化相关，而甲的信号在两种成因下均不变，无法区分\"}",
+  "answer_sha": "93609aac040e944636bea60a589f0420ea350941766f750819a29239be9dac4d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:49+00:00",
+  "finish": "stop",
+  "hash": "42f55f6c18a1f897d0fea27b9e8f4fa884da6d5d462391bcc1ce8a71ff135463",
+  "key": "WF-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:32:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 555,
+    "total_tokens": 591
+  }
+}

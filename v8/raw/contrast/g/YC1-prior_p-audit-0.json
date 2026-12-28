@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出误用口径会放大差距，给出新机制和条件推导。\"}\n```",
+  "answer_sha": "9ebc27ee3992d6e40a3932a2baaaf849049f327b78015b1404391270310de65a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:44+00:00",
+  "finish": "stop",
+  "hash": "a91d0481fccd1dbb303092a1e5a1227791ee5076e3925c765547ac636633f521",
+  "key": "YC1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:43+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 515,
+    "total_tokens": 548
+  }
+}

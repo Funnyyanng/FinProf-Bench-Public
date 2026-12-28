@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确说明补偿机制，能直接改变结论，而甲仅涉及提款条款，无法确定是否影响结论。\"}",
+  "answer_sha": "a84c3f4ddbe0b9439d096eada76f7677cd6b66e01aa778aee87f4230b2d54dd2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:37+00:00",
+  "finish": "stop",
+  "hash": "9caa2dfc2695da495115cb034ef50e6840837389fbb229b8b2e8917115f2b00c",
+  "key": "LF-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:06:35+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 487,
+    "total_tokens": 523
+  }
+}

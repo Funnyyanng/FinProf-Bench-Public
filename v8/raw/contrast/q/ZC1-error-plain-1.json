@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅维持原水平时总收入可达1550万元，比甲的1450万元更合理，符合收入与利润勾稽逻辑。\"}",
+  "answer_sha": "11227c55047f92e972729fd78e03508c62ab0f63a9d5664d001f1a680058e65c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:54+00:00",
+  "finish": "stop",
+  "hash": "efac432f04f7cb8912e7ea5fe03c205bc3fcbf845df122d57fb489706ee42b87",
+  "key": "ZC1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:51+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 734,
+    "total_tokens": 780
+  }
+}

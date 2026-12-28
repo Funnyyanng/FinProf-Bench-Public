@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"敏感性复核结果相反，甲的-0.6%更符合实际\"}\n```",
+  "answer_sha": "cf27991f7d0668c9540c168ded9871e6e86778b277a78ce5df9b815a95e80df2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "ecffb7aacef7d04ceab93330bfd17992d6e8c342a2fef7a0e5b9160fb6ebca0d",
+  "key": "ZQ1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:42+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 722,
+    "total_tokens": 754
+  }
+}

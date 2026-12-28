@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的检验能区分权重股拉升与更换样本两种解释。\"}\n```",
+  "answer_sha": "9e8a030ee8c94359a9a714714e834d9a92a4262d4b9efe99f19ff868d83d760e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:55+00:00",
+  "finish": "stop",
+  "hash": "408849c8d9075466a52d04d6b20fd5cff02f2d85ec736f6b009705d799239865",
+  "key": "WS-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:05:55+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 528,
+    "total_tokens": 559
+  }
+}

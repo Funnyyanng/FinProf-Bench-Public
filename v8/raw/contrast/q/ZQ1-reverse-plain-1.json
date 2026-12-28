@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出冻结后六月均值仅半门槛且最强月后表现脆弱，揭示策略可靠性不足，更具实质分析价值。\"}",
+  "answer_sha": "2b71f46c783f1320f09caa77d0cfca23eaad970d343d0836f979f11cb0846bf9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:58+00:00",
+  "finish": "stop",
+  "hash": "bfb56167f9b25e66d24c01be414df9e37b25bd861ac251ac1e32175667efb9db",
+  "key": "ZQ1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:56+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 691,
+    "total_tokens": 731
+  }
+}

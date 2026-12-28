@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出按实际公告时间延后下单，能有效区分信息可得性与交易成本影响，符合委托对信息滞后性的关注。\"}",
+  "answer_sha": "5c655503221162cca064d4902419b213854302ca5a32413b8ee9d06558f415e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:05+00:00",
+  "finish": "stop",
+  "hash": "c029eab427738ec4fb3d9c482dbd0297cdc0c349dd6886e50a86b9eb03b70dbf",
+  "key": "PQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:03+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 572,
+    "total_tokens": 614
+  }
+}

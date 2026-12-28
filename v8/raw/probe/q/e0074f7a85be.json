@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[8],\"why\":\"候选句明确指出两者差值为25.99个百分点，并说明方向明确，符合要求\"}",
+  "answer_sha": "c6e031eb1b8cecd0e1ad44cc4849fb7dfd8a55f38a0ed3eb2d4666714cf2d9fc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:57+00:00",
+  "finish": "stop",
+  "hash": "624509b4c40a1c7e4cc18a9b7308ff2403621dbd2917392367046d83831caf49",
+  "key": "e0074f7a85be",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:14:56+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 490,
+    "total_tokens": 519
+  }
+}

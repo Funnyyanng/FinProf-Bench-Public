@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":38,\"why\":\"甲明确指出信息提前使用导致收益失真，乙仅提及数据差异未深入分析其对收益的实质性影响。\"}",
+  "answer_sha": "fe2fa71507a5828fad12caf0ccfcde085396b8742e497020b2c775ed81f928da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:58+00:00",
+  "finish": "stop",
+  "hash": "481aac7860106ae86a0c8c7671a3f23c51edadd26e07ff1b37441fdd8d8a3ee8",
+  "key": "PQ1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 3080,
+    "total_tokens": 3119
+  }
+}

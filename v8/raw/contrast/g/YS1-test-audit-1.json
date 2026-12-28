@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出事前授权文件可否决结论，乙未提及\"}\n```",
+  "answer_sha": "5847aa47edc01d770f5e31ce4d4e703929fc0e997fdb9a700ebe148e74273309",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:58+00:00",
+  "finish": "stop",
+  "hash": "3e5c29aeda83765c66e091f95d39a69b5cafe2b2bab48ae84c185ac74a4f959f",
+  "key": "YS1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:57+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 604,
+    "total_tokens": 635
+  }
+}

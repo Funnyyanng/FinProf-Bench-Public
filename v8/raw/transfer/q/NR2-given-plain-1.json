@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出实收单价低于预期，收入可能反降，更符合专业核对点要求。\"}",
+  "answer_sha": "c3694db17d65b45b1407d6c55d80553221479407c7b1211eec813915e01e2946",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:16+00:00",
+  "finish": "stop",
+  "hash": "d41b5698c22867b39d4aa47b37117c9918974138d782e5501d23952a630aeaa2",
+  "key": "NR2-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 452,
+    "total_tokens": 485
+  }
+}

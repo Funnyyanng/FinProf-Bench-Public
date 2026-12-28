@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":25,\"c\":27,\"w\":\"稿件通过倒推法计算净申赎金额，逻辑清晰且引用关键数据，但未明确说明假设条件变化对结论的影响。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "f5bd3e3d2437a0413d3b3f57f3607ace63610761e0fede5e83641379c3bb79dc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:13+00:00",
+  "finish": "stop",
+  "hash": "6a691a7549b7e621d076f9d9211b2b8cc51dbf8aca18d0cd62240c32e3f42985",
+  "key": "n-ZU1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:10+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 2003,
+    "total_tokens": 2084
+  }
+}

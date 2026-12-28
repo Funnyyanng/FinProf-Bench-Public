@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接改变事件成立与否\"}\n```",
+  "answer_sha": "de4c79819d560905883f444745f5417f63d0790ea2c3fc1f10ecd160b0000956",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:26+00:00",
+  "finish": "stop",
+  "hash": "1d48f2e3537dcdeda65d8e822a26b5dd20a03913205bb1250c03db24bf31499a",
+  "key": "HM-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:25+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 457,
+    "total_tokens": 484
+  }
+}

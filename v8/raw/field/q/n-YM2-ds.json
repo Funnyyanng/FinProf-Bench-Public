@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":10,\"b\":17,\"c\":25,\"w\":\"稿件通过计算得出上月小型企业PMI为46.6，但未说明计算依据是否合理，存在信息缺口。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "0509807807cd165827ccd0401567e7461780b1da17faf8c968bc73615b4e5988",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:52+00:00",
+  "finish": "stop",
+  "hash": "15adfab7dc8b94306f59d7fca0db15e16b068fb17a6e16bcff7793b856170fa8",
+  "key": "n-YM2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:48+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 2238,
+    "total_tokens": 2319
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"是\",\"why\":\"产业并购事件占比增加19.1个百分点，且基数不变，故事件数量增长。\"}",
+  "answer_sha": "9b2a51be9b28341057f4cf68b5ce6b911eebedf473993201ba2336b15aa689e7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:12+00:00",
+  "finish": "stop",
+  "hash": "f44af119fb14251f6f3d69b65cf9a13f007ff26c867655c1b52cc1ca6b24422e",
+  "key": "TA-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:11+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 302,
+    "total_tokens": 330
+  }
+}

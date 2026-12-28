@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设条件反推净申购，更直接检验规模信号对净值收益的依赖，符合委托核心要求。\"}",
+  "answer_sha": "145703fc70a5b5e1b305244e76c6d6467ea4f51a0568840d1d846718077e83c1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:37+00:00",
+  "finish": "stop",
+  "hash": "7cd6c6f8814733b3c3de75fabbad2e778231f4d5215d1a511daa4964265ed0e7",
+  "key": "ZU1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:35+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 535,
+    "total_tokens": 572
+  }
+}

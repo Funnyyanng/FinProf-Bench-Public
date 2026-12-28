@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出新机制，改基准后结论反转，补足团队对基准选择影响的认识。\"}\n```",
+  "answer_sha": "effe46b11728db8f65abd0ec75caae5a24fe42ae2fdc1230fb2c452e21903f56",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:50+00:00",
+  "finish": "stop",
+  "hash": "59b64be0078fe8df1c4809f01ca775c113d1487eaa2317551c9753a4365ef982",
+  "key": "YS1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:49+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 486,
+    "total_tokens": 524
+  }
+}

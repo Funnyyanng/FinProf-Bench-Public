@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出扣减成本后优化策略反劣，更警示优化风险。\"}\n```",
+  "answer_sha": "86c7b2e26ae9b7c1e812d6566cbf2109301c411cea97ff973ddd9420ec85ed84",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:32+00:00",
+  "finish": "stop",
+  "hash": "91916d97530da82f064b0e4ecb61efd1908bc2bba414917a20648d01e4ed59ef",
+  "key": "XQ1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:30+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 581,
+    "total_tokens": 614
+  }
+}

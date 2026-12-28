@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":3,\"a\":8,\"b\":9,\"c\":22,\"w\":\"差额复算及取整、重分类情景均正确，并给出翻转为A的核验条件；但90亿元仍是约数倒推残差，尚未经底表交叉验证。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "0eaaf49241486e59d8cbad9848cc310ce97980e31a5acd6c1c2aea2783d9d352",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:33:08+00:00",
+  "finish": "completed",
+  "hash": "1f4364023fae80cdb25ebc81966e1a6fb0db47669064fc4e71407853c2fe74b1",
+  "key": "n-XU1-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:32:14+00:00",
+  "usage": {}
+}

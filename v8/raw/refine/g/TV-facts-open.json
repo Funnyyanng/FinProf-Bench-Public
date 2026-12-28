@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"材料未给到账率及实收金额\"}\n```",
+  "answer_sha": "8622f8b23225ed42b0fccc48e89ecf3348cf36067cfa2a83f4a68ac58c27338c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:22+00:00",
+  "finish": "stop",
+  "hash": "6baf5835f01387d070cf28c651299fe3ed8afcbcdf97f884acf1c944c5553811",
+  "key": "TV-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:21+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 311,
+    "total_tokens": 334
+  }
+}

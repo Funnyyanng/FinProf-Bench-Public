@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比两期收入结构和客户变化，指出订阅收入下降与客户增长的矛盾，支持了区分客户扩张与订阅质量的分析。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "ac5a017f495a6236d8164425b98bfd65e97fa9476d5e9c339002ac1e2e76ad23",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:58+00:00",
+  "finish": "stop",
+  "hash": "60cae2c814c4608d289b77e4ea61196fbe2591fbd9973c8141898e128545b036",
+  "key": "ZC1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:55+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 951,
+    "total_tokens": 1033
+  }
+}

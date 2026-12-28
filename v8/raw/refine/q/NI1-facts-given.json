@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"未决赔款准备金净增加额未提供，无法计算承保利润\"}",
+  "answer_sha": "394ea4b1af6834f60b67b0cb205d17b6bc71ea769643197b2c6dcb37972d5c2e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:17+00:00",
+  "finish": "stop",
+  "hash": "6173d002b1a032db3695c3ce24130e896f76167739412afa5d9dfe6f182ab584",
+  "key": "NI1-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:15+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 299,
+    "total_tokens": 324
+  }
+}

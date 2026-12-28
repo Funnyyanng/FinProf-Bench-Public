@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出扣除分成后增厚收益，可改变结论；乙仅检查返还，结论不变。\"}\n```",
+  "answer_sha": "1400c110ef761075e0d00ec86b1fd785cef15c0deb25d178ccaabad1903405e1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:55+00:00",
+  "finish": "stop",
+  "hash": "5b266405cac4a1582b7fcd15332be5ff6505c0be9adb33eaa57d8516a0de3e17",
+  "key": "HU-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:54+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 441,
+    "total_tokens": 479
+  }
+}

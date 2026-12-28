@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"第2句通过明确计算得出期末资金缺口，体现依据和中间量。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "b6ab3e59e15187d5d75e66c84ec89c74bf6ae7a92a20050fc00b63abcb2db6ec",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:18+00:00",
+  "finish": "stop",
+  "hash": "7f333540404633235ce5a8226984ff5239fad9dcc3b2c3f636cf1e4e1050fce4",
+  "key": "PF1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:15+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 904,
+    "total_tokens": 971
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出用门店扫码记录检验库存消化，乙仅重复平衡式结论。\"}\n```",
+  "answer_sha": "ba07aed226325407ad8d3a1b32d7d7de27138d38a54f81b8b0893d68d998990c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:47+00:00",
+  "finish": "stop",
+  "hash": "199643245d9941054cc4ebcf714e03b83a156bf24574b8845280db6c9fe05e75",
+  "key": "PC1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:46+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 553,
+    "total_tokens": 587
+  }
+}

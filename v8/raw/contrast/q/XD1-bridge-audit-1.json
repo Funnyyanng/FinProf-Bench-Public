@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿用差值检验揭示成交与持仓差异，甲稿仅作比率分析，更符合压力检验要求。\"}",
+  "answer_sha": "4649906785dfde8ac1e95922e15b790c6f5d52d09b32de3031194967c555118e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:35+00:00",
+  "finish": "stop",
+  "hash": "87fc4ef33b354a6dce5f55b68db3087bea8b929db02eac9fd47590eb264a253e",
+  "key": "XD1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:34+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 728,
+    "total_tokens": 765
+  }
+}

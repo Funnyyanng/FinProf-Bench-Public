@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分所有剩余解释，而甲的信号仅区分部分，更具专业性和严谨性。\"}",
+  "answer_sha": "3873d2d4ee1ab9652382934a0e6e0dee21ad272dc99029dc12313dd30cec5377",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:19+00:00",
+  "finish": "stop",
+  "hash": "bf391caa5268a4f36ebdeafa1a1d4c0735a6031b0827afd35017a6c03c4e610a",
+  "key": "JC-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:43:17+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 545,
+    "total_tokens": 580
+  }
+}

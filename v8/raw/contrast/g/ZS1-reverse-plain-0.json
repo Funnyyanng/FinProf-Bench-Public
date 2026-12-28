@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲更明确指出扣除成本后超额收益低于门槛，乙未直接说明此结论\"}\n```",
+  "answer_sha": "5c6e4d66607b355024e9753b9431b02dcc99e43fd5159d9dc04a9496d42d8cbc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:40+00:00",
+  "finish": "stop",
+  "hash": "1f6ef169b2bb7e72f921eb2b8cddfaae8174a3e6fb6fac675e8771b5bb9e6dba",
+  "key": "ZS1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:38+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 578,
+    "total_tokens": 613
+  }
+}

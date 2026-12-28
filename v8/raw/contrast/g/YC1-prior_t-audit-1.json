@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿指出单季口径误用会放大收入差距，甲稿未分析此影响。\"}\n```",
+  "answer_sha": "9c7edae6aaf8be623406b289b647e2726b1b3da72307da767a044e66e7b1f925",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:53+00:00",
+  "finish": "stop",
+  "hash": "244a45f6a0e6b848970ea426b39c07a7a148e39afa126669e5681d0d1cad0087",
+  "key": "YC1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:52+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 507,
+    "total_tokens": 544
+  }
+}

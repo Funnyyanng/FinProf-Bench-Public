@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":27,\n  \"c\":17,\n  \"w\":\"稿件通过明确计算毛超额与成本消耗，得出成本后超额为0.30个百分点，低于门槛，支持结论B。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "401defb16d227bfda0df386df4a3a15f4665c2bf28940e166389c6385fc96a9a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:19+00:00",
+  "finish": "stop",
+  "hash": "8689614104a6c4afb0230a14a96baaf0c6749b9fa5ddf0a3653ba660834aa21e",
+  "key": "n-ZS1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:13+00:00",
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 1881,
+    "total_tokens": 1990
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分价差与对冲比率，提出动态调整机制，更符合专业风险敞口管理逻辑。\"}",
+  "answer_sha": "486abeac2c729f859a8bc0fa08b3ec72b6e5b70965b9df93beb60a9627829679",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:39+00:00",
+  "finish": "stop",
+  "hash": "6c5f7bcfcec737ffc3e8535b1ee3adc5088edf380d828249794e6834a840e9aa",
+  "key": "ZD1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:37+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 589,
+    "total_tokens": 625
+  }
+}

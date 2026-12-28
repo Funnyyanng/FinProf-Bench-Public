@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":37,\"c\":31,\"w\":\"计算超额收益时正确使用了算术收益率差，但未考虑风险调整和成分股结构差异。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c54221be3f1407b59529e29bf3277ef3a1949ccc2a2ab876b850863ebb31a966",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:21+00:00",
+  "finish": "stop",
+  "hash": "5dd312f080e378b731f3fbac84634bda3a0bb1d157b3bcebd54a3cf618fae5ce",
+  "key": "n-YI1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:17+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1966,
+    "total_tokens": 2041
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":12,\"c\":36,\"w\":\"稿件通过多步推理说明品种数与成交量无直接关系，且指出关键假设和反例，支持结论A。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "5bd99c42239a0a2be424cb8affc9977cbb2b59e4c7adee5ddc4bec661dfeb7d9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:55+00:00",
+  "finish": "stop",
+  "hash": "2a62437f4938d4e95480fbd170a6a28129ecbf6316aa2895c72ed88c67ebc60f",
+  "key": "n-XD2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:51+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1862,
+    "total_tokens": 1940
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的条件压力检验显示发行额增速升至10%时单只均值仍降约10.03%，新增有效判断；乙仅作指数换算。\"}\n",
+  "answer_sha": "fc7e373ffa028b0a524849815f00356038297cd6b6deaf225e0b9ccad9254973",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:13+00:00",
+  "finish": "completed",
+  "hash": "394d71f6bf3f78445db67ac9a3fe906c72f8a882398c2d015a1d241294f6c64e",
+  "key": "XF2-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:05+00:00",
+  "usage": {}
+}

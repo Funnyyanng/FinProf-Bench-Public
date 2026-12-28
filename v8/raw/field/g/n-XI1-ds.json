@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":20,\"c\":28,\"w\":\"结论依赖于标猪价格稳定的前提，但现有数据无法验证该前提，存在替代解释可能推翻结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "fe240a6552904e98c9b57175520f53c319c17f3b30bce8d59ccb7480a3815651",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:01+00:00",
+  "finish": "stop",
+  "hash": "3b61a33eb66e6d487423101a353561ecc6c0f410bc3db4357c612ef4c362e791",
+  "key": "n-XI1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:59+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 2048,
+    "total_tokens": 2125
+  }
+}

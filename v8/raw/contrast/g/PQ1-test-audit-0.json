@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出实际公告时间下单的检验方法，可改变行动判断。\"}\n```",
+  "answer_sha": "3b4cbfb0e562415a498b7651f6382175194e4067312f705cb75279a749c6418c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:23+00:00",
+  "finish": "stop",
+  "hash": "4344403f66f9fc96f2310a8c29d5db6fbd02ba83a15f63a58f19380b4e80d117",
+  "key": "PQ1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:21+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 662,
+    "total_tokens": 694
+  }
+}

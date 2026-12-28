@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出复核折扣政策而非留存方案，给出可改变行动的检验条件。\"}",
+  "answer_sha": "4b67cdee8d592ea1c15043440a9a12353cd9887c122f1bec2c1fd24c7509bef0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:04+00:00",
+  "finish": "stop",
+  "hash": "62fcb7b117ea6fbf73d3495bff0703fc18bef409cb8746111ef54c4546e61961",
+  "key": "ZC1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:03+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 626,
+    "total_tokens": 656
+  }
+}

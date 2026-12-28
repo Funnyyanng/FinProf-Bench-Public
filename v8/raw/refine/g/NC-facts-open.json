@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"缺少本季冲回贡献数值\"}\n```",
+  "answer_sha": "41035bd992f9a8a7c899d718e1bb6849a324c6071b254c68d183a996972b0a0a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:47+00:00",
+  "finish": "stop",
+  "hash": "08c25b43746c913928701ba901f2defdb8a11c334d4418fb1125a112e4d5ba29",
+  "key": "NC-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:47+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 319,
+    "total_tokens": 339
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"提率变化会改变名义保证金率，失去抵扣资格不改变。\"}\n```",
+  "answer_sha": "7ace03f0debbccc16151f85eb4dffb7cda917908b64338a1c44f6730b2786318",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:14+00:00",
+  "finish": "stop",
+  "hash": "0adb5900b23e9a294201608b7b8769682c4c4b0f779f3888ccd6fca5c154c60e",
+  "key": "WD-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:12+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 530,
+    "total_tokens": 563
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":10,\"b\":22,\"c\":36,\"w\":\"非经常性损益的同比增量可能超过0.28亿元，从而完全覆盖扣非利润的下降\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "ccc533b631de5346f89208daec8fd6520f027dee016a8bf4859fa3de553d5e89",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:52+00:00",
+  "finish": "stop",
+  "hash": "084565b3f1c5bc8f2af3b63e402851200f665e7e73fac9041251dfec180d7d20",
+  "key": "n-YC3-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:49+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1947,
+    "total_tokens": 2025
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出备选样本与监测样本权重差异，提出需核实原权重，更具分析深度与可信度。\"}",
+  "answer_sha": "20733ea41f43306ff93bb97a471bd714866d7b342c5c378c188c8c994f78b8f0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:58+00:00",
+  "finish": "stop",
+  "hash": "dc0c3137504e5686a887f60dae5349cdc0cb2229dc756464496482b6f697198d",
+  "key": "NM-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:56+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 475,
+    "total_tokens": 511
+  }
+}

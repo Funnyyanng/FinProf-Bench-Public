@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.5,\"v\":1.5,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径均未改变净超额指标，未达到题设界限。\"}",
+  "answer_sha": "52f61f1786e24c2c81a15b5d0014bfcf980009a48e6512b0ab67f5f1ac718628",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:58+00:00",
+  "finish": "stop",
+  "hash": "e2e139e8e94f3157eb2e53c0773de78d50661a15c7deb77e692ac6f79297c1dd",
+  "key": "HQ-west-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 470,
+    "total_tokens": 509
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":16,\"c\":18,\"w\":\"算术超额收益计算明确，但未考虑分红等因素可能影响绝对收益\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "cd033ebe453a04c42ff76bf1644382c3a1edb2d433159ec0915308aa124b59d5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:58+00:00",
+  "finish": "stop",
+  "hash": "a8f93e091d1cfbcffc071552062a43f2a632b1991e6c69b2a7164d726e504f62",
+  "key": "n-XI2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:56+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1755,
+    "total_tokens": 1826
+  }
+}

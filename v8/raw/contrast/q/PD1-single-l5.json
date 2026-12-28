@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算补款缺口并提出应对措施，但未明确区分头寸与现金流，也未说明基差变化对套保效果的具体影响。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "599d7388e0557e7759553a7b5faaf97ab776e7867036e338470cb4e3b21fde19",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:24+00:00",
+  "finish": "stop",
+  "hash": "0e6500ac60574934c57baf3c922da31ec7f15c12739fcf75e8db8aab0c0cccfb",
+  "key": "PD1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:20+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 968,
+    "total_tokens": 1051
+  }
+}

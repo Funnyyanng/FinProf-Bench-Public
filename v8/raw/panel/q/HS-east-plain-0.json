@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出股票冲击与组合代理值的非线性关系，更贴近题设定义的严格高于15%的条件。\"}",
+  "answer_sha": "a769a6f65770008ee7d0c9e5062e26167d38aaf92f57d01fc979c1b66d6fd8b6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:46+00:00",
+  "finish": "stop",
+  "hash": "c354291f4bd0f3d0958ac42016eda6a767df723a036345e101212b38e74f5573",
+  "key": "HS-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:21:45+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 483,
+    "total_tokens": 524
+  }
+}

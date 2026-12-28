@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提供基于假设的压力检验，揭示支数增长与实缴金额可能相反，补充团队现有分析，更具实质判断力。\"}",
+  "answer_sha": "c2498fa1b96fb9653689dd9a6e37c4f4adf8190b2e9d164f9bd425d4b3e77ebb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:35+00:00",
+  "finish": "stop",
+  "hash": "55c8367b30332eb39518da25830ea22f2b5a9cc223602dc468f147bc9619cb95",
+  "key": "YV1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:33+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 589,
+    "total_tokens": 629
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出多维变化与持续评估机制，提供更深入的风险管理分析，而甲仅描述补款与处置操作。\"}",
+  "answer_sha": "0d629aab5fbdcef04abd8f66f76cd1f5791997acbad55b229264e9db6c9cd547",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:05+00:00",
+  "finish": "stop",
+  "hash": "8c1623eaa2e3a9411d1a50b08e4dc06a55898e571568f47b6732e4222c82726f",
+  "key": "PD1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:02+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 651,
+    "total_tokens": 690
+  }
+}

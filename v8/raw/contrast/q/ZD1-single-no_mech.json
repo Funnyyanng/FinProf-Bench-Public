@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过计算现货与期货损益，明确指出套保量不足导致亏损，但未提供反证或后续核查依据。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "385d08fa60cc411910505c231d4b93da2089e4cec85b8d3f61569a3acd289bac",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:09+00:00",
+  "finish": "stop",
+  "hash": "a19024786b30e4c14c712f587d7f174ce0919d266be82bacffc0f722d6f5b97b",
+  "key": "ZD1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:05+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 950,
+    "total_tokens": 1028
+  }
+}

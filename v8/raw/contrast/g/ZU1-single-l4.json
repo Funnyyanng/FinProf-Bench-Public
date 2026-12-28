@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算推导出净赎回额，并指出净值上涨可能掩盖份额流出，同时通过假设检验说明投资净收益对净申购的影响.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "53381e7a2f7475859a00febf5de923849c4679d18a4737bc93b53ba371d98128",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:22+00:00",
+  "finish": "stop",
+  "hash": "f3a2ed2e9efea2410b39ea18fd7d2040750706c7653b996c57a925172e6078d0",
+  "key": "ZU1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:20+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 837,
+    "total_tokens": 923
+  }
+}

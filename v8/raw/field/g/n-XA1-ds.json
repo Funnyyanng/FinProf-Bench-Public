@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":10,\"c\":19,\"w\":\"计算依据明确，但未考虑多层股权等复杂情况\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "a6b470f8b7e2c0484d69218b06c58c0cb2907def08bf9ca615d6705213443ca2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:31+00:00",
+  "finish": "stop",
+  "hash": "5cff1466d68e5914a3f8a6bb16b83c9fe065de8ddc0c76115fe5a905e984be3d",
+  "key": "n-XA1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:29+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 1852,
+    "total_tokens": 1919
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出剔除最高值后均值转负，揭示潜在偏差，更符合专业核对点要求。\"}",
+  "answer_sha": "bb6e5c83551085fb48d57734a5eb921df38dca3d8ca132dc1e0b0710886a860c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:23+00:00",
+  "finish": "stop",
+  "hash": "31a37b9c91ab0bc92fb2e24231cdf79e9bb584044f3e6ab022d52f567d70f37a",
+  "key": "ZQ1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:21+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 597,
+    "total_tokens": 633
+  }
+}

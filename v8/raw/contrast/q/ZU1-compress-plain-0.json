@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出净赎回3亿元，而甲未清晰说明计算逻辑，导致结论可信度较低。\"}",
+  "answer_sha": "cf62e1a521a46d8990d27bf2549b42072d4da0eba21338e9a12d7f2d56db1fe8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:22+00:00",
+  "finish": "stop",
+  "hash": "7c678b7821e0bca548a3ef12a6479e7a870e7050565c6eb6b57f39f6dd79e18e",
+  "key": "ZU1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:20+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 610,
+    "total_tokens": 644
+  }
+}

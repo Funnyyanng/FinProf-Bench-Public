@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更强调新方案复测条件对入池决策的价值\"}",
+  "answer_sha": "11a99dbdb00a38de6e6151a0889abe0d9352e1165c1e2fe0deb99448fb72a8a3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:04+00:00",
+  "finish": "stop",
+  "hash": "748ea08297d90a3013eda90df33800a56ef231db85b8e6801e1e9eb937a45e07",
+  "key": "PS1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:02+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 647,
+    "total_tokens": 673
+  }
+}

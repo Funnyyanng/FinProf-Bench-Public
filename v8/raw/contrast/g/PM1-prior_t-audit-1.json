@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出触发观察后实时均值回升至界限以上才移出名单，乙未说明此条件\"}\n```",
+  "answer_sha": "70dcac306b4ebcb8ab906c03882d09f27a5fdf7f33f07d923ebd6f5e84846a3a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:14+00:00",
+  "finish": "stop",
+  "hash": "64852339ed72be6a0b12f51633e6fac17090eae909641654f243b495f0c6fbf1",
+  "key": "PM1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:13+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 540,
+    "total_tokens": 578
+  }
+}

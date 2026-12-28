@@ -1,0 +1,1372 @@
+{
+  "docs": [
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R1",
+      "page": 4,
+      "page_sha256": "e23704ac74aeb1b6f980cc9bb79000f5e314effb7b5e5f91a88b806b4c3e0411",
+      "pages": 43,
+      "sha256": "6ba446ff09f33a83d96e65bc405a8528674a38ec2a698da56554282d003ab70c"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R2",
+      "page": 7,
+      "page_sha256": "f8bb85d02424202bf69d926cad453647c2d88257a4f39b523cfdabd1a8f30d51",
+      "pages": 43,
+      "sha256": "24963dd7a4e6a01e972c9cf25d3b463a32cf1aeefb25ac99cd39089689c3a076"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R3",
+      "page": 6,
+      "page_sha256": "4a84420ebce710496aaf9362f023f19838d9d8c70127103e9a47e0d30ab579ff",
+      "pages": 21,
+      "sha256": "7d2810a7c19989e8c46677e8614eed74972d7235824ab7a8d9adc97f1e6d4b98"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R4",
+      "page": 7,
+      "page_sha256": "99ab47525771444606b4551b87e893e37797f04c01f92d5c7380ec1216fb3fbe",
+      "pages": 36,
+      "sha256": "72864d5ad6fc8ae537488f9ea8ddb69070cb0e33de79087d3bc13f1a02f03861"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R5",
+      "page": 1,
+      "page_sha256": "c6fd79c9bf6cb1e481c8c89e6f291093588e4cece1a4aa9381aadda5cae25974",
+      "pages": 5,
+      "sha256": "d0b95a28d7e3795c70421aae3e64431e9acbe62f84ddec982f4d734a6eec5b46"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R6",
+      "page": 1,
+      "page_sha256": "8a05b507bb79d60ee8352272f92ea25165d736cc6296f83f440015821195ad1e",
+      "pages": 5,
+      "sha256": "4de8cb1efefc0ff57a3bbb61174e3ec3326a0e9b521b6c5a319d1fca1a0f1627"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [],
+      "id": "R7",
+      "page": 2,
+      "page_sha256": "5013f76e1f7358bbc5ed00baae6b088c151f2cf60ea45afd8d82d983ab05f583",
+      "pages": 4,
+      "sha256": "11258b5f3c080ac6a34367a21dc16025f559e10248ee09c21316220e05a80c88"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "-2.29",
+        "0.82",
+        "3.08",
+        "13.57"
+      ],
+      "id": "XC1",
+      "page": 1,
+      "page_sha256": "9d1320e8a6dbaebab1c3b8b2c59c190d2728fcedecf9e3abb85ca874a93793bc",
+      "pages": 4,
+      "sha256": "3ea9d2bce4c715cde5c38539e3627108afd1ffb6b9dd05c9b8003544dcfcd695"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "-0.26",
+        "0.52",
+        "0.99",
+        "28.19"
+      ],
+      "id": "XC2",
+      "page": 1,
+      "page_sha256": "fc25043dc9067fd46554b6f231ca79db4760d722ef4ce984c2b5c8f5f0fe9933",
+      "pages": 21,
+      "sha256": "1ba27b39bb16f610ac36788038fb678c524261c74f5206c3b2847f2db8a37fe8"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "69.0%",
+        "68.9%",
+        "76.3%"
+      ],
+      "id": "XC3",
+      "page": 1,
+      "page_sha256": "7424a0d159b903e0c71386b590c5185527f8dc72b4a0429ff24ab785147989bb",
+      "pages": 36,
+      "sha256": "c5f70534f2293774246334faa6440e34328780f0c56da6f4c47106d8f148ea81"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.16",
+        "4.66",
+        "0.75",
+        "3.18"
+      ],
+      "id": "XC4",
+      "page": 2,
+      "page_sha256": "1a3f7ae7a752ca83cae7498817555117bcf9d1b542c9f5185972a140b026d005",
+      "pages": 32,
+      "sha256": "de4d921d6e5347df5d8a3729da3436ae4caf037dd2f67982eff67396b4b61288"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "175kg",
+        "200kg",
+        "0.61",
+        "0.94",
+        "-0.06",
+        "-0.12"
+      ],
+      "id": "XI1",
+      "page": 1,
+      "page_sha256": "180024b1eb3de8f444685f615cddf8084f94c521edd68f55a0a96959312725f6",
+      "pages": 41,
+      "sha256": "f3a76a9220d8997657910cda6fac59c057e7975a0c52a322331df02b2740e050"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2.21%",
+        "0.31%",
+        "0.40%",
+        "0.97%",
+        "2.20%"
+      ],
+      "id": "XI2",
+      "page": 1,
+      "page_sha256": "f9b188ded5969b1f7aa07f18e066edbb3cfa04d48d6c332c6a1e263058c677ae",
+      "pages": 15,
+      "sha256": "75e3da56887ae814c3381d7d2a408ecdfaee1a8d9c7fcd41a2f1a420ec5a5296"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "4.53%",
+        "4.93%",
+        "1.71%"
+      ],
+      "id": "XI3",
+      "page": 1,
+      "page_sha256": "7a4058a2c8c5bc511660d2f937063f3f2c79f81e30be388ac573d4040e70fb4a",
+      "pages": 28,
+      "sha256": "34103b9fde3710fc522f3090a58567d1677eacbfd0c5bf31f22dfa9c776906a6"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "-162.92",
+        "11.34",
+        "2.42"
+      ],
+      "id": "XI4",
+      "page": 1,
+      "page_sha256": "8de9e41d38537dbbfed158e0666fc7acf4172fffa5ebb6bc188c9d9207783ef5",
+      "pages": 17,
+      "sha256": "00c2fb264a9ff881f9015389a5b9c6070dcb9e35d17a8b3c62eccca68f6e2e58"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "50.16%",
+        "49.95%",
+        "0.01",
+        "50.21%"
+      ],
+      "id": "XM1",
+      "page": 1,
+      "page_sha256": "191ddb6c23a8b99da6ce78e8645b095379bc9560325f5adb021b9722db4c5335",
+      "pages": 14,
+      "sha256": "891f94941855d45b573d29c465c656d8fee15650b6c020fe9e735d0eaf39449a"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "6.79%",
+        "4.55%",
+        "-0.710",
+        "0.118",
+        "0.494"
+      ],
+      "id": "XM2",
+      "page": 1,
+      "page_sha256": "62e36ba71cfe737e2bb71fe3ae5fe3e2e2d151a4ba63ae6a894f88ab888645a8",
+      "pages": 12,
+      "sha256": "7d4621ef69b3bbc978fd735fa7beae8bc0c44fe127ed4d6841e65dc1a0c940fc"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.503%",
+        "63.31"
+      ],
+      "id": "XM3",
+      "page": 1,
+      "page_sha256": "a88e4606771c937f0041346b3e4aa9dac34e6d54cba1d1b3b19c023d86c5f93d",
+      "pages": 15,
+      "sha256": "cb0e105cbbc80a827ce29bbd61fa3978f7684eb536499d2bc9af08f590d4fc2c"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "收益率曲线",
+        "政策",
+        "经济"
+      ],
+      "id": "XM4",
+      "page": 1,
+      "page_sha256": "c47dc6e086a0de52ae396cbc2b839c1a7646716f8145516799cf14b9de4faba2",
+      "pages": 9,
+      "sha256": "74e107b094e566dbbf9e029db39cbf03d8512db871bcfba8bfad4330a97df2c9"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2.45%",
+        "4bp",
+        "2.61%",
+        "2.55%"
+      ],
+      "id": "XF1",
+      "page": 10,
+      "page_sha256": "b56a1819ef005e877a0bd463cedb0050f47dd9753eaf938aa524612740787bd7",
+      "pages": 35,
+      "sha256": "86c12b50bcb91e28e80e18d26a9c38fe399e4d3f43e0c5e91e7bb20ac53c7e0d"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "22.26%",
+        "2.93%",
+        "1144.19",
+        "1.35BP"
+      ],
+      "id": "XF2",
+      "page": 4,
+      "page_sha256": "d5465f758e007e703c4ee36e19723b59339c6d50f0a8fb0a7657c699a8c68bad",
+      "pages": 8,
+      "sha256": "9dc40008a91197230a65e2992776699ee7b1cac5d7d9a28a458c1df54831362e"
+    },
+    {
+      "C_anchors": [
+        "1.4%",
+        "1.8%",
+        "1.55%"
+      ],
+      "anchors": [
+        "1.4%",
+        "1.8%",
+        "1.55%"
+      ],
+      "id": "XF3",
+      "page": 1,
+      "page_sha256": "d512473bdc2b14af36749f4bbef3ce87ccadc71730e0c355390084746f85aba3",
+      "pages": 10,
+      "sha256": "b12acbaef6590208741d6500aaa55971653e115c62662bb06f8dba5eab908b15"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "72%",
+        "1.8%"
+      ],
+      "id": "XF4",
+      "page": 1,
+      "page_sha256": "a0cdd05b393cda002de2e3b674f45463020faa426e01813ee738f78f064bf0c6",
+      "pages": 8,
+      "sha256": "78153fd8e136320e8483b7832470f817d114be26a725c4c8f5d3d5820a36f592"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "3.08%",
+        "6.37%",
+        "8.13%"
+      ],
+      "id": "XS1",
+      "page": 1,
+      "page_sha256": "934e5b167ea1dfce0834d1eba8d7eb02a8e6aa93c31ba9eb6138e41f1905599e",
+      "pages": 12,
+      "sha256": "a1349f31816e2f4ae87c2e5e73d443c4acf773f0c544a6f8cc129bad6b530222"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.83",
+        "0.00",
+        "1.35",
+        "-0.71"
+      ],
+      "id": "XS2",
+      "page": 1,
+      "page_sha256": "7ecf0eac402f15788addace477400fcc90a19bc0d4171af87ac714b3e70e8486",
+      "pages": 5,
+      "sha256": "64875fce2313c28bae75e0aaf5b333e8507694d994522878ba6c8b50f50e7fb1"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "3.2%",
+        "5.1%",
+        "13.9%"
+      ],
+      "id": "XS3",
+      "page": 1,
+      "page_sha256": "4ede8566d268ffeb228a37cb56ab78bb5193783913404e6126fbeef9ce6890b7",
+      "pages": 22,
+      "sha256": "98ba2878ba26a4b969efc37c557381eac663802ee5850a94ffe766b97f3499ac"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "基本面",
+        "政策",
+        "海外"
+      ],
+      "id": "XS4",
+      "page": 1,
+      "page_sha256": "30aea0bc86e511fc9f08667fce27b67cc5f38f3956d7ece40963003ac152f149",
+      "pages": 13,
+      "sha256": "40332deac51cc70327e1263e4385dd77fe7e8c164094c4f3a1451ea20f5f33ed"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "10494.64",
+        "5944",
+        "5654.00",
+        "14.7%",
+        "31.9%"
+      ],
+      "id": "XV1",
+      "page": 2,
+      "page_sha256": "2d2ab11c325771fd83a4caf201a06add99767fe2b468c61ac56a04a4a90209bf",
+      "pages": 17,
+      "sha256": "09c08de2396fc87af5c9392fca7a780d6419b640caa156db00326c2e8bde800f"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "5039",
+        "26.6%",
+        "1.65",
+        "14.1%"
+      ],
+      "id": "XV2",
+      "page": 2,
+      "page_sha256": "3ef9b90d799bc03106ffa99eadb56b0a259bf1f4a6a833204319422a7a20f6be",
+      "pages": 11,
+      "sha256": "4f50c05b30dfee6257a1552ff30c14118e5ac9713ca3f4703d65fc76ca57e84d"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "5590.69",
+        "2568",
+        "2344.25",
+        "1182"
+      ],
+      "id": "XV3",
+      "page": 2,
+      "page_sha256": "e20cd02a58829c00da790c31ceea1772a323fb8eacb27825ba0805d6e7d1416b",
+      "pages": 19,
+      "sha256": "1366a13ab4a418b2d4826e99cf009a24c7cc2458cd01e24ac5abbbfd10d37e62"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "3981",
+        "43.0%",
+        "14449.29",
+        "20.8%"
+      ],
+      "id": "XV4",
+      "page": 2,
+      "page_sha256": "4d3f40566620749072d649b38c006a21de14a5f158f22b770af6e5fd08a2bc75",
+      "pages": 11,
+      "sha256": "97a8d2976fd9dcad2e115592432fec5d22ff0fa7a1c14dc833d1efaa0c8b7059"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "-320",
+        "-410",
+        "41",
+        "-212",
+        "-193"
+      ],
+      "id": "XU1",
+      "page": 1,
+      "page_sha256": "59bab1c008a0ca5e5a5d38e742b71effdccf8030307a57829bd5c5b29f049cc9",
+      "pages": 11,
+      "sha256": "6eabaa61f0b46785121098b88ce511aa3f316b891eff2fd94caf9e9dba9f5925"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "4536",
+        "2572",
+        "52",
+        "43"
+      ],
+      "id": "XU2",
+      "page": 1,
+      "page_sha256": "12e6d2ac3ec888ddb6e02747e2c9271c7fd1ca1c18e458f1ce16540772fb885a",
+      "pages": 12,
+      "sha256": "d2ecec59a15932e0b8253cb00d50b6229cc4cee2977279fd4dfc1c345f167c3a"
+    },
+    {
+      "C_anchors": [
+        "6.03%",
+        "4.51%",
+        "2.85%",
+        "2.39%"
+      ],
+      "anchors": [
+        "2.85%",
+        "2.39%"
+      ],
+      "id": "XU3",
+      "page": 3,
+      "page_sha256": "414b7d513d1ac19ed4db4d315de74fe18ce506b040d6337234f7c989a33ad135",
+      "pages": 25,
+      "sha256": "7fdef2651ca768c6c9799ccb7317c1002ca3a79b990e84ee9351a7885b4d463d"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "8.03",
+        "7.12",
+        "6.70"
+      ],
+      "id": "XU4",
+      "page": 1,
+      "page_sha256": "33a40d0d4f11e09ba93e2f5176dfed4f5e17d8621d7616a4325d6604fdbc6311",
+      "pages": 29,
+      "sha256": "70ada0ab51173d9a0be29ddfe14422d62d48bb1fec32c1a7bfdae9de038301fe"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "700张",
+        "700万张",
+        "72万张",
+        "137万张",
+        "216万张",
+        "193万张"
+      ],
+      "id": "XD1",
+      "page": 1,
+      "page_sha256": "df2595eb44df42ebf5c800fc4e24b931823acba2d3b1d4d8eb8d3311121be7a2",
+      "pages": 12,
+      "sha256": "ff6857d499f03fa84627aab23b2ff6f675ca1ea1e99058a5add8e9ae05f35990"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "53个",
+        "61个",
+        "8个"
+      ],
+      "id": "XD2",
+      "page": 1,
+      "page_sha256": "42a42801e407663160966a203e882bc08fd6ef8a555e21e7e605a8a75762933d",
+      "pages": 37,
+      "sha256": "b8bbae6750054b7907aa896c1b32b9f02ba497d9a3dcf756cf3475ccaeea41a2"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "换月",
+        "持仓量",
+        "隐含波动率"
+      ],
+      "id": "XD3",
+      "page": 3,
+      "page_sha256": "0d24203fc215c1ce6493ed5910eea6d58c0c870e75182376634777f750f53bb8",
+      "pages": 38,
+      "sha256": "9e8e9e7e5d3a93aa650936d4f27f82970d4c32fbff0a8e5f152ce50715732b10"
+    },
+    {
+      "C_anchors": [
+        "2355",
+        "45",
+        "2384",
+        "42"
+      ],
+      "anchors": [
+        "2605",
+        "2384",
+        "42元",
+        "1.8%"
+      ],
+      "id": "XD4",
+      "page": 11,
+      "page_sha256": "729cf4d401891c2cf22ecbfdd92666ea1b21e8dc40e0d74f7a4e57f766697368",
+      "pages": 50,
+      "sha256": "f13987488d38eae3a9e78f0f8a65f981ac82181b9aec195f3cc51452c914bb02"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "39次",
+        "32次",
+        "25.82%",
+        "28.19%",
+        "1.56"
+      ],
+      "id": "XQ1",
+      "page": 1,
+      "page_sha256": "55fd677481f8dc4273b07c8ef40904eda94abef7d294c5f1245bf082580d55b4",
+      "pages": 27,
+      "sha256": "345972ed64e6682d8edafb94c0c540bb60ce407ee00552310acf424a39031d9a"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "-9.67%",
+        "-4.35%",
+        "39.69%",
+        "22.27%"
+      ],
+      "id": "XQ2",
+      "page": 1,
+      "page_sha256": "3a66870a711542542d284e5188e240cb338c104c4b59de3fd2bf6431bf838547",
+      "pages": 26,
+      "sha256": "aff14a5fc005b6169e9b1b09c4c8364fff8c92122f87dac62286c21f8a642bd6"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "35.4%",
+        "18.6%",
+        "21.4%"
+      ],
+      "id": "XQ3",
+      "page": 1,
+      "page_sha256": "67bd9fa619aba72bea8e0c5f409650dc2fbbdab1af113673cdaeb63d6e977a04",
+      "pages": 18,
+      "sha256": "bd253f94f45204a71ca5e6150b38a6e159c99df301ab568e99291b1a178e888f"
+    },
+    {
+      "C_anchors": [
+        "发布滞后",
+        "数据修正",
+        "前向偏差"
+      ],
+      "anchors": [
+        "发布滞后",
+        "数据修正",
+        "前向偏差"
+      ],
+      "id": "XQ4",
+      "page": 1,
+      "page_sha256": "ed850b94e85d33106c026974a9c4990b6a3426ff53e14a518db6028ba89c8f82",
+      "pages": 11,
+      "sha256": "db3b24df1c0f9ce9ae63bb91602eaf11a195c7df34a90a0eeac672b760c6e7c2"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "85%",
+        "70%",
+        "1.9亿",
+        "1.33亿"
+      ],
+      "id": "XA1",
+      "page": 1,
+      "page_sha256": "00a2a00f5ed000c5b0deb16f37943cc7394d37490171ac6102206ed1af4483eb",
+      "pages": 4,
+      "sha256": "ce1a3e94d8e7b3191bff2a2da4479138c5762287f82fd3a22922ca022882871f"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "17.15",
+        "11.01",
+        "2.90",
+        "3.24"
+      ],
+      "id": "XA2",
+      "page": 1,
+      "page_sha256": "aebded7aeefd85363b170a8fdc5beb2df63b9112993b319da015f1648c9d8019",
+      "pages": 5,
+      "sha256": "20eeacdba53c772eca799c29623632bdaadb5783e834658187c4e7071a994453"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "56起",
+        "1590.83"
+      ],
+      "id": "XA3",
+      "page": 1,
+      "page_sha256": "37c7dd63301f6f1adec9ab2d68fe1153670fe9e1dddc73743df0b1d0c1d5a78e",
+      "pages": 9,
+      "sha256": "e5a8f662e3dd43b06722f29faee2323380284ef7a326b89a6f851a0b1d5cd79e"
+    },
+    {
+      "C_anchors": [
+        "57.8%",
+        "19.1pct"
+      ],
+      "anchors": [
+        "57.8%",
+        "19.1pct"
+      ],
+      "id": "XA4",
+      "page": 1,
+      "page_sha256": "a090d5c28ce3b01a1e0dbd895b76469a609c0e5018abf4204a38a193c1c7f350",
+      "pages": 44,
+      "sha256": "58c5021de01c26713556b3095d545619f86bbb506ac2665468c0de8f11ac1699"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1309.04",
+        "1284.54",
+        "398.10",
+        "390.64"
+      ],
+      "id": "E001",
+      "page": 1,
+      "page_sha256": "a4556b725ff17b92449a6d042cef90c14e630eead7a27334c1d229b9f5298fa0",
+      "pages": 4,
+      "sha256": "159472c57d4a3b6b5430a425ecf58b899198910af0bc0c9f649fd90ff701f949"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2.97%",
+        "13.04%",
+        "未披露"
+      ],
+      "id": "E002",
+      "page": 1,
+      "page_sha256": "be108a6e9046bcbe827d43e3299e843ea4975aecccaa9746941fb084b0a1687a",
+      "pages": 6,
+      "sha256": "d8ed5eb1ea94a91328f517aafe4fc906f241dd23cc335473e25bdf5771e90074"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "673.97",
+        "11.38%",
+        "15.49"
+      ],
+      "id": "E003",
+      "page": 1,
+      "page_sha256": "3bf5ffbff479c8d223985789c57cfa08d4c453100a76f94900356046a091b704",
+      "pages": 5,
+      "sha256": "47719088970376cf8373a1bdf47e41569794371b79c451e4fd43d461d982139f"
+    },
+    {
+      "C_anchors": [
+        "29.21",
+        "2.96",
+        "14.68",
+        "1.56"
+      ],
+      "anchors": [
+        "6.14",
+        "6.69",
+        "3.47"
+      ],
+      "id": "E004",
+      "page": 1,
+      "page_sha256": "bbdb6a19994a0233011d71223c336c3ad288fa84a285d4cd2b6eb9affffcf239",
+      "pages": 5,
+      "sha256": "7f466aabceeb52265f755f5ce5e37d318a277a5fd1a9ad4914b26b917e80273f"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "7.9",
+        "28.1%",
+        "22.9%"
+      ],
+      "id": "E006",
+      "page": 1,
+      "page_sha256": "8cb8e6f375ee3dc2c02f9f5b234af5044fa3c3fd4a722970cedd8fae2492795b",
+      "pages": 6,
+      "sha256": "0455f52eb3a342cc14dab0df47721af843e31a73df154316374257e3e2ba5435"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "9.30",
+        "6.44%",
+        "2.35",
+        "8.03%",
+        "2.07",
+        "3.22%"
+      ],
+      "id": "E007",
+      "page": 1,
+      "page_sha256": "151eb6e956c470d44f9445c143931661d292d5dbbe779ab3d8fee11dc370ef98",
+      "pages": 4,
+      "sha256": "3525d5b430335577c28302163df20e37d11988689d687a726bf12a367dbb50e8"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "20.6252",
+        "7.73",
+        "24.08"
+      ],
+      "id": "E008",
+      "page": 1,
+      "page_sha256": "1a09222cce8c5204c9d8f103783a0aec32450247cb9d22a9ef875073a0d09af9",
+      "pages": 4,
+      "sha256": "419fe1832dfcb27483c8c1bf422a0de0fd0a68351be74abc0bf455b1d57fcf11"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "115.97",
+        "46.86%",
+        "5.32"
+      ],
+      "id": "E009",
+      "page": 1,
+      "page_sha256": "a01d8f01bfe68328ea23dd46e9e4ce81df66600afff61502c4119b128be51216",
+      "pages": 4,
+      "sha256": "623b0969bd40588efc1ea582e4d0649816b93c12d946c867017e454051773fbc"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "21.98",
+        "18.20",
+        "23.15"
+      ],
+      "id": "E010",
+      "page": 1,
+      "page_sha256": "676c705b964f263d462b9e6ab8a358eabae6c89e400317cfd68ae541328e7c9e",
+      "pages": 3,
+      "sha256": "faa657510050c88ca0aff8b9a74ee3873eb95936eab0c4bae918fee44e56869b"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "7.97",
+        "34.45%",
+        "1.45"
+      ],
+      "id": "E011",
+      "page": 1,
+      "page_sha256": "c33492bff11178eb41b946790c665e59b2cfefbdfa2afc418037d35148108e85",
+      "pages": 3,
+      "sha256": "8064f03c1bf489607b7eb0ff05cf3d2cde6db2abb1de739e656a68bae93dbec8"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "7.94",
+        "9.58",
+        "6.14"
+      ],
+      "id": "E012",
+      "page": 1,
+      "page_sha256": "b6fbca8e99127e0bb2092b667ceb970fb6da4d0cc315a0a8288a944780a5ca11",
+      "pages": 4,
+      "sha256": "bf7b3b031632d6f0b5f004a6fea4ee3ee00c446f7b13cc205083bef7544bb2f2"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "21.00",
+        "21.64",
+        "9.50"
+      ],
+      "id": "E013",
+      "page": 1,
+      "page_sha256": "c0a20eea2afad3a550f34664fccb947963b91ba7c2dbdb3c2875fd72624cf847",
+      "pages": 7,
+      "sha256": "1a5bdebd7e571458fed515f9aa75a0d4d3f126c7b7a5806d5167064f5c7ed093"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "19.8",
+        "17.6",
+        "23.55"
+      ],
+      "id": "E014",
+      "page": 1,
+      "page_sha256": "1818bd7764c8448720ba97f3d3c82d6491a2198c813364eb750b7fcc51b5a30d",
+      "pages": 5,
+      "sha256": "26cdade762ae619485ab15bcdc5d18344c861ba84288703272c5041ed58119b0"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "12.60",
+        "16.23",
+        "16.2352"
+      ],
+      "id": "E015",
+      "page": 1,
+      "page_sha256": "3bb8c56e0d8c0dd216d19b385d888a3f399add960bb78eea68ab9ed353be3600",
+      "pages": 5,
+      "sha256": "6c67cb5000c35158c49ea9baafb514165fb36b0341ce604a7ca730c3ce999aa6"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "57.21",
+        "3.04",
+        "174.13"
+      ],
+      "id": "E016",
+      "page": 1,
+      "page_sha256": "14d488ed554df10b618591aba2bb2a25a75b1d4ed11cb4e00bdd02bbb6692ee0",
+      "pages": 4,
+      "sha256": "1bdb6474eada5fa99e5eedf799de1f3cccde31049156135f765a659d8510cab7"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "8.52",
+        "9.59",
+        "6.29"
+      ],
+      "id": "E017",
+      "page": 1,
+      "page_sha256": "0bbec4d3af2c64bfec1518036620311f6b4d63d440817935026f5209d5b0b532",
+      "pages": 4,
+      "sha256": "c16d03502d83614ca5606bbb19a53bb84c9ed156d312ef7873b56b6809b51840"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "9.7",
+        "6.9",
+        "25.6"
+      ],
+      "id": "E024",
+      "page": 1,
+      "page_sha256": "317bb6ed78481e704aa3b85afd96d32a4b9101e0faf19e0baa97d32dfb3cf072",
+      "pages": 9,
+      "sha256": "070df862419c6059cb737d042daf57802496df831dff9df8128abb30e1ae9165"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.1%",
+        "1.4%",
+        "0.9%"
+      ],
+      "id": "E027",
+      "page": 1,
+      "page_sha256": "6776867973fdbbfff92babfce93fbe007f4745313b5d729809e5dfb5a716aa24",
+      "pages": 12,
+      "sha256": "df392ae47c7b76562dfe54dfa17c814768bbfa65496e6240e4440d3a3da34284"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2.74%",
+        "3.77%",
+        "1.03"
+      ],
+      "id": "E028",
+      "page": 1,
+      "page_sha256": "eb964b0984519a11738540b7bf93c083d3f9937ed5a7e2a4aea95b6a33ba82f7",
+      "pages": 12,
+      "sha256": "0fb2bbd95c1edf811b35e8185863ada57c095a3113988cb9174746ebf3aca58b"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.9%",
+        "7.3%",
+        "3.3"
+      ],
+      "id": "E030",
+      "page": 1,
+      "page_sha256": "3f43f0a9a7ec5569b47e2b72f44dbf33b3324504aba45c7ea580c8d7713bcefa",
+      "pages": 7,
+      "sha256": "9b46f037d04fe80138270de5a90b5599e02343dd2cc94dba9a5943688d12eb50"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "14.12",
+        "14.08",
+        "12.6"
+      ],
+      "id": "E031",
+      "page": 2,
+      "page_sha256": "83e82e66232cf78d1b0148bec06fc9d360619c26c1a3c54283f7244948f5bcdb",
+      "pages": 14,
+      "sha256": "404f3d9b4dac42f33f497ede89007fb713411b3fe9c95fc55acd5b0779b2d3e8"
+    },
+    {
+      "C_anchors": [
+        "19.60%",
+        "25.06%"
+      ],
+      "anchors": [
+        "19.60%",
+        "25.06%",
+        "27.94%"
+      ],
+      "id": "E033",
+      "page": 2,
+      "page_sha256": "5e2cbb20b946eebe1892aa31b3ebc5236db58ed8638eab271bfebd2555d024d9",
+      "pages": 5,
+      "sha256": "200b4c1916200483efa60fd08ab85cd8e385399f0367a3e96f8c39f1649b52bf"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2.13%",
+        "0.35",
+        "3.92"
+      ],
+      "id": "E039",
+      "page": 1,
+      "page_sha256": "a737b7e29e80ca5ba2ab6a28ff73b6d145c5be4dcff30ee545dd264529a21af4",
+      "pages": 12,
+      "sha256": "0b560c5e81c40c97787f390e081e579baee2e8a5c764c7c07c9598057e0cd605"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "5.87",
+        "28.63%",
+        "2.83"
+      ],
+      "id": "E043",
+      "page": 1,
+      "page_sha256": "00792ef3644cae78c3230edfd4051814fed64b4339b99795af4106678e4651c5",
+      "pages": 5,
+      "sha256": "c717e2bf1891d79dc88a11b73097989a06b01daf671a0a73735ac8b399e4b066"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "14.828",
+        "595.7",
+        "30010.917"
+      ],
+      "id": "E063",
+      "page": 1,
+      "page_sha256": "26739a12baf32c270e0de88f7f590c81ed46116dd1de54d43d9ec7ecafc3d87c",
+      "pages": 4,
+      "sha256": "f263dfbe13c41c5aa45b6cdd9d7dbf44743fda62c1b27622aa7d4cc3c14660b6"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "0.84%",
+        "2.07",
+        "2.95"
+      ],
+      "id": "E066",
+      "page": 1,
+      "page_sha256": "a88339f6c9e64340380e7a0c5ce498d0f7731f70e39c26f2e66f746155bda1aa",
+      "pages": 16,
+      "sha256": "4598981d4ae36d4b6671fafafb88cd0df0c0d31792851171fe7af96dd457ba4c"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "0.5%",
+        "3.1%",
+        "23.9%"
+      ],
+      "id": "E077",
+      "page": 1,
+      "page_sha256": "e60dbf96746f22a7ccedf87cfd5de4ded8acf244ebe9afcc86cc069a2199a4dc",
+      "pages": 8,
+      "sha256": "37dd4e772b31298b4f9e083fc3522b56e019dd1989bde328d75946d403b20ae9"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "83.48%",
+        "62.18%",
+        "43.95%"
+      ],
+      "id": "E080",
+      "page": 1,
+      "page_sha256": "97a9fc69fa6f78481648dfd33df84399fc338dd0f4e8d8040874338639643f9d",
+      "pages": 23,
+      "sha256": "67c19da78778dc238a1b52ae88ab5e241c7038ca56966308581bb7e365852129"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "49.8%",
+        "0.4",
+        "51.0%",
+        "48.8%",
+        "48.2%",
+        "1.6"
+      ],
+      "id": "E083",
+      "page": 2,
+      "page_sha256": "ac4f7f92c224ecd66cc2710a59d7cd11a2576a0b397e2526f9b2c1f5b361274a",
+      "pages": 13,
+      "sha256": "a8aad18b27a88dabf4ff233080db78f89dffd603b53853b3ecada66a2bb1c7a4"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "4.23",
+        "17.0",
+        "3.69"
+      ],
+      "id": "E086",
+      "page": 1,
+      "page_sha256": "d86212d600836d6408c58f511178034dd133542d657f177d40d568e7af62eeb4",
+      "pages": 22,
+      "sha256": "08a75f2785117d0314c1cc9c13fd2fd68e948217eed12c5206323b05f59c8bb1"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "2025.9",
+        "2025.10",
+        "13.58"
+      ],
+      "id": "E088",
+      "page": 1,
+      "page_sha256": "801abb0adfa680a85c7d63e751c47958b0bdd23e8cd98311df023b5386348561",
+      "pages": 4,
+      "sha256": "af899b6ce36833ad49f0560fc358b60783dcd14b70161479e7d49612d9c092c8"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "5.0%",
+        "0.4",
+        "4.8%"
+      ],
+      "id": "E089",
+      "page": 1,
+      "page_sha256": "a550425f4235ef3d861c0b4b1a4c37ef71ba74771f6eb15da5723e1f8c7720fd",
+      "pages": 9,
+      "sha256": "45a75d9bbfc70abd2f033f329009e4a1b10e355a857ba8d4d7c3eb5b98a6277c"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "7.3",
+        "10.4",
+        "14.7"
+      ],
+      "id": "E090",
+      "page": 1,
+      "page_sha256": "13f3eadd04dfab78f6be63c90e0d17f98f06d83c1464a28eedcee327bc0c2e95",
+      "pages": 5,
+      "sha256": "f80871e14a910d15751ebe39444db7fe327cd79d43f0f28caba11be417336faf"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.1",
+        "50.6%",
+        "49.8%"
+      ],
+      "id": "E094",
+      "page": 3,
+      "page_sha256": "f1d6dc173e1ad63aa100c3affd3f402057f37972ff89957a97f8106c7bb635b5",
+      "pages": 7,
+      "sha256": "e1c0ec5618a050650551ea428ed0beb0d89185fe2995474295ff8d3b1cc04287"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "3258.70",
+        "8.30%",
+        "5.65%"
+      ],
+      "id": "E097",
+      "page": 1,
+      "page_sha256": "7dd749796dd041dffc860c6b6c3ec6f7291165ec96fd07d18ac3cb5aea1f2aee",
+      "pages": 6,
+      "sha256": "acf0c218b2ca3eddf7fefd5f0ea52b205e565b11aafe920ff2bf9fb9d4bbf0d7"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "5666.8",
+        "7.9%",
+        "3285.7"
+      ],
+      "id": "E098",
+      "page": 1,
+      "page_sha256": "5f53d80139ce98a38b443a98c873fe3bd2a47baae482eb7aeb30bd4152af350e",
+      "pages": 7,
+      "sha256": "a87e43764bb6769a9a0160dc3ededaf9274d373133f13cce6b8842847f9b91f3"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "49.3%",
+        "0.4",
+        "2.4%"
+      ],
+      "id": "E100",
+      "page": 1,
+      "page_sha256": "dd0c93f35200f381d4059326968ddd0c24f975293c9b996202c2f8df613fd0d9",
+      "pages": 16,
+      "sha256": "44cc25880f5211924d785d243128d2d5188dcf66b76144ce8a7bdffc202e40e9"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "0.5",
+        "1.7",
+        "7.3"
+      ],
+      "id": "E102",
+      "page": 1,
+      "page_sha256": "6aee76d49914f7f1a57a68ab297925736f4ecc17fc881b293827b17162e3c49e",
+      "pages": 9,
+      "sha256": "22cbd837a51f8724e21f753b2291eb29695a9834dd0e8d9a54852664a7d504f5"
+    },
+    {
+      "C_anchors": [
+        "5.2%",
+        "4.8%"
+      ],
+      "anchors": [
+        "5.2%",
+        "0.2",
+        "4.8%"
+      ],
+      "id": "E106",
+      "page": 1,
+      "page_sha256": "1158c244fda37738e2f74e47b6252fa93206524f8d0f7e34332fbff2daa4ebdf",
+      "pages": 7,
+      "sha256": "0f4959127d1440c9c1f5b23162a50dd343b1a3835991eb52d8d4d2758fec6fe0"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.18%",
+        "1.51%",
+        "1.98%"
+      ],
+      "id": "E120",
+      "page": 1,
+      "page_sha256": "62d9321974372cc0facf87681b1e8686dc6862382fbb6a8398fe3d160ab00cfc",
+      "pages": 5,
+      "sha256": "31a0c91e7f827492a1efd65c7bce71eabce06bed6d4caccb684f0b10452363c2"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "25.62",
+        "63.39",
+        "642.22"
+      ],
+      "id": "E121",
+      "page": 1,
+      "page_sha256": "2143a4c5a2b94d7ba5c1d6b1f2b2e71f8ed1008f9497c97146f87be48dd5339a",
+      "pages": 16,
+      "sha256": "cee8d79ed81ff09bd82a795df2b96c6f4e8d540918a53962ea493bbaec4da5f7"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "13.3%",
+        "3.0%",
+        "3.5%"
+      ],
+      "id": "E122",
+      "page": 1,
+      "page_sha256": "58c6b508921eee60f332f21360e858f865c5a132f0010474ddcf53dd4b6a6a00",
+      "pages": 10,
+      "sha256": "15404b2da8e82b9566101a394baa7ade26c23d7d148600de2c91ff5b2cf93ed6"
+    },
+    {
+      "C_anchors": [
+        "日经225",
+        "11.77%"
+      ],
+      "anchors": [
+        "11.77%",
+        "3.8%",
+        "4.8%"
+      ],
+      "id": "E124",
+      "page": 2,
+      "page_sha256": "46d82dcee86cdb6ff944b6906fee9c08c4c3ed1591e4ca966b1ca3e5caf90ed1",
+      "pages": 17,
+      "sha256": "de710ce747d438f93d16ab1fc02f1a21ebe8ed87f5bbe5f86d7789bb4f857add"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "11.705",
+        "534.558",
+        "582.373"
+      ],
+      "id": "E125",
+      "page": 2,
+      "page_sha256": "6db2fab9fe2240dd843c0b949940aa165e9bf2d95c93f02c607c8c8a2f7e0a8e",
+      "pages": 7,
+      "sha256": "00e4789c21892c81320ba61812850da8d8acb9b18b06db46cc934fb8452ccac5"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "8.58%",
+        "2.37%",
+        "4.55%",
+        "1.70%",
+        "3.88%"
+      ],
+      "id": "E126",
+      "page": 1,
+      "page_sha256": "624a636a1859a3094f4bd9447b5e88d3eeab8d614813c25191efe3c141099885",
+      "pages": 7,
+      "sha256": "4298d6e5089ae8904f84be2fa50a6cc2bfa3f4ae4a5c615bf4042b5d2425eba4"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "4.8%",
+        "0.6%",
+        "6.5%"
+      ],
+      "id": "E130",
+      "page": 1,
+      "page_sha256": "3a84587057b90776585984fdd6c6809ef8d3de12032c18ad5eb549190109105b",
+      "pages": 16,
+      "sha256": "ef2143870257ee5bc8d61e1e94cabbbbc2d0aaada2c7a8ce00312744bac6cef9"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "41.1",
+        "41.2",
+        "62.1"
+      ],
+      "id": "E132",
+      "page": 3,
+      "page_sha256": "00462dd4dab9505856671d94966ea404d4742de3e801dd2b2ea902af1beda97d",
+      "pages": 16,
+      "sha256": "a4be72104aee2b77e3b1920dea188f786a3c201afd1e84631ff490c4a5a8d4f4"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "17973",
+        "18.04%",
+        "3.24%",
+        "4.15%",
+        "3.46%"
+      ],
+      "id": "E134",
+      "page": 1,
+      "page_sha256": "2dcb0a78fa4003bbde5eabccdac72199a40b982d2992638496618b6c4f4f8918",
+      "pages": 7,
+      "sha256": "9c1daa045a47ca0b99c6553b88b79eae870fee03d5c100c222c3abd882a76ca2"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "0.2%",
+        "0.2",
+        "5.7%"
+      ],
+      "id": "E135",
+      "page": 1,
+      "page_sha256": "cdf2f2d9dd41d71cf833415fca00e7e4798961fc2edf0e2bbaccc61fad3aedf7",
+      "pages": 11,
+      "sha256": "df6579c604baa3785a96b6be8e5125588483e5fff03c549b4a12861fbb13736a"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1475",
+        "1254",
+        "1270",
+        "221",
+        "16%",
+        "18%"
+      ],
+      "id": "E137",
+      "page": 3,
+      "page_sha256": "49fafdddeaf946ae9bf17d7c73f5d5eb4e09cabe91d6bad3cb2a7bfe351fa0e9",
+      "pages": 17,
+      "sha256": "735df1565afdc3a71ba4b1f1936b764ce79eb304d855dcfb06dffb3cbce1cb59"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "1.45%",
+        "3.36%",
+        "2.58"
+      ],
+      "id": "E138",
+      "page": 1,
+      "page_sha256": "0f0e2a76845c6debd3fa4f2298acf96850304313081194e79f6a1260998cbeb0",
+      "pages": 3,
+      "sha256": "e01fe376c1dada30772429709fa343d489471e171a8ff03cde95d3b4e817bf38"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "60.00%",
+        "6018.88",
+        "187.97%"
+      ],
+      "id": "E143",
+      "page": 2,
+      "page_sha256": "69ca15c6d23e88e25ec866f2f6c2737003f98a1e2054f93888e7300593d79811",
+      "pages": 10,
+      "sha256": "b88f1c083a227cecb066790d32db278810eedf365d20d6c0c35b1746bb400665"
+    },
+    {
+      "C_anchors": [],
+      "anchors": [
+        "51.1",
+        "51.2",
+        "62.1"
+      ],
+      "id": "E145",
+      "page": 2,
+      "page_sha256": "901e6e6ae8c8157f4d3444b1828280472692c60c95da87b6660f607d3485927d",
+      "pages": 32,
+      "sha256": "10200fe546121ed98bbcbbd5f1015a060c3de3663247f57c2d773aca83ebc075"
+    },
+    {
+      "C_anchors": [
+        "147",
+        "92.63",
+        "262",
+        "108.11"
+      ],
+      "anchors": [
+        "147",
+        "92.63",
+        "262",
+        "108.11"
+      ],
+      "id": "AMAC",
+      "page": 6,
+      "page_sha256": "6f44c62894736ba691506b81d80758fa8bdfae0ef82026efe102a7a9dc8eb4cb",
+      "pages": 6,
+      "sha256": "47b1f48ea52eff9ab7e1058c698451a2fd2770afb2bdb292892f14c9dd22d33c"
+    }
+  ],
+  "source": "d65c1f7f185adaf6eec7b36f6e0d717a5660f5c7bf8753a3b83fc5f2053832c9",
+  "version": "6.21.4"
+}

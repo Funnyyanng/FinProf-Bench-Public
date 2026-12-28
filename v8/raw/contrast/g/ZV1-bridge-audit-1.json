@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出改变行动（团队买入）可改变过半条件\"}\n```",
+  "answer_sha": "c1558304e142e4d6c35df74f058201f55e8c7aca87c4f422fce848dab8f49dfd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:41+00:00",
+  "finish": "stop",
+  "hash": "36c3fc7823d746466bc95d82ad284e2f963593c42578e5652720d2319a962b5e",
+  "key": "ZV1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:40+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 664,
+    "total_tokens": 694
+  }
+}

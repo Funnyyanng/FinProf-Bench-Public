@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出复核折扣政策，更深入分析收入下降原因\"}",
+  "answer_sha": "36bf79eb4c04c179d0f5c11bd146f731590e35bf856e90ebbe96b09afe2476d2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:58+00:00",
+  "finish": "stop",
+  "hash": "fc35baad7d2b507798913aaa8a52e091a31421acc128f361d8b459e69e3049fd",
+  "key": "ZC1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:57+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 621,
+    "total_tokens": 646
+  }
+}

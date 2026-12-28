@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更强调收益分配协议对权益影响的检验\"}\n```",
+  "answer_sha": "86d1921d373798c1f47d951416554deb29f3acf9622c83cba11c8105eb451c03",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:46+00:00",
+  "finish": "stop",
+  "hash": "51642158b220c7c022e2f7bb01b0d43cfef4665fbe4da6d0ca957c440b6cfdb2",
+  "key": "XA1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:45+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 591,
+    "total_tokens": 618
+  }
+}

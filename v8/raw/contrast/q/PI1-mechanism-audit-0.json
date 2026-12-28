@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿第4句补充了认证时间对可售量的影响，提供更明确的压力检验逻辑。\"}",
+  "answer_sha": "80adfc2850bdeb12073fc77bdbde8967155772b135187a2d4220cf7e83e50ce8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:16+00:00",
+  "finish": "stop",
+  "hash": "c781c524f0540e5be34aee4f58b54f0a91d75f68ee2db4d3344767a14bf9309c",
+  "key": "PI1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:13+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 724,
+    "total_tokens": 758
+  }
+}

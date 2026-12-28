@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[8],\"why\":\"原文明确写出了归母与扣非差额占同期归母净利润的比例\"}",
+  "answer_sha": "60a79c9ea4e1244b22d5ffeec524421372b61e0460dfe386beb7dee7f17e140c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:40+00:00",
+  "finish": "stop",
+  "hash": "35bdf08f0ce6795a787ed08e3066327d4718493208f78cef717d690459b7428d",
+  "key": "e227024f1361",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:03:39+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 653,
+    "total_tokens": 678
+  }
+}

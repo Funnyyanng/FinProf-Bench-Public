@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分两种解释，而甲无法排除银行延迟影响\"}",
+  "answer_sha": "d8370ba1d98a13c1644349239a659d48ab770209d1a365b3fbb69c34b8965adb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:18+00:00",
+  "finish": "stop",
+  "hash": "058109aa8482a89071ea0847c7bab48c115d651e9bee7d7102fd6e260535d729",
+  "key": "WC-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:29:16+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 559,
+    "total_tokens": 586
+  }
+}

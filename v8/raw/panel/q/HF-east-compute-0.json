@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":34,\"v\":36,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使担保额度达68亿元，满足事件定义，甲路径未达门槛。\"}",
+  "answer_sha": "ff7f1ae4e6b59552fa9c364fd85294874dbfc4f3edf362c88e7186b90122c0f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:14+00:00",
+  "finish": "stop",
+  "hash": "6b13e2d0bf6f1c95913a4da6af3e28e80f8a205f010d10881bd53a0ae860b001",
+  "key": "HF-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:12+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 453,
+    "total_tokens": 495
+  }
+}

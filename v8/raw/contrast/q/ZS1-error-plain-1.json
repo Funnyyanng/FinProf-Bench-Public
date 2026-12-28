@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出单位成本降至22基点后净超额为0.74个百分点，高于甲的0.54，更符合达标要求。\"}",
+  "answer_sha": "062c275cf7feee841e7450294bb7dec934c52c71cbe7c750ca9b0a4130d84701",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:02+00:00",
+  "finish": "stop",
+  "hash": "688364406fc4652db8b484c28379be520519f8ea482f3f4f3edaf1e5639dd1a3",
+  "key": "ZS1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:00+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 721,
+    "total_tokens": 765
+  }
+}

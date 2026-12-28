@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过计算现货与期货损益对比，指出套保不足与基差变动对结果的影响，但未明确区分基差变动与价格错配的具体关系。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "7efe8580b2878d1d4c4a5196969a2efe278815ee311c31eafe7c08f3a0eff7b3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:53+00:00",
+  "finish": "stop",
+  "hash": "7d75d193e264f2d6d4a5b24dafcb29a2f9e69c582ffeda55d13bdaef42bcaa2e",
+  "key": "ZD1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:50+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 941,
+    "total_tokens": 1027
+  }
+}

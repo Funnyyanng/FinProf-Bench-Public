@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"第5句提出通过事前窗口估计暴露来检验选股贡献，具有明确的检验逻辑。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "f56c729d96b5a54be8b815782715a9eb13908f2aa6b9aa75b2accabc811b8c1d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:49+00:00",
+  "finish": "stop",
+  "hash": "60ffea30ba7eb49110d11bf212463f4268a51ce0a8371c496eb9c354f92ede33",
+  "key": "YI1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:45+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 903,
+    "total_tokens": 974
+  }
+}

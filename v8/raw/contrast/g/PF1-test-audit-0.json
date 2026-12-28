@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出银行放款时间表影响预警解除，乙未提及\"}\n```",
+  "answer_sha": "217c82900b959c516f22845100faa149f1bb0627d1c4dc8c791c83e30d952006",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:12+00:00",
+  "finish": "stop",
+  "hash": "78d4e6409d2ce528432ca05a5b91e3a89aad0c539fd5d0c726296e330fb543f1",
+  "key": "PF1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:48:11+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 659,
+    "total_tokens": 690
+  }
+}

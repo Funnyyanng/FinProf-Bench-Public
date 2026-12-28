@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出修订后残余贡献为负，直接否定收益门槛，而甲误判为正，分析更准确。\"}",
+  "answer_sha": "a01cbe6a4ab2cba9528e69c5fa8e75d7be86f31e8a7b2fca3f641a342d3886e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:24+00:00",
+  "finish": "stop",
+  "hash": "8098a29e1c4b7b06ae2e081a52911ebecc1abdce58c92fc3141eba736c887e02",
+  "key": "PU1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:21+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 701,
+    "total_tokens": 739
+  }
+}

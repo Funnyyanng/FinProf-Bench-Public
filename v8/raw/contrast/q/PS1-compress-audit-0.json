@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出缩量冲击翻倍且换手降至5倍仍无法改变18%历史回撤，甲未明确说明\"}",
+  "answer_sha": "626213a0546d27ea6ce2392cd81b6ffb09cda65a32370233559f9e6a6d706ec4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:00+00:00",
+  "finish": "stop",
+  "hash": "4157e101bb862e1e99255c7c5d6168c0f87a448a5bfdade5f82b3d35563f6d48",
+  "key": "PS1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:58+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 672,
+    "total_tokens": 712
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出动态调整对冲比率的建议，更符合实际操作\"}\n```",
+  "answer_sha": "9a0c2bc17e677600b0215f7585f4600cdbb07e4f911a007f3d5d0c07d4a4fe75",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:13+00:00",
+  "finish": "stop",
+  "hash": "3b963ded53c662970c1f9154375f68b4d05b73d7cf4934ef4314f9eee1dd1643",
+  "key": "ZD1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:11+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 665,
+    "total_tokens": 696
+  }
+}

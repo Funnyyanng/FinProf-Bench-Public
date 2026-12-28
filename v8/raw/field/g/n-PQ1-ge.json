@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":9,\"b\":19,\"c\":33,\"w\":\"前视偏差是主要限制因素，但公开因子和误标假说提供替代解释，需优先核查数据可得性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "1de8068030ff94f1a55b5c4b36dfc45e12d5e081da7e3f191006c45eb81c21fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:25+00:00",
+  "finish": "stop",
+  "hash": "79eb63f446b9f6bc43241a53d98613b64fa8d4e643ed5be00c6c39c11269c6e7",
+  "key": "n-PQ1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:23+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1865,
+    "total_tokens": 1946
+  }
+}

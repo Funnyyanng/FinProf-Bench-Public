@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":1,\"u\":\"001\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两信号均不出现，无法区分\"}\n```",
+  "answer_sha": "8d4c385e36961b76e8510cb12f58378a7c87b76045d1eaf18db433ea1aa08ab5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:18+00:00",
+  "finish": "stop",
+  "hash": "45a92ea4fad767129f4a9a8e6e9dea0f1ef1b32791e4865734d0a4343ff857a7",
+  "key": "JA-right-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:56:17+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 555,
+    "total_tokens": 592
+  }
+}

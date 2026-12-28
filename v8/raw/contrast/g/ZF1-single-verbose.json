@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供偿债日缓冲能力与提款延迟之间关系的具体分析\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "425a50f39e726630acb172f1ea84a091c0e8ca473b357d92278a6107cf89f3db",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:07+00:00",
+  "finish": "stop",
+  "hash": "eeb9aef7a96bcd9345fb266f55d5c2a9e03a0772ceded9794769a7ea15ac5e52",
+  "key": "ZF1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:05+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 867,
+    "total_tokens": 938
+  }
+}

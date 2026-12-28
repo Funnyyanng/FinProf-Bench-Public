@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿直接对比初值与修订值，更清晰展示变化幅度，符合委托要求。\"}\n```",
+  "answer_sha": "d9a36bcbacc69a3ed86b146e810179f7b5ae99c42dfde89675a8dcfac52f3338",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:51+00:00",
+  "finish": "stop",
+  "hash": "d87a2ddbc4f923575781360de5bbab66bbb678eb1da4f144d8d849a74be65a19",
+  "key": "PM1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:50+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 587,
+    "total_tokens": 624
+  }
+}

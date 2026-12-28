@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过基准估值与报价对比，指出协同效应需覆盖溢价，逻辑清晰且有数据支撑。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "e1a298b77e8f74ffbd200e098d929ccc1c6e0ed3ba538d5b4a108abea25b574b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:31+00:00",
+  "finish": "stop",
+  "hash": "710c07ed54b9d15e85f959680f644f33e66d4b100561517ee6f4e8bbb5e1a96e",
+  "key": "PA1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:28+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1031,
+    "total_tokens": 1103
+  }
+}

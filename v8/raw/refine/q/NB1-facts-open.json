@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"材料未明确利率变动生效时间，无法判断是否在压力下净利息收入上升。\"}",
+  "answer_sha": "80f7c8c77fea50883e33dbb2d53a3470220fbec745a8ebcb559f9b893a41192b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:00+00:00",
+  "finish": "stop",
+  "hash": "85bf140b118155829636fc0d867c044a7f54b89402c8f09c170d4f32845baefb",
+  "key": "NB1-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:59+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 297,
+    "total_tokens": 324
+  }
+}

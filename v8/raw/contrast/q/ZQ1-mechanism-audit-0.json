@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出追加新窗口的条件，提供更明确的后续行动方案，增强分析的可操作性与可信度。\"}",
+  "answer_sha": "ff062bc92c30f731d6d7525dc0b2fd9ea1d24fcf75aa15b07f7def6505807997",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:58+00:00",
+  "finish": "stop",
+  "hash": "18ddd96a72f46e64742ff01c713031a1965033256124e92d2d8d621ee4647610",
+  "key": "ZQ1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:56+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 782,
+    "total_tokens": 822
+  }
+}

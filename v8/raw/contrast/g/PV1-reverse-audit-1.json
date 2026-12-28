@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出七月需额外桥资，乙未分析资金缺口应对\"}\n```",
+  "answer_sha": "b5b2943265375d54124e25eb17d58e74a8cbac12d9d39acbabdedde8ae47b1cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:52+00:00",
+  "finish": "stop",
+  "hash": "4d251a31d46dc57fd066c31270ab01cb7f22e46ae759bf642d1f017f87027477",
+  "key": "PV1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:51+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 583,
+    "total_tokens": 614
+  }
+}

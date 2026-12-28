@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需先对账务记录，强调核销授权与实际入账差异，更符合专业核对点要求。\"}",
+  "answer_sha": "72482763fabfaf168d972be49f322b01167adfa9209010fe5ca0c924993ee921",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:37+00:00",
+  "finish": "stop",
+  "hash": "4099803d90cb17e745bef3be7e87915d1d1225c9970eadcffb2358959553addc",
+  "key": "NB2-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:35+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 457,
+    "total_tokens": 496
+  }
+}

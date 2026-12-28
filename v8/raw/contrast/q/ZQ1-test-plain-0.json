@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出追加新窗口的条件判断，更符合委托要求的复核门槛和继续跟踪条件的明确性。\"}",
+  "answer_sha": "4e28f1d648c687a704d0bf089eff9c810aaba1faccdb5528f0fbd47ff3cb647a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:57+00:00",
+  "finish": "stop",
+  "hash": "3c9b6113573310bfa5fce9ea6e9e76ee91557e9a1153e72d18cff267cf6d5474",
+  "key": "ZQ1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:55+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 780,
+    "total_tokens": 818
+  }
+}

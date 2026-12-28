@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明经常性收益与归母净利能否按季互换，前提不牢\"}\n```",
+  "answer_sha": "92ad6ad06025a8261f1a41426141ca432546e2a2631df2befcc481e3ec37a3b1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:55+00:00",
+  "finish": "stop",
+  "hash": "f9f8095baab6d638f4ce143abacc94208c612179f6500accbcb89e38834e414e",
+  "key": "TC-open-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:53+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 463,
+    "total_tokens": 499
+  }
+}

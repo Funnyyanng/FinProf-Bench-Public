@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的扣除比例与题设矛盾，乙的补充备货条件符合题设\"}\n```",
+  "answer_sha": "4890bd0edc11cc33104b6df49b2d46c4512c41e606eaf3b18e4bbc259a1f8998",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:29+00:00",
+  "finish": "stop",
+  "hash": "582eb7f894fd135e360e99c16c7f19844852fec2c23fb9610471ff48c6ff6123",
+  "key": "HC-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 450,
+    "total_tokens": 485
+  }
+}

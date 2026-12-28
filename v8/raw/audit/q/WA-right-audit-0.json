@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出股份回购注销会缩小分母，而成本协同与资产处置不影响股数，能有效区分解释。\"}",
+  "answer_sha": "fa775ee97e863a49ba53030714ba0837363f20c6334778f4a7d494aedae90afc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:50+00:00",
+  "finish": "stop",
+  "hash": "985e4b57eecbd7b72b3b645bea7f9f9090d0c39be4a045c8e2a92d4e82f73f8e",
+  "key": "WA-right-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:11:49+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 548,
+    "total_tokens": 586
+  }
+}

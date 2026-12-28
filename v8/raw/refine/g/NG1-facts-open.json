@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"0.25万吨凭证最多抵0.3万吨，不足补齐1万吨缺口\"}\n```",
+  "answer_sha": "b61f2cb09a6b936558c7253203627c9d3f0cf9502b3eac95b8bc60a7309487a1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:09+00:00",
+  "finish": "stop",
+  "hash": "6ecf1c509bc03d2111c908214522d2557a5ab228faafe70215e1608565732af9",
+  "key": "NG1-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:36:08+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 285,
+    "total_tokens": 316
+  }
+}

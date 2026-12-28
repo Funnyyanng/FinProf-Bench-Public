@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲通过调整市场暴露后的残差分析，更严谨地区分选股贡献。\"}\n```",
+  "answer_sha": "07912fd2f09c302e6d84e30e7415df10a31f53ef952f937e6261c59dbd3bb0c5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:50+00:00",
+  "finish": "stop",
+  "hash": "6edde417aa3b2eb4533558c7c958dc87458a6b91a90f304cb721b6e43141d2a4",
+  "key": "YI1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:49+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 628,
+    "total_tokens": 663
+  }
+}

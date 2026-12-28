@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"稿件说明了旧线有效供给与需求缺口，但未涉及新线对缺口的影响或机制。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "67209a4475f39a5a192dcc4137097a6db75221585776c5b6ab17a349ed56c1d3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:49+00:00",
+  "finish": "stop",
+  "hash": "7bbab37855a7c296d70b913fed688a0a86216e31f787bc5e509801893fb68a72",
+  "key": "PI1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:46+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 872,
+    "total_tokens": 944
+  }
+}

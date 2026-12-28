@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为条件支持净利息收入上升，乙认为缺少前提无法判断。\"}\n```",
+  "answer_sha": "113dc884169286d436b47d16e8004bc01d5ea9d50401279925314c9eb45e2356",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:05+00:00",
+  "finish": "stop",
+  "hash": "3ad816ce73847aa68a90acc5b2dd7a2fdee37f36a28d74f258c6f9734519bca9",
+  "key": "NB1-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:03+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 263,
+    "total_tokens": 296
+  }
+}

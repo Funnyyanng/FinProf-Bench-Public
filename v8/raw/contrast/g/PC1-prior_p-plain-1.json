@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接验证了出货与终端需求的背离，乙依赖假设性条件\"}\n```",
+  "answer_sha": "03685215d11bde6b953dfab719e75ec24fb95cb764c35255fc45770989b6d064",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:35+00:00",
+  "finish": "stop",
+  "hash": "cc74bb0d65b027d1e2780f74832e2bc4801cbc17ed09d7dc8ce489d0ec8dbfff",
+  "key": "PC1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:34+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 548,
+    "total_tokens": 580
+  }
+}

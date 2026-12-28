@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙仅说明缺款，甲推导了缺款时间线及具体金额\"}\n```",
+  "answer_sha": "cd25b1d6a1f097801f0a0e58b1ca4a9c157d08843e0ebd002ecd93e477c6f572",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:27+00:00",
+  "finish": "stop",
+  "hash": "cf23adfd81375439951ed9b860ade85dc9690c9d0f5d5a1b610f8ea6ddf38aa4",
+  "key": "PV1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:26+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 583,
+    "total_tokens": 616
+  }
+}

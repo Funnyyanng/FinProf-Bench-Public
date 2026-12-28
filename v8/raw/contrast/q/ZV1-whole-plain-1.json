@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":31,\"why\":\"甲明确指出若团队从他人手中买入80万股可恢复过半，乙未提及此关键情景，分析更深入且具操作性。\"}",
+  "answer_sha": "bd882820b62939a3a0094d60d734b9ee0f432b55f9fd8f39304b11e24ce7842f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:00+00:00",
+  "finish": "stop",
+  "hash": "4f5183b7339df9bd5de7693cc985df6eb7413c36e38ef7b4e822a6caa1f8f0b2",
+  "key": "ZV1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:57+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2741,
+    "total_tokens": 2786
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出成本上升与换手下降对回撤的影响，且提供具体压力测试数据，分析更深入可信。\"}",
+  "answer_sha": "a41bb4361537395fb4d89caf481ff4d890bac631c960f2373af2f8e2f8ba9a43",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:06+00:00",
+  "finish": "stop",
+  "hash": "f1875d7d1f747453fd97c9e1b8a5de2c2a47617f577eb9163fcdb6176b6efe42",
+  "key": "PS1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:05+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 669,
+    "total_tokens": 707
+  }
+}

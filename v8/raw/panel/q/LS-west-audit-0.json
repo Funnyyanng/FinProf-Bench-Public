@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径实质相同，均未触及题设界限的条件推导或相反解释。\"}",
+  "answer_sha": "8b741f1ad26b5f67ebbe13a5fb8ca0036855f7bb5a57312eaa6627eddf7af987",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:18+00:00",
+  "finish": "stop",
+  "hash": "4cb8a784afa8cb856d820538e0be0cbad56d888ffd6ad56d966981e394694cb7",
+  "key": "LS-west-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 471,
+    "total_tokens": 504
+  }
+}

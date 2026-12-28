@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出5点线门槛并检验深成指是否达标，提供具体判断依据，甲未涉及\"}",
+  "answer_sha": "d4c5d123b5076b752d38aa6e66339d6f1fc62e7bf1e342371000669e4e6cb971",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:44+00:00",
+  "finish": "stop",
+  "hash": "270a3d65897fa4b4be86ae5c107138c0f3ea53e27028d7bb6a20404612c91625",
+  "key": "YS1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:42+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 603,
+    "total_tokens": 637
+  }
+}

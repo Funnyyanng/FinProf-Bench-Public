@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算推导出净赎回额，并基于此提出反例检验，但未明确说明规模信号依赖的具体条件.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "d87bffe5b61ffc80c9ed8d57a499dfeb37982fcdedc90b29a649d88417e691c8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:54+00:00",
+  "finish": "stop",
+  "hash": "8fa0b5aa4a9f014ef1536298644ed8a78f293df7f821ae36dbf0dc7d807971d6",
+  "key": "ZU1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:51+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 923,
+    "total_tokens": 1005
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":48,\"why\":\"乙〔48〕以明确的5个百分点考核线复算出达标转为差0.97个百分点，直接区分相对领先与组合达标；甲仅列基准涨幅排序。\"}\n",
+  "answer_sha": "57952391b976f73c84db6be1f99374713649b521e0a49d9b46d02ab6e43ea655",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:51+00:00",
+  "finish": "completed",
+  "hash": "01b8ad41339d9b067c51f5f2c507eb098399dbc9b9d4b32f4425aa7f7fe95580",
+  "key": "YS1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:30+00:00",
+  "usage": {}
+}

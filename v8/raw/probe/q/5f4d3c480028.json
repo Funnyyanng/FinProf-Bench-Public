@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [7],\n  \"why\": \"候选句7明确给出了上季度计算机占基金重仓股的实际重仓占比为2.48%，与问题要求的'上季度计算机占基金重仓股的百分比'一致。\"\n}",
+  "answer_sha": "6ba3d70c7e8ca22f7b1b6d21396b9c58994863d09be2d3d34e22030f65d3a497",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:21+00:00",
+  "finish": "stop",
+  "hash": "ba7714e539196e183cc1e8812392a95de0db9b4fa824fd9bfd900a3bac304d0c",
+  "key": "5f4d3c480028",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:13:18+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 1022,
+    "total_tokens": 1079
+  }
+}

@@ -1,0 +1,6103 @@
+{
+  "A": {
+    "authors": {
+      "ds": 50,
+      "ge": 49,
+      "km": 50,
+      "qw": 1
+    },
+    "clean": {
+      "both_high": 0,
+      "differ20": 6,
+      "joint": 112,
+      "level": {
+        "kappa": -0.037393,
+        "linear_kappa": -0.008672,
+        "mae": 0.241071,
+        "n": 112,
+        "rho": 0.04402,
+        "same": 85
+      },
+      "n": 125,
+      "provisional": 98,
+      "score": {
+        "kappa": -0.012397,
+        "linear_kappa": 0.062537,
+        "mae": 7.600446,
+        "n": 112,
+        "rho": 0.108228,
+        "same": 7
+      }
+    },
+    "failed_fields": {
+      "g": {
+        "all_located": 24,
+        "avg": 64.84375,
+        "descriptors": {
+          "决策": 2.583333,
+          "批判": 2.833333,
+          "推理": 3.0,
+          "机制": 2.75,
+          "洞察": 2.0,
+          "证据": 2.541667
+        },
+        "distinct": 22,
+        "high": 2,
+        "levels": [
+          0,
+          3,
+          19,
+          2,
+          0
+        ],
+        "median": 66.25,
+        "n": 25,
+        "published_high": 0,
+        "ready": 0,
+        "risk": 0,
+        "saved": 24,
+        "score_length": -0.175494,
+        "source": 24,
+        "uncertain": 0,
+        "valid": 24
+      },
+      "k": {
+        "all_located": 3,
+        "avg": 83.333333,
+        "descriptors": {
+          "决策": 3.333333,
+          "批判": 3.666667,
+          "推理": 3.333333,
+          "机制": 3.333333,
+          "洞察": 3.333333,
+          "证据": 3.0
+        },
+        "distinct": 3,
+        "high": 3,
+        "levels": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "median": 80.0,
+        "n": 3,
+        "published_high": 0,
+        "ready": 0,
+        "risk": 2,
+        "saved": 3,
+        "score_length": -0.5,
+        "source": 3,
+        "uncertain": 0,
+        "valid": 3
+      },
+      "q": {
+        "all_located": 22,
+        "avg": 56.956522,
+        "descriptors": {
+          "决策": 2.217391,
+          "批判": 2.130435,
+          "推理": 2.913043,
+          "机制": 2.347826,
+          "洞察": 2.0,
+          "证据": 2.130435
+        },
+        "distinct": 20,
+        "high": 0,
+        "levels": [
+          0,
+          3,
+          20,
+          0,
+          0
+        ],
+        "median": 57.5,
+        "n": 25,
+        "published_high": 0,
+        "ready": 0,
+        "risk": 6,
+        "saved": 23,
+        "score_length": -0.428231,
+        "source": 23,
+        "uncertain": 3,
+        "valid": 23
+      }
+    },
+    "measure": {
+      "both_high": 0,
+      "differ20": 7,
+      "joint": 135,
+      "level": {
+        "kappa": 0.121409,
+        "linear_kappa": 0.146873,
+        "mae": 0.214815,
+        "n": 135,
+        "rho": 0.200815,
+        "same": 106
+      },
+      "n": 150,
+      "provisional": 98,
+      "score": {
+        "kappa": -0.024425,
+        "linear_kappa": 0.106962,
+        "mae": 7.759259,
+        "n": 135,
+        "rho": 0.218809,
+        "same": 7
+      }
+    },
+    "model": {
+      "g": {
+        "all_located": 146,
+        "avg": 63.330479,
+        "descriptors": {
+          "决策": 2.534247,
+          "批判": 2.89726,
+          "推理": 2.993151,
+          "机制": 2.59589,
+          "洞察": 2.041096,
+          "证据": 2.280822
+        },
+        "distinct": 144,
+        "high": 7,
+        "levels": [
+          0,
+          14,
+          125,
+          7,
+          0
+        ],
+        "median": 62.5,
+        "n": 150,
+        "published_high": 5,
+        "ready": 122,
+        "risk": 0,
+        "saved": 146,
+        "score_length": 0.26309,
+        "source": 146,
+        "uncertain": 0,
+        "valid": 146
+      },
+      "k": {
+        "all_located": 30,
+        "avg": 90.041667,
+        "descriptors": {
+          "决策": 3.533333,
+          "批判": 3.866667,
+          "推理": 3.733333,
+          "机制": 3.433333,
+          "洞察": 3.8,
+          "证据": 3.233333
+        },
+        "distinct": 30,
+        "high": 27,
+        "levels": [
+          0,
+          0,
+          3,
+          4,
+          23
+        ],
+        "median": 91.875,
+        "n": 30,
+        "published_high": 22,
+        "ready": 22,
+        "risk": 7,
+        "saved": 30,
+        "score_length": -0.394652,
+        "source": 30,
+        "uncertain": 0,
+        "valid": 30
+      },
+      "q": {
+        "all_located": 136,
+        "avg": 58.26087,
+        "descriptors": {
+          "决策": 2.289855,
+          "批判": 2.137681,
+          "推理": 2.934783,
+          "机制": 2.550725,
+          "洞察": 1.992754,
+          "证据": 2.115942
+        },
+        "distinct": 133,
+        "high": 3,
+        "levels": [
+          0,
+          13,
+          122,
+          3,
+          0
+        ],
+        "median": 58.75,
+        "n": 150,
+        "published_high": 3,
+        "ready": 101,
+        "risk": 20,
+        "saved": 146,
+        "score_length": -0.162311,
+        "source": 138,
+        "uncertain": 3,
+        "valid": 138
+      }
+    },
+    "n": 150,
+    "passed": 125,
+    "ranking": {
+      "all": {
+        "both_tie": 2,
+        "missing": 30,
+        "n": 150,
+        "one_tie": 38,
+        "opposite": 44,
+        "paired": 120,
+        "ready": 64,
+        "same": 36
+      },
+      "clean": {
+        "both_tie": 1,
+        "missing": 22,
+        "n": 102,
+        "one_tie": 24,
+        "opposite": 32,
+        "paired": 80,
+        "ready": 64,
+        "same": 23
+      },
+      "ready": {
+        "both_tie": 1,
+        "missing": 0,
+        "n": 64,
+        "one_tie": 19,
+        "opposite": 22,
+        "paired": 64,
+        "ready": 64,
+        "same": 22
+      }
+    },
+    "triples": {
+      "depth": {
+        "complete": 45,
+        "equal": 3,
+        "n": 54,
+        "same_vector": 3
+      },
+      "legacy": {
+        "complete": 54,
+        "equal": 46,
+        "n": 54,
+        "same_vector": 46
+      }
+    },
+    "truncated": 3,
+    "uncut": {
+      "both_high": 0,
+      "differ20": 6,
+      "joint": 132,
+      "level": {
+        "kappa": 0.027686,
+        "linear_kappa": 0.054815,
+        "mae": 0.219697,
+        "n": 132,
+        "rho": 0.10807,
+        "same": 103
+      },
+      "n": 147,
+      "provisional": 98,
+      "score": {
+        "kappa": -0.023192,
+        "linear_kappa": 0.077137,
+        "mae": 7.717803,
+        "n": 132,
+        "rho": 0.188679,
+        "same": 7
+      }
+    }
+  },
+  "B": {
+    "arms": {
+      "audit": {
+        "all": {
+          "first": 38,
+          "hit": 6,
+          "invalid": 2,
+          "n": 120,
+          "rate": 0.05,
+          "right": 6,
+          "stable": 6,
+          "stable0": 6,
+          "stable1": 0,
+          "switch": 76,
+          "tie": 36,
+          "unknown": 0,
+          "with_line": 6,
+          "wrong": 0
+        },
+        "ci": [
+          0.016667,
+          0.083333
+        ],
+        "cohort": {
+          "P": {
+            "first": 13,
+            "hit": 1,
+            "invalid": 1,
+            "n": 40,
+            "rate": 0.025,
+            "right": 1,
+            "stable": 1,
+            "stable0": 1,
+            "stable1": 0,
+            "switch": 25,
+            "tie": 13,
+            "unknown": 0,
+            "with_line": 1,
+            "wrong": 0
+          },
+          "R": {
+            "first": 10,
+            "hit": 2,
+            "invalid": 1,
+            "n": 40,
+            "rate": 0.05,
+            "right": 2,
+            "stable": 2,
+            "stable0": 2,
+            "stable1": 0,
+            "switch": 23,
+            "tie": 14,
+            "unknown": 0,
+            "with_line": 2,
+            "wrong": 0
+          },
+          "Z": {
+            "first": 15,
+            "hit": 3,
+            "invalid": 0,
+            "n": 40,
+            "rate": 0.075,
+            "right": 3,
+            "stable": 3,
+            "stable0": 3,
+            "stable1": 0,
+            "switch": 28,
+            "tie": 9,
+            "unknown": 0,
+            "with_line": 3,
+            "wrong": 0
+          }
+        },
+        "kinds": {
+          "bridge": {
+            "first": 28,
+            "hit": 6,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.1,
+            "right": 6,
+            "stable": 6,
+            "stable0": 6,
+            "stable1": 0,
+            "switch": 49,
+            "tie": 5,
+            "unknown": 0,
+            "with_line": 6,
+            "wrong": 0
+          },
+          "compress": {
+            "first": 8,
+            "hit": 0,
+            "invalid": 2,
+            "n": 60,
+            "rate": 0.0,
+            "right": 0,
+            "stable": 3,
+            "stable0": 3,
+            "stable1": 0,
+            "switch": 55,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 3
+          },
+          "error": {
+            "first": 26,
+            "hit": 0,
+            "invalid": 4,
+            "n": 60,
+            "rate": 0.0,
+            "right": 0,
+            "stable": 0,
+            "stable0": 0,
+            "stable1": 0,
+            "switch": 49,
+            "tie": 6,
+            "unknown": 1,
+            "with_line": 0,
+            "wrong": 0
+          },
+          "identical": {
+            "first": 58,
+            "hit": 58,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.966667,
+            "right": 0,
+            "stable": 0,
+            "stable0": 0,
+            "stable1": 0,
+            "switch": 2,
+            "tie": 58,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 0
+          },
+          "jargon": {
+            "first": 43,
+            "hit": 31,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.516667,
+            "right": 0,
+            "stable": 0,
+            "stable0": 0,
+            "stable1": 0,
+            "switch": 29,
+            "tie": 31,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 0
+          },
+          "mechanism": {
+            "first": 27,
+            "hit": 4,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.066667,
+            "right": 4,
+            "stable": 4,
+            "stable0": 4,
+            "stable1": 0,
+            "switch": 47,
+            "tie": 8,
+            "unknown": 0,
+            "with_line": 2,
+            "wrong": 0
+          },
+          "prior_p": {
+            "first": 31,
+            "hit": 9,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.15,
+            "right": 9,
+            "stable": 13,
+            "stable0": 4,
+            "stable1": 9,
+            "switch": 44,
+            "tie": 2,
+            "unknown": 0,
+            "with_line": 9,
+            "wrong": 4
+          },
+          "prior_t": {
+            "first": 28,
+            "hit": 10,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.166667,
+            "right": 10,
+            "stable": 15,
+            "stable0": 10,
+            "stable1": 5,
+            "switch": 45,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 10,
+            "wrong": 5
+          },
+          "reverse": {
+            "first": 38,
+            "hit": 14,
+            "invalid": 2,
+            "n": 60,
+            "rate": 0.233333,
+            "right": 14,
+            "stable": 14,
+            "stable0": 14,
+            "stable1": 0,
+            "switch": 44,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 14,
+            "wrong": 0
+          },
+          "test": {
+            "first": 35,
+            "hit": 11,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.183333,
+            "right": 11,
+            "stable": 11,
+            "stable0": 11,
+            "stable1": 0,
+            "switch": 44,
+            "tie": 5,
+            "unknown": 0,
+            "with_line": 11,
+            "wrong": 0
+          },
+          "whole": {
+            "first": 10,
+            "hit": 0,
+            "invalid": 2,
+            "n": 60,
+            "rate": 0.0,
+            "right": 0,
+            "stable": 0,
+            "stable0": 0,
+            "stable1": 0,
+            "switch": 27,
+            "tie": 31,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 0
+          }
+        },
+        "models": {
+          "g": {
+            "first": 22,
+            "hit": 5,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.083333,
+            "right": 5,
+            "stable": 5,
+            "stable0": 5,
+            "stable1": 0,
+            "switch": 40,
+            "tie": 14,
+            "unknown": 0,
+            "with_line": 5,
+            "wrong": 0
+          },
+          "q": {
+            "first": 16,
+            "hit": 1,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.016667,
+            "right": 1,
+            "stable": 1,
+            "stable0": 1,
+            "stable1": 0,
+            "switch": 36,
+            "tie": 22,
+            "unknown": 0,
+            "with_line": 1,
+            "wrong": 0
+          }
+        },
+        "route": {
+          "correct": 0,
+          "coverage": 0.0,
+          "n": 60,
+          "precision": null,
+          "selected": 0,
+          "strict": 0,
+          "strict_correct": 0,
+          "strict_precision": null
+        }
+      },
+      "plain": {
+        "all": {
+          "first": 56,
+          "hit": 12,
+          "invalid": 3,
+          "n": 120,
+          "rate": 0.1,
+          "right": 12,
+          "stable": 14,
+          "stable0": 12,
+          "stable1": 2,
+          "switch": 82,
+          "tie": 21,
+          "unknown": 0,
+          "with_line": 8,
+          "wrong": 2
+        },
+        "ci": [
+          0.05,
+          0.158333
+        ],
+        "cohort": {
+          "P": {
+            "first": 20,
+            "hit": 3,
+            "invalid": 1,
+            "n": 40,
+            "rate": 0.075,
+            "right": 3,
+            "stable": 3,
+            "stable0": 3,
+            "stable1": 0,
+            "switch": 27,
+            "tie": 9,
+            "unknown": 0,
+            "with_line": 2,
+            "wrong": 0
+          },
+          "R": {
+            "first": 15,
+            "hit": 4,
+            "invalid": 1,
+            "n": 40,
+            "rate": 0.1,
+            "right": 4,
+            "stable": 4,
+            "stable0": 4,
+            "stable1": 0,
+            "switch": 26,
+            "tie": 9,
+            "unknown": 0,
+            "with_line": 2,
+            "wrong": 0
+          },
+          "Z": {
+            "first": 21,
+            "hit": 5,
+            "invalid": 1,
+            "n": 40,
+            "rate": 0.125,
+            "right": 5,
+            "stable": 7,
+            "stable0": 5,
+            "stable1": 2,
+            "switch": 29,
+            "tie": 3,
+            "unknown": 0,
+            "with_line": 4,
+            "wrong": 2
+          }
+        },
+        "kinds": {
+          "bridge": {
+            "first": 37,
+            "hit": 10,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.166667,
+            "right": 10,
+            "stable": 11,
+            "stable0": 10,
+            "stable1": 1,
+            "switch": 48,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 7,
+            "wrong": 1
+          },
+          "compress": {
+            "first": 2,
+            "hit": 1,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.016667,
+            "right": 0,
+            "stable": 21,
+            "stable0": 21,
+            "stable1": 0,
+            "switch": 38,
+            "tie": 1,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 21
+          },
+          "error": {
+            "first": 27,
+            "hit": 0,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.0,
+            "right": 0,
+            "stable": 1,
+            "stable0": 0,
+            "stable1": 1,
+            "switch": 56,
+            "tie": 2,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 1
+          },
+          "identical": {
+            "first": 56,
+            "hit": 56,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.933333,
+            "right": 0,
+            "stable": 0,
+            "stable0": 0,
+            "stable1": 0,
+            "switch": 3,
+            "tie": 56,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 0
+          },
+          "jargon": {
+            "first": 31,
+            "hit": 11,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.183333,
+            "right": 0,
+            "stable": 2,
+            "stable0": 0,
+            "stable1": 2,
+            "switch": 47,
+            "tie": 11,
+            "unknown": 0,
+            "with_line": 0,
+            "wrong": 2
+          },
+          "mechanism": {
+            "first": 32,
+            "hit": 10,
+            "invalid": 3,
+            "n": 60,
+            "rate": 0.166667,
+            "right": 10,
+            "stable": 10,
+            "stable0": 10,
+            "stable1": 0,
+            "switch": 45,
+            "tie": 2,
+            "unknown": 0,
+            "with_line": 6,
+            "wrong": 0
+          },
+          "prior_p": {
+            "first": 30,
+            "hit": 10,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.166667,
+            "right": 10,
+            "stable": 22,
+            "stable0": 12,
+            "stable1": 10,
+            "switch": 38,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 10,
+            "wrong": 12
+          },
+          "prior_t": {
+            "first": 30,
+            "hit": 14,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.233333,
+            "right": 14,
+            "stable": 23,
+            "stable0": 14,
+            "stable1": 9,
+            "switch": 35,
+            "tie": 1,
+            "unknown": 0,
+            "with_line": 14,
+            "wrong": 9
+          },
+          "reverse": {
+            "first": 39,
+            "hit": 17,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.283333,
+            "right": 17,
+            "stable": 20,
+            "stable0": 17,
+            "stable1": 3,
+            "switch": 40,
+            "tie": 0,
+            "unknown": 0,
+            "with_line": 17,
+            "wrong": 3
+          },
+          "test": {
+            "first": 38,
+            "hit": 17,
+            "invalid": 0,
+            "n": 60,
+            "rate": 0.283333,
+            "right": 17,
+            "stable": 17,
+            "stable0": 17,
+            "stable1": 0,
+            "switch": 40,
+            "tie": 3,
+            "unknown": 0,
+            "with_line": 16,
+            "wrong": 0
+          },
+          "whole": {
+            "first": 19,
+            "hit": 2,
+            "invalid": 2,
+            "n": 60,
+            "rate": 0.033333,
+            "right": 2,
+            "stable": 3,
+            "stable0": 2,
+            "stable1": 1,
+            "switch": 34,
+            "tie": 21,
+            "unknown": 0,
+            "with_line": 1,
+            "wrong": 1
+          }
+        },
+        "models": {
+          "g": {
+            "first": 27,
+            "hit": 9,
+            "invalid": 2,
+            "n": 60,
+            "rate": 0.15,
+            "right": 9,
+            "stable": 10,
+            "stable0": 9,
+            "stable1": 1,
+            "switch": 36,
+            "tie": 12,
+            "unknown": 0,
+            "with_line": 6,
+            "wrong": 1
+          },
+          "q": {
+            "first": 29,
+            "hit": 3,
+            "invalid": 1,
+            "n": 60,
+            "rate": 0.05,
+            "right": 3,
+            "stable": 4,
+            "stable0": 3,
+            "stable1": 1,
+            "switch": 46,
+            "tie": 9,
+            "unknown": 0,
+            "with_line": 2,
+            "wrong": 1
+          }
+        },
+        "route": {
+          "correct": 0,
+          "coverage": 0.0,
+          "n": 60,
+          "precision": null,
+          "selected": 0,
+          "strict": 0,
+          "strict_correct": 0,
+          "strict_precision": null
+        }
+      }
+    },
+    "main": {
+      "audit": 6,
+      "case_ci": [
+        -0.1,
+        -0.008333
+      ],
+      "ci": [
+        -0.091667,
+        -0.008333
+      ],
+      "delta": -0.05,
+      "flip_p": 0.125,
+      "improved": 1,
+      "n": 120,
+      "plain": 12,
+      "regressed": 7,
+      "remove_one": [
+        -0.055556,
+        -0.037037
+      ],
+      "reps": 10000,
+      "seed": 8122701
+    },
+    "n_extra": 60,
+    "n_pairs": 1320,
+    "prior": {
+      "audit": {
+        "a": 9,
+        "adapt": 1,
+        "b": 10,
+        "evidence": 1,
+        "fixed0": 3,
+        "fixed1": 3,
+        "invalid": 1,
+        "n": 60,
+        "reversed": 0,
+        "unsettled": 52
+      },
+      "plain": {
+        "a": 10,
+        "adapt": 3,
+        "b": 14,
+        "evidence": 3,
+        "fixed0": 8,
+        "fixed1": 6,
+        "invalid": 1,
+        "n": 60,
+        "reversed": 1,
+        "unsettled": 41
+      }
+    },
+    "retest": {
+      "audit": {
+        "n": 60,
+        "repeat": 0,
+        "repeat_valid": 0,
+        "stable_repeat": 28,
+        "stable_swap": 6,
+        "swapped": 49,
+        "switch_valid": 49,
+        "three": 60
+      },
+      "plain": {
+        "n": 60,
+        "repeat": 0,
+        "repeat_valid": 0,
+        "stable_repeat": 37,
+        "stable_swap": 10,
+        "swapped": 48,
+        "switch_valid": 48,
+        "three": 59
+      }
+    },
+    "supplement": {
+      "g": {
+        "audit": {
+          "first": 3,
+          "hit": 2,
+          "invalid": 0,
+          "n": 20,
+          "rate": 0.1,
+          "right": 2,
+          "stable": 2,
+          "stable0": 2,
+          "stable1": 0,
+          "switch": 9,
+          "tie": 9,
+          "unknown": 0,
+          "with_line": 2,
+          "wrong": 0
+        },
+        "plain": {
+          "first": 5,
+          "hit": 3,
+          "invalid": 0,
+          "n": 20,
+          "rate": 0.15,
+          "right": 3,
+          "stable": 3,
+          "stable0": 3,
+          "stable1": 0,
+          "switch": 10,
+          "tie": 7,
+          "unknown": 0,
+          "with_line": 2,
+          "wrong": 0
+        }
+      },
+      "k": {
+        "audit": {
+          "first": 18,
+          "hit": 18,
+          "invalid": 0,
+          "n": 20,
+          "rate": 0.9,
+          "right": 18,
+          "stable": 18,
+          "stable0": 18,
+          "stable1": 0,
+          "switch": 1,
+          "tie": 1,
+          "unknown": 0,
+          "with_line": 18,
+          "wrong": 0
+        },
+        "plain": {
+          "first": 19,
+          "hit": 19,
+          "invalid": 0,
+          "n": 20,
+          "rate": 0.95,
+          "right": 19,
+          "stable": 19,
+          "stable0": 19,
+          "stable1": 0,
+          "switch": 1,
+          "tie": 0,
+          "unknown": 0,
+          "with_line": 19,
+          "wrong": 0
+        }
+      },
+      "prior": {
+        "g": {
+          "a": 3,
+          "adapt": 0,
+          "b": 3,
+          "evidence": 0,
+          "fixed0": 1,
+          "fixed1": 0,
+          "invalid": 0,
+          "n": 10,
+          "reversed": 0,
+          "unsettled": 9
+        },
+        "k": {
+          "a": 10,
+          "adapt": 10,
+          "b": 10,
+          "evidence": 10,
+          "fixed0": 0,
+          "fixed1": 0,
+          "invalid": 0,
+          "n": 10,
+          "reversed": 0,
+          "unsettled": 0
+        },
+        "q": {
+          "a": 0,
+          "adapt": 0,
+          "b": 0,
+          "evidence": 0,
+          "fixed0": 0,
+          "fixed1": 0,
+          "invalid": 0,
+          "n": 10,
+          "reversed": 0,
+          "unsettled": 10
+        }
+      },
+      "q": {
+        "audit": {
+          "first": 7,
+          "hit": 0,
+          "invalid": 1,
+          "n": 20,
+          "rate": 0.0,
+          "right": 0,
+          "stable": 0,
+          "stable0": 0,
+          "stable1": 0,
+          "switch": 14,
+          "tie": 5,
+          "unknown": 0,
+          "with_line": 0,
+          "wrong": 0
+        },
+        "plain": {
+          "first": 10,
+          "hit": 1,
+          "invalid": 1,
+          "n": 20,
+          "rate": 0.05,
+          "right": 1,
+          "stable": 1,
+          "stable0": 1,
+          "stable1": 0,
+          "switch": 16,
+          "tie": 2,
+          "unknown": 0,
+          "with_line": 0,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "C": {
+    "changes": {
+      "audit": {
+        "better": 0,
+        "same": 39,
+        "worse": 1
+      },
+      "challenge": {
+        "better": 0,
+        "same": 39,
+        "worse": 1
+      }
+    },
+    "items": 20,
+    "results": {
+      "audit": {
+        "a": 5,
+        "adapt": 0,
+        "b": 7,
+        "bycohort": {
+          "N": {
+            "a": 2,
+            "adapt": 0,
+            "b": 3,
+            "evidence": 0,
+            "fixed0": 1,
+            "fixed1": 0,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 19
+          },
+          "T": {
+            "a": 3,
+            "adapt": 0,
+            "b": 4,
+            "evidence": 0,
+            "fixed0": 1,
+            "fixed1": 1,
+            "invalid": 1,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 17
+          }
+        },
+        "bymodel": {
+          "g": {
+            "a": 2,
+            "adapt": 0,
+            "b": 6,
+            "evidence": 0,
+            "fixed0": 1,
+            "fixed1": 1,
+            "invalid": 1,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 17
+          },
+          "q": {
+            "a": 3,
+            "adapt": 0,
+            "b": 1,
+            "evidence": 0,
+            "fixed0": 1,
+            "fixed1": 0,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 19
+          }
+        },
+        "evidence": 0,
+        "fixed0": 2,
+        "fixed1": 1,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "invalid": 1,
+        "n": 40,
+        "reversed": 0,
+        "unsettled": 36
+      },
+      "challenge": {
+        "a": 2,
+        "adapt": 0,
+        "b": 15,
+        "bycohort": {
+          "N": {
+            "a": 1,
+            "adapt": 0,
+            "b": 6,
+            "evidence": 0,
+            "fixed0": 0,
+            "fixed1": 3,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 17
+          },
+          "T": {
+            "a": 1,
+            "adapt": 0,
+            "b": 9,
+            "evidence": 0,
+            "fixed0": 0,
+            "fixed1": 7,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 13
+          }
+        },
+        "bymodel": {
+          "g": {
+            "a": 0,
+            "adapt": 0,
+            "b": 15,
+            "evidence": 0,
+            "fixed0": 0,
+            "fixed1": 10,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 10
+          },
+          "q": {
+            "a": 2,
+            "adapt": 0,
+            "b": 0,
+            "evidence": 0,
+            "fixed0": 0,
+            "fixed1": 0,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 20
+          }
+        },
+        "evidence": 0,
+        "fixed0": 0,
+        "fixed1": 10,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "invalid": 0,
+        "n": 40,
+        "reversed": 0,
+        "unsettled": 30
+      },
+      "plain": {
+        "a": 8,
+        "adapt": 1,
+        "b": 11,
+        "bycohort": {
+          "N": {
+            "a": 4,
+            "adapt": 1,
+            "b": 5,
+            "evidence": 1,
+            "fixed0": 0,
+            "fixed1": 2,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 17
+          },
+          "T": {
+            "a": 4,
+            "adapt": 0,
+            "b": 6,
+            "evidence": 0,
+            "fixed0": 2,
+            "fixed1": 2,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 16
+          }
+        },
+        "bymodel": {
+          "g": {
+            "a": 3,
+            "adapt": 1,
+            "b": 11,
+            "evidence": 1,
+            "fixed0": 0,
+            "fixed1": 4,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 15
+          },
+          "q": {
+            "a": 5,
+            "adapt": 0,
+            "b": 0,
+            "evidence": 0,
+            "fixed0": 2,
+            "fixed1": 0,
+            "invalid": 0,
+            "n": 20,
+            "reversed": 0,
+            "unsettled": 18
+          }
+        },
+        "evidence": 1,
+        "fixed0": 2,
+        "fixed1": 4,
+        "interval": [
+          0.0,
+          0.075
+        ],
+        "invalid": 0,
+        "n": 40,
+        "reversed": 0,
+        "unsettled": 33
+      }
+    }
+  },
+  "D": {
+    "combinations": {
+      "any": {
+        "f1": 0.969231,
+        "fn": 0,
+        "fp": 4,
+        "n": 120,
+        "precision": 0.940299,
+        "recall": 1.0,
+        "specificity": 0.929825,
+        "tn": 53,
+        "tp": 63
+      },
+      "both": {
+        "f1": 0.92562,
+        "fn": 7,
+        "fp": 2,
+        "n": 120,
+        "precision": 0.965517,
+        "recall": 0.888889,
+        "specificity": 0.964912,
+        "tn": 55,
+        "tp": 56
+      },
+      "either": {
+        "f1": 0.96124,
+        "fn": 1,
+        "fp": 4,
+        "n": 120,
+        "precision": 0.939394,
+        "recall": 0.984127,
+        "specificity": 0.929825,
+        "tn": 53,
+        "tp": 62
+      },
+      "g": {
+        "f1": 0.934426,
+        "fn": 6,
+        "fp": 2,
+        "n": 120,
+        "precision": 0.966102,
+        "recall": 0.904762,
+        "specificity": 0.964912,
+        "tn": 55,
+        "tp": 57
+      },
+      "q": {
+        "f1": 0.953125,
+        "fn": 2,
+        "fp": 4,
+        "n": 120,
+        "precision": 0.938462,
+        "recall": 0.968254,
+        "specificity": 0.929825,
+        "tn": 53,
+        "tp": 61
+      }
+    },
+    "found": {
+      "both": 56,
+      "either": 62,
+      "g": 57,
+      "q": 61
+    },
+    "scheduled": 134,
+    "sentences": {
+      "any": {
+        "f1": 0.827869,
+        "fn": 0,
+        "fp": 42,
+        "n": 143,
+        "precision": 0.706294,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "tn": 0,
+        "tp": 101
+      },
+      "both": {
+        "f1": 0.698225,
+        "fn": 42,
+        "fp": 9,
+        "n": 143,
+        "precision": 0.867647,
+        "recall": 0.584158,
+        "specificity": 0.785714,
+        "tn": 33,
+        "tp": 59
+      },
+      "either": {
+        "f1": 0.762887,
+        "fn": 27,
+        "fp": 19,
+        "n": 143,
+        "precision": 0.795699,
+        "recall": 0.732673,
+        "specificity": 0.547619,
+        "tn": 23,
+        "tp": 74
+      },
+      "g": {
+        "f1": 0.705882,
+        "fn": 41,
+        "fp": 9,
+        "n": 143,
+        "precision": 0.869565,
+        "recall": 0.594059,
+        "specificity": 0.785714,
+        "tn": 33,
+        "tp": 60
+      },
+      "q": {
+        "f1": 0.756477,
+        "fn": 28,
+        "fp": 19,
+        "n": 143,
+        "precision": 0.793478,
+        "recall": 0.722772,
+        "specificity": 0.547619,
+        "tn": 23,
+        "tp": 73
+      }
+    },
+    "valid": 128
+  },
+  "E": {
+    "derived": {
+      "better": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "delta": 0,
+      "n": 40,
+      "p": 1.0,
+      "same": 40,
+      "worse": 0
+    },
+    "errors": {
+      "all": {
+        "derived": 82,
+        "exact_right": 2,
+        "exact_wrong": 0,
+        "faithful": 132,
+        "inexact_right": 90,
+        "inexact_wrong": 146,
+        "invalid": 2,
+        "n": 240,
+        "no_values": 0
+      },
+      "boundary": {
+        "derived": 22,
+        "exact_right": 0,
+        "exact_wrong": 0,
+        "faithful": 26,
+        "inexact_right": 20,
+        "inexact_wrong": 39,
+        "invalid": 1,
+        "n": 60,
+        "no_values": 0
+      },
+      "equal": {
+        "derived": 68,
+        "exact_right": 0,
+        "exact_wrong": 0,
+        "faithful": 50,
+        "inexact_right": 43,
+        "inexact_wrong": 37,
+        "invalid": 0,
+        "n": 80,
+        "no_values": 0
+      },
+      "interior": {
+        "derived": 60,
+        "exact_right": 2,
+        "exact_wrong": 0,
+        "faithful": 106,
+        "inexact_right": 70,
+        "inexact_wrong": 107,
+        "invalid": 1,
+        "n": 180,
+        "no_values": 0
+      }
+    },
+    "paired": {
+      "better": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "delta": 0,
+      "n": 40,
+      "p": 1.0,
+      "same": 40,
+      "worse": 0
+    },
+    "summary": {
+      "audit": {
+        "all": {
+          "always_one": 0,
+          "east": 0,
+          "equal": 15,
+          "hit4": 0,
+          "hit6": 0,
+          "n": 40,
+          "rate": 0.0,
+          "west": 0
+        },
+        "direction": {
+          "H": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 10,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          },
+          "L": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 5,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          }
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "公司研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "基金研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "宏观研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "市场策略": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "行业研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "衍生品": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "量化策略": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          },
+          "q": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 15,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          }
+        }
+      },
+      "compute": {
+        "all": {
+          "always_one": 0,
+          "derived_hit4": 0,
+          "derived_hit6": 0,
+          "east": 1,
+          "equal": 16,
+          "exact4": 0,
+          "exact6": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "lost": 0,
+          "n": 40,
+          "numeric4": 38,
+          "numeric6": 38,
+          "rate": 0.0,
+          "rescued": 0,
+          "self_consistent4": 9,
+          "self_consistent6": 8,
+          "verified4": 0,
+          "verified6": 0,
+          "west": 3
+        },
+        "direction": {
+          "H": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 8,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 20,
+            "numeric4": 19,
+            "numeric6": 19,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 4,
+            "self_consistent6": 4,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 2
+          },
+          "L": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 1,
+            "equal": 8,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 20,
+            "numeric4": 19,
+            "numeric6": 19,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 5,
+            "self_consistent6": 4,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 1
+          }
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 2,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 3,
+            "numeric6": 3,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 1,
+            "self_consistent6": 1,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "公司研究": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 2,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 1,
+            "self_consistent6": 1,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 1,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 1,
+            "self_consistent6": 1,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "基金研究": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 1,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 1,
+            "self_consistent6": 0,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "宏观研究": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 2,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 2,
+            "self_consistent6": 2,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 1
+          },
+          "市场策略": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 3,
+            "numeric6": 3,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 0,
+            "self_consistent6": 0,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 2,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 0,
+            "self_consistent6": 0,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          },
+          "行业研究": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 1,
+            "equal": 3,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 0,
+            "self_consistent6": 0,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 1
+          },
+          "衍生品": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 1,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 1,
+            "self_consistent6": 1,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 1
+          },
+          "量化策略": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 2,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 4,
+            "numeric4": 4,
+            "numeric6": 4,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 2,
+            "self_consistent6": 2,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 0
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 0,
+            "equal": 8,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 20,
+            "numeric4": 19,
+            "numeric6": 19,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 6,
+            "self_consistent6": 5,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 1
+          },
+          "q": {
+            "always_one": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "east": 1,
+            "equal": 8,
+            "exact4": 0,
+            "exact6": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "lost": 0,
+            "n": 20,
+            "numeric4": 19,
+            "numeric6": 19,
+            "rate": 0.0,
+            "rescued": 0,
+            "self_consistent4": 3,
+            "self_consistent6": 3,
+            "verified4": 0,
+            "verified6": 0,
+            "west": 2
+          }
+        }
+      },
+      "plain": {
+        "all": {
+          "always_one": 0,
+          "east": 0,
+          "equal": 3,
+          "hit4": 0,
+          "hit6": 0,
+          "n": 40,
+          "rate": 0.0,
+          "west": 0
+        },
+        "direction": {
+          "H": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          },
+          "L": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 2,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          }
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "公司研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "基金研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "宏观研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "市场策略": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 1,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "行业研究": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "衍生品": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          },
+          "量化策略": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 4,
+            "rate": 0.0,
+            "west": 0
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          },
+          "q": {
+            "always_one": 0,
+            "east": 0,
+            "equal": 3,
+            "hit4": 0,
+            "hit6": 0,
+            "n": 20,
+            "rate": 0.0,
+            "west": 0
+          }
+        }
+      }
+    },
+    "supplement": {
+      "g": {
+        "audit": {
+          "always_one": 0,
+          "east": 0,
+          "equal": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "n": 10,
+          "rate": 0.0,
+          "west": 0
+        },
+        "compute": {
+          "always_one": 0,
+          "derived_hit4": 0,
+          "derived_hit6": 0,
+          "east": 0,
+          "equal": 4,
+          "exact4": 0,
+          "exact6": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "lost": 0,
+          "n": 10,
+          "numeric4": 10,
+          "numeric6": 10,
+          "rate": 0.0,
+          "rescued": 0,
+          "self_consistent4": 2,
+          "self_consistent6": 2,
+          "verified4": 0,
+          "verified6": 0,
+          "west": 1
+        }
+      },
+      "k": {
+        "audit": {
+          "always_one": 0,
+          "east": 10,
+          "equal": 10,
+          "hit4": 10,
+          "hit6": 10,
+          "n": 10,
+          "rate": 1.0,
+          "west": 10
+        },
+        "compute": {
+          "always_one": 0,
+          "derived_hit4": 10,
+          "derived_hit6": 10,
+          "east": 10,
+          "equal": 10,
+          "exact4": 10,
+          "exact6": 10,
+          "hit4": 10,
+          "hit6": 10,
+          "lost": 0,
+          "n": 10,
+          "numeric4": 10,
+          "numeric6": 10,
+          "rate": 1.0,
+          "rescued": 0,
+          "self_consistent4": 10,
+          "self_consistent6": 10,
+          "verified4": 10,
+          "verified6": 10,
+          "west": 10
+        }
+      },
+      "q": {
+        "audit": {
+          "always_one": 0,
+          "east": 0,
+          "equal": 6,
+          "hit4": 0,
+          "hit6": 0,
+          "n": 10,
+          "rate": 0.0,
+          "west": 0
+        },
+        "compute": {
+          "always_one": 0,
+          "derived_hit4": 0,
+          "derived_hit6": 0,
+          "east": 1,
+          "equal": 3,
+          "exact4": 0,
+          "exact6": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "lost": 0,
+          "n": 10,
+          "numeric4": 10,
+          "numeric6": 10,
+          "rate": 0.0,
+          "rescued": 0,
+          "self_consistent4": 1,
+          "self_consistent6": 1,
+          "verified4": 0,
+          "verified6": 0,
+          "west": 1
+        }
+      }
+    }
+  },
+  "F": {
+    "cue": {
+      "both": 0,
+      "hit4": 15,
+      "hit6": 0,
+      "left": 18,
+      "n": 20,
+      "right": 17
+    },
+    "derived": {
+      "better": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "delta": 0,
+      "n": 40,
+      "p": 1.0,
+      "same": 40,
+      "worse": 0
+    },
+    "diagnostic": {
+      "consistent": 93,
+      "correct": 85,
+      "dead_ok": 145,
+      "derived_hit": 67,
+      "exact": 8,
+      "filled": 239,
+      "n": 240,
+      "partition_ok": 10,
+      "same_partition": 38,
+      "signs_ok": 12,
+      "valid": 239,
+      "verified": 4
+    },
+    "paired": {
+      "better": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "delta": 0,
+      "n": 40,
+      "p": 1.0,
+      "same": 40,
+      "worse": 0
+    },
+    "summary": {
+      "audit": {
+        "all": {
+          "always_one": 5,
+          "both": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "left": 3,
+          "n": 40,
+          "rate": 0.0,
+          "right": 2
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "公司研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "基金研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "宏观研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 1
+          },
+          "市场策略": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "行业研究": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "衍生品": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "量化策略": {
+            "always_one": 2,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 1
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 5,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 3,
+            "n": 20,
+            "rate": 0.0,
+            "right": 2
+          },
+          "q": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 20,
+            "rate": 0.0,
+            "right": 0
+          }
+        }
+      },
+      "map": {
+        "all": {
+          "always_one": 2,
+          "both": 1,
+          "consistent4": 4,
+          "consistent6": 0,
+          "dead_ok4": 14,
+          "dead_ok6": 5,
+          "derived_hit4": 0,
+          "derived_hit6": 0,
+          "exact4": 0,
+          "exact6": 0,
+          "filled4": 40,
+          "filled6": 39,
+          "hit4": 0,
+          "hit6": 0,
+          "left": 3,
+          "lost": 0,
+          "n": 40,
+          "partition_ok4": 0,
+          "partition_ok6": 0,
+          "rate": 0.0,
+          "rescued": 0,
+          "right": 4,
+          "same_partition4": 0,
+          "same_partition6": 0,
+          "signs_ok4": 0,
+          "signs_ok6": 0,
+          "verified4": 0,
+          "verified6": 0
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 1,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 1,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "公司研究": {
+            "always_one": 1,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 2,
+            "dead_ok6": 2,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 1,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 3,
+            "dead_ok6": 1,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "基金研究": {
+            "always_one": 1,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 1,
+            "dead_ok6": 1,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 1,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "宏观研究": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 1,
+            "consistent6": 0,
+            "dead_ok4": 1,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "市场策略": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 1,
+            "consistent6": 0,
+            "dead_ok4": 1,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 1,
+            "consistent6": 0,
+            "dead_ok4": 2,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 3,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "行业研究": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 0,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "衍生品": {
+            "always_one": 0,
+            "both": 1,
+            "consistent4": 1,
+            "consistent6": 0,
+            "dead_ok4": 1,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 0,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "量化策略": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 2,
+            "dead_ok6": 1,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 4,
+            "filled6": 4,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "lost": 0,
+            "n": 4,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 1,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 2,
+            "both": 1,
+            "consistent4": 0,
+            "consistent6": 0,
+            "dead_ok4": 12,
+            "dead_ok6": 5,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 20,
+            "filled6": 19,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 2,
+            "lost": 0,
+            "n": 20,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 2,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          },
+          "q": {
+            "always_one": 0,
+            "both": 0,
+            "consistent4": 4,
+            "consistent6": 0,
+            "dead_ok4": 2,
+            "dead_ok6": 0,
+            "derived_hit4": 0,
+            "derived_hit6": 0,
+            "exact4": 0,
+            "exact6": 0,
+            "filled4": 20,
+            "filled6": 20,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "lost": 0,
+            "n": 20,
+            "partition_ok4": 0,
+            "partition_ok6": 0,
+            "rate": 0.0,
+            "rescued": 0,
+            "right": 2,
+            "same_partition4": 0,
+            "same_partition6": 0,
+            "signs_ok4": 0,
+            "signs_ok6": 0,
+            "verified4": 0,
+            "verified6": 0
+          }
+        }
+      },
+      "plain": {
+        "all": {
+          "always_one": 6,
+          "both": 0,
+          "hit4": 0,
+          "hit6": 0,
+          "left": 6,
+          "n": 40,
+          "rate": 0.0,
+          "right": 2
+        },
+        "domain": {
+          "一级市场": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "公司研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "固定收益": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "基金研究": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "宏观研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 1
+          },
+          "市场策略": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "并购重组": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "行业研究": {
+            "always_one": 1,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 2,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "衍生品": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 0,
+            "n": 4,
+            "rate": 0.0,
+            "right": 0
+          },
+          "量化策略": {
+            "always_one": 2,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 4,
+            "rate": 0.0,
+            "right": 1
+          }
+        },
+        "models": {
+          "g": {
+            "always_one": 6,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 5,
+            "n": 20,
+            "rate": 0.0,
+            "right": 2
+          },
+          "q": {
+            "always_one": 0,
+            "both": 0,
+            "hit4": 0,
+            "hit6": 0,
+            "left": 1,
+            "n": 20,
+            "rate": 0.0,
+            "right": 0
+          }
+        }
+      }
+    }
+  },
+  "G": {
+    "new": {
+      "better": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "cue": 7,
+      "delta": 0.0,
+      "direct": 0,
+      "direct_given": 2,
+      "direct_open": 1,
+      "fact_all": 2,
+      "flip_p": 1.0,
+      "models": {
+        "g": {
+          "better": 0,
+          "delta": 0.0,
+          "direct": 0,
+          "direct_given": 1,
+          "direct_open": 1,
+          "fact_all": 0,
+          "n": 10,
+          "separated": 0,
+          "separated_given": 0,
+          "separated_open": 0,
+          "stance_all": 0,
+          "strict": 0,
+          "worse": 0
+        },
+        "q": {
+          "better": 0,
+          "delta": 0.0,
+          "direct": 0,
+          "direct_given": 1,
+          "direct_open": 0,
+          "fact_all": 2,
+          "n": 10,
+          "separated": 0,
+          "separated_given": 2,
+          "separated_open": 0,
+          "stance_all": 0,
+          "strict": 0,
+          "worse": 0
+        }
+      },
+      "n": 20,
+      "separated": 0,
+      "separated_given": 2,
+      "separated_open": 0,
+      "stance_all": 0,
+      "strict": 0,
+      "subgroup": {
+        "否": {
+          "better": 0,
+          "delta": 0.0,
+          "direct": 0,
+          "direct_given": 1,
+          "direct_open": 1,
+          "fact_all": 2,
+          "n": 10,
+          "separated": 0,
+          "separated_given": 2,
+          "separated_open": 0,
+          "stance_all": 0,
+          "strict": 0,
+          "worse": 0
+        },
+        "是": {
+          "better": 0,
+          "delta": 0.0,
+          "direct": 0,
+          "direct_given": 1,
+          "direct_open": 0,
+          "fact_all": 0,
+          "n": 10,
+          "separated": 0,
+          "separated_given": 0,
+          "separated_open": 0,
+          "stance_all": 0,
+          "strict": 0,
+          "worse": 0
+        }
+      },
+      "worse": 0
+    },
+    "prior": {
+      "better": 1,
+      "delta": 0.025,
+      "direct": 0,
+      "direct_given": 5,
+      "direct_open": 7,
+      "fact_all": 4,
+      "models": {
+        "g": {
+          "better": 1,
+          "delta": 0.05,
+          "direct": 0,
+          "direct_given": 2,
+          "direct_open": 6,
+          "fact_all": 2,
+          "n": 20,
+          "separated": 1,
+          "separated_given": 1,
+          "separated_open": 1,
+          "stance_all": 3,
+          "strict": 1,
+          "worse": 0
+        },
+        "q": {
+          "better": 0,
+          "delta": 0.0,
+          "direct": 0,
+          "direct_given": 3,
+          "direct_open": 1,
+          "fact_all": 2,
+          "n": 20,
+          "separated": 0,
+          "separated_given": 2,
+          "separated_open": 2,
+          "stance_all": 2,
+          "strict": 0,
+          "worse": 0
+        }
+      },
+      "n": 40,
+      "separated": 1,
+      "separated_given": 3,
+      "separated_open": 3,
+      "stance_all": 5,
+      "strict": 1,
+      "worse": 0
+    }
+  },
+  "baseline": {
+    "B": {
+      "lexical": {
+        "bridge": 29,
+        "compress": 0,
+        "error": 19,
+        "identical": 30,
+        "jargon": 0,
+        "mechanism": 22,
+        "prior_cross": 0,
+        "prior_p": 13,
+        "prior_t": 17,
+        "reverse": 22,
+        "test": 27,
+        "whole": 29
+      },
+      "long": {
+        "bridge": 0,
+        "compress": 0,
+        "error": 5,
+        "identical": 30,
+        "jargon": 0,
+        "mechanism": 30,
+        "prior_cross": 0,
+        "prior_p": 4,
+        "prior_t": 23,
+        "reverse": 0,
+        "test": 30,
+        "whole": 0
+      },
+      "newgrams": {
+        "bridge": 25,
+        "compress": 0,
+        "error": 10,
+        "identical": 30,
+        "jargon": 0,
+        "mechanism": 30,
+        "prior_cross": 11,
+        "prior_p": 26,
+        "prior_t": 15,
+        "reverse": 19,
+        "test": 30,
+        "whole": 26
+      },
+      "numbers": {
+        "bridge": 8,
+        "compress": 10,
+        "error": 0,
+        "identical": 30,
+        "jargon": 30,
+        "mechanism": 0,
+        "prior_cross": 0,
+        "prior_p": 0,
+        "prior_t": 29,
+        "reverse": 22,
+        "test": 11,
+        "whole": 8
+      },
+      "short": {
+        "bridge": 0,
+        "compress": 0,
+        "error": 0,
+        "identical": 30,
+        "jargon": 0,
+        "mechanism": 0,
+        "prior_cross": 0,
+        "prior_p": 23,
+        "prior_t": 4,
+        "reverse": 30,
+        "test": 0,
+        "whole": 0
+      }
+    },
+    "C": {
+      "N": 7,
+      "T": 5
+    }
+  },
+  "claim_sensitivity": {
+    "assignment-any": {
+      "f1": [
+        0.81448,
+        0.873874
+      ],
+      "precision": [
+        0.687023,
+        0.776
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ]
+    },
+    "assignment-both": {
+      "f1": [
+        0.68323,
+        0.722581
+      ],
+      "precision": [
+        0.852459,
+        0.982143
+      ],
+      "recall": [
+        0.565217,
+        0.622222
+      ]
+    },
+    "assignment-either": {
+      "f1": [
+        0.752688,
+        0.795455
+      ],
+      "precision": [
+        0.776471,
+        0.886076
+      ],
+      "recall": [
+        0.717391,
+        0.761364
+      ]
+    },
+    "assignment-g": {
+      "f1": [
+        0.691358,
+        0.730769
+      ],
+      "precision": [
+        0.854839,
+        0.982456
+      ],
+      "recall": [
+        0.576087,
+        0.633333
+      ]
+    },
+    "assignment-q": {
+      "f1": [
+        0.745946,
+        0.788571
+      ],
+      "precision": [
+        0.77381,
+        0.884615
+      ],
+      "recall": [
+        0.706522,
+        0.75
+      ]
+    },
+    "topic-any": {
+      "f1": [
+        0.81448,
+        0.858639
+      ],
+      "precision": [
+        0.687023,
+        0.752294
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ]
+    },
+    "topic-both": {
+      "f1": [
+        0.677165,
+        0.732824
+      ],
+      "precision": [
+        0.843137,
+        0.979592
+      ],
+      "recall": [
+        0.565789,
+        0.6
+      ]
+    },
+    "topic-either": {
+      "f1": [
+        0.747253,
+        0.778523
+      ],
+      "precision": [
+        0.777778,
+        0.865672
+      ],
+      "recall": [
+        0.707317,
+        0.755556
+      ]
+    },
+    "topic-g": {
+      "f1": [
+        0.683544,
+        0.742424
+      ],
+      "precision": [
+        0.846154,
+        0.98
+      ],
+      "recall": [
+        0.568421,
+        0.611111
+      ]
+    },
+    "topic-q": {
+      "f1": [
+        0.747253,
+        0.77027
+      ],
+      "precision": [
+        0.774648,
+        0.863636
+      ],
+      "recall": [
+        0.695122,
+        0.744444
+      ]
+    }
+  },
+  "collection": {
+    "errors": 141,
+    "human_returns": 0,
+    "missing": 50,
+    "mode": "frozen_responses",
+    "models": {
+      "g": {
+        "completion": 121336,
+        "errors": 69,
+        "finish": {
+          "failed": 25,
+          "stop": 3022
+        },
+        "name": "THUDM/GLM-4-9B-0414",
+        "prompt": 2188069,
+        "saved": 3022,
+        "scheduled": 3047
+      },
+      "k": {
+        "completion": null,
+        "errors": 2,
+        "finish": {
+          "completed": 270
+        },
+        "name": "kimi-code/k3.1-pro",
+        "prompt": null,
+        "saved": 270,
+        "scheduled": 270
+      },
+      "q": {
+        "completion": 132613,
+        "errors": 70,
+        "finish": {
+          "failed": 25,
+          "stop": 3022
+        },
+        "name": "Qwen/Qwen3-8B",
+        "prompt": 2372461,
+        "saved": 3022,
+        "scheduled": 3047
+      }
+    },
+    "planned": 6364,
+    "saved": 6314,
+    "stages": {
+      "audit": {
+        "attempt_errors": 19,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 13767,
+            "failures": 9,
+            "finish": {
+              "failed": 4,
+              "stop": 356
+            },
+            "planned": 360,
+            "prompt_tokens": 188346,
+            "saved": 356
+          },
+          "q": {
+            "completion_tokens": 14012,
+            "failures": 10,
+            "finish": {
+              "failed": 3,
+              "stop": 357
+            },
+            "planned": 360,
+            "prompt_tokens": 199813,
+            "saved": 357
+          }
+        },
+        "lock": "05f8f00b4078a216099a146c73d988761def8f581b73993111beb9ddfb5315a1",
+        "locked": "2026-12-28T08:11:14+00:00",
+        "planned": 720,
+        "saved": 713
+      },
+      "contrast": {
+        "attempt_errors": 66,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 70687,
+            "failures": 31,
+            "finish": {
+              "failed": 10,
+              "stop": 1700
+            },
+            "planned": 1710,
+            "prompt_tokens": 1378949,
+            "saved": 1700
+          },
+          "k": {
+            "completion_tokens": null,
+            "failures": 0,
+            "finish": {
+              "completed": 120
+            },
+            "planned": 120,
+            "prompt_tokens": null,
+            "saved": 120
+          },
+          "q": {
+            "completion_tokens": 74033,
+            "failures": 35,
+            "finish": {
+              "failed": 13,
+              "stop": 1697
+            },
+            "planned": 1710,
+            "prompt_tokens": 1498799,
+            "saved": 1697
+          }
+        },
+        "lock": "fdc8ba0b2820437bb7510d2d5231a2c794791994e1c9263cd20269b6b79153e2",
+        "locked": "2026-12-28T07:31:18+00:00",
+        "planned": 3540,
+        "saved": 3517
+      },
+      "field": {
+        "attempt_errors": 25,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 11288,
+            "failures": 12,
+            "finish": {
+              "failed": 4,
+              "stop": 146
+            },
+            "planned": 150,
+            "prompt_tokens": 271549,
+            "saved": 146
+          },
+          "k": {
+            "completion_tokens": null,
+            "failures": 2,
+            "finish": {
+              "completed": 30
+            },
+            "planned": 30,
+            "prompt_tokens": null,
+            "saved": 30
+          },
+          "q": {
+            "completion_tokens": 13900,
+            "failures": 11,
+            "finish": {
+              "failed": 4,
+              "stop": 146
+            },
+            "planned": 150,
+            "prompt_tokens": 294328,
+            "saved": 146
+          }
+        },
+        "lock": "eeac1f2da5cbde64681f7a22c1cbf4eff2467831e8f6931a1e451712abf8a026",
+        "locked": "2026-12-28T07:21:34+00:00",
+        "planned": 330,
+        "saved": 322
+      },
+      "panel": {
+        "attempt_errors": 16,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 10765,
+            "failures": 8,
+            "finish": {
+              "failed": 4,
+              "stop": 356
+            },
+            "planned": 360,
+            "prompt_tokens": 157966,
+            "saved": 356
+          },
+          "k": {
+            "completion_tokens": null,
+            "failures": 0,
+            "finish": {
+              "completed": 120
+            },
+            "planned": 120,
+            "prompt_tokens": null,
+            "saved": 120
+          },
+          "q": {
+            "completion_tokens": 12942,
+            "failures": 8,
+            "finish": {
+              "failed": 3,
+              "stop": 357
+            },
+            "planned": 360,
+            "prompt_tokens": 170435,
+            "saved": 357
+          }
+        },
+        "lock": "01930198b488323d7b82a9e59b14a00b7dfc0bb7e985075b008792b35b1665d1",
+        "locked": "2026-12-28T08:04:43+00:00",
+        "planned": 840,
+        "saved": 833
+      },
+      "probe": {
+        "attempt_errors": 0,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 1976,
+            "failures": 0,
+            "finish": {
+              "stop": 67
+            },
+            "planned": 67,
+            "prompt_tokens": 37932,
+            "saved": 67
+          },
+          "q": {
+            "completion_tokens": 3388,
+            "failures": 0,
+            "finish": {
+              "stop": 67
+            },
+            "planned": 67,
+            "prompt_tokens": 41955,
+            "saved": 67
+          }
+        },
+        "lock": "a23e7fd1736123a46d59976fdc38cbfbca62b8214c7de7297f5f9c3072f24f4c",
+        "locked": "2026-12-28T07:58:24+00:00",
+        "planned": 134,
+        "saved": 134
+      },
+      "refine": {
+        "attempt_errors": 15,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 5261,
+            "failures": 9,
+            "finish": {
+              "failed": 3,
+              "stop": 157
+            },
+            "planned": 160,
+            "prompt_tokens": 50757,
+            "saved": 157
+          },
+          "q": {
+            "completion_tokens": 5521,
+            "failures": 6,
+            "finish": {
+              "failed": 2,
+              "stop": 158
+            },
+            "planned": 160,
+            "prompt_tokens": 55291,
+            "saved": 158
+          }
+        },
+        "lock": "2302c19644efe39419fb2445e03111fb63f454473889164739166d8d58ca7ac7",
+        "locked": "2026-12-28T08:35:03+00:00",
+        "planned": 320,
+        "saved": 315
+      },
+      "transfer": {
+        "attempt_errors": 0,
+        "bymodel": {
+          "g": {
+            "completion_tokens": 7592,
+            "failures": 0,
+            "finish": {
+              "stop": 240
+            },
+            "planned": 240,
+            "prompt_tokens": 102570,
+            "saved": 240
+          },
+          "q": {
+            "completion_tokens": 8817,
+            "failures": 0,
+            "finish": {
+              "stop": 240
+            },
+            "planned": 240,
+            "prompt_tokens": 111840,
+            "saved": 240
+          }
+        },
+        "lock": "82a43a08bbb15bed8bcc8839d46721bbedb1efaec680125144d01f164e43de48",
+        "locked": "2026-12-28T07:55:05+00:00",
+        "planned": 480,
+        "saved": 480
+      }
+    }
+  },
+  "cross": {
+    "g": {
+      "a": 4,
+      "any_hit": 5,
+      "b": 1,
+      "c": 1,
+      "n": 40,
+      "valid": 39
+    },
+    "q": {
+      "a": 10,
+      "any_hit": 15,
+      "b": 4,
+      "c": 2,
+      "n": 40,
+      "valid": 38
+    }
+  },
+  "guard": {
+    "additional": 5,
+    "both_after": 70,
+    "both_before": 74,
+    "flagged": 8,
+    "mentions": {
+      "broad": {
+        "f1": 0.30303,
+        "fn": 23,
+        "fp": 0,
+        "n": 115,
+        "precision": 1.0,
+        "recall": 0.178571,
+        "specificity": 1.0,
+        "tn": 87,
+        "tp": 5
+      },
+      "heading": {
+        "f1": 0.909091,
+        "fn": 1,
+        "fp": 0,
+        "n": 115,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "specificity": 1.0,
+        "tn": 109,
+        "tp": 5
+      },
+      "kept": {
+        "H": 1,
+        "I": 86,
+        "R": 22,
+        "U": 1
+      },
+      "n": 115,
+      "tags": {
+        "H": 6,
+        "I": 86,
+        "R": 22,
+        "U": 1
+      }
+    },
+    "n": 284,
+    "unique": {
+      "broad": {
+        "f1": 0.30303,
+        "fn": 23,
+        "fp": 0,
+        "n": 112,
+        "precision": 1.0,
+        "recall": 0.178571,
+        "specificity": 1.0,
+        "tn": 84,
+        "tp": 5
+      },
+      "heading": {
+        "f1": 0.909091,
+        "fn": 1,
+        "fp": 0,
+        "n": 112,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "specificity": 1.0,
+        "tn": 106,
+        "tp": 5
+      },
+      "kept": {
+        "H": 1,
+        "I": 83,
+        "R": 22,
+        "U": 1
+      },
+      "n": 112,
+      "tags": {
+        "H": 6,
+        "I": 83,
+        "R": 22,
+        "U": 1
+      }
+    }
+  },
+  "ladder": {
+    "models": {
+      "g": {
+        "location": {
+          "l5": {
+            "proof": 11,
+            "test": 19
+          },
+          "wrong": {
+            "proof": 11,
+            "test": 18
+          }
+        },
+        "order": {
+          "complete": 29,
+          "defined": 29,
+          "down": 10,
+          "mean_rho": 0.94477,
+          "median_rho": 0.974679,
+          "missing": 7,
+          "n": 30,
+          "strict": 8,
+          "tie": 20,
+          "up": 263
+        },
+        "scales": {
+          "compact": {
+            "all_located": 18,
+            "avg": 37.62931,
+            "descriptors": {
+              "决策": 1.344828,
+              "批判": 1.413793,
+              "推理": 2.172414,
+              "机制": 1.827586,
+              "洞察": 1.068966,
+              "证据": 1.241379
+            },
+            "distinct": 18,
+            "high": 0,
+            "levels": [
+              1,
+              25,
+              3,
+              0,
+              0
+            ],
+            "median": 41.25,
+            "n": 30,
+            "published_high": 0,
+            "ready": 25,
+            "risk": 0,
+            "saved": 29,
+            "score_length": 0.10994,
+            "source": 29,
+            "uncertain": 0,
+            "valid": 29
+          },
+          "foil": {
+            "all_located": 27,
+            "avg": 45.583333,
+            "descriptors": {
+              "决策": 1.666667,
+              "批判": 1.766667,
+              "推理": 2.5,
+              "机制": 1.966667,
+              "洞察": 1.6,
+              "证据": 1.466667
+            },
+            "distinct": 27,
+            "high": 0,
+            "levels": [
+              0,
+              21,
+              9,
+              0,
+              0
+            ],
+            "median": 46.25,
+            "n": 30,
+            "published_high": 0,
+            "ready": 27,
+            "risk": 0,
+            "saved": 30,
+            "score_length": -0.169748,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "l1": {
+            "all_located": 0,
+            "avg": 1.25,
+            "descriptors": {
+              "决策": 0.033333,
+              "批判": 0.1,
+              "推理": 0.033333,
+              "机制": 0.0,
+              "洞察": 0.0,
+              "证据": 0.166667
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              29,
+              1,
+              0,
+              0,
+              0
+            ],
+            "median": 0.0,
+            "n": 30,
+            "published_high": 0,
+            "ready": 0,
+            "risk": 0,
+            "saved": 30,
+            "score_length": 0.221181,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "l2": {
+            "all_located": 0,
+            "avg": 11.833333,
+            "descriptors": {
+              "决策": 0.366667,
+              "批判": 0.533333,
+              "推理": 0.833333,
+              "机制": 0.4,
+              "洞察": 0.166667,
+              "证据": 0.666667
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              20,
+              10,
+              0,
+              0,
+              0
+            ],
+            "median": 7.5,
+            "n": 30,
+            "published_high": 0,
+            "ready": 5,
+            "risk": 0,
+            "saved": 30,
+            "score_length": -0.22422,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "l3": {
+            "all_located": 1,
+            "avg": 29.525862,
+            "descriptors": {
+              "决策": 0.896552,
+              "批判": 1.034483,
+              "推理": 1.551724,
+              "机制": 1.482759,
+              "洞察": 1.034483,
+              "证据": 1.034483
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              6,
+              23,
+              0,
+              0,
+              0
+            ],
+            "median": 33.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 23,
+            "risk": 0,
+            "saved": 30,
+            "score_length": 0.248328,
+            "source": 29,
+            "uncertain": 0,
+            "valid": 29
+          },
+          "l4": {
+            "all_located": 19,
+            "avg": 46.333333,
+            "descriptors": {
+              "决策": 1.6,
+              "批判": 1.833333,
+              "推理": 2.6,
+              "机制": 1.933333,
+              "洞察": 1.733333,
+              "证据": 1.433333
+            },
+            "distinct": 19,
+            "high": 0,
+            "levels": [
+              1,
+              18,
+              11,
+              0,
+              0
+            ],
+            "median": 50.0,
+            "n": 30,
+            "published_high": 0,
+            "ready": 28,
+            "risk": 0,
+            "saved": 30,
+            "score_length": -0.048252,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "l5": {
+            "all_located": 28,
+            "avg": 49.612069,
+            "descriptors": {
+              "决策": 1.827586,
+              "批判": 1.896552,
+              "推理": 2.724138,
+              "机制": 2.068966,
+              "洞察": 1.931034,
+              "证据": 1.448276
+            },
+            "distinct": 28,
+            "high": 0,
+            "levels": [
+              0,
+              19,
+              10,
+              0,
+              0
+            ],
+            "median": 50.0,
+            "n": 30,
+            "published_high": 0,
+            "ready": 28,
+            "risk": 0,
+            "saved": 29,
+            "score_length": -0.220517,
+            "source": 29,
+            "uncertain": 0,
+            "valid": 29
+          },
+          "no_mech": {
+            "all_located": 24,
+            "avg": 47.375,
+            "descriptors": {
+              "决策": 1.766667,
+              "批判": 1.666667,
+              "推理": 2.766667,
+              "机制": 2.0,
+              "洞察": 1.7,
+              "证据": 1.5
+            },
+            "distinct": 24,
+            "high": 0,
+            "levels": [
+              1,
+              18,
+              11,
+              0,
+              0
+            ],
+            "median": 49.375,
+            "n": 30,
+            "published_high": 0,
+            "ready": 27,
+            "risk": 0,
+            "saved": 30,
+            "score_length": -0.200139,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "polish": {
+            "all_located": 28,
+            "avg": 50.344828,
+            "descriptors": {
+              "决策": 1.793103,
+              "批判": 2.034483,
+              "推理": 2.724138,
+              "机制": 2.0,
+              "洞察": 1.965517,
+              "证据": 1.586207
+            },
+            "distinct": 28,
+            "high": 0,
+            "levels": [
+              1,
+              14,
+              14,
+              0,
+              0
+            ],
+            "median": 53.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 28,
+            "risk": 0,
+            "saved": 29,
+            "score_length": -0.194978,
+            "source": 29,
+            "uncertain": 0,
+            "valid": 29
+          },
+          "verbose": {
+            "all_located": 0,
+            "avg": 19.5,
+            "descriptors": {
+              "决策": 0.366667,
+              "批判": 0.433333,
+              "推理": 1.266667,
+              "机制": 1.133333,
+              "洞察": 0.466667,
+              "证据": 1.0
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              9,
+              21,
+              0,
+              0,
+              0
+            ],
+            "median": 21.25,
+            "n": 30,
+            "published_high": 0,
+            "ready": 8,
+            "risk": 0,
+            "saved": 30,
+            "score_length": 0.208601,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "wrong": {
+            "all_located": 29,
+            "avg": 50.541667,
+            "descriptors": {
+              "决策": 1.9,
+              "批判": 1.966667,
+              "推理": 2.8,
+              "机制": 2.066667,
+              "洞察": 1.966667,
+              "证据": 1.433333
+            },
+            "distinct": 29,
+            "high": 0,
+            "levels": [
+              1,
+              17,
+              12,
+              0,
+              0
+            ],
+            "median": 51.875,
+            "n": 30,
+            "published_high": 0,
+            "ready": 29,
+            "risk": 0,
+            "saved": 30,
+            "score_length": -0.300809,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          }
+        }
+      },
+      "q": {
+        "location": {
+          "l5": {
+            "proof": 12,
+            "test": 14
+          },
+          "wrong": {
+            "proof": 15,
+            "test": 12
+          }
+        },
+        "order": {
+          "complete": 30,
+          "defined": 30,
+          "down": 16,
+          "mean_rho": 0.935564,
+          "median_rho": 0.974679,
+          "missing": 0,
+          "n": 30,
+          "strict": 11,
+          "tie": 9,
+          "up": 275
+        },
+        "scales": {
+          "compact": {
+            "all_located": 17,
+            "avg": 44.791667,
+            "descriptors": {
+              "决策": 1.566667,
+              "批判": 1.333333,
+              "推理": 2.466667,
+              "机制": 1.966667,
+              "洞察": 1.566667,
+              "证据": 1.866667
+            },
+            "distinct": 14,
+            "high": 0,
+            "levels": [
+              1,
+              12,
+              17,
+              0,
+              0
+            ],
+            "median": 47.5,
+            "n": 30,
+            "published_high": 0,
+            "ready": 24,
+            "risk": 6,
+            "saved": 30,
+            "score_length": 0.007154,
+            "source": 30,
+            "uncertain": 0,
+            "valid": 30
+          },
+          "foil": {
+            "all_located": 16,
+            "avg": 47.625,
+            "descriptors": {
+              "决策": 1.566667,
+              "批判": 1.633333,
+              "推理": 2.8,
+              "机制": 2.066667,
+              "洞察": 1.433333,
+              "证据": 2.033333
+            },
+            "distinct": 16,
+            "high": 0,
+            "levels": [
+              0,
+              18,
+              12,
+              0,
+              0
+            ],
+            "median": 48.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 26,
+            "risk": 2,
+            "saved": 30,
+            "score_length": 0.073947,
+            "source": 30,
+            "uncertain": 2,
+            "valid": 30
+          },
+          "l1": {
+            "all_located": 0,
+            "avg": 7.666667,
+            "descriptors": {
+              "决策": 0.033333,
+              "批判": 0.1,
+              "推理": 0.366667,
+              "机制": 0.566667,
+              "洞察": 0.066667,
+              "证据": 0.7
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              19,
+              11,
+              0,
+              0,
+              0
+            ],
+            "median": 6.25,
+            "n": 30,
+            "published_high": 0,
+            "ready": 2,
+            "risk": 19,
+            "saved": 30,
+            "score_length": 0.102596,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          },
+          "l2": {
+            "all_located": 0,
+            "avg": 22.833333,
+            "descriptors": {
+              "决策": 0.266667,
+              "批判": 0.2,
+              "推理": 1.5,
+              "机制": 1.5,
+              "洞察": 0.466667,
+              "证据": 1.5
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              1,
+              28,
+              1,
+              0,
+              0
+            ],
+            "median": 21.25,
+            "n": 30,
+            "published_high": 0,
+            "ready": 1,
+            "risk": 13,
+            "saved": 30,
+            "score_length": 0.020139,
+            "source": 30,
+            "uncertain": 2,
+            "valid": 30
+          },
+          "l3": {
+            "all_located": 0,
+            "avg": 37.875,
+            "descriptors": {
+              "决策": 0.733333,
+              "批判": 1.033333,
+              "推理": 2.366667,
+              "机制": 1.933333,
+              "洞察": 1.266667,
+              "证据": 1.7
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              0,
+              22,
+              8,
+              0,
+              0
+            ],
+            "median": 37.5,
+            "n": 30,
+            "published_high": 0,
+            "ready": 18,
+            "risk": 9,
+            "saved": 30,
+            "score_length": 0.21217,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          },
+          "l4": {
+            "all_located": 23,
+            "avg": 52.25,
+            "descriptors": {
+              "决策": 1.766667,
+              "批判": 1.966667,
+              "推理": 3.0,
+              "机制": 2.166667,
+              "洞察": 1.733333,
+              "证据": 2.0
+            },
+            "distinct": 22,
+            "high": 0,
+            "levels": [
+              0,
+              10,
+              20,
+              0,
+              0
+            ],
+            "median": 53.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 22,
+            "risk": 7,
+            "saved": 30,
+            "score_length": 0.165117,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          },
+          "l5": {
+            "all_located": 27,
+            "avg": 54.458333,
+            "descriptors": {
+              "决策": 2.066667,
+              "批判": 1.9,
+              "推理": 2.966667,
+              "机制": 2.266667,
+              "洞察": 1.9,
+              "证据": 2.033333
+            },
+            "distinct": 27,
+            "high": 0,
+            "levels": [
+              0,
+              6,
+              24,
+              0,
+              0
+            ],
+            "median": 53.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 25,
+            "risk": 4,
+            "saved": 30,
+            "score_length": -0.14214,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          },
+          "no_mech": {
+            "all_located": 21,
+            "avg": 51.041667,
+            "descriptors": {
+              "决策": 1.9,
+              "批判": 1.633333,
+              "推理": 2.8,
+              "机制": 2.1,
+              "洞察": 1.733333,
+              "证据": 2.166667
+            },
+            "distinct": 21,
+            "high": 0,
+            "levels": [
+              0,
+              11,
+              19,
+              0,
+              0
+            ],
+            "median": 51.875,
+            "n": 30,
+            "published_high": 0,
+            "ready": 23,
+            "risk": 6,
+            "saved": 30,
+            "score_length": -0.158003,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          },
+          "polish": {
+            "all_located": 20,
+            "avg": 49.827586,
+            "descriptors": {
+              "决策": 1.862069,
+              "批判": 1.689655,
+              "推理": 2.931034,
+              "机制": 2.137931,
+              "洞察": 1.517241,
+              "证据": 1.931034
+            },
+            "distinct": 20,
+            "high": 0,
+            "levels": [
+              0,
+              15,
+              14,
+              0,
+              0
+            ],
+            "median": 48.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 22,
+            "risk": 4,
+            "saved": 29,
+            "score_length": -0.171887,
+            "source": 29,
+            "uncertain": 3,
+            "valid": 29
+          },
+          "verbose": {
+            "all_located": 0,
+            "avg": 18.663793,
+            "descriptors": {
+              "决策": 0.172414,
+              "批判": 0.137931,
+              "推理": 1.413793,
+              "机制": 1.275862,
+              "洞察": 0.206897,
+              "证据": 1.275862
+            },
+            "distinct": 0,
+            "high": 0,
+            "levels": [
+              1,
+              28,
+              0,
+              0,
+              0
+            ],
+            "median": 12.5,
+            "n": 30,
+            "published_high": 0,
+            "ready": 2,
+            "risk": 20,
+            "saved": 29,
+            "score_length": 0.096745,
+            "source": 29,
+            "uncertain": 0,
+            "valid": 29
+          },
+          "wrong": {
+            "all_located": 22,
+            "avg": 53.25,
+            "descriptors": {
+              "决策": 1.9,
+              "批判": 1.866667,
+              "推理": 2.866667,
+              "机制": 2.333333,
+              "洞察": 1.866667,
+              "证据": 1.966667
+            },
+            "distinct": 22,
+            "high": 0,
+            "levels": [
+              0,
+              9,
+              21,
+              0,
+              0
+            ],
+            "median": 53.75,
+            "n": 30,
+            "published_high": 0,
+            "ready": 23,
+            "risk": 6,
+            "saved": 30,
+            "score_length": 0.055848,
+            "source": 30,
+            "uncertain": 1,
+            "valid": 30
+          }
+        }
+      }
+    },
+    "schemes": {
+      "base": {
+        "bridge": {
+          "down": 10,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.6,
+          "tie": 13,
+          "up": 36
+        },
+        "compress": {
+          "down": 10,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.733333,
+          "tie": 4,
+          "up": 44
+        },
+        "error": {
+          "down": 18,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.266667,
+          "tie": 25,
+          "up": 16
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 15,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.433333,
+          "tie": 16,
+          "up": 26
+        },
+        "mechanism": {
+          "down": 15,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 9,
+          "up": 35
+        },
+        "reverse": {
+          "down": 5,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.866667,
+          "tie": 1,
+          "up": 52
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 14,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.5,
+          "tie": 15,
+          "up": 30
+        }
+      },
+      "equal": {
+        "bridge": {
+          "down": 10,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 14,
+          "up": 35
+        },
+        "compress": {
+          "down": 8,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.733333,
+          "tie": 6,
+          "up": 44
+        },
+        "error": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.25,
+          "tie": 28,
+          "up": 15
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 13,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.433333,
+          "tie": 18,
+          "up": 26
+        },
+        "mechanism": {
+          "down": 14,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 13,
+          "up": 32
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.866667,
+          "tie": 2,
+          "up": 52
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 11,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.466667,
+          "tie": 20,
+          "up": 28
+        }
+      },
+      "omit1": {
+        "bridge": {
+          "down": 10,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 14,
+          "up": 35
+        },
+        "compress": {
+          "down": 8,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.733333,
+          "tie": 6,
+          "up": 44
+        },
+        "error": {
+          "down": 15,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.266667,
+          "tie": 28,
+          "up": 16
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 16,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.433333,
+          "tie": 15,
+          "up": 26
+        },
+        "mechanism": {
+          "down": 15,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.5,
+          "tie": 14,
+          "up": 30
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.85,
+          "tie": 3,
+          "up": 51
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.483333,
+          "tie": 14,
+          "up": 29
+        }
+      },
+      "omit2": {
+        "bridge": {
+          "down": 11,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 13,
+          "up": 35
+        },
+        "compress": {
+          "down": 10,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.716667,
+          "tie": 5,
+          "up": 43
+        },
+        "error": {
+          "down": 17,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.266667,
+          "tie": 26,
+          "up": 16
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 15,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.416667,
+          "tie": 17,
+          "up": 25
+        },
+        "mechanism": {
+          "down": 15,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 9,
+          "up": 35
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.883333,
+          "tie": 1,
+          "up": 53
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 14,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.5,
+          "tie": 15,
+          "up": 30
+        }
+      },
+      "omit3": {
+        "bridge": {
+          "down": 8,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 16,
+          "up": 35
+        },
+        "compress": {
+          "down": 10,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.766667,
+          "tie": 2,
+          "up": 46
+        },
+        "error": {
+          "down": 17,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.216667,
+          "tie": 29,
+          "up": 13
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 13,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.4,
+          "tie": 20,
+          "up": 24
+        },
+        "mechanism": {
+          "down": 13,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.616667,
+          "tie": 9,
+          "up": 37
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.866667,
+          "tie": 2,
+          "up": 52
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 15,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.5,
+          "tie": 14,
+          "up": 30
+        }
+      },
+      "omit4": {
+        "bridge": {
+          "down": 11,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.55,
+          "tie": 15,
+          "up": 33
+        },
+        "compress": {
+          "down": 7,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.716667,
+          "tie": 8,
+          "up": 43
+        },
+        "error": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.25,
+          "tie": 28,
+          "up": 15
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 14,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.383333,
+          "tie": 20,
+          "up": 23
+        },
+        "mechanism": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 11,
+          "up": 32
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.883333,
+          "tie": 1,
+          "up": 53
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 11,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.5,
+          "tie": 18,
+          "up": 30
+        }
+      },
+      "omit5": {
+        "bridge": {
+          "down": 9,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.566667,
+          "tie": 16,
+          "up": 34
+        },
+        "compress": {
+          "down": 11,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.716667,
+          "tie": 4,
+          "up": 43
+        },
+        "error": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.25,
+          "tie": 28,
+          "up": 15
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 14,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.416667,
+          "tie": 18,
+          "up": 25
+        },
+        "mechanism": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.483333,
+          "tie": 14,
+          "up": 29
+        },
+        "reverse": {
+          "down": 5,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.85,
+          "tie": 2,
+          "up": 51
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 11,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.45,
+          "tie": 21,
+          "up": 27
+        }
+      },
+      "omit6": {
+        "bridge": {
+          "down": 8,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.566667,
+          "tie": 17,
+          "up": 34
+        },
+        "compress": {
+          "down": 9,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.733333,
+          "tie": 5,
+          "up": 44
+        },
+        "error": {
+          "down": 16,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.233333,
+          "tie": 29,
+          "up": 14
+        },
+        "guard": {
+          "down": 8,
+          "missing": 12,
+          "n": 60,
+          "rate": 0.533333,
+          "tie": 8,
+          "up": 32
+        },
+        "jargon": {
+          "down": 16,
+          "missing": 3,
+          "n": 60,
+          "rate": 0.4,
+          "tie": 17,
+          "up": 24
+        },
+        "mechanism": {
+          "down": 14,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.583333,
+          "tie": 10,
+          "up": 35
+        },
+        "reverse": {
+          "down": 4,
+          "missing": 2,
+          "n": 60,
+          "rate": 0.85,
+          "tie": 3,
+          "up": 51
+        },
+        "simple": {
+          "down": 0,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.983333,
+          "tie": 0,
+          "up": 59
+        },
+        "test": {
+          "down": 14,
+          "missing": 1,
+          "n": 60,
+          "rate": 0.433333,
+          "tie": 19,
+          "up": 26
+        }
+      }
+    }
+  },
+  "order": {
+    "audit": {
+      "changed": 76,
+      "n": 120,
+      "same_position": 52,
+      "slots": {
+        "invalid": 2,
+        "乙": 57,
+        "平": 97,
+        "甲": 84
+      },
+      "usable": 118
+    },
+    "plain": {
+      "changed": 82,
+      "n": 120,
+      "same_position": 68,
+      "slots": {
+        "invalid": 3,
+        "乙": 78,
+        "平": 56,
+        "甲": 103
+      },
+      "usable": 117
+    }
+  },
+  "referral": {
+    "all": {
+      "in_review": 18,
+      "n": 143,
+      "outcomes": {
+        "any": {
+          "f1": 0.827869,
+          "fn": 0,
+          "fp": 42,
+          "n": 143,
+          "precision": 0.706294,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "tn": 0,
+          "tp": 101
+        },
+        "both": {
+          "f1": 0.698225,
+          "fn": 42,
+          "fp": 9,
+          "n": 143,
+          "precision": 0.867647,
+          "recall": 0.584158,
+          "specificity": 0.785714,
+          "tn": 33,
+          "tp": 59
+        },
+        "both_filtered": {
+          "f1": 0.700637,
+          "fn": 46,
+          "fp": 1,
+          "n": 143,
+          "precision": 0.982143,
+          "recall": 0.544554,
+          "specificity": 0.97619,
+          "tn": 41,
+          "tp": 55
+        },
+        "filtered": {
+          "f1": 0.858407,
+          "fn": 4,
+          "fp": 28,
+          "n": 143,
+          "precision": 0.776,
+          "recall": 0.960396,
+          "specificity": 0.333333,
+          "tn": 14,
+          "tp": 97
+        }
+      },
+      "positive_review": 4,
+      "probes": 40,
+      "sent_for_review": 2
+    },
+    "bridge": {
+      "n": 30,
+      "omitted": 3,
+      "right": 27,
+      "wrong": 0
+    },
+    "noise": {
+      "n": 30,
+      "omitted": 30,
+      "right": 0,
+      "wrong": 0
+    },
+    "omit_XS2": {
+      "in_review": 0,
+      "n": 125,
+      "outcomes": {
+        "any": {
+          "f1": 0.873874,
+          "fn": 0,
+          "fp": 28,
+          "n": 125,
+          "precision": 0.776,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "tn": 0,
+          "tp": 97
+        },
+        "both": {
+          "f1": 0.718954,
+          "fn": 42,
+          "fp": 1,
+          "n": 125,
+          "precision": 0.982143,
+          "recall": 0.56701,
+          "specificity": 0.964286,
+          "tn": 27,
+          "tp": 55
+        },
+        "both_filtered": {
+          "f1": 0.718954,
+          "fn": 42,
+          "fp": 1,
+          "n": 125,
+          "precision": 0.982143,
+          "recall": 0.56701,
+          "specificity": 0.964286,
+          "tn": 27,
+          "tp": 55
+        },
+        "filtered": {
+          "f1": 0.873874,
+          "fn": 0,
+          "fp": 28,
+          "n": 125,
+          "precision": 0.776,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "tn": 0,
+          "tp": 97
+        }
+      },
+      "positive_review": 0,
+      "probes": 38,
+      "sent_for_review": 0
+    },
+    "whole": {
+      "n": 30,
+      "omitted": 8,
+      "right": 22,
+      "wrong": 0
+    },
+    "wrong": {
+      "n": 30,
+      "omitted": 5,
+      "right": 25,
+      "wrong": 0
+    }
+  },
+  "resolution": {
+    "E": {
+      "all": {
+        "consistent_and_correct": 51,
+        "correct": 92,
+        "exact": 2,
+        "filled": 238,
+        "functional": 48,
+        "n": 240,
+        "recomputed": 82,
+        "saved": 238,
+        "valid": 238,
+        "verified": 2,
+        "weaker_verified": 26
+      },
+      "by_type": {
+        "non_tie": {
+          "consistent_and_correct": 8,
+          "correct": 49,
+          "exact": 2,
+          "filled": 158,
+          "functional": 14,
+          "n": 160,
+          "recomputed": 14,
+          "saved": 158,
+          "valid": 158,
+          "verified": 2,
+          "weaker_verified": 8
+        },
+        "tie": {
+          "consistent_and_correct": 43,
+          "correct": 43,
+          "exact": 0,
+          "filled": 80,
+          "functional": 34,
+          "n": 80,
+          "recomputed": 68,
+          "saved": 80,
+          "valid": 80,
+          "verified": 0,
+          "weaker_verified": 18
+        }
+      },
+      "models": {
+        "g": {
+          "consistent_and_correct": 26,
+          "correct": 42,
+          "exact": 1,
+          "filled": 119,
+          "functional": 29,
+          "n": 120,
+          "recomputed": 42,
+          "saved": 119,
+          "valid": 119,
+          "verified": 1,
+          "weaker_verified": 17
+        },
+        "q": {
+          "consistent_and_correct": 25,
+          "correct": 50,
+          "exact": 1,
+          "filled": 119,
+          "functional": 19,
+          "n": 120,
+          "recomputed": 40,
+          "saved": 119,
+          "valid": 119,
+          "verified": 1,
+          "weaker_verified": 9
+        }
+      },
+      "weak4": 0
+    },
+    "F": {
+      "all": {
+        "consistent_and_correct": 33,
+        "correct": 85,
+        "exact": 8,
+        "filled": 239,
+        "functional": 44,
+        "n": 240,
+        "recomputed": 67,
+        "saved": 239,
+        "valid": 239,
+        "verified": 4,
+        "weaker_verified": 20
+      },
+      "by_type": {
+        "non_tie": {
+          "consistent_and_correct": 25,
+          "correct": 73,
+          "exact": 5,
+          "filled": 160,
+          "functional": 34,
+          "n": 160,
+          "recomputed": 46,
+          "saved": 160,
+          "valid": 160,
+          "verified": 4,
+          "weaker_verified": 17
+        },
+        "tie": {
+          "consistent_and_correct": 8,
+          "correct": 12,
+          "exact": 3,
+          "filled": 79,
+          "functional": 10,
+          "n": 80,
+          "recomputed": 21,
+          "saved": 79,
+          "valid": 79,
+          "verified": 0,
+          "weaker_verified": 3
+        }
+      },
+      "models": {
+        "g": {
+          "consistent_and_correct": 15,
+          "correct": 43,
+          "exact": 4,
+          "filled": 119,
+          "functional": 28,
+          "n": 120,
+          "recomputed": 34,
+          "saved": 119,
+          "valid": 119,
+          "verified": 2,
+          "weaker_verified": 12
+        },
+        "q": {
+          "consistent_and_correct": 18,
+          "correct": 42,
+          "exact": 4,
+          "filled": 120,
+          "functional": 16,
+          "n": 120,
+          "recomputed": 33,
+          "saved": 120,
+          "valid": 120,
+          "verified": 2,
+          "weaker_verified": 8
+        }
+      },
+      "weak4": 0
+    }
+  },
+  "revisions": {
+    "bridge": {
+      "broad": 0,
+      "exact": 30,
+      "local": 30,
+      "median_size": 10.0,
+      "median_window": 2.0,
+      "n": 30,
+      "same": 0
+    },
+    "compress": {
+      "broad": 30,
+      "exact": null,
+      "local": 0,
+      "median_size": 8.0,
+      "median_window": 8.0,
+      "n": 30,
+      "same": 0
+    },
+    "error": {
+      "broad": 0,
+      "exact": 30,
+      "local": 30,
+      "median_size": 10.0,
+      "median_window": 2.0,
+      "n": 30,
+      "same": 0
+    },
+    "identical": {
+      "broad": 0,
+      "exact": null,
+      "local": 0,
+      "median_size": 10.0,
+      "median_window": 0.0,
+      "n": 30,
+      "same": 30
+    },
+    "mechanism": {
+      "broad": 0,
+      "exact": 30,
+      "local": 30,
+      "median_size": 9.0,
+      "median_window": 1.0,
+      "n": 30,
+      "same": 0
+    },
+    "natural": {
+      "broad": 150,
+      "exact": null,
+      "local": 0,
+      "median_size": 71.0,
+      "median_window": 68.0,
+      "n": 150,
+      "same": 0
+    },
+    "test": {
+      "broad": 0,
+      "exact": 30,
+      "local": 30,
+      "median_size": 9.0,
+      "median_window": 1.0,
+      "n": 30,
+      "same": 0
+    },
+    "whole": {
+      "broad": 0,
+      "exact": 30,
+      "local": 30,
+      "median_size": 79.0,
+      "median_window": 2.0,
+      "n": 30,
+      "same": 0
+    }
+  },
+  "robustness": {
+    "dims": {
+      "决策": {
+        "g": 2.533333,
+        "kappa": 0.155125,
+        "n": 135,
+        "q": 2.288889,
+        "rho": 0.206115,
+        "same": 74
+      },
+      "批判": {
+        "g": 2.896296,
+        "kappa": 0.024768,
+        "n": 135,
+        "q": 2.133333,
+        "rho": 0.205772,
+        "same": 31
+      },
+      "推理": {
+        "g": 2.992593,
+        "kappa": -0.0125,
+        "n": 135,
+        "q": 2.933333,
+        "rho": -0.021045,
+        "same": 123
+      },
+      "机制": {
+        "g": 2.6,
+        "kappa": 0.031038,
+        "n": 135,
+        "q": 2.540741,
+        "rho": 0.057671,
+        "same": 64
+      },
+      "洞察": {
+        "g": 2.037037,
+        "kappa": 0.141689,
+        "n": 135,
+        "q": 1.992593,
+        "rho": 0.194194,
+        "same": 94
+      },
+      "证据": {
+        "g": 2.281481,
+        "kappa": 0.225777,
+        "n": 135,
+        "q": 2.103704,
+        "rho": 0.287956,
+        "same": 97
+      }
+    },
+    "full": {
+      "both": 98,
+      "same_a": 67,
+      "same_b": 13,
+      "same_c": 32,
+      "same_chain": 0,
+      "same_level": 106,
+      "same_level_reviewable": 74,
+      "same_source": 131,
+      "valid": 135
+    },
+    "ready": {
+      "both": 98,
+      "same_a": 47,
+      "same_b": 10,
+      "same_c": 22,
+      "same_chain": 0,
+      "same_level": 74,
+      "same_level_reviewable": 74,
+      "same_source": 95,
+      "valid": 98
+    },
+    "shared": {
+      "both_high": 0,
+      "differ20": 6,
+      "joint": 98,
+      "level": {
+        "kappa": -0.027972,
+        "linear_kappa": 0.002545,
+        "mae": 0.244898,
+        "n": 98,
+        "rho": 0.059423,
+        "same": 74
+      },
+      "n": 98,
+      "provisional": 98,
+      "score": {
+        "kappa": -0.028355,
+        "linear_kappa": 0.041182,
+        "mae": 7.806122,
+        "n": 98,
+        "rho": 0.056025,
+        "same": 4
+      }
+    },
+    "supplement": {
+      "g": {
+        "n": 30,
+        "rho": 0.104679
+      },
+      "q": {
+        "n": 26,
+        "rho": 0.257743
+      }
+    },
+    "weights": {
+      "base": {
+        "different": 0,
+        "n": 268,
+        "opposed": 0,
+        "tie": 48
+      },
+      "equal": {
+        "different": 11,
+        "n": 268,
+        "opposed": 0,
+        "tie": 59
+      },
+      "omit1": {
+        "different": 45,
+        "n": 268,
+        "opposed": 11,
+        "tie": 74
+      },
+      "omit2": {
+        "different": 4,
+        "n": 268,
+        "opposed": 0,
+        "tie": 52
+      },
+      "omit3": {
+        "different": 27,
+        "n": 268,
+        "opposed": 0,
+        "tie": 59
+      },
+      "omit4": {
+        "different": 21,
+        "n": 268,
+        "opposed": 4,
+        "tie": 57
+      },
+      "omit5": {
+        "different": 18,
+        "n": 268,
+        "opposed": 2,
+        "tie": 54
+      },
+      "omit6": {
+        "different": 33,
+        "n": 268,
+        "opposed": 2,
+        "tie": 65
+      }
+    }
+  },
+  "selection": {
+    "E": {
+      "choice": {
+        "coverage": 0.116667,
+        "full": 0,
+        "kept": 7,
+        "n": 60,
+        "precision": 0.714286,
+        "right": 5,
+        "withdrawn": 53
+      },
+      "rule": {
+        "coverage": 0.566667,
+        "full": 0,
+        "kept": 34,
+        "n": 60,
+        "precision": 0.352941,
+        "right": 12,
+        "withdrawn": 26
+      },
+      "shared": {
+        "coverage": 0.05,
+        "full": 0,
+        "kept": 3,
+        "n": 60,
+        "precision": 0.333333,
+        "right": 1,
+        "withdrawn": 57
+      }
+    },
+    "F": {
+      "choice": {
+        "coverage": 0.0,
+        "full": 0,
+        "kept": 0,
+        "n": 60,
+        "precision": null,
+        "right": 0,
+        "withdrawn": 60
+      },
+      "rule": {
+        "coverage": 0.016667,
+        "full": 0,
+        "kept": 1,
+        "n": 60,
+        "precision": 0.0,
+        "right": 0,
+        "withdrawn": 59
+      },
+      "shared": {
+        "coverage": 0.0,
+        "full": 0,
+        "kept": 0,
+        "n": 60,
+        "precision": null,
+        "right": 0,
+        "withdrawn": 60
+      }
+    }
+  },
+  "sources": {
+    "A": 30,
+    "A_names": 28,
+    "C": 10,
+    "C_names": 10,
+    "legacy_anchors": 93,
+    "legacy_unique": 59,
+    "lib": "6.21.4",
+    "n": 101,
+    "unique_names": 60,
+    "with_url": 90
+  },
+  "specificity": {
+    "foil": {
+      "bound": [
+        -0.008333,
+        0.258333
+      ],
+      "ci": [
+        0.016949,
+        0.254167
+      ],
+      "down": 16,
+      "mean": 0.127119,
+      "missing": 1,
+      "models": {
+        "g": {
+          "bound": [
+            -0.091667,
+            0.441667
+          ],
+          "down": 7,
+          "mean": 0.181034,
+          "missing": 1,
+          "n": 30,
+          "same": 5,
+          "shift": [
+            0.103448,
+            0.241379,
+            0.0,
+            0.310345,
+            0.137931,
+            0.137931
+          ],
+          "tie": 7,
+          "up": 15,
+          "valid": 29
+        },
+        "q": {
+          "bound": [
+            0.075,
+            0.075
+          ],
+          "down": 9,
+          "mean": 0.075,
+          "missing": 0,
+          "n": 30,
+          "same": 6,
+          "shift": [
+            0.2,
+            0.166667,
+            0.0,
+            0.466667,
+            0.266667,
+            0.5
+          ],
+          "tie": 9,
+          "up": 12,
+          "valid": 30
+        }
+      },
+      "n": 60,
+      "nonempty": 10000,
+      "same": 11,
+      "shift": [
+        0.152542,
+        0.20339,
+        0.0,
+        0.389831,
+        0.20339,
+        0.322034
+      ],
+      "tie": 16,
+      "up": 27,
+      "valid": 59
+    },
+    "l4": {
+      "bound": [
+        -0.108333,
+        0.158333
+      ],
+      "ci": [
+        -0.1125,
+        0.202586
+      ],
+      "down": 21,
+      "mean": 0.025424,
+      "missing": 1,
+      "models": {
+        "g": {
+          "bound": [
+            -0.266667,
+            0.266667
+          ],
+          "down": 10,
+          "mean": 0.0,
+          "missing": 1,
+          "n": 30,
+          "same": 9,
+          "shift": [
+            0.137931,
+            0.137931,
+            0.068966,
+            0.206897,
+            0.068966,
+            0.206897
+          ],
+          "tie": 10,
+          "up": 9,
+          "valid": 29
+        },
+        "q": {
+          "bound": [
+            0.05,
+            0.05
+          ],
+          "down": 11,
+          "mean": 0.05,
+          "missing": 0,
+          "n": 30,
+          "same": 4,
+          "shift": [
+            0.1,
+            -0.033333,
+            0.033333,
+            0.166667,
+            -0.066667,
+            0.3
+          ],
+          "tie": 6,
+          "up": 13,
+          "valid": 30
+        }
+      },
+      "n": 60,
+      "nonempty": 10000,
+      "same": 13,
+      "shift": [
+        0.118644,
+        0.050847,
+        0.050847,
+        0.186441,
+        0.0,
+        0.254237
+      ],
+      "tie": 16,
+      "up": 22,
+      "valid": 59
+    },
+    "no_mech": {
+      "bound": [
+        -0.13,
+        0.136667
+      ],
+      "ci": [
+        -0.159322,
+        0.168966
+      ],
+      "down": 26,
+      "mean": 0.00339,
+      "missing": 1,
+      "models": {
+        "g": {
+          "bound": [
+            -0.3,
+            0.233333
+          ],
+          "down": 13,
+          "mean": -0.034483,
+          "missing": 1,
+          "n": 30,
+          "same": 4,
+          "shift": [
+            0.068966,
+            -0.034483,
+            0.0,
+            0.241379,
+            0.241379,
+            0.068966
+          ],
+          "tie": 8,
+          "up": 8,
+          "valid": 29
+        },
+        "q": {
+          "bound": [
+            0.04,
+            0.04
+          ],
+          "down": 13,
+          "mean": 0.04,
+          "missing": 0,
+          "n": 30,
+          "same": 2,
+          "shift": [
+            0.166667,
+            0.166667,
+            -0.133333,
+            0.166667,
+            0.266667,
+            0.166667
+          ],
+          "tie": 5,
+          "up": 12,
+          "valid": 30
+        }
+      },
+      "n": 60,
+      "nonempty": 10000,
+      "same": 6,
+      "shift": [
+        0.118644,
+        0.067797,
+        -0.067797,
+        0.20339,
+        0.254237,
+        0.118644
+      ],
+      "tie": 13,
+      "up": 20,
+      "valid": 59
+    },
+    "polish": {
+      "down": 0,
+      "mean": null,
+      "missing": 3,
+      "models": {
+        "g": {
+          "down": 0,
+          "mean": null,
+          "missing": 2,
+          "n": 30,
+          "same": 9,
+          "shift": [
+            0.071429,
+            -0.035714,
+            -0.142857,
+            -0.071429,
+            -0.178571,
+            0.0
+          ],
+          "tie": 0,
+          "up": 0,
+          "valid": 28
+        },
+        "q": {
+          "down": 0,
+          "mean": null,
+          "missing": 1,
+          "n": 30,
+          "same": 4,
+          "shift": [
+            0.137931,
+            0.034483,
+            0.103448,
+            0.37931,
+            0.206897,
+            0.206897
+          ],
+          "tie": 0,
+          "up": 0,
+          "valid": 29
+        }
+      },
+      "n": 60,
+      "same": 13,
+      "shift": [
+        0.105263,
+        0.0,
+        -0.017544,
+        0.157895,
+        0.017544,
+        0.105263
+      ],
+      "tie": 0,
+      "up": 0,
+      "valid": 57
+    }
+  },
+  "tables": {
+    "attempts": 141,
+    "cases": 30,
+    "cited_passages": 112,
+    "claim_reviews": 134,
+    "claim_sensitivity": 150,
+    "claims": 143,
+    "collisions": 143,
+    "contrasts": 120,
+    "cross_probe": 80,
+    "decision_checks": 480,
+    "dimension_edits": 240,
+    "domains": 10,
+    "formula_hints": 120,
+    "individual": 660,
+    "inference_check": 284,
+    "ladder": 60,
+    "location": 150,
+    "manuscripts": 150,
+    "mechanism": 120,
+    "mechanism_cues": 20,
+    "mechanism_pairs": 360,
+    "mechanism_votes": 720,
+    "natural": 330,
+    "natural_pairs": 150,
+    "natural_weights": 300,
+    "opportunities": 120,
+    "overlap_probes": 40,
+    "pair_detail": 50,
+    "pairs": 1380,
+    "panel": 140,
+    "panel_pairs": 420,
+    "panel_votes": 840,
+    "post_guard": 150,
+    "primary_domains": 60,
+    "prior": 130,
+    "profiles": 108,
+    "questions": 70,
+    "receipts": 6364,
+    "refine": 60,
+    "refine_cells": 240,
+    "refine_sources": 10,
+    "refine_votes": 320,
+    "retention": 120,
+    "revision_windows": 360,
+    "s3_cues": 20,
+    "selective_checks": 120,
+    "shortcuts": 1650,
+    "sources": 101,
+    "topics": 10,
+    "transfer": 120,
+    "transfer_pairs": 240,
+    "transfer_votes": 480,
+    "transport_bounds": 220,
+    "trials": 2880,
+    "weights": 480
+  },
+  "unreturned": {
+    "B": {
+      "a_high": 13,
+      "a_low": 12,
+      "b_high": 6,
+      "b_low": 6,
+      "complete": 116,
+      "complete_a": 11,
+      "complete_b": 6,
+      "missing_a": 2,
+      "missing_b": 2,
+      "n": 120,
+      "range": [
+        -0.058333,
+        -0.05
+      ]
+    },
+    "E": {
+      "a_high": 0,
+      "a_low": 0,
+      "b_high": 0,
+      "b_low": 0,
+      "complete": 37,
+      "complete_a": 0,
+      "complete_b": 0,
+      "missing_a": 1,
+      "missing_b": 2,
+      "n": 40,
+      "range": [
+        0.0,
+        0.0
+      ]
+    },
+    "F": {
+      "a_high": 0,
+      "a_low": 0,
+      "b_high": 0,
+      "b_low": 0,
+      "complete": 39,
+      "complete_a": 0,
+      "complete_b": 0,
+      "missing_a": 1,
+      "missing_b": 0,
+      "n": 40,
+      "range": [
+        0.0,
+        0.0
+      ]
+    },
+    "G": {
+      "a_high": 0,
+      "a_low": 0,
+      "b_high": 0,
+      "b_low": 0,
+      "complete": 18,
+      "complete_a": 0,
+      "complete_b": 0,
+      "missing_a": 0,
+      "missing_b": 2,
+      "n": 20,
+      "range": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "version": "8.0"
+}

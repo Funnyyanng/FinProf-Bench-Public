@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"甲的信号能区分解释1和解释2\"}\n```",
+  "answer_sha": "eb6ff40b22ed46a5b2912498874a14655260898c577104dc0acb71950b7f718c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:55+00:00",
+  "finish": "stop",
+  "hash": "150acaa87001af9428b4b56d2f6e5be2138f596e436e66f39065f79ae4b7ba09",
+  "key": "WV-left-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:32:53+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 545,
+    "total_tokens": 584
+  }
+}

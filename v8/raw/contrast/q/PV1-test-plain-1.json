@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出应对支付风险的协商建议，体现对委托实际操作的深入考量。\"}",
+  "answer_sha": "c72c8bf8b0caf3178d0eebfd309fd6507040dac5a2e036592d36a0f01fbbb52f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:03+00:00",
+  "finish": "stop",
+  "hash": "12a072c9417249935f39396494a220ef07a426f1b0d90a017f6ea194c40f42cb",
+  "key": "PV1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:01+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 677,
+    "total_tokens": 707
+  }
+}

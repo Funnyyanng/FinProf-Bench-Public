@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出动态把握结构变化，更深入且具专业性。\"}\n```",
+  "answer_sha": "a51944ee791224c80ea481b5b011d2d6a6c5b120284ebf56626a95261b189f3c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:27+00:00",
+  "finish": "stop",
+  "hash": "2ce3b395c68cc1e19de44d5f1aac9dd2c5ece720295756de7e0a03fabc50b217",
+  "key": "PF1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:26+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 744,
+    "total_tokens": 774
+  }
+}

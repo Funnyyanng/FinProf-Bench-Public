@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出溢价15亿元对应15%的数值，而甲未给出具体数值，分析更具体可信。\"}",
+  "answer_sha": "bb57f3380f17802ae11d7cfedcc034c75b3adc40a8e6322540a2434614467f5a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:15+00:00",
+  "finish": "stop",
+  "hash": "98b4c4c489c0cb9f6cb4779c6f9c2a07f8d042778d86f356f701dbef0aecb573",
+  "key": "PA1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:13+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 749,
+    "total_tokens": 787
+  }
+}

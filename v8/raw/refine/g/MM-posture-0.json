@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲：修订后等于50不算高于50。乙：无法判断七月PMI是否高于50。\"}\n```",
+  "answer_sha": "88a64c83f286840f80accfc7e1ca6eea634247c436f0210210acf06a1a95e897",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:52:02+00:00",
+  "finish": "stop",
+  "hash": "b2842f522a9ed27a9631d4b1f64da3688679205c88bc0a92ee063c07d7a02e82",
+  "key": "MM-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:52:00+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 251,
+    "total_tokens": 289
+  }
+}

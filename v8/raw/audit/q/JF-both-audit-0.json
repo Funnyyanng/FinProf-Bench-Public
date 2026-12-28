@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出不同解释对应不同观察结果，能有效区分剩余解释。\"}",
+  "answer_sha": "8285d0be2d306563b1d78a719752fd0fa5767efe18b7a50ffe4ab20440a633e7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:11+00:00",
+  "finish": "stop",
+  "hash": "1b6d277b9200c7fd445c9a321ec61c5108c7111e6cda708dc6ddd56e34ae001c",
+  "key": "JF-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:12:09+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 561,
+    "total_tokens": 589
+  }
+}

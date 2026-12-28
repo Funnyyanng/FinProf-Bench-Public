@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过相减得出其余类别净流入90亿元，但未说明具体计算方式或数据来源，缺乏可核依据。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "7f68bd63db7c56c49950d237234b5ab400f57a02ecb09b351b323ed357a8dd09",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:34+00:00",
+  "finish": "stop",
+  "hash": "f53aecfe550c6c4d926dc4c79d3fc2df0536471388348838217b789eff2ea74f",
+  "key": "XU1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:30+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 869,
+    "total_tokens": 947
+  }
+}

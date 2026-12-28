@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出检验机制以判断新增方向仓位的解释是否成立\"}\n```",
+  "answer_sha": "a576404f3d34886e98f0466161ce2fac9189bb8d2cb827b477cfc71d83b30fa8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:22+00:00",
+  "finish": "stop",
+  "hash": "4c531f6ef1b40d238bdbbdd36a9f49d34ce1131530da4c08553d3dcedf09a230",
+  "key": "XD1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:21+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 638,
+    "total_tokens": 669
+  }
+}

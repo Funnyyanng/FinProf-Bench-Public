@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出核查收益分配协议以修正推断，更严谨\"}",
+  "answer_sha": "8d82b626f7029f13ad8e867b28f4016cbbbb0f077864e6fc7d9a0544b724e65c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:38+00:00",
+  "finish": "stop",
+  "hash": "18d3401fcbf362ff4cd6119f550a5f49fa8b25482a4151dc18779fcb673ee303",
+  "key": "XA1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:37+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 585,
+    "total_tokens": 610
+  }
+}

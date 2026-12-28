@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[23],\"why\":\"句子明确表达了扩容后品种数量与成交量增长的关系，用倍数表述了成交量增长情况，符合要求\"}",
+  "answer_sha": "9d4889b8f39efc62826ce2106c19f64d5bd9d95a32c418b32aadb5705c1f3d35",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:11+00:00",
+  "finish": "stop",
+  "hash": "8a9ae65ac0de5423cdaed2461eb47d3aa6571be1deac170cd1456a2df0ceb6de",
+  "key": "d606a53e4b27",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:08:09+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 479,
+    "total_tokens": 511
+  }
+}

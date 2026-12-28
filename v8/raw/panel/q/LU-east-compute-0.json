@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":6.0,\"v\":6.3,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使现金占比超7%，甲路径未达门槛，仅乙能改变结论。\"}",
+  "answer_sha": "b6976e0c8c7be961c7488ad0ef9a6fef5db516206fd929b643b05e0d5122f8d8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:15+00:00",
+  "finish": "stop",
+  "hash": "879cc38773e7df40ca43ecd8dfa83f0e4fe2d5c8d0d765a98e1a58a3b34f75f0",
+  "key": "LU-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:11:14+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 475,
+    "total_tokens": 519
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[7],\"why\":\"原文明确指出将上季实际占比2.48%与本季标准比例6.05%对比，前者低于后者3.57个百分点，符合问题中要求的‘上季度重仓比例低于当季标准行业比例多少个百分点’的量化推论。\"}",
+  "answer_sha": "f7c2a756d127f766c0f7a8683d98cfbbad2b542447ec2b242b9d7f28b84cda10",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:40+00:00",
+  "finish": "stop",
+  "hash": "422fedf20ef7690806b57e59ccc840e9642a841269f16e5bfa2bc54fb856d3f4",
+  "key": "3d2e99db8d87",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:37+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 645,
+    "total_tokens": 712
+  }
+}

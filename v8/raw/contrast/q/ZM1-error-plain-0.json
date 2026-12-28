@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出数量增加2.86%而非3.57%，计算更准确，结论更具说服力。\"}",
+  "answer_sha": "0de14cd54d4e0de8d5617e7db9961982334c492d3f266c710107ea6b7dc7ec00",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:59+00:00",
+  "finish": "stop",
+  "hash": "82395e1565fd56161222134278571bb596ad05b5de36e3a1d4d6da82b0272fc8",
+  "key": "ZM1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:57+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 704,
+    "total_tokens": 740
+  }
+}

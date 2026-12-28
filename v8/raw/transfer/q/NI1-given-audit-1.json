@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出承保利润计算需扣除准备金净增，且得出正5亿元的盈利结论，甲未完整体现计算逻辑。\"}",
+  "answer_sha": "2d3d84f4f8b50fd13a8d383e00b4c50e196cc56525ffab1b29a4994ce1942268",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:37+00:00",
+  "finish": "stop",
+  "hash": "342547c26988962ed20847d0ce107975a4cb85170a76b89025ef4f54c40c02af",
+  "key": "NI1-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:35+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 438,
+    "total_tokens": 480
+  }
+}

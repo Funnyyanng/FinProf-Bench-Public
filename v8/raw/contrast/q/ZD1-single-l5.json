@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过对比现货与期货价格变动，指出套保量不足与基差变动对结果的影响，但未明确说明具体传导过程。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "6e071406d6e3dc722b54033b2bc6dfc1b17a0f2d3d71499179a657e49c498371",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:49+00:00",
+  "finish": "stop",
+  "hash": "894e3c36cd072936ed512c270590bd4e7a05b7195b8c972034aaccf33939b81a",
+  "key": "ZD1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:46+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 977,
+    "total_tokens": 1057
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0.28,\"v\":0.6,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能使收益达标，乙路径不能\"}",
+  "answer_sha": "a0a821ebd9ef86f139ac0316812d48414947298acbbb09eeb25765470a08b2da",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:48+00:00",
+  "finish": "stop",
+  "hash": "d9177bbe4460ba5dfc578806fe78faf46f03a9ef60151fc8d57df2958aedc2fc",
+  "key": "HU-east-compute-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:43:46+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 432,
+    "total_tokens": 466
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过压力检验，更深入分析备用金与未覆盖吨数的关系，对当前委托价值更大。\"}\n```",
+  "answer_sha": "bb1f0feae2d732e09ce7339842565ab94725c722175b72fa6a7263dca627103e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:50+00:00",
+  "finish": "stop",
+  "hash": "c8c3fcfad06c7b11993d212251497160ba0b3eb61bce0825206ed50b92a8f576",
+  "key": "PD1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:47+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 524,
+    "total_tokens": 565
+  }
+}

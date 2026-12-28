@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更深入分析基差变动影响及对冲比率重估\"}",
+  "answer_sha": "4a8339f59d9ab3f7ca1444e959b719ce23f117645fdd6555b97368743449bb41",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:33+00:00",
+  "finish": "stop",
+  "hash": "362593eeb5f5f969b2f06574dd162c48738217813f1141b6909c2af030f459d0",
+  "key": "ZD1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:32+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 756,
+    "total_tokens": 783
+  }
+}

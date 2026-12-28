@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分返还额归属，更符合题设对收益门槛的核查要求。\"}",
+  "answer_sha": "8239cf7278937448a8e43fea29b7dcc0b98148ae17c2d9aebe62043bd42340f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:43+00:00",
+  "finish": "stop",
+  "hash": "3015281454c8dc436e4e1822f44985559516dc8278d506da5b53d27485986251",
+  "key": "HU-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:39:42+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 469,
+    "total_tokens": 499
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分市场项与选股贡献，用假设检验说明残差转负，分析更严谨可信。\"}",
+  "answer_sha": "ded4a86b94bd6a44b42b1c0b6a0f17249c4a64ed8b4faa30cb40702a83fe9e2c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:50+00:00",
+  "finish": "stop",
+  "hash": "657b308f969a39fde9b58bf51489435b609ff07633ed924bd6abbab80e2b3aef",
+  "key": "YI1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:48+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 613,
+    "total_tokens": 648
+  }
+}

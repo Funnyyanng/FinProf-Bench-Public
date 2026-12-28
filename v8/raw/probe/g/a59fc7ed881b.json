@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[12],\"why\":\"第12句明确给出了中小100指数较沪深300指数多涨的百分点数。\"}",
+  "answer_sha": "6219b605d98d3e1ac2d4ead836601359af3194827ec9644599b4c84b1750fb62",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:28+00:00",
+  "finish": "stop",
+  "hash": "b2df25322794eb8dd1867d7d10726b8948f2330655ac56dd5cb0596f2cc3287f",
+  "key": "a59fc7ed881b",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:05:27+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 500,
+    "total_tokens": 527
+  }
+}

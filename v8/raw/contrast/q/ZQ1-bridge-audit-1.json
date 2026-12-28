@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出剔除最高值后均值转负，揭示样本外结果可能受异常值影响，更具分析深度。\"}",
+  "answer_sha": "96a4cc34b8521337c2423d54035d778a29d90e5ab0b6394116dbd995159904ed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:38+00:00",
+  "finish": "stop",
+  "hash": "f68e89fe046c2037cc908e861bea86551a5fd07360bd99d41f9f67c178941cc7",
+  "key": "ZQ1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:36+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 813,
+    "total_tokens": 851
+  }
+}

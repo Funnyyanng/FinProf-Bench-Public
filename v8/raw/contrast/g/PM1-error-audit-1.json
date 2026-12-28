@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿指出仅修改八月数据，均值仍为9万人，不触发观察，乙稿此句错误。\"}\n```",
+  "answer_sha": "13b82c115ff9cb8ea0c4d91b9389ad9197b952b5722d676195519bbae6456196",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:30+00:00",
+  "finish": "stop",
+  "hash": "eef4a0dbe4e60e2e513ac55add2629a7484d0d98534df26fd3fac548d6819053",
+  "key": "PM1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:28+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 685,
+    "total_tokens": 726
+  }
+}

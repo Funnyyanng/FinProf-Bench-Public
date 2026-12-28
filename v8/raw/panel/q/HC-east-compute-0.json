@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":78,\"v\":80,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径释放款中一半需补充备货，更严格符合题设门槛条件。\"}",
+  "answer_sha": "825f433ca00d0e7ad1ad8e0abe99738c970ef2516b9d329cdcb06956138593d4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:17+00:00",
+  "finish": "stop",
+  "hash": "0d4abe2d5606eb899251993eb23885b05fed8356a4be6be62f5fb955104e0956",
+  "key": "HC-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:15+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 470,
+    "total_tokens": 511
+  }
+}

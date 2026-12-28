@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出更高成本下优化策略净收益反劣，更警示实盘风险。\"}\n```",
+  "answer_sha": "5211e07d91cb9861a8c1240df0d8c1fd5274fc5f66b9911903f0c82819f7804b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:06+00:00",
+  "finish": "stop",
+  "hash": "e2c6ec948176a2c4fba1d99bb73d3a0d9126b25d4a0ef6637e131c83cf8a1b96",
+  "key": "XQ1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:05+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 647,
+    "total_tokens": 682
+  }
+}

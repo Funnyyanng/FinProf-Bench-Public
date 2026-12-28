@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3条补充了成本上升与换手下降的联合影响，更全面地说明了策略的稳健性。\"}",
+  "answer_sha": "894c41ffd6cbd36c8a6c582b48ce68283477ab96e632725ce7b9a3d51426acb7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:21+00:00",
+  "finish": "stop",
+  "hash": "8b46ccf42e911289d16faa0b7899e9d44da4cdae7304607d49bf6466cad72c74",
+  "key": "PS1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:19+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 701,
+    "total_tokens": 740
+  }
+}

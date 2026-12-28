@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出明确纳入条件，结合时间与风格贡献，更符合委托要求。\"}",
+  "answer_sha": "2cf75087141f0fdf9b785513666ba35e1a46ce9a89491739df0c3a8e8530bbf2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:18+00:00",
+  "finish": "stop",
+  "hash": "2617b233b52cfbcc5f1eb1d28eca242c328a56d295293883860715d9da2a5aff",
+  "key": "PU1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:16+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 561,
+    "total_tokens": 590
+  }
+}

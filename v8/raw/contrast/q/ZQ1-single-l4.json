@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比训练期与样本外表现，指出可能的偶然性问题，但未明确说明如何区分样本外与拟合期，缺乏关键验证步骤。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "5cd423c5cacdc06082607a413e280e1db9d8ee64748a2bdd9bf7076606c36c62",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:54+00:00",
+  "finish": "stop",
+  "hash": "260db92bcac357111fe6153115f18208107137d07c2bcadc684d46cc3e65495b",
+  "key": "ZQ1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:52+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 974,
+    "total_tokens": 1059
+  }
+}

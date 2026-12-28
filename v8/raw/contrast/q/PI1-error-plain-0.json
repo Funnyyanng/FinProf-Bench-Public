@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出新线全年可售仅4万片，更符合初期稼动率50%、良率80%的条件，分析更严谨。\"}",
+  "answer_sha": "a9a906d30ae9a5600804b955484f3082b788f878f2b04951c7581d690e49e01a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:24+00:00",
+  "finish": "stop",
+  "hash": "9ef1971112a78822715af6ec586fd2140324d49a059ff5eab0c860b725091a02",
+  "key": "PI1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:22+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 747,
+    "total_tokens": 793
+  }
+}

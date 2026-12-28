@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为需总数才能判断件数变化，乙通过占比变化直接推算件数增长，故甲否，乙是。\"}",
+  "answer_sha": "2471a0b2cd7acd3add3feedb9bd33794cbfe88ca15de99087300898f2ca1454e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:55+00:00",
+  "finish": "stop",
+  "hash": "aa5dc2ad028a187558b5946594bb4b1d5875bdcff1e7c0760305947ab45c4877",
+  "key": "TA-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 299,
+    "total_tokens": 339
+  }
+}

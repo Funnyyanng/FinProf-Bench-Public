@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出无首保批次结果时总缴费数不能证明该批存续，更准确区分观察队列与渠道统计\"}",
+  "answer_sha": "48c457953f64df4be32eb3c877d4c31fc1abc4e4fdd6d8a3d9938c6296b55a7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:17+00:00",
+  "finish": "stop",
+  "hash": "823c1ddc97d6e82e5abe0efc693a1331e3de948a5fa593c56b748e4cba455997",
+  "key": "NI2-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:16+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 464,
+    "total_tokens": 503
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接给出恢复过半权益的条件，乙强调需核实增发后分母\"}\n```",
+  "answer_sha": "73c25fea613e360957cae0172ec9409c79e7ec235824a2050a5ddca80183a010",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:03+00:00",
+  "finish": "stop",
+  "hash": "5e354f0334bc8adef45c35eabaa5ac64afa43fa9c8012386b3fb52de661dd686",
+  "key": "ZV1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 520,
+    "total_tokens": 555
+  }
+}

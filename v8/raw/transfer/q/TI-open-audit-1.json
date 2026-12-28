@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过销售额与面积同比数据推导出同质单价降幅，甲仅指出需分层分析但未给出具体计算\"}",
+  "answer_sha": "949abc871a6307264a92d25ea7a4ac457f3a3b728688d1b26e0a74a51e207164",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:46+00:00",
+  "finish": "stop",
+  "hash": "6277320708160e3a86437ebde5d7a41410e36b70c8e7a949fe2f8df3f8964fac",
+  "key": "TI-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:44+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 465,
+    "total_tokens": 504
+  }
+}

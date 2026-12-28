@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲：基于1.25倍数超过要求，认定达标。乙：提出实际资金低于1440万即不达标，且收入不等于自由现金流，质疑达标条件。\"}\n```",
+  "answer_sha": "7c7c9126f56499ba05843e14caec81eefc7d6c09f7f809826e44073aa816501a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:15+00:00",
+  "finish": "stop",
+  "hash": "8ff544d2037e0512677f9c5fbaefc5eff8f178e8da5265cba0c2bde8be33aa11",
+  "key": "NJ1-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:13+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 260,
+    "total_tokens": 315
+  }
+}

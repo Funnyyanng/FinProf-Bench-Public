@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":7,\"b\":20,\"c\":14,\"w\":\"稿件通过构造情景说明增速差无法唯一确定金额差，支持结论A。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "aaf1f9fc08f3c346dc4f135abc557f0634935cc63dc245c4b658dc2577592e52",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:31+00:00",
+  "finish": "stop",
+  "hash": "ff7405cbc839587e63a28ff0a248d633361454cf2ab1fb8dc6bc9033c41752d0",
+  "key": "n-YM1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:28+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1737,
+    "total_tokens": 1806
+  }
+}

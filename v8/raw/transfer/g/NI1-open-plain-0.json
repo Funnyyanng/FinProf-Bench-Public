@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"甲忽略增量准备金对利润的扣减，乙指出其影响并强调需查变动表确认\"}\n```",
+  "answer_sha": "443f8b13422d1783053f1b817b9ed76ca878fa69ef607f1868bb1e8c7a33ffd2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:09+00:00",
+  "finish": "stop",
+  "hash": "f3dd8627bcb79f3e28b2bc3662b404667938cfbbbb15dbd8b5f19dda5a39d4bf",
+  "key": "NI1-open-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:28:08+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 402,
+    "total_tokens": 441
+  }
+}

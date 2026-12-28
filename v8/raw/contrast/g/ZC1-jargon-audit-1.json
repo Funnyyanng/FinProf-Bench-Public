@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出复核折扣政策而非留存方案，乙未提及\"}\n```",
+  "answer_sha": "96d2823709ae1f8b22bfb14376587b6d443b365aec0eb2dc95f768bb161e866d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:04+00:00",
+  "finish": "stop",
+  "hash": "9edef75864a54b12c31dbac11aea41a5cf38c66601e0ebcc25cdde04ededeb09",
+  "key": "ZC1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:03+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 715,
+    "total_tokens": 744
+  }
+}

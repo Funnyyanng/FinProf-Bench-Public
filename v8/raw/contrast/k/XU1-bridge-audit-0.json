@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用条件假设推出余下部分须净流入约140亿元，揭示其余类别内部仍可分化；甲第4句仅复述已知差额。\"}\n",
+  "answer_sha": "dc914efe426014ed0fa7bcdf99d33b6f199e9c0b1adb4010050b28cb1aa8f7f6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:02+00:00",
+  "finish": "completed",
+  "hash": "c795c13ed105cc1dadb749196d2d0661a61af008b950f088287671ae7ec029e3",
+  "key": "XU1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:53+00:00",
+  "usage": {}
+}

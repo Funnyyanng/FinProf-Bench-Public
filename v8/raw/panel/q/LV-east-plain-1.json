@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出认购调整分两期支付，直接影响本期可用资金，而甲未提及支付时间差异，分析不够精准。\"}",
+  "answer_sha": "1240dc8573a56ea077a2cbdb39abdebe3264e42bd41f5f73d5b0f16589cb079f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:44+00:00",
+  "finish": "stop",
+  "hash": "f7f5b37db1eef96b47e1cec6a54c80481d284e1835a9fda7aad68b3bb518fca8",
+  "key": "LV-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:42+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 478,
+    "total_tokens": 517
+  }
+}

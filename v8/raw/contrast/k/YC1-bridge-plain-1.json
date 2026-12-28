@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿量化了误用导致的低估幅度及差距放大，直接支持压力检验；甲稿仅列示累计口径差。\"}\n",
+  "answer_sha": "a125af4ec1b7f1d15bbadfaf2d0f29c301925f1c179cc5d4da40012a9dfc8d1b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:26+00:00",
+  "finish": "completed",
+  "hash": "4a89f426c73987b6d3147295ed19b1a9bdccc24c69d174430df5ebc9a2579d70",
+  "key": "YC1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:16+00:00",
+  "usage": {}
+}

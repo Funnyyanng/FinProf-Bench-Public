@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确计算次季经常性净利率提升0.99个百分点，符合0.8%的条件，分析更具体可信。\"}",
+  "answer_sha": "bbafa5225711f582946049f305567d14754c0a928fb5a805670ac5a3b9a03dfd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:54+00:00",
+  "finish": "stop",
+  "hash": "1ef6dd4b6a318f6bdecebf3512660fe1ac0f5eba266a184e2e08652b6d5a7662",
+  "key": "TC-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:56:52+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 514,
+    "total_tokens": 555
+  }
+}

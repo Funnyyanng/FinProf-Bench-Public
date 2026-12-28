@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":18,\"c\":37,\"w\":\"前视问题导致信号在未公开时被使用，违反了研究库的入库标准\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "c834134e19d3e984d6fb54d07d900c0fbcf010a79d36f1e4031056db60afdf66",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:56+00:00",
+  "finish": "stop",
+  "hash": "ed07270457b66ccae17de2209c617946fa69a54dd7d5aff0a3a9a07b8f037d14",
+  "key": "n-PQ1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:29:54+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 2067,
+    "total_tokens": 2141
+  }
+}

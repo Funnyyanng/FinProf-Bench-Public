@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明成本降低至22基点后净超额达0.54%，直接回应委员会要求，甲仅提及停止准入的条件，未提供具体成本与收益的计算依据。\"}",
+  "answer_sha": "96da2d13694e5c716ff39fede2a542c6910ed32da106542398dc00bc9358c382",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:03+00:00",
+  "finish": "stop",
+  "hash": "17c39f670b1ea510009b0bad03dc34c7813752bb938d758d5303642092f60070",
+  "key": "ZS1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:01+00:00",
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 561,
+    "total_tokens": 615
+  }
+}

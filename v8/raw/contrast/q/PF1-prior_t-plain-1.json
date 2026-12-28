@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分了续贷到账时间与兑付时间，符合委托对期限与资金权利的区分要求。\"}",
+  "answer_sha": "4f71ab3a6f06f0d82be777fba584e2a6419fa878500d85ee08a421f643398bc6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:06+00:00",
+  "finish": "stop",
+  "hash": "e4bc2bfe7be1562d6fe0a3dc17d2ca35c8433e0219f3e64f7023566aa31ae2fa",
+  "key": "PF1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:04+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 582,
+    "total_tokens": 618
+  }
+}

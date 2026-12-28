@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出需补上周调整额才能判断基差方向，而甲直接推断方向，与资料中缺失上周数据冲突。\"}",
+  "answer_sha": "b71c53b645cc56f518a7b5579fd71f8d1d9b33e69dca412685b67cfdbe56b73d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:39+00:00",
+  "finish": "stop",
+  "hash": "2ce60f223c76bd404641f0bafc27bb3d07ac0493982e25654d8fefca71a53218",
+  "key": "TD-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:38+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 492,
+    "total_tokens": 532
+  }
+}

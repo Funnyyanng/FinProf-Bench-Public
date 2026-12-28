@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号在解释1消失，其他保持，能区分不同成因。\"}",
+  "answer_sha": "0ce9115e4d630a9eecbd6548b20e898711240a46c784e8f1aa68046e22a3af75",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:53+00:00",
+  "finish": "stop",
+  "hash": "34c924262fdf73df86ab98b0fb2dd49b9b41a7107c73d0bc266ed1591e2f69fa",
+  "key": "WF-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:37:51+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 564,
+    "total_tokens": 609
+  }
+}

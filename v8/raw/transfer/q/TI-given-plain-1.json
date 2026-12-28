@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接计算同质单价降幅并得出结论，甲仅指出需分层分析但未给出具体数值。\"}",
+  "answer_sha": "a16a2a76582b0b34d5bd13afd2b47b017e2999fd20a4985075bc6c4b6e0bfd7a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:49+00:00",
+  "finish": "stop",
+  "hash": "9c143500a05e0575c82395dcd3a1e918806562fcb1077ebfda634f926d98cabc",
+  "key": "TI-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:58:46+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 469,
+    "total_tokens": 505
+  }
+}

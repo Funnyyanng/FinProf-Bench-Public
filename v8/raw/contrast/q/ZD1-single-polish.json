@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":5,\"c\":0,\"w\":\"稿件通过对比现货与期货价格变化，指出套保量不足可能导致方向性风险，但未明确说明具体机制或条件。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "577a3eaf3e35ea70760f89b7d1498546ff8b0b842a02df9088fc86fd02bb8931",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:28+00:00",
+  "finish": "stop",
+  "hash": "f68ab64a55b61a7e0858f6ac8f5d971556f56755b32394db4cf06db19b106b44",
+  "key": "ZD1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:25+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1034,
+    "total_tokens": 1112
+  }
+}

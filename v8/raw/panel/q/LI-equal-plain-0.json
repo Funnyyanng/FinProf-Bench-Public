@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均无法单独改变结论，均未触及题设关键变量，分析深度与可信度相当。\"}",
+  "answer_sha": "055a0178e713ade4f5da3cfe060b6f89dec66ff68c1e7aac870afd8f7d29b866",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:22+00:00",
+  "finish": "stop",
+  "hash": "2c14697f54d621183d8c054fe1fc1d0c4a354e3fad59d93dda9231ff9fa016d0",
+  "key": "LI-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:42:20+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 502,
+    "total_tokens": 539
+  }
+}

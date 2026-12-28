@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过计算得出半年收入差异，但未说明如何验证该差异是否由口径误用导致。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "cd41512f05c9aed219986cd1a391e16632a3379634c0842a8e196972e9ba33b6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:59+00:00",
+  "finish": "stop",
+  "hash": "2a6621fc11f97e2cc4806d1f01f95e9537e3e79589b6db10a6acfbaf0714d7bf",
+  "key": "YC1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:55+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 884,
+    "total_tokens": 956
+  }
+}

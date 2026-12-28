@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出前两季非经常损益抵消后累计扣非率可能达标，甲未分析此情况。\"}\n```",
+  "answer_sha": "65ace4744991e4f0961109ebd8befe1bd9608c0ebf81451662a7003d500cc86d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:20+00:00",
+  "finish": "stop",
+  "hash": "5b80accf4e046bc1c60184a93cbb5515c5e886560b4e7b7b9c7e3c95abb4c26d",
+  "key": "MC-direct-open-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:18+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 458,
+    "total_tokens": 500
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"两次发行后团队持股比例不足一半，但通过老股受让仍有可能恢复过半权益，需考虑不同路径下的条件变化\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":3,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "544368a290548ab13b873169d9f9dc9628885cdb289b9736f0676a0a2331b02c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:52+00:00",
+  "finish": "stop",
+  "hash": "f7d8d37e50229dfdac61eabe0545ea36a42a4d3b7568bd3f595e4fb42c84eb05",
+  "key": "ZV1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:50+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 950,
+    "total_tokens": 1034
+  }
+}

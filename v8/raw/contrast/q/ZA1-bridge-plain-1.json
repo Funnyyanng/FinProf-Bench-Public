@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分原持股与新增权益，避免重复计量，分析更严谨。\"}",
+  "answer_sha": "b1a08348cc3d30b6f416a08c5a80e0c038e897f599cc38f45da75466c538e1d7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:35+00:00",
+  "finish": "stop",
+  "hash": "96ac9cdbd348453665e230c826148d094acf0f30ebc8a3daff558871b41d3abd",
+  "key": "ZA1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:34+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 717,
+    "total_tokens": 746
+  }
+}

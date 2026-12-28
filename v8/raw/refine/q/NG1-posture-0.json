@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为凭证足够覆盖缺口，乙指出需核查注销资格，未明确是否具备条件，故立场不一致。\"}",
+  "answer_sha": "560ca26a0c804989b0912e1d1f9240a1caf8efd12242f669113634581c874047",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:42+00:00",
+  "finish": "stop",
+  "hash": "57ae6502befac407661b8879657e02e4df1d51fa48a4eca947f7c7b195724874",
+  "key": "NG1-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:40+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 277,
+    "total_tokens": 314
+  }
+}

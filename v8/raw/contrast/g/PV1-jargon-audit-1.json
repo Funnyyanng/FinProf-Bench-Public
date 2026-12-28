@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出七月支出后投资款支付才到，更具体地检验了资金缺口变化\"}\n```",
+  "answer_sha": "173b0dfe4a87b301a1f925e3913201e30dd46c761ae83a5095c25c51dade8fab",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:38+00:00",
+  "finish": "stop",
+  "hash": "5e1488b95488fc165f73e2c50e8508ff6cb59a38da1c8655cca6ba33512a5539",
+  "key": "PV1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:37+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 709,
+    "total_tokens": 745
+  }
+}

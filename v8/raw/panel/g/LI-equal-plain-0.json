@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"北线短投直接消耗订单外余量，可改变结论\"}\n```",
+  "answer_sha": "f168e2ed4287525c112e44dc6bcd10803cf46c5c399238e49f295e42e08f349a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:41+00:00",
+  "finish": "stop",
+  "hash": "2c14697f54d621183d8c054fe1fc1d0c4a354e3fad59d93dda9231ff9fa016d0",
+  "key": "LI-equal-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:40+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 463,
+    "total_tokens": 494
+  }
+}

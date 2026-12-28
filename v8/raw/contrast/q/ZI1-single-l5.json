@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算和假设明确区分了开工率与合格率对产能的影响，支持了改善方案的针对性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "565b05b96ec6762ba7e5370f2ada219f3f92ff079c92e2fb69ecd2b4d6e527e6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:17+00:00",
+  "finish": "stop",
+  "hash": "cf3f1c3ebfeef92aa224c493d608ae676edbc88214bd8bc1f60f06dff59151e1",
+  "key": "ZI1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:14+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 942,
+    "total_tokens": 1015
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿压力检验更直接，揭示订阅收入未达预期，对收入增长原因分析更深入可信。\"}",
+  "answer_sha": "7fe697a1273721b8c2a870cd3b2d247904be06b52ce71e3cf6f87ff5f5413c53",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:20+00:00",
+  "finish": "stop",
+  "hash": "1bb75e60506c819919f43082283196692bc74302c69d76aa8f217799b5f1fcc2",
+  "key": "ZC1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:19+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 653,
+    "total_tokens": 689
+  }
+}

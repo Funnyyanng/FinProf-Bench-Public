@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出样本外合计0.03，等权均值仅0.005，低于门槛，揭示核心问题。\"}",
+  "answer_sha": "c7cd676ff98cfa16a6d7941a43a6a353ae7a11ab8233cae68c1b646d834f171e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:47+00:00",
+  "finish": "stop",
+  "hash": "106db4a3edfeac3a104dc4aca5946f7398ecad977c7b6a1e55eb492e54524f5c",
+  "key": "ZQ1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:46+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 730,
+    "total_tokens": 771
+  }
+}

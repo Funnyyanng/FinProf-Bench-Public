@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙的残差计算更准确，指出控制市场后行业收益转负，更清晰地揭示选股贡献的不确定性。\"}",
+  "answer_sha": "19b1cdbacc46bad5ff45f21f688ffe305312a777d749e08785dd8d9546a38e97",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:18+00:00",
+  "finish": "stop",
+  "hash": "1bd4c902330126933bdfaff1971d6499283a71f4a077ca7411ad33b7fadd460e",
+  "key": "YI1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:15+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 679,
+    "total_tokens": 717
+  }
+}

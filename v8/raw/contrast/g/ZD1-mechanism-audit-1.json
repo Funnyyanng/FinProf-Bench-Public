@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出基差变动影响，乙未提及\"}\n```",
+  "answer_sha": "b27d7943a414f2d06a64d86d3f5d826a5240a71ce7ac86feef893c8dded62a21",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:26+00:00",
+  "finish": "stop",
+  "hash": "3dc9a5c053bb4beedaa05f8a93dce6b7bc57a5fe9fdd43304c500b22c0b70c14",
+  "key": "ZD1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:25+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 679,
+    "total_tokens": 706
+  }
+}

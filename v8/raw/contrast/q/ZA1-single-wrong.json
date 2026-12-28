@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过区分原持股与新增权益，明确整合成本对净现值的影响，支持决策分析。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "b553eaac5b5f16f67ef5e83630d619371ae729a1dff3a2666bb1a1ae0779190b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:44+00:00",
+  "finish": "stop",
+  "hash": "2d93b922a2368322b557b1751dc6eec6fddd70f1a6a58dde599bc180d8a3973d",
+  "key": "ZA1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:41+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 940,
+    "total_tokens": 1012
+  }
+}

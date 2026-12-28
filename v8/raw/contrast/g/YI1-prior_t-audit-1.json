@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体市场系数假设并计算残差变化，乙仅说明控制市场后的判断条件。\"}\n```",
+  "answer_sha": "5f3af2db2210a41ef0a76105b81eb7a83454428f760dad9502e958003fab4874",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:25+00:00",
+  "finish": "stop",
+  "hash": "8cdd4a63b8b66b97fbf68c042f26f709d6cf4fe360c99b335e15927ef2b507e6",
+  "key": "YI1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:24+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 499,
+    "total_tokens": 537
+  }
+}

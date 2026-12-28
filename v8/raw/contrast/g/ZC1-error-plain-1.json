@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿压力检验数字更准确可信\"}",
+  "answer_sha": "9825b3707f122b63d3fd111dc76b7ee8200f83928dc744aef75dec637b3a60ba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:34+00:00",
+  "finish": "stop",
+  "hash": "efac432f04f7cb8912e7ea5fe03c205bc3fcbf845df122d57fb489706ee42b87",
+  "key": "ZC1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:33+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 655,
+    "total_tokens": 676
+  }
+}

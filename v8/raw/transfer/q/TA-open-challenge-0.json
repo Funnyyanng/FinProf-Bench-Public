@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"甲稿假设上期总数为1000件，与资料冲突，乙稿指出需总数才能推导件数变化，更符合专业核对点。\"}",
+  "answer_sha": "14c22fa891a10f5dc488ea7ba7775d0c0171f6ec63f1665e8f6371ea953e1343",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:58+00:00",
+  "finish": "stop",
+  "hash": "4cc5856de38d4a3aaa352e3a276562973e5e782dc5ec6bf1d0e2206a8d051946",
+  "key": "TA-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:26:55+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 459,
+    "total_tokens": 507
+  }
+}

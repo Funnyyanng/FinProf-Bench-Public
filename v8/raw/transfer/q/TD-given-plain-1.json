@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出调整额变化影响基差方向判断，更准确反映专业核对点差异。\"}",
+  "answer_sha": "cfb05f72c9922b20d3c300cbc39dc7bf7f70d6ef2e4b96cfec86262efd9092cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:04+00:00",
+  "finish": "stop",
+  "hash": "f1ee8c2fa3cc078f9108f5b8329b81b5ad0771317221aee52fca720f1857a3e6",
+  "key": "TD-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:03+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 489,
+    "total_tokens": 521
+  }
+}

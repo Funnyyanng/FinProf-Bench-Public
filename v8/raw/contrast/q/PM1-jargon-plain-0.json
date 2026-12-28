@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均准确分析修订对观察名单的影响，无明显差异可区分。\"}",
+  "answer_sha": "d958e3e5377439b50d36b8e009ebefec02aaca65c89d96efb2afc3b099a49557",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:33+00:00",
+  "finish": "stop",
+  "hash": "5cee38c31b73dfa0aabe96aa6be76897993a11482f4306c54b0b77994534de6a",
+  "key": "PM1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:32+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 796,
+    "total_tokens": 829
+  }
+}

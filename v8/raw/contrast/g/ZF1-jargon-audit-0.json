@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出常态化流程，乙未提\"}\n```",
+  "answer_sha": "ec9fb190eb98731b43e873d3ed86fd3e3f8a74d432b9bf0a85aeff792d444add",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:41+00:00",
+  "finish": "stop",
+  "hash": "2826fd2068e4a0e48a39c706fdad8f52e241a85b1f360f2185d720d61b08741c",
+  "key": "ZF1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:40+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 729,
+    "total_tokens": 754
+  }
+}

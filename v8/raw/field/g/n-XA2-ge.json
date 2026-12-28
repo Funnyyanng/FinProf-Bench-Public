@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":15,\"c\":24,\"w\":\"结论B基于公告信息，但公告未明确排除实质控制争议，存在信息缺口\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "9d59bf33100b27278ff5f3d2c9aee720fb815c51ce4a8dd40f51f1654fcf26b4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:59+00:00",
+  "finish": "stop",
+  "hash": "5460d06bc6f99a9d8934c3abac8f2a692905f54dca2f464f69ada9bad168c917",
+  "key": "n-XA2-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:29:57+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1721,
+    "total_tokens": 1794
+  }
+}

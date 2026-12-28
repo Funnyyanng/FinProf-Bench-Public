@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":25,\"c\":32,\"w\":\"稿件通过勾稽关系验证了计算逻辑，但未明确说明假设条件是否成立\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "48e9997c877d86c119071cb59543a090e511dea65b95c002feec5a23fa025b50",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:40:19+00:00",
+  "finish": "stop",
+  "hash": "6f08afea17b661e673f3e6b262a491c90e62a9cb74b1269fc4d7519333ff1065",
+  "key": "n-XC1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:40:16+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1909,
+    "total_tokens": 1979
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"010\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分解释1和2，而甲的信号无法区分\"}",
+  "answer_sha": "b2d85a95006e16382324c24e00b48e9e940e4c15c346412fd149de7e24f83c73",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:55+00:00",
+  "finish": "stop",
+  "hash": "d6e037d0acbec3fa52f8c3da80c34a4a13d135817c0806612933192a7cb02c22",
+  "key": "JU-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:02:52+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 556,
+    "total_tokens": 600
+  }
+}

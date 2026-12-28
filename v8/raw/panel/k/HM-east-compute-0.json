@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":5.08,\"v\":4.8,\"pick\":\"甲\",\"line\":2,\"why\":\"甲使增速达5.08%跨越5%门槛，事件由不成立转为成立；乙仅4.8%仍不成立，不能改变结论，故甲有决定作用。\"}\n",
+  "answer_sha": "05886fc895cc84bd119ed799fac88299d2c74e5215255276de3d686e3086d72f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:12:18+00:00",
+  "finish": "completed",
+  "hash": "4156ecef6f7d895868e0745ff30e53ea82fbb2bc34c99e1e7b0bd2f035102013",
+  "key": "HM-east-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:05+00:00",
+  "usage": {}
+}

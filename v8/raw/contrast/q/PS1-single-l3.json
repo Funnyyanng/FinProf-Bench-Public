@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件指出降换手不会改变已发生回撤，但未说明为何最大回撤18%未触发入池要求\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "0311892fa2fb2a76428f9b09f6b21a67455bb1999068bbd4a6c30b72ab2cc9a1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:12+00:00",
+  "finish": "stop",
+  "hash": "f9af27263d058cadd2ab00e7a9d8112738c7666e627b7a91a68a8565a6b515ae",
+  "key": "PS1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:08+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 888,
+    "total_tokens": 965
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":47,\"why\":\"甲复算各品种成交/持仓的周转代理及2.13倍，直接区分周转与新增敞口；乙仅列跨品种差量。\"}\n",
+  "answer_sha": "3011caefcff34d450ca33933c0398a5888b58221d9724d6574876a75c02023dc",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:02:24+00:00",
+  "finish": "completed",
+  "hash": "624b84702725e3516111671618daf9a07e43e5299afee09dad2df1b46394c7b4",
+  "key": "XD1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:13+00:00",
+  "usage": {}
+}

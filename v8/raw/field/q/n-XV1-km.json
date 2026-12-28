@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 21,\n  \"c\": 25,\n  \"w\": \"稿件通过精确复算和反向构造基期，确认单笔均值增速低于总金额增速，逻辑清晰。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 4,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "bd3cd491e7e4ff343245a5e7af6fa3dcfc3cb606842477a7bdafdaa95253002b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:56+00:00",
+  "finish": "stop",
+  "hash": "46bcfd9ed8611673cc0c4636afe927571a8cd6aa2d6806d6f74473154d2ba994",
+  "key": "n-XV1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:52+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1919,
+    "total_tokens": 2038
+  }
+}

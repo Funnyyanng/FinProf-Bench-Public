@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出调取可比门店扫码记录作为检验手段，提供具体行动依据，甲未明确此检验方法\"}",
+  "answer_sha": "04435533e78c6503d82f70dae95f87ca0d8f17e60f024fc18ce7e231e8f4cc6f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:35+00:00",
+  "finish": "stop",
+  "hash": "7e8bff38cfcdf52a9046d8780e3276d5593d51b2f027e35205f239dab4de1ee5",
+  "key": "PC1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:33+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 723,
+    "total_tokens": 759
+  }
+}

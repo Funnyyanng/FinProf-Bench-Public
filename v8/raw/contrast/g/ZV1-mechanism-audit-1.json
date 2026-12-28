@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙句3未区分新发行和老股对分母的影响\"}\n```",
+  "answer_sha": "5e53aec0fd5940be6ce6cc6267c56f078e0c7bce6252247679d8128e77374145",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:48+00:00",
+  "finish": "stop",
+  "hash": "32d525386c3ac3b90f1257072d9291f8215bed23f6794444b64f58ed5ecef6b4",
+  "key": "ZV1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:47+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 638,
+    "total_tokens": 668
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法排除其他成因影响配方信号。\"}",
+  "answer_sha": "8259f7d8346b698c6bcbba232fbe1da42b63a7a03565b3db9c921f3e03091b89",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:24+00:00",
+  "finish": "stop",
+  "hash": "ba7c2de78b7c67c1547ae9032d65ba58cae62859af6e815d1725c95fb9429c3e",
+  "key": "JC-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:00:22+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 545,
+    "total_tokens": 578
+  }
+}

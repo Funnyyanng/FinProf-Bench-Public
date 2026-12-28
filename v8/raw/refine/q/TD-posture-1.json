@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为基差走强3元每吨，乙认为现货涨幅被折算减少抵消，需补上周调整才能判断\"}",
+  "answer_sha": "b40fe0455972ac6578a742ba5e4d839affc792f23c82e36f3d45df5c8253f51d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:42+00:00",
+  "finish": "stop",
+  "hash": "b02cedc2b97fc3fdaca03e8134807c0d5f27314ff9220faae5d20f37e8c344cd",
+  "key": "TD-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:03:40+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 307,
+    "total_tokens": 347
+  }
+}

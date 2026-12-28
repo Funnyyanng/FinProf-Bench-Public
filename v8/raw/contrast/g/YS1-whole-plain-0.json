@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析内容实质相同，均对基准选择敏感性进行了深入探讨，未发现核心错误或显著差异。\"}",
+  "answer_sha": "cccabc4d41319b0fee587b241df2ce40e5cda6c30733915f1c2ff82bb7f03a56",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:30+00:00",
+  "finish": "stop",
+  "hash": "01b8ad41339d9b067c51f5f2c507eb098399dbc9b9d4b32f4425aa7f7fe95580",
+  "key": "YS1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:28+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 3263,
+    "total_tokens": 3300
+  }
+}

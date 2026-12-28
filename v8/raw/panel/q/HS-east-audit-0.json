@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径实质相同，均未触及题设界限变动对结论的影响，无法区分贡献深度。\"}",
+  "answer_sha": "a2e95b2e109cd69e1d4e93868e72e1d3f9d98ddc1a4ac0563d7aabf12bb03396",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:14+00:00",
+  "finish": "stop",
+  "hash": "6544bb4732d0a5119ce9c00dba69d2faa0f6b159db170a6b76232a847d916f33",
+  "key": "HS-east-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:03:12+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 486,
+    "total_tokens": 521
+  }
+}

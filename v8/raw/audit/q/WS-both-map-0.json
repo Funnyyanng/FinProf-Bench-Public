@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"110\",\"v\":\"000\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在成分未更换时出现，能区分解释2与3。\"}",
+  "answer_sha": "d46dfc568ca2d44cb9679dee3d8a0d3722d428640ff628bab91a7ee06ee640e3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:59+00:00",
+  "finish": "stop",
+  "hash": "e0f2c69b68705468426a1625721b75ee4a8968047fc19e7a6310fcf522e5eb9e",
+  "key": "WS-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:56+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 568,
+    "total_tokens": 614
+  }
+}

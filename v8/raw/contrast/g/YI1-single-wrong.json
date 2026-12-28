@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"假设市场系数为0.5，计算后残差转负，说明选股贡献可能被高估\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "e91d9dd6b75db13d1af462e61044b443def613688b9087bafe7ecfe28c28cb07",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:30+00:00",
+  "finish": "stop",
+  "hash": "82eb057c1998629c301da90adc5d81af53878e0d8e831523f14120f835434e29",
+  "key": "YI1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:28+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 856,
+    "total_tokens": 934
+  }
+}

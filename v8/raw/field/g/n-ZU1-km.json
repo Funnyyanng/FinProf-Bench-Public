@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":9,\"c\":28,\"w\":\"依据恒等式计算得出净申赎为-3亿元，支持规模扩张伴随净赎回的结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "1923a964a6a78836cb4d47038f63aa50a9052118e6e89ef5e619710120d8466f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:56+00:00",
+  "finish": "stop",
+  "hash": "ae36e29f14bc4a21d75f0e01946688127634812b3c19ca90f1de758afe7bc850",
+  "key": "n-ZU1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:54+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1604,
+    "total_tokens": 1682
+  }
+}

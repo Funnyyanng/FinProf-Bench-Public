@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"高炉权重未知，无法计算加权平均开工率。\"}\n```",
+  "answer_sha": "66f66000524e7e8908d2508d765d75bc72fc94315021040278dc9f4e9bfc74ec",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:19+00:00",
+  "finish": "stop",
+  "hash": "af2ba6caf554a217cb11368cd6c600e06d9ee46253c9434966394dd4a9957ad1",
+  "key": "NM-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:18+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 313,
+    "total_tokens": 338
+  }
+}

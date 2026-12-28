@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":4,\"w\":\"指出订阅收入下降与客户增长的矛盾，提供具体核查路径\",\"f\":2,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "3ffcc72310c9b045c389d10e0f07cdccab404a15b2185680e515f8f6220d696b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:41+00:00",
+  "finish": "stop",
+  "hash": "f851986953ef3158bdf7cfa7c0a3127bfd0e624713d4b99398790f5f20436027",
+  "key": "ZC1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:38+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 1010,
+    "total_tokens": 1074
+  }
+}

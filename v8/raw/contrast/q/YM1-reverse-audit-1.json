@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出建立常态化流程及多维分析，提供可操作的改进方向，而甲仅停留在数值对比，缺乏实质分析与建议。\"}",
+  "answer_sha": "094e71856ece6a8d2a4888c1107d6b6f428ad71e86a1169ff750ea69d98761db",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:24+00:00",
+  "finish": "stop",
+  "hash": "65a78020cdf0a11b36e640038ff313a5d3b8d5a24bea2fce2305532d4fae16a9",
+  "key": "YM1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:17+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 599,
+    "total_tokens": 641
+  }
+}

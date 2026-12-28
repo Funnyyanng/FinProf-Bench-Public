@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更直接指出回撤无法通过换手或降费解决\"}\n```",
+  "answer_sha": "f4f3a095b3765bff1b0740524818c68aecd877b9f064bfd8f13c9b0230545767",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:24+00:00",
+  "finish": "stop",
+  "hash": "f1875d7d1f747453fd97c9e1b8a5de2c2a47617f577eb9163fcdb6176b6efe42",
+  "key": "PS1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:23+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 620,
+    "total_tokens": 651
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出应按季核对，明确区分冲回贡献与毛利率改善，避免相邻季度替代导致误判。\"}",
+  "answer_sha": "ea978bddffcc825dc4aae57d137016ad1922d1c8c8815ca6c0e60693adcab479",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:51+00:00",
+  "finish": "stop",
+  "hash": "7128b59d74e5d8b8eb9f032ccfb9212a2c8899b0996571b84edb80667589c347",
+  "key": "NC-direct-given-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:49+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 475,
+    "total_tokens": 512
+  }
+}

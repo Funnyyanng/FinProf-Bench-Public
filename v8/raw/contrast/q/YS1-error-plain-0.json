@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出差1.21个百分点，与甲的0.97不同，更准确反映基准替换对达标判断的影响。\"}",
+  "answer_sha": "be073a8b24dcca28b68765119ff2dcfed3290dd2d5b80c5cd3574f474df8fa83",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:30+00:00",
+  "finish": "stop",
+  "hash": "77df8789efa185f5bc5b6b93616fb021a048c0d57d160b29d03caa199a0897d5",
+  "key": "YS1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:28+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 693,
+    "total_tokens": 733
+  }
+}

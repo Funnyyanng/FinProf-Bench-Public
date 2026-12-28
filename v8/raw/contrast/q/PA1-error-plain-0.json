@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出55%覆盖比例更符合压力测试逻辑，甲的45%缺乏合理依据。\"}",
+  "answer_sha": "f07c922e4c613979289011590f6e8f1204287829ebc9e939d36e44e2b6d71228",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:43+00:00",
+  "finish": "stop",
+  "hash": "83b34804011bcc881f972e9c1d7a268e54135d33f3cfe123c9a640049ce54c39",
+  "key": "PA1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:41+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 745,
+    "total_tokens": 779
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":19,\"c\":30,\"w\":\"B虽仍成立，但1309.04被误作1304.04，导致总收入与差值全错；〔35〕的公式实为Q2单季而非上半年，复算和核验均有核心错误。\",\"f\":1,\"r\":{\"机制\":3,\"推理\":2,\"证据\":2,\"洞察\":3,\"批判\":3,\"决策\":3}}\n",
+  "answer_sha": "29725772d3a3b775a6b8be49a3841a81489defe645190de42f7794e687685d78",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:23:27+00:00",
+  "finish": "completed",
+  "hash": "c3fa0ce1cc71c2ca12422ebf630bddd8b6c269cde7fadd5e0e05a338ce77624d",
+  "key": "n-YC1-ds",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:21:40+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出成交与持仓倍数差异源于开平操作，提供可检验的相反解释，增强分析可信度。\"}",
+  "answer_sha": "d7bb0a26a448eb98384301a20b365371e241ee32dd96eefee40b7769459404f1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:13+00:00",
+  "finish": "stop",
+  "hash": "ab60d985bd7873489cd8ce0e78a32ea5ff21295dd77e16ee03bf38fb55793c53",
+  "key": "XD1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:11+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 615,
+    "total_tokens": 652
+  }
+}

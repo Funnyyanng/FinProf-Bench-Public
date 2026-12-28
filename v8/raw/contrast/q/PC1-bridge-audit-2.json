@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用出货增长20%直接支持终端需求增长，而甲需假设上年净去库存，逻辑更直接明确。\"}",
+  "answer_sha": "4a0c868ad8a6d5b1808b51f312100809c335dafcf5c5c02a2a2decb3bd7b009d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:29+00:00",
+  "finish": "stop",
+  "hash": "5757ad25f85b263ffc50c065ed7a63e3c27cc4b74106a394c5f8cacbb62f0f01",
+  "key": "PC1-bridge-audit-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:27+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 777,
+    "total_tokens": 817
+  }
+}

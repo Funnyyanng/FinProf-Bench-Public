@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出明确信号与成因的对应关系，能有效区分剩余解释，而甲未建立此逻辑关联。\"}",
+  "answer_sha": "3f3377dad57e877afd04ef2c2b823402f58414018585416d22b55dceb378f2bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:03+00:00",
+  "finish": "stop",
+  "hash": "7e7730960afff21d842785f191a8180d696859b8a2bb9a4c0be4810dd68d686a",
+  "key": "WS-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:38:01+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 559,
+    "total_tokens": 596
+  }
+}

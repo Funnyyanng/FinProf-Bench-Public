@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":24,\"c\":29,\"w\":\"稿件通过算术关系推导出其余ETF净流入为正，且指出可能反转判断的条件，逻辑清晰。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "752972a3fd17c9b7e582d7d986064d580c711058ee9f79b03e8be4a58395438b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:52+00:00",
+  "finish": "stop",
+  "hash": "d280dbd2bf08233816b18a68b727adfa204e7166d4c1af4866b6534df6e8e2da",
+  "key": "n-XU1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:48+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1930,
+    "total_tokens": 2008
+  }
+}

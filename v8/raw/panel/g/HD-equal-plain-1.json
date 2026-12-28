@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接导致剩余缓冲低于0万元，乙的核查路径不能。\"}\n```",
+  "answer_sha": "27279984684be5ae9e5502301bbc98dda55ece5454bcd6542b987f7d0fe03508",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:25+00:00",
+  "finish": "stop",
+  "hash": "8265bf0b66622a96e77091da0074efa56b25fe124927fb66bfd98a373a7e694a",
+  "key": "HD-equal-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:45:25+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 446,
+    "total_tokens": 482
+  }
+}

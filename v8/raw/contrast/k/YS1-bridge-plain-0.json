@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕以明示的5个百分点假设量化达标反转，且保持相对领先不变；甲仅列基准排序，未补足达标阈值。\"}\n",
+  "answer_sha": "f1ac3f9a00c1bddd6a7b68ab81aecab71ce7b3cadfbaa4da15aab4b1eda95a1d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:29+00:00",
+  "finish": "completed",
+  "hash": "7c613adf1341bb000059c01b139523827543db470602f9d42632ca469e694970",
+  "key": "YS1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:17+00:00",
+  "usage": {}
+}

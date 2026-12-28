@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件引用S1和S2，指出成本与信息缺口问题，但未明确区分样本外与拟合，也未说明如何检验假设。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "97c79ed1ff36c9eff01148190df37b5b50a74a052ab9f7116b5c1ce5416fa754",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:19+00:00",
+  "finish": "stop",
+  "hash": "02647dee39767b971eedfb95d16c539a0b0959f87de16e0677bec7993488a506",
+  "key": "PQ1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:15+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 921,
+    "total_tokens": 1003
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":1.2,\"v\":0.8,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使净收益低于0，乙路径未改变结论。\"}",
+  "answer_sha": "78750f08da6ddca2643806c18fcc5057b56c793fbd387e443c3b251db630da6c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:41+00:00",
+  "finish": "stop",
+  "hash": "befd365b32dd9387df9cbe30e0ab8defdf7fce985fd52c71b032805b3a9ca3bd",
+  "key": "LQ-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:37:39+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 471,
+    "total_tokens": 509
+  }
+}

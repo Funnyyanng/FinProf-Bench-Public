@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":1,\"c\":2,\"w\":\"计算显示资金缺口，但未考虑基差变化对敞口的影响，也未说明如何处置5万缺口.\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "72f75a3968f3ad5e59b5c8d009be7f2fe7cdb88d1f3483c0f653a82a7d799498",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:00+00:00",
+  "finish": "stop",
+  "hash": "8890a651c00625b589aa5d8ea531a15a9dd246c8b101e599b2e8c780e3ccdb2a",
+  "key": "PD1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:55+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 836,
+    "total_tokens": 914
+  }
+}

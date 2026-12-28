@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出需综合考量提速与合格率，避免单一变量误判，更符合实际操作逻辑与材料条件。\"}",
+  "answer_sha": "335326012b733de292768ba1843a851da539fe26d4fe3d09dd1505c0f974060a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:43+00:00",
+  "finish": "stop",
+  "hash": "1ac1bab635b3ad25dbc6fb4d772f170aaeebfd6f5586a40d4eadad4f1e147662",
+  "key": "ZI1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:41+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 556,
+    "total_tokens": 593
+  }
+}

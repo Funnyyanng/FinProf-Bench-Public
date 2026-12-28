@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6],\"why\":\"原文明确计算并写出了当期单笔投资均值。\"}",
+  "answer_sha": "34ef43fb59a96c841979ac04d768d5b59257009ad63ef39a14e8222dbe81d43a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:10+00:00",
+  "finish": "stop",
+  "hash": "97ab890beb302e70abdf9c47ff149ee55a6c048defca406d29eea72014d76406",
+  "key": "976940701ea4",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:09+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 536,
+    "total_tokens": 558
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出按日对齐解限回执与放款流水的新机制，乙未提及\"}\n```",
+  "answer_sha": "ecf7c916317f23d6b682362c80f5420592f8e6225070a18b26947866752afd3e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:37+00:00",
+  "finish": "stop",
+  "hash": "6d8acc1a551d27ecedcd2b667bf509420e67bdb2d70db74f2136a694eea4d4fb",
+  "key": "ZF1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:36+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 644,
+    "total_tokens": 681
+  }
+}

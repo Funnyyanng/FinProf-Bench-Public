@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出信号在不同解释下有不同结果，能有效区分；甲未明确信号与解释的对应关系。\"}",
+  "answer_sha": "1d3bffe08a880d3a2f3657b640172a6c80a02b2a9270a4f79be0a565e749dcab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:00+00:00",
+  "finish": "stop",
+  "hash": "519cf27960f92379ab2e34e242a83786d3ca388f6c82bee8dadd2d714180f49d",
+  "key": "WM-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:13:58+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 550,
+    "total_tokens": 587
+  }
+}

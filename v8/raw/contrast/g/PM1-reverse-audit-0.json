@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿明确指出修订后均值低于8万，直接关联观察规则，乙稿未明确此点。\"}\n```",
+  "answer_sha": "0f2aa5ea35e9e8e1a2d68fffb40f1ca48af043997c8d58a6801dd4d342fa48f0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:47+00:00",
+  "finish": "stop",
+  "hash": "790b700257521dc083039c0797c6700cc1ea4aba0bf1ed807570faa4b97a9ae7",
+  "key": "PM1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:46+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 592,
+    "total_tokens": 632
+  }
+}

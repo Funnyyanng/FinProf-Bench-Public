@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"发货量增加10%但单位排放下降15%，总排放变化需具体数据，当前信息不足以判断。\"}",
+  "answer_sha": "6badd87b06186fb35b422154c083266f3fb60405357fa85bb7a26be51284d0e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:59+00:00",
+  "finish": "stop",
+  "hash": "78cb3c407cb5e27a79554fd72cf0a927dc66e5c51b9586f04087ff189ecdcbd2",
+  "key": "NG2-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:57+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 290,
+    "total_tokens": 323
+  }
+}

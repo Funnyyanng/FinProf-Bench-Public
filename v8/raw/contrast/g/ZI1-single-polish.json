@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"计算显示提高开工率至85%可弥补季度缺口，但需验证提速后良率是否达标，停机日志和合格证可提供区分性证据\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "825859982a4e136e4a0ae52e7a659f0fea18efec27a5acee5eab9e6e06e87035",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:23+00:00",
+  "finish": "stop",
+  "hash": "257477b7fb6ca6a9ff00a7acb1da5e26f37d3ecf259e1b45be043aee67626f73",
+  "key": "ZI1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:20+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 948,
+    "total_tokens": 1037
+  }
+}

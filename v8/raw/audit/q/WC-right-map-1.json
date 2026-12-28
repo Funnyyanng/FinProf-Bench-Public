@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":1,\"u\":\"010\",\"v\":\"001\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙检验能区分解释2和3，而甲无法区分。\"}",
+  "answer_sha": "6bb64b8aa982d285fa7ff9ecf4d33edf03fe7e1c3239194b9733d0a6d79e4424",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:59+00:00",
+  "finish": "stop",
+  "hash": "0ab5ca04ba08391c142b3ef016d75fbafa5ef99ad0402af27d2c48f1da11bc18",
+  "key": "WC-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:12:57+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 571,
+    "total_tokens": 613
+  }
+}

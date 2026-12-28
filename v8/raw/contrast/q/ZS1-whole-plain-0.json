@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲指出单位成本降至22基点可达标，乙仅换算基点未提出具体优化路径，分析深度不足。\"}",
+  "answer_sha": "732f88e4d2ae9160300c404b7b06ef6d8ce98a56984120480f19748d06271e2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:02+00:00",
+  "finish": "stop",
+  "hash": "f83e9a5f8d8490c7212a8105901cc9360759151ecae0bbc89cd13b466eac3350",
+  "key": "ZS1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:59+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2831,
+    "total_tokens": 2872
+  }
+}

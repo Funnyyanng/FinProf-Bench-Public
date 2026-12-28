@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出老股受让不增发时团队可恢复过半权益，甲未涉及此关键压力情景，分析更深入。\"}",
+  "answer_sha": "fbcfa06d868645bd2aae84c323a73ab06bee100ef1d0b6734d5cc3e8f6cd8284",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:24+00:00",
+  "finish": "stop",
+  "hash": "92373363f460ad1fb1e473edaddc48e504d9a0f86f7dc2e9d4622f4981fc4d4e",
+  "key": "ZV1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:22+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 738,
+    "total_tokens": 779
+  }
+}

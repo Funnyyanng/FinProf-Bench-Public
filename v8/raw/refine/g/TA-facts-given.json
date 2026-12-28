@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"两期总件数相同，占比增长无法判断件数是否增长\"}\n```",
+  "answer_sha": "57d24b4c663988e2aa5bccf51a992eed9a7f9da789ff725b39feed5eb5410931",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:53+00:00",
+  "finish": "stop",
+  "hash": "f44af119fb14251f6f3d69b65cf9a13f007ff26c867655c1b52cc1ca6b24422e",
+  "key": "TA-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:48+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 278,
+    "total_tokens": 306
+  }
+}

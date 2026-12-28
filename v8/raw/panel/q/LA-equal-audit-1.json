@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出销售协同留存率计算方式，能直接改变净现值结论，而甲未涉及关键留存率调整\"}",
+  "answer_sha": "a6d206e61cf4be32c7ab251d57b754574ce22680728774537c3ca75d13f09657",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:13+00:00",
+  "finish": "stop",
+  "hash": "838f3a22981a0cfe70e695b5c6dafe534579f932b905fed785eda4a1416995bb",
+  "key": "LA-equal-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:22:11+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 489,
+    "total_tokens": 526
+  }
+}

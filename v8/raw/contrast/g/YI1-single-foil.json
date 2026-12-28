@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"资料仅提供当周收益率差，未说明控制市场暴露的具体方法或结果，限制结论可靠性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "3342c932590e5af886f8dca7f666987b1a5ae091dad8c18f8fabaac6124853e2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:52+00:00",
+  "finish": "stop",
+  "hash": "60ffea30ba7eb49110d11bf212463f4268a51ce0a8371c496eb9c354f92ede33",
+  "key": "YI1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:50+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 852,
+    "total_tokens": 928
+  }
+}

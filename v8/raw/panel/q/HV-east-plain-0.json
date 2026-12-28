@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出认购资金分阶段支付，直接影响月底现金余额，而甲未提及支付时间与金额的关联性。\"}",
+  "answer_sha": "2054e0b073564c402676e32ba5cddd466c9440c6d9d5e4e482b97944b4d3524f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:05+00:00",
+  "finish": "stop",
+  "hash": "e3127eab767d440a412ce4dbd0793541ab96e961683375dcb25b89b823d1061d",
+  "key": "HV-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:37:03+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 463,
+    "total_tokens": 501
+  }
+}

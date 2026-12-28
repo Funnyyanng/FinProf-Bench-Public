@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"核销计划3亿，实际未知\"}\n```",
+  "answer_sha": "f4408375715f343cd5ee287309fa143807510935d901ca71c2d2c332a1266067",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:01+00:00",
+  "finish": "stop",
+  "hash": "0cf1efc2f3297e8cefc0b26baefe65823824949d8b69073afb4fc265219ee19d",
+  "key": "NB2-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:00+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 289,
+    "total_tokens": 310
+  }
+}

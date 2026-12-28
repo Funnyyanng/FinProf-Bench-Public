@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出缩量冲击与换手调整的检验，揭示降费无法解决历史回撤问题，提供新机制与相反解释。\"}",
+  "answer_sha": "c53b22cdda00acad9e92898c21a1f4d572d002ed94847f9657d64d52a4fd99b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:18+00:00",
+  "finish": "stop",
+  "hash": "b8dbecc8247981772c2590f0285ee00c7f753f7fa780c6d334d7c94c35c6a34d",
+  "key": "PS1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:16+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 636,
+    "total_tokens": 677
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出归因分解与情景建模，提供更系统的分析框架，弥补了甲仅关注单一变量的不足。\"}",
+  "answer_sha": "50aba0108f43187c5a7a8e084b11f88096fb9db6583c3b67b15d25ba251e3ed5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:07+00:00",
+  "finish": "stop",
+  "hash": "075de69833c83d7abcafca379566b360b578cae70c8bad272a0cf1cf9ac99d93",
+  "key": "ZI1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:05+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 626,
+    "total_tokens": 664
+  }
+}

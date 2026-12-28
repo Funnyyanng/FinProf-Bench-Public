@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[12],\"why\":\"句子明确写出3至5年组发行票面利率低于1至3年组利率6个基点，符合问题要求。\"}",
+  "answer_sha": "896d113d631fcd0a616aac492785ad1b3d1f4ff1032fd2f5a1f7be3822b73bcf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:30+00:00",
+  "finish": "stop",
+  "hash": "4643612e9ec34068d0e5bea91ed582aa325020b51b2626f6f791856a6c4a9912",
+  "key": "05f832e933e5",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:28+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 772,
+    "total_tokens": 809
+  }
+}

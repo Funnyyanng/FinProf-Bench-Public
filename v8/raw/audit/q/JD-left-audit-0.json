@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出波动率参数上移信号，可明确区分隐含波动率变化与其他解释，而甲未提供此区分机制。\"}",
+  "answer_sha": "d14692fdc148bd8abbd14ffbe1a97884b86d6a135753bdac9243637b5f53fae8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:31+00:00",
+  "finish": "stop",
+  "hash": "773b0d8276412ed924cb5444c8c4db23521e0158b8b2127221b66e0d94d6d4f1",
+  "key": "JD-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:08:30+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 575,
+    "total_tokens": 615
+  }
+}

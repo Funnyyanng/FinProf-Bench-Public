@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":2,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"关注约定付款天数，改账和银行延迟不影响，放宽赊销消失，银行延迟待核实，改账不成立，甲能区分\"}\n```",
+  "answer_sha": "33f0c901358c25d6dec4cc966f517705e9b1052de78f49fb741ce36647ab8253",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:44+00:00",
+  "finish": "stop",
+  "hash": "0ab5ca04ba08391c142b3ef016d75fbafa5ef99ad0402af27d2c48f1da11bc18",
+  "key": "WC-right-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:09:40+00:00",
+  "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 544,
+    "total_tokens": 604
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的方案未说明提速可行性及对良率的影响\"}\n```",
+  "answer_sha": "1b7bb7761be21586e64f0607d28bd20d17b08827e91274616453e060a600bcad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:44+00:00",
+  "finish": "stop",
+  "hash": "69a39dbef013c9258d4ea46d2efd86b24cfb4450bb2866ae089a75d7a842ab01",
+  "key": "ZI1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:43+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 676,
+    "total_tokens": 705
+  }
+}

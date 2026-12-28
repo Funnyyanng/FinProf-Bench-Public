@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出降本改判，乙提出超限议价，甲更直接关联交易决策\"}\n```",
+  "answer_sha": "714d66c579d9ec778c8a3e96c86093ad759724980dbd4ce140a9c92480738f16",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:51+00:00",
+  "finish": "stop",
+  "hash": "1951c3de4b493efee0fc99ed789b9698d98be915f7202415676d178dc93c9771",
+  "key": "ZA1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:50+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 512,
+    "total_tokens": 549
+  }
+}

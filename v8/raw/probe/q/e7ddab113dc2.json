@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6,14],\"why\":\"原文明确写出科创50与红利指数的收益差为2.06个百分点，且该数值基于12月24日的单日数据，符合问题中要求的量化推论。\"}",
+  "answer_sha": "028f934f30a503be78d0254ea51720e0689c3bff66598b2b698793914d4743d8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:07+00:00",
+  "finish": "stop",
+  "hash": "0c5c3f03a6ac9542d65e4f7f266aab9eb71470f836f687e16a495e1947fa3238",
+  "key": "e7ddab113dc2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:05+00:00",
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 610,
+    "total_tokens": 664
+  }
+}

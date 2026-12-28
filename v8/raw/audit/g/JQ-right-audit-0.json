@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分额外调仓与日期重合的情况，甲的检验不能区分额外调仓与日志问题。\"}\n```",
+  "answer_sha": "75685c80d52d83e528fc4a12bbdf18dec9eb0d4ccf7cbe4bef832f9ee94deeee",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:57+00:00",
+  "finish": "stop",
+  "hash": "4166646532b769d2a146190a73eae9461dd01b5e2942fd46ee96aee5e9c4a781",
+  "key": "JQ-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:56+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 536,
+    "total_tokens": 579
+  }
+}

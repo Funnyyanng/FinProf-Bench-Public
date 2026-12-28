@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"资料S2指出信号使用时点与公告时点不同，影响交易可行性，限制结论外推性\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "1a484ed57b3e0b1020dcee82e3996ac1993954726dfb4165da4cf7492b92caa9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:09+00:00",
+  "finish": "stop",
+  "hash": "134a496fba9f044e76cc1c87c0df8ce7b7497fff1aa4c405772f38dc8a678453",
+  "key": "PQ1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:07+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 843,
+    "total_tokens": 921
+  }
+}

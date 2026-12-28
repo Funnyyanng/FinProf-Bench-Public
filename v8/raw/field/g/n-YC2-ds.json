@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":12,\"c\":42,\"w\":\"结论基于利润与营收增速差值无法直接推导销量增速方向，且三季报未直接披露销量数据，依赖分析师推断。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "a87cfc62e6dd1b3c4b3b1db8ec2ceaac55184bda05c8e1cc1c61c2afb35fe491",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:53+00:00",
+  "finish": "stop",
+  "hash": "d1a9349bc0c70d69dde5afb68dfb158a3128992dbc3a63efe97c2cee63b007b7",
+  "key": "n-YC2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:23:51+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 2040,
+    "total_tokens": 2124
+  }
+}

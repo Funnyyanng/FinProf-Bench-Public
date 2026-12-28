@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更符合委托要求，用事前窗口估计暴露并看成分股归因，更严谨。\"}\n```",
+  "answer_sha": "c73c0ed31f9a1676f35803bffe29e457ad48dfa5dc85f24adb310612bf7fb228",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:58+00:00",
+  "finish": "stop",
+  "hash": "62e161effc501b4abbd176c284203f37fbfe00063e590f2ca6600e2c0e5e08f3",
+  "key": "YI1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:57+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 494,
+    "total_tokens": 533
+  }
+}

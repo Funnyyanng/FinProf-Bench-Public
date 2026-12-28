@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":5,\"c\":0,\"w\":\"第5句明确指出触发条件与行动的关联，支持决策维度的判断。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "347e50ed702e803ac35e1f95a515fc019709542584c3fd159c6529001a714996",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:04+00:00",
+  "finish": "stop",
+  "hash": "dcc7e841aa0ddaf8ce4b91cb2ee9f9d39085997ad05e64e0065fb70fe466ac8b",
+  "key": "ZF1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:01+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 937,
+    "total_tokens": 1005
+  }
+}

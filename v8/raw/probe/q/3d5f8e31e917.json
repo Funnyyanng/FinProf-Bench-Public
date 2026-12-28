@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6],\"why\":\"候选句6明确给出了按只数计，偏股混合在存量中的百分比为56.70%\"}",
+  "answer_sha": "e6cb419d24c944b6d259be7538afbc884033201d5413f561c1c7f85ffc58a967",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:27+00:00",
+  "finish": "stop",
+  "hash": "960e9d5f060222c262858a28b38098020b6e4ef36647ae6cdc0db3808bb20e40",
+  "key": "3d5f8e31e917",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:09:25+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 752,
+    "total_tokens": 785
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法有效区分\"}",
+  "answer_sha": "d4f31d4ac601e4eed2d7d1fcb5c6a4e47810d198105604b951a5468624ae2b5e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:05+00:00",
+  "finish": "stop",
+  "hash": "fae87bd0b26b53231461580f000d8bbac92f33aa57f32f521599624528aca579",
+  "key": "WV-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:37:03+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 565,
+    "total_tokens": 592
+  }
+}

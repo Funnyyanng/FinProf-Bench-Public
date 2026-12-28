@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分资金路径，指出不应重复扣减，更符合专业核对点要求。\"}",
+  "answer_sha": "ebee188f04e3bfe5e445136619a747070d5f76a252a7711ef2609fcbb3f87a2f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:48+00:00",
+  "finish": "stop",
+  "hash": "2315459913bdefb927d3280dacb826264612d10e4a52adab68b277bc82c27783",
+  "key": "NR1-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:46+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 443,
+    "total_tokens": 475
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出价格指数变化导致数量指数可反方向变化，乙未提出\"}\n```",
+  "answer_sha": "674f9df6c3f472853d0d7188291fdacd516bab57db647a81cfddd2593df4b1bd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:30+00:00",
+  "finish": "stop",
+  "hash": "44bbb5b03da2a1cee458fb9a264d184783b2bfcc6ec316e29f598ec204303f1a",
+  "key": "ZM1-jargon-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:28+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 698,
+    "total_tokens": 731
+  }
+}

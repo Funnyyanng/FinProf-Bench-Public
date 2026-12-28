@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿补充了授权文件检查，明确结论依赖基准，增强了分析的严谨性和对委托的指导价值。\"}",
+  "answer_sha": "b0582972f0ceeaaa6d9bb45eba47e355373eb1e2cb483e0fe877e85d6cea8da4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:01+00:00",
+  "finish": "stop",
+  "hash": "ce7bfb00fc854cd8554163866c8e28a3b8b872c0f4ef9c88f1fcddbf3d67680f",
+  "key": "YS1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:59+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 666,
+    "total_tokens": 702
+  }
+}

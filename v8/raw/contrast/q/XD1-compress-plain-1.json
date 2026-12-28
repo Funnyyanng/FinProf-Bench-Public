@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出成交与持仓比率不能代表净增敞口，更准确区分了周转与新增敞口的逻辑。\"}",
+  "answer_sha": "030af1efc8354d5b893ac5d2e6bf3b525dc1bfea0dea559a5b878151ec262ffa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:01+00:00",
+  "finish": "stop",
+  "hash": "d2ef752cd9c7a602906cdef9f3e97510d02ee77c076fc193db0392418acc9417",
+  "key": "XD1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:59+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 646,
+    "total_tokens": 684
+  }
+}

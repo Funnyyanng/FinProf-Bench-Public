@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出其余类别内部存在分化，乙未明确说明，分析深度与专业性更优。\"}",
+  "answer_sha": "dfceae585b151fe76d405fd03d5c7c77b00ed42cc3ed6440d46b5bd47bef953f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:41+00:00",
+  "finish": "stop",
+  "hash": "5cca4c1b0ea750e7c4b64641d68f52d5615e66e887ca570fe157dff4e66b2286",
+  "key": "XU1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:40+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 607,
+    "total_tokens": 640
+  }
+}

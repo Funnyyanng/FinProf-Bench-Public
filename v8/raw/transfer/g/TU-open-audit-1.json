@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿指出需先定基准条款，否定甲稿事后挑对象的分析\"}\n```",
+  "answer_sha": "4c3939f269b604419d49a78f2723814d0b80c80092a899ce241732c0eb5d8c52",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:35+00:00",
+  "finish": "stop",
+  "hash": "44230a6fcfc4848ff95bf5dfdd38a347d8229ac83ede84a17707ae8c7a6f66b5",
+  "key": "TU-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:34+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 438,
+    "total_tokens": 471
+  }
+}

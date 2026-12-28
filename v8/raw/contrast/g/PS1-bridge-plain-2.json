@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿压力检验更具体，结论更可信。\"}\n```",
+  "answer_sha": "9d5ae1c958b1507e43519b3bbb8ee5e71a0fb8c45bbca36019b0f1ad2632b9c4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:15+00:00",
+  "finish": "stop",
+  "hash": "ed02ca3d88409009e8f0124066fbde0cf65fee460caa84fe6ee15151229567f0",
+  "key": "PS1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:14+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 672,
+    "total_tokens": 700
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"前提未验证，反例可行：若股权类到款极慢，实收比可低于1.5\"}\n```",
+  "answer_sha": "a0be33427dcdee1864e4458a5af81e811e798be549a4ca84d8e1e14a11099020",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:54+00:00",
+  "finish": "stop",
+  "hash": "86e1f58ec12004253f834821171a896a546b4dd66c36bf8dc11d9442124e27a8",
+  "key": "TV-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:53+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 441,
+    "total_tokens": 482
+  }
+}

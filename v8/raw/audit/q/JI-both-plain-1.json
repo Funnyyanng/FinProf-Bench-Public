@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法有效排除统计口径变化的影响。\"}",
+  "answer_sha": "6018ebd178bc14117ccfca9d6d4c71b8d43472d4c8be0f82d55f09569fd10032",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:45+00:00",
+  "finish": "stop",
+  "hash": "1e77e6eee85202dc0046351dc1b7fb07c97e47b6284f97efdb5b07cd721bf699",
+  "key": "JI-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:45:43+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 555,
+    "total_tokens": 587
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出若投资净收益为4亿元，净申购为2亿元，更准确地反推了规模变动与收益的关系。\"}",
+  "answer_sha": "91842e6eb9a53b875e4c9bd5a3aacf946cce2177668e3502c17c41d3580072d7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:01+00:00",
+  "finish": "stop",
+  "hash": "957de58a338955b580f1f978f8e0b3ade7f3b7ca81dcd485d639d28ede9e424d",
+  "key": "ZU1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:00+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 670,
+    "total_tokens": 710
+  }
+}

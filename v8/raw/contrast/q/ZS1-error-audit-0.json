@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出净超额为0.54个百分点，更接近0.50门槛，分析更贴近委托要求。\"}",
+  "answer_sha": "5b07a4ec4c77b1a8ca96fd7a0f6abee53c18d4439e204afa34fa75a0138af090",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:06+00:00",
+  "finish": "stop",
+  "hash": "05b3132ebbde97746a441157fb82d0a7ce107f75f20a1ff7b632cd39e6b60084",
+  "key": "ZS1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:04+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 724,
+    "total_tokens": 761
+  }
+}

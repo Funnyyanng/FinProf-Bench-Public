@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更完整，指出穿透权益可能因优先分配条款而失效，甲稿未涉及此关键点。\"}",
+  "answer_sha": "878700f96d19804ba98c1778f927548d95804500331f2de64d8f68ceebcd3f74",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:44+00:00",
+  "finish": "stop",
+  "hash": "18d3401fcbf362ff4cd6119f550a5f49fa8b25482a4151dc18779fcb673ee303",
+  "key": "XA1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:42+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 637,
+    "total_tokens": 674
+  }
+}

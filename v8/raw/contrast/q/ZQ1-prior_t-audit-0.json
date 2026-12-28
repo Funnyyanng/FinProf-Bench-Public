@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出新窗口与方向稳定检验，补充了团队现有分析，提供更严谨的复核条件。\"}",
+  "answer_sha": "6345c19ede898e62767652ea58c798c6b67b679a50782083e2af5e54f1a7b4a1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:09+00:00",
+  "finish": "stop",
+  "hash": "57f9f9257d582fb7de73b7c84a2ca250544d9771edf1435ae5e637881f6e7602",
+  "key": "ZQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:07+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 600,
+    "total_tokens": 635
+  }
+}

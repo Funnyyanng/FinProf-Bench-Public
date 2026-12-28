@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比收入结构变化和客户数量变化，指出订阅收入可能因新客户降价而非留存提升，具有明确的分析逻辑。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "6de8f36c25795011eaf559486494644de7544c9c4ba9d789de22fe0795bfed38",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:19+00:00",
+  "finish": "stop",
+  "hash": "4dbaf539aabc124d93884364b9c19143eef49522891fa87947f7e4193131fc2d",
+  "key": "ZC1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:16+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 951,
+    "total_tokens": 1030
+  }
+}

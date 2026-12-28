@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过库存变化推导动销，但未明确说明如何区分渠道备货与终端消费。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "ee7c4a57dff3107e8bc0f8f9f18306a0b515e445a2c8e7c3de4afad7c6c68fed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:18+00:00",
+  "finish": "stop",
+  "hash": "d5396e93676ed2426b9c888974803ca33874804064e198ce1c1b616c323f9b36",
+  "key": "PC1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:15+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 962,
+    "total_tokens": 1034
+  }
+}

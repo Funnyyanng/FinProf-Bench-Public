@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"稿件基于S1和S2计算现金流，但未说明融资到账时间对支付风险的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "97c4b5f089c03c793b7aa2f232f2140681dcb25dee1d2bd12ded3f9d20fdccd1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:08+00:00",
+  "finish": "stop",
+  "hash": "991bcb160aacb5c8b185077d26ef88cb18a6d9557ff3c8270e673156a6d5d5cc",
+  "key": "PV1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:05+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 854,
+    "total_tokens": 925
+  }
+}

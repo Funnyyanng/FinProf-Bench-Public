@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"计算合格品产出与缺口的差异，支持了存在缺口的判断\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "b4bc9ce31db0ef8ede4dd0345550fe654b6560bd5964ede120a8f4a3162c6542",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:56+00:00",
+  "finish": "stop",
+  "hash": "6bb5fa6e7c9393138a695a191ca37e915a049df2bdbdaa35dea389f4a484851a",
+  "key": "ZI1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:54+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 856,
+    "total_tokens": 926
+  }
+}

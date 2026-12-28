@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出控制市场后优势消失即撤回判断，更深入分析行动条件\"}\n```",
+  "answer_sha": "57a54c8b5924671a991c712489e516a2e0d1da6f027f80321b9f26e1c66b8b37",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:19+00:00",
+  "finish": "stop",
+  "hash": "acfc0bf4b1d4223f06dcd65a7f78b373f047cf965e0ff571af8729688e43a2d9",
+  "key": "YI1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:18+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 499,
+    "total_tokens": 533
+  }
+}

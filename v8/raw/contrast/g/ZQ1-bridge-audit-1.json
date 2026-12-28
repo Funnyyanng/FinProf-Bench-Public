@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出按符号分组分析，揭示留出期正负月份数量差异，乙未做此分析\"}\n```",
+  "answer_sha": "b969cab2c85960bb53ca378fa6e3f825a801d620c75057d5dd90d9ce9b82ee93",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:02+00:00",
+  "finish": "stop",
+  "hash": "f68e89fe046c2037cc908e861bea86551a5fd07360bd99d41f9f67c178941cc7",
+  "key": "ZQ1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:01+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 725,
+    "total_tokens": 766
+  }
+}

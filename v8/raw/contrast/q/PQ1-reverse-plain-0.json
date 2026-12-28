@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出使用未公开数据导致样本外净优势消失，符合委托对信息可得性的专业核对要求。\"}",
+  "answer_sha": "caabe890b53dfa78b47fb97934acf98bda7b4191b499222e3d0c2c2793f3b66f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:51+00:00",
+  "finish": "stop",
+  "hash": "6e9f4b004610eb884c0667fbde8781c7a96953b8d4c42431993672f238d163c9",
+  "key": "PQ1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:49+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 634,
+    "total_tokens": 672
+  }
+}

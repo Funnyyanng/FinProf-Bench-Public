@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿内容更简洁，但甲稿在第4点提供了更具体的压力检验条件，增强分析可信度。\"}",
+  "answer_sha": "2eb979541ef244559191a4fc566615d4dcb2b8871f129095d3036fc551a9f347",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:08+00:00",
+  "finish": "stop",
+  "hash": "91f5a880fa57b91e847854db134e21bfc41acb632ee92a0bcca9a416f84e36a2",
+  "key": "PA1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:06+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 683,
+    "total_tokens": 720
+  }
+}

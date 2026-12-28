@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出留存率影响净现值，而甲未提及留存率，无法判断是否满足正净现值条件。\"}",
+  "answer_sha": "93d5fa192620cfa258b96b47306cfec14612cad0ef74f0a48822e59099018f8d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:38+00:00",
+  "finish": "stop",
+  "hash": "ce2603f0a0c9eac188ec1346794aad748cd298013aa2cb11a6266daa3bdd444e",
+  "key": "LA-east-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:34:35+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 488,
+    "total_tokens": 527
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头规模与跌幅的关联，直接关系保护余额是否非负，更具决定性。\"}",
+  "answer_sha": "6f0f0fcbbeb3f3294049d5e5c62cc7dab68b54691d47cf90b984c781169eed85",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:40+00:00",
+  "finish": "stop",
+  "hash": "101be1479236ec061aafa41be83d3da8538e6837d3b7c6a83496dddb953ddaf8",
+  "key": "LD-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:00:38+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 500,
+    "total_tokens": 535
+  }
+}

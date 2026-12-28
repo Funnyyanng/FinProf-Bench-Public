@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分了续贷意向与实际到账时间，指出60天还本时仍短10亿，更准确反映偿债风险。\"}",
+  "answer_sha": "0a875c36c908464cf62537fa4616ca601ea5434f2ac6621663d600ce2c4b49ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:17+00:00",
+  "finish": "stop",
+  "hash": "ac5eed8b76a61b4813b1927e1b449c38d4ac7504a7df13251d0a7cd788291fa4",
+  "key": "PF1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:15+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 684,
+    "total_tokens": 728
+  }
+}

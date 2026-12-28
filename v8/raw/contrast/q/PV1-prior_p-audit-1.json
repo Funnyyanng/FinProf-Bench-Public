@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出投资款到账时间假设，揭示新机制，影响过桥需求计算，甲仅涉及协商建议，未触及核心条件推导。\"}",
+  "answer_sha": "295faf1f56a3e1f424669c9f98b80f3f45c8ef50a01c630ddac16cb2d6a58c2d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:09+00:00",
+  "finish": "stop",
+  "hash": "a4ac1d415c64400408d88a4637668bb780c06d7fd51ee7d0475f377945f8f236",
+  "key": "PV1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:07+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 565,
+    "total_tokens": 608
+  }
+}

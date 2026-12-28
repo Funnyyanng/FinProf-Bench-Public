@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出通过追加毛产量的75%达到合同要求，能直接改变结论，而甲仅涉及一半转合格品，无法确定是否足够弥补缺货。\"}",
+  "answer_sha": "b94a744377fa2f90ae388cfda3aae3fbbadc89f74632025a25baf318ba97472c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:37+00:00",
+  "finish": "stop",
+  "hash": "f6a3fc9829df6f342f89b43c3447a2cef46a7573056cb99ce1e7981c83cf152e",
+  "key": "HI-east-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:58:34+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 477,
+    "total_tokens": 526
+  }
+}

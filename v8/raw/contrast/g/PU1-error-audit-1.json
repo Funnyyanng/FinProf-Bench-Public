@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出修订后残余贡献为负，更可信地否定了选入可能性。\"}\n```",
+  "answer_sha": "dac5e28f244b25fed4708e072b5c04fda7a795968370e02b652bbc0d0e46c40b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:15+00:00",
+  "finish": "stop",
+  "hash": "74f536da12ec0d929869f4761f7f0dd8fe1cea98f49678c33487d2230900a89b",
+  "key": "PU1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 654,
+    "total_tokens": 689
+  }
+}

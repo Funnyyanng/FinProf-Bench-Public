@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出建立常态化流程及多维分析建议，增强了研究的系统性和可持续性，弥补了甲稿的分析局限。\"}",
+  "answer_sha": "7334b3f888d34af3d85536836908b2708c1b2246251b5e073acc4285621a05da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:05+00:00",
+  "finish": "stop",
+  "hash": "45c99cd4405a4f3794f07f52a6abb3454e4ddbeb8286212f3101685ab660ee12",
+  "key": "YV1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:03+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 808,
+    "total_tokens": 848
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出签约额的四分之三能转化为现金，直接关联事件成立与否，更具决定性。\"}",
+  "answer_sha": "8ec4e57f5c46276fa1cd5d529e80ebe1f093f4d615175d50c45a6c3d26400e61",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:49+00:00",
+  "finish": "stop",
+  "hash": "61b156e9e5c436249eaeb33ee422941cc07a368b2771bc00812281dafb8e4a96",
+  "key": "HV-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 463,
+    "total_tokens": 499
+  }
+}

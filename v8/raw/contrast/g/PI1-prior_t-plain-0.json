@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更深入分析认证时点对有效供给的影响\"}",
+  "answer_sha": "ed6f0e4aac851f46a96b448795fe7ec1ff364d64bb09700ebc43c4f48476b2a5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:55+00:00",
+  "finish": "stop",
+  "hash": "bfb926213e22e5758784cabaa8b16cd3fd58e42233465f2099c7f76be39cb636",
+  "key": "PI1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:54+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 534,
+    "total_tokens": 558
+  }
+}

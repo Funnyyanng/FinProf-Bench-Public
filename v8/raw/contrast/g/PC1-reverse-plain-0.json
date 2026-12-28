@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿指出实际动销反降，更深入揭示库存变化与需求的关系。\"}\n```",
+  "answer_sha": "ce6274944004b13dc1f72a3cb568f24428ccd3f10c664f2ecfc0e233857f48af",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:04+00:00",
+  "finish": "stop",
+  "hash": "8d387c97069f49a85e078663183af2fcb1d0a53bee4f93cf5ff17f27f482f938",
+  "key": "PC1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:03+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 620,
+    "total_tokens": 655
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出逐月持仓复核新机制，可改变选人行动检验。\"}\n```",
+  "answer_sha": "c251a4918fa9ff027aeac56a95271fe289b15436f8220a219975f9135d96f6d3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:54+00:00",
+  "finish": "stop",
+  "hash": "d6d6217a0023fb6bdd26227e9fba8d50a5a456ce3104b7319fb638733cc73197",
+  "key": "PU1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:53+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 518,
+    "total_tokens": 552
+  }
+}

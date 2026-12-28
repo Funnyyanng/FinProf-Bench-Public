@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出基数不同难定方向，提供具体假设检验，更符合专业核对点要求。\"}",
+  "answer_sha": "03445b9fa5c909ba0882530207c4c391db721ce8fee3785ddf6cdcc53a723185",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:02+00:00",
+  "finish": "stop",
+  "hash": "137d3e331e78d7e6c9b29c4424512aca83b93b84a86b46bff137805e1b196c55",
+  "key": "YM1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 599,
+    "total_tokens": 632
+  }
+}

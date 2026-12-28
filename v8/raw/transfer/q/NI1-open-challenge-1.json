@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲指出需期初准备金数据，乙直接使用期末数据，资料未提供期初数据，无法验证甲的结论。\"}",
+  "answer_sha": "269771cec748a0f368f70ef142f23b99051b5aee1941ee0aefaf880521889be9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:49+00:00",
+  "finish": "stop",
+  "hash": "8eda5a1b2aff5302d3d6308ba877511f327fefeb965b328c3b0c08d0cb312fb4",
+  "key": "NI1-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:22:47+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 438,
+    "total_tokens": 478
+  }
+}

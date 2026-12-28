@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分头寸与套保量，指出敞口不足仍可能盈利，符合委托要求的分析深度与专业性。\"}",
+  "answer_sha": "55589aeff0b648d76f5e0383a381b21c177ded2578f888d117154137860c66ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:00+00:00",
+  "finish": "stop",
+  "hash": "13c8205bbfba01d526464369fe69ac964b40af453bc8a7b0dd358a25f005b168",
+  "key": "ZD1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:58+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 589,
+    "total_tokens": 629
+  }
+}

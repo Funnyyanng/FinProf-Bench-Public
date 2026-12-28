@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分两种解释，而甲无法排除其他因素影响，区分力更强。\"}",
+  "answer_sha": "30843c203a9c60d41335dd436f42c8a7286dd4d03d9e0d60c3d4d5819b41508a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:24+00:00",
+  "finish": "stop",
+  "hash": "3ee12670aa3ca5f7cf897791a77c5f70b443c119b578f09ce0388e3beed7e2a6",
+  "key": "WC-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:05:22+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 559,
+    "total_tokens": 591
+  }
+}

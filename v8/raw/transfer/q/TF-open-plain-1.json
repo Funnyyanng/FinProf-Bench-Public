@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出5基点差额对应5万元节省，与委托目标直接吻合，分析更具体且可信。\"}",
+  "answer_sha": "7e48d0ef4aca6326792cdf85fde67a9b2ef43a68fabfa0e4f53910901c6864bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:45+00:00",
+  "finish": "stop",
+  "hash": "c07226f35e577be4a1ba92071c1bd625d71af7512cce3d8251d34c874352beca",
+  "key": "TF-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:43+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 487,
+    "total_tokens": 525
+  }
+}

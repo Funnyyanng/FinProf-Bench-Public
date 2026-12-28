@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿明确指出单季口径混用对半年营收差距的影响程度，甲稿未提供具体量化分析。\"}\n```",
+  "answer_sha": "97eddcb6749b3b36502b8fea8120017ca743132e7eba10b9a7ba40c2f837caa7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:48+00:00",
+  "finish": "stop",
+  "hash": "294370f69998a9ac6f6e25abd965bf6218be0a529a90d69ffdc5bbb471f43b9a",
+  "key": "YC1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:47+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 515,
+    "total_tokens": 556
+  }
+}

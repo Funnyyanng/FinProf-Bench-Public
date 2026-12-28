@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"全年增速需前三季加权平均与第四季加权平均均≥5%\"}\n```",
+  "answer_sha": "6370b9a7cc3bc1f7326baaea2694262c101d5a000fbab65fd393fa908a7e173c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:39+00:00",
+  "finish": "stop",
+  "hash": "83a1f5eedae888f4f69e7ca2fb719cc34777a513a67988f34b9c0691242347d9",
+  "key": "TM-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:38+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 297,
+    "total_tokens": 326
+  }
+}

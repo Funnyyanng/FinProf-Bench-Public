@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲对成本影响的假设更保守，结论更可信。\"}\n```",
+  "answer_sha": "de55ece430fd99e30a66a995c331d77a3752c774996b1b91647831adde4ff6a4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:15+00:00",
+  "finish": "stop",
+  "hash": "b6bea1c8168f7cf7328141373212b8274c15a7d90c0eeb0306146b16a8de95bc",
+  "key": "XQ1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:11+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 642,
+    "total_tokens": 671
+  }
+}

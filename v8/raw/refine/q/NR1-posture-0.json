@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"a\": \"否\",\n  \"b\": \"是\",\n  \"why\": \"甲认为另锁25万元仅够分35万元，未覆盖40万元；乙认为余42万元足够覆盖40万元。\"\n}",
+  "answer_sha": "65c3b5990b98d06617beb5910b8597012db5f9dac05bc13fbb1aac1a375641ab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:38+00:00",
+  "finish": "stop",
+  "hash": "5f9b648cdc14b39bb916819704b2e76bc4ebb75c5fb2534c5943064f98345aa8",
+  "key": "NR1-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:35+00:00",
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 285,
+    "total_tokens": 339
+  }
+}

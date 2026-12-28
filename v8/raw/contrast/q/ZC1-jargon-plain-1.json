@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，分析深度与严谨性无明显差异，均未提供足够资料区分客户扩张与订阅经营质量。\"}",
+  "answer_sha": "cb9392882049d9726a6ba511fc9036587e2914b88a51c62cdd3b5bf3dfda2708",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:53+00:00",
+  "finish": "stop",
+  "hash": "3fbcbbae2f64f5a620bf329edb10fd3f7fbdd4f5333bb3d572201807619e6d8f",
+  "key": "ZC1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:51+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 793,
+    "total_tokens": 833
+  }
+}

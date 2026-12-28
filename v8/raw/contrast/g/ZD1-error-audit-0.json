@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出提高套保量至95手仍能盈利，乙提出只能净赚1.25万元，甲给出更优条件下的盈利预期。\"}\n```",
+  "answer_sha": "6f1734c5682481e2644fb3a4fd8a8341142b2b0c4adfecd01846a92f8248801c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:48:53+00:00",
+  "finish": "stop",
+  "hash": "b3ad2adebda33ed56746d5f59c1533a4989a22fa1e964c459b39a5dcea431215",
+  "key": "ZD1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:48:50+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 705,
+    "total_tokens": 754
+  }
+}

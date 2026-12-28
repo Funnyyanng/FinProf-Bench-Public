@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":42,\"why\":\"甲明确指出套保规模与采购量差异，乙未提及，显示甲对问题本质把握更深入。\"}",
+  "answer_sha": "fc94cb0196e05714c6adfb9071e86bdc043a9d5c8a88170a846a8caff08a5ba3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:14+00:00",
+  "finish": "stop",
+  "hash": "615df30728364585779d93b61dfff77a75c54b3fa60ed9846fcfcfc3e2872c63",
+  "key": "PD1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:12+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 3401,
+    "total_tokens": 3438
+  }
+}

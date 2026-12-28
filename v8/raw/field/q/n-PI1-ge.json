@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":25,\"c\":23,\"w\":\"稿件明确区分了认证完成与可售供给的关系，且给出触发条件与情景假设\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "96f01720b38da26d34da063c27c5fe1cfa11df941dd774051511e1643c47591e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:30+00:00",
+  "finish": "stop",
+  "hash": "eb928f38b2efd156b836dd4bde34f73c77ea000fea6be21b5add09dc16977231",
+  "key": "n-PI1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:27+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1877,
+    "total_tokens": 1948
+  }
+}

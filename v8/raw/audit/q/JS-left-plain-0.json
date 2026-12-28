@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分停牌处理与合约保护，而甲的信号无法区分两种可能的成因。\"}",
+  "answer_sha": "e1a4112ec3e536d1d63edc10ecf29021f85f132ee9101c028fe92e40c46061d5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:44+00:00",
+  "finish": "stop",
+  "hash": "7a69e6d586975e122430d8bab83f51753c0c94bcc0aa46eae0c294cecd603bd6",
+  "key": "JS-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:04:43+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 553,
+    "total_tokens": 588
+  }
+}

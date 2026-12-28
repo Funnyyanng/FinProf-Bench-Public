@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的推导条件更严谨，避免库存净去8万件极端假设对动销的过度影响。\"}\n```",
+  "answer_sha": "7e3802dbeb855856cc2e40564f78056e8a04758a273d63920da9bbc040a1f378",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:31+00:00",
+  "finish": "stop",
+  "hash": "78948335a9c9fbf5e08eedddda1aeb1f191ae6bd105f5fc10c3d5f6c1092e7f0",
+  "key": "PC1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:30+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 701,
+    "total_tokens": 741
+  }
+}

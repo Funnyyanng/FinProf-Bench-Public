@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙正确计算承保利润，考虑准备金净增，甲未明确利润计算方式且逻辑不清晰。\"}",
+  "answer_sha": "c8578889cd63083e5bdf9bbec6feaf3ee0a8c6ad53bf28e05010ae1fa6f8f20a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:08+00:00",
+  "finish": "stop",
+  "hash": "6c3e9368a87b80b1f7954cd7cfa303f8488df2d77a4b7128184590bcd6797645",
+  "key": "NI1-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:00:06+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 435,
+    "total_tokens": 471
+  }
+}

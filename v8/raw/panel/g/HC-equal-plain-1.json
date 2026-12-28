@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"质保金解锁直接增加可用现金，更直接关联100万门槛\"}\n```",
+  "answer_sha": "2b46afd9908c1c4164fd910b21ec05627b641ebe2cdce81f477959d364e14757",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:41+00:00",
+  "finish": "stop",
+  "hash": "963137a4199f3aaa00e2c57789e803f685823218d0dcda169be4fb636f981978",
+  "key": "HC-equal-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:30:40+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 445,
+    "total_tokens": 477
+  }
+}

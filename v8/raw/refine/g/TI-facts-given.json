@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"面积结构与单价变化无明确关系，无法判断\"}\n```",
+  "answer_sha": "3c642ef85e87b43d8ed9356d42df71d72a73ef01cbd242e263857f077978fecf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:53+00:00",
+  "finish": "stop",
+  "hash": "a097c682b3c7668384c249af185de661d7457f04ada85381e09acef63f85d1f0",
+  "key": "TI-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:53+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 295,
+    "total_tokens": 318
+  }
+}

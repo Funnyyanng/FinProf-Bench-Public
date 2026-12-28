@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙复算超额6.21与4.03，显示在5个百分点考核线下达标随基准反转、后者差0.97；甲仅重复既有方案。\"}\n",
+  "answer_sha": "3fded60f77fdb2eff265bfb3a52f0df1b01720b30c578d4e58e65b9c97accf73",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:21+00:00",
+  "finish": "completed",
+  "hash": "59b64be0078fe8df1c4809f01ca775c113d1487eaa2317551c9753a4365ef982",
+  "key": "YS1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:09+00:00",
+  "usage": {}
+}

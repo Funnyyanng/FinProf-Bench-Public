@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过计算现货与期货损益差异，指出套保不足导致的净亏损，但未明确说明基差变动的具体影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "29d75bc5c1b4f749c8ada9eef53e89ba90a5029c695f576a3ac530c5087c2ad2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:29+00:00",
+  "finish": "stop",
+  "hash": "5445e1adedf34fe353552d6b89c92d3ce831f3c6ee122ca997772f1a7b1e3e28",
+  "key": "ZD1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:25+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 977,
+    "total_tokens": 1056
+  }
+}

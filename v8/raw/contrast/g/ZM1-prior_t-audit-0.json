@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出单价指数变化对数量复苏判断的影响，乙提出反向结果的核查步骤。\"}\n```",
+  "answer_sha": "6f91aaa7e4cbd616ec8d73c5bee0562cf48bdb91020e239db35d72414eb879ef",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:49+00:00",
+  "finish": "stop",
+  "hash": "08cd32c45c83786f802726aa789792ed2c0d8d4a35820ff4b56cf495e80623b6",
+  "key": "ZM1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:48+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 513,
+    "total_tokens": 548
+  }
+}

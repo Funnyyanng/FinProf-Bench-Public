@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出优先分配条款影响收益推断，更符合委托要求的材料依据与分析严谨性。\"}",
+  "answer_sha": "7457407cc0ff94c0d14c19feb0a73aaf6f18dbb5abc1a43b80843adb81b96d18",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:35+00:00",
+  "finish": "stop",
+  "hash": "574a18c7f02057383f98bef7b72601e75fb2274560e186845dd9d2ec7e80695a",
+  "key": "XA1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:32+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 603,
+    "total_tokens": 638
+  }
+}

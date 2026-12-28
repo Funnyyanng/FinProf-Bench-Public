@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿直接计算穿透权益，乙稿未明确计算过程\"}\n```",
+  "answer_sha": "9e879d997f59b8fdcb12b656424c8a34901aa26e89bee8d121b158165a76af6c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:10+00:00",
+  "finish": "stop",
+  "hash": "86d6c2043f4016a8e3391ffae9b145cdd5e5ada126586a336aa29dc1c4130ce8",
+  "key": "XA1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:09+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 522,
+    "total_tokens": 552
+  }
+}

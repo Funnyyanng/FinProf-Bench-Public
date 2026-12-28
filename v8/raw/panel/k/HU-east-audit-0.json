@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"返还半数归基金可净增0.6，总领先恰达1；甲的出借净增仅0.28，无法改变结论。\"}\n",
+  "answer_sha": "c820634e02aceb06ed54a13846f3080a35bbec5752c4905eac69b7b50f680f4b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:08:28+00:00",
+  "finish": "completed",
+  "hash": "05434a0923adb548b1963d659d38f4d715346de28b94f0fe54585d4096217bc7",
+  "key": "HU-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:08:20+00:00",
+  "usage": {}
+}

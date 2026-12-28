@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确计算出5万元节省，乙未明确节省金额且表述模糊。\"}",
+  "answer_sha": "78ae2d11a4eb25e62f4bd98458b99862af84d99d02e0f21e9d85cb6aeec5d541",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:30+00:00",
+  "finish": "stop",
+  "hash": "4382cbdafa3d41901403ea3f6817f801f03ef0b3a2cfff7032e55f2970b9f4eb",
+  "key": "TF-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:29+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 487,
+    "total_tokens": 516
+  }
+}

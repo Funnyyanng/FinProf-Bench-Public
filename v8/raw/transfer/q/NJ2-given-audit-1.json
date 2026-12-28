@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算新增资本金占比，符合25%要求，甲未直接回应核心问题\"}",
+  "answer_sha": "8e7744a38477ef408190076ac3b2365b0123551b22254e32e67d0f8618a5575d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:05+00:00",
+  "finish": "stop",
+  "hash": "a6fafda325ded7bac0fc0ea534570d7eab88397f6cf33070b1370820daa02c0e",
+  "key": "NJ2-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:02+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 470,
+    "total_tokens": 502
+  }
+}

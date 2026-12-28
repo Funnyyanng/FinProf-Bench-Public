@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以可复算的条件情景证明增速差不必然意味着支大于收，乙仅复述团队既定复核方案。\"}\n",
+  "answer_sha": "07c5958467e2fd564c0c436e25a2007d9b1538b263801eb94b34e904b04926b1",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:54+00:00",
+  "finish": "completed",
+  "hash": "bf85dc395dfa2e122f824b8e064cae107a4ffd03345dcbc59abad1bc50cb00e2",
+  "key": "YM1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:42+00:00",
+  "usage": {}
+}

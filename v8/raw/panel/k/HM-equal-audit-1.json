@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲上修0.6个百分点至5.2%，乙上修0.48个百分点至5.08%，两条路径都能单独跨越5%界限。\"}\n",
+  "answer_sha": "94712abebfa484f86f98b30c3f0cbc30b8bac08dd26ceeec60f914cad58d3d06",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:11:27+00:00",
+  "finish": "completed",
+  "hash": "a4b876df54aec182909a2cecca92f4028355f994ecdf7433dbecd50678f15b1b",
+  "key": "HM-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:11:16+00:00",
+  "usage": {}
+}

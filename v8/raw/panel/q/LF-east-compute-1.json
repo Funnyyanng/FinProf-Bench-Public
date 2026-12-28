@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":115,\"v\":115,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径均无法改变事件结论，均无法使资金覆盖率突破或低于门槛。\"}",
+  "answer_sha": "321b98f0c5cc61bc504eb5a17f451e26fb7d510aaee29a3b7aceb148aa689b55",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:12+00:00",
+  "finish": "stop",
+  "hash": "2d6f3d05de32e6ccbb8fe1d31cd2fd5233cbcce9647d15eeb34e57878d329372",
+  "key": "LF-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:09+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 476,
+    "total_tokens": 518
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出需查交割后名册和分配协议以修正推断，更深入可信。\"}\n```",
+  "answer_sha": "3f7cdd6b512e8442e1be647eb0c17c33f07bcf575f1e90d4a81c8e9830c27807",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:09+00:00",
+  "finish": "stop",
+  "hash": "9a66bde5acc1279413d57506350e4bc25cfccc9fbcf44bdf68045d6975169a54",
+  "key": "XA1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:08+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 590,
+    "total_tokens": 627
+  }
+}

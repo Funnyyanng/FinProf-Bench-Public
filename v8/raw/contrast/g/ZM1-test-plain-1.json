@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出交叉验证方法，更深入分析价格测量误差影响。\"}\n```",
+  "answer_sha": "59853b5fe5b07e7f30a568cad76eebe444755e78817f937ae9e875e2af21fac6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:38+00:00",
+  "finish": "stop",
+  "hash": "c85f16492515efa5e3f6c5309f614b71377523f4e4871a7edacf337efb3fdd58",
+  "key": "ZM1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:37+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 602,
+    "total_tokens": 634
+  }
+}

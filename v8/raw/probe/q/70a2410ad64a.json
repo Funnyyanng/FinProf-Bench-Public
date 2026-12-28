@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[6],\"why\":\"句子明确给出了偏股混合在存量中的百分比为56.70%，符合问题要求的统计对象、统计期、单位和表达方式\"}",
+  "answer_sha": "e33d934f9057c267004c70e32cf9e9f0867e46ea9caaa48fff1c6686312332e9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:41+00:00",
+  "finish": "stop",
+  "hash": "053b70bb25560828f7b29c1570f03e086b33ab0bf075bfe3f99e23aa6d3e4d1c",
+  "key": "70a2410ad64a",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:11:40+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 607,
+    "total_tokens": 647
+  }
+}

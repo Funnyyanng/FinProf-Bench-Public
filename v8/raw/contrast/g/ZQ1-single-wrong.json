@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"结论受少数月份驱动，但通过剔除最高值首月后均值仍显著，说明机制存在但需更严格条件\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "12d9b55600669102b9a62074f3ebd07815f669da3d1589ca8da6ef2998a9329d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:03+00:00",
+  "finish": "stop",
+  "hash": "ebf8bde0649dfa371c9c4b925fe89c027adae8d3790fc84610e5a83deeef083c",
+  "key": "ZQ1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:01+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 925,
+    "total_tokens": 1006
+  }
+}

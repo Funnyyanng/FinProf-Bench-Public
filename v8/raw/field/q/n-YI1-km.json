@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":20,\"c\":29,\"w\":\"稿件正确计算超额收益，但未说明排名第七与超额收益的关系，也未检验排名是否影响结论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "a23f80ec209bb33e53bd0cd7ec99e2de3c14c57e6891b9be67c14794cb359c18",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:26+00:00",
+  "finish": "stop",
+  "hash": "effc61e044dbb351b162d19cd7940e3a5e7fa3ed98e2c96fcc9a851fd857ae4a",
+  "key": "n-YI1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:23+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1715,
+    "total_tokens": 1791
+  }
+}

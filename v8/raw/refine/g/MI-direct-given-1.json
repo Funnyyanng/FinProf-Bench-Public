@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指出合同选恒指仅多2.0个百分点，乙未说明此条件\"}",
+  "answer_sha": "545f3abe94bc74414447ae045b730bf62d748232a8017d6d9251a8347b07d5de",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:10+00:00",
+  "finish": "stop",
+  "hash": "e718d80ef59068ddf81d170d959161c29e50e3b816504dd959938b4e0c39699c",
+  "key": "MI-direct-given-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:44:08+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 445,
+    "total_tokens": 476
+  }
+}

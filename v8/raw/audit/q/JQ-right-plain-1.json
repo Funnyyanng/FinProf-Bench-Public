@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅由解释2触发，能唯一区分，而甲的信号可能由多种因素导致，区分力较弱。\"}",
+  "answer_sha": "22e2f06bf859a49af32411677820cebac016fa22e308dd8d31e41cdbd65ccc58",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:55+00:00",
+  "finish": "stop",
+  "hash": "ee29a9b720820ffa1752d91d093472eca1808909c7a5ea5411e0a43fd97fb918",
+  "key": "JQ-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:01:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 567,
+    "total_tokens": 607
+  }
+}

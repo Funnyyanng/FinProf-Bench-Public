@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件指出样本外表现低于门槛，但未提供具体计算或数据来源支持该结论\",\"f\":2,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "bb5a850aa229c62b5797f8a6b0dcdc61210b1cd52b3e8c8aa92ff2cb53805f13",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:04+00:00",
+  "finish": "stop",
+  "hash": "cfb1d7c455ae7929588096829606e8e26593753813fc72ccc967bdb6bc2ec8a9",
+  "key": "ZQ1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:00+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 934,
+    "total_tokens": 1003
+  }
+}

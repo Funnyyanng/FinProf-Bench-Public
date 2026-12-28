@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出具体核查路径，能更有效区分客户扩张与订阅质量，增强分析可信度与操作性。\"}",
+  "answer_sha": "f7245072596012274aae70200f81e0759b6e01bf4ed5d5b5e43cc8b73be25d9b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:28+00:00",
+  "finish": "stop",
+  "hash": "617510773893f67c8101ed6d8449c466bb85a85300cef4af5e7005c5444615b5",
+  "key": "ZC1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:27+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 700,
+    "total_tokens": 737
+  }
+}

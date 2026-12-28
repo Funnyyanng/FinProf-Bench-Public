@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":10,\"v\":13,\"pick\":\"甲\",\"line\":2,\"why\":\"南线少投1吨，库存减半至10吨，低于12吨，结论反转。\"}",
+  "answer_sha": "cf544299882416a253b69d13d30c50b393ec2a42f0ccbd381e8199bd27aea644",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:36+00:00",
+  "finish": "stop",
+  "hash": "4f8bf13d8be55e5d7629e32fe7e019d5b986049f0bf1a272416f7be5cf73af26",
+  "key": "LI-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:45:32+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 459,
+    "total_tokens": 501
+  }
+}

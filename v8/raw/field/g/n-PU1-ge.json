@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":17,\"c\":25,\"w\":\"残余贡献为正但记录不足6个月，无法满足24个月的要求，这是结论B的主要限制原因\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "274d30ea37f8cab9f78e06dcef8464608530edadd0fd66cb991b9138437c2872",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:01+00:00",
+  "finish": "stop",
+  "hash": "98216aa59b13b6aef07382c5606bd7fe30c0faca1329912d4ae0e45e338136f3",
+  "key": "n-PU1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:27:59+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1651,
+    "total_tokens": 1728
+  }
+}

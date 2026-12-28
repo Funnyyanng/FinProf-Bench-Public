@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第5句引入额外假设，乙稿更聚焦材料已有信息，分析更简洁直接。\"}",
+  "answer_sha": "2b7c90ec85d431b66087c03411bf569e379126e5cfd0f7df8c827867c605347c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:23+00:00",
+  "finish": "stop",
+  "hash": "8b453ceb5dc7e34e80643d5cb17219006b80b3d3e67bd98e06d4825a9d803b5c",
+  "key": "XQ1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:22+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 679,
+    "total_tokens": 713
+  }
+}

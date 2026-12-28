@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未考虑现货实际涨幅，乙正确指出现货多涨3元使基差走强，符合资料逻辑。\"}",
+  "answer_sha": "60203860d029088ac653fdd92aabf3b708183d344e31719ed60bfee3e5f6776a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:10+00:00",
+  "finish": "stop",
+  "hash": "b3df0cb3cda9c92f7f63fd9a23dc89d2964288c8b581e6e5f9b1af7da83805bd",
+  "key": "TD-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:08+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 492,
+    "total_tokens": 529
+  }
+}

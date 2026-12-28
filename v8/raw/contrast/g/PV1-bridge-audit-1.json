@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的假设未改变行动检验，删除不损失认识。\"}\n```",
+  "answer_sha": "34437f7ccb1743624f9efc1d222428cd18c388add7732a35408a2f4e75c61350",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:17+00:00",
+  "finish": "stop",
+  "hash": "81034c8e13db86301a575347cfefa0fc1c0221ff6bc360f544206b03a8a80543",
+  "key": "PV1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:16+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 653,
+    "total_tokens": 683
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿指出实收价低于预期导致收入反降，乙稿未分析此核心错误\"}\n```",
+  "answer_sha": "07b031b59bbe53352b8fed8b62a363a5ed33e333eed351650ea801b537fd6237",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:07+00:00",
+  "finish": "stop",
+  "hash": "ff45ab4d8d71651711ba9b6c5676d84201891adcb3d70e2cd8db7c4d1a2312a4",
+  "key": "NR2-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:06+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 421,
+    "total_tokens": 458
+  }
+}

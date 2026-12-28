@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出备用金承受手数的反推假设，提供新的压力检验机制，增强分析可信度。\"}",
+  "answer_sha": "22fccca1066863afd8d5e7655df89d77265ae6dcb942e93a88475e9c96002369",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:08+00:00",
+  "finish": "stop",
+  "hash": "c2ee55ad57ca9fae686523e679b6e74a2ea83974d24e4b545fc0d35b441bce4a",
+  "key": "PD1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:06+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 759,
+    "total_tokens": 794
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过相减和分类说明，有效区分了股票型与其余类别的资金流向，避免了重复计算。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "ac11c20b9414b507bf5df8a2e7ce7427e85d556b810a2498c98d377ccb164ac9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:24+00:00",
+  "finish": "stop",
+  "hash": "77b0d7629f3c9f7572e541a900d8f16ee29279c272ad22ad4ca193a6e14027b9",
+  "key": "XU1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:20+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 872,
+    "total_tokens": 947
+  }
+}

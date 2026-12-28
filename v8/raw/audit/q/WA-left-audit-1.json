@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出信号仅在真实协同时成立，能有效区分剩余解释，而甲未明确信号与成因的唯一对应关系。\"}",
+  "answer_sha": "79e986349296c8bb15806d655c6978f3de37413b8a7d35bc90118759bcdc3223",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:10:02+00:00",
+  "finish": "stop",
+  "hash": "453d675efbe620e43145c3840df2953c39f7ca25b48d25b43d829ad9e2bbb333",
+  "key": "WA-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:10:00+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 548,
+    "total_tokens": 589
+  }
+}

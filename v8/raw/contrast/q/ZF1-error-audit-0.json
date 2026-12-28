@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出可动用款仍比本息少2亿元，与材料中68亿元本息和75亿元现金的逻辑更一致。\"}",
+  "answer_sha": "f407d96db20c4c313638cc8bb4d2267dd7ff00ad5113a94369a65e06c8c8d9bb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:12+00:00",
+  "finish": "stop",
+  "hash": "bd03f34efdbbb8c8e05bbac15b8ac48ac5f0fbec7810a479ddfcc2d047be084c",
+  "key": "ZF1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:10+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 710,
+    "total_tokens": 754
+  }
+}

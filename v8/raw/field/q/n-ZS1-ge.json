@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":24,\"c\":28,\"w\":\"稿件通过计算总成本并对比门槛，得出结论B，但未明确说明是否所有成本均被合理扣除。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "6e2453f82b3f767445f21cafbae82162577357f3888b92d4fa2c9e5efb23aade",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:20+00:00",
+  "finish": "stop",
+  "hash": "e45802130ca6c7ec415c0412aa5027716a003812abf973024fb5dba84e4eee3c",
+  "key": "n-ZS1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:15+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1825,
+    "total_tokens": 1902
+  }
+}

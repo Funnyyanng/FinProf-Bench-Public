@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"维修储备未明确金额，无法判断是否足够覆盖40万元分配。\"}",
+  "answer_sha": "f2042f675e44b84ce42f3b4ec863a89fae7104005acbb41c4e131b5b183af136",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:08+00:00",
+  "finish": "stop",
+  "hash": "78b0f99b8087a15a92560b3d02b64376d595bf417b513992f611ce41e6ce9254",
+  "key": "NR1-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:06+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 304,
+    "total_tokens": 328
+  }
+}

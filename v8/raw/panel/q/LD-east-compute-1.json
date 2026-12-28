@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":400,\"v\":320,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使保护余额维持非负，乙路径无法改变结论。\"}",
+  "answer_sha": "e5c4cf61fe992a504ffc01d300b87a13ae95d898e973ff4074745767cdb24889",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:28+00:00",
+  "finish": "stop",
+  "hash": "8b3d5191fcecace0fcc6920269bc3bff334a10ed6f0da6a81cf98087dcc0969a",
+  "key": "LD-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:05:25+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 490,
+    "total_tokens": 529
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出小额发行人占比提高拉低均值的新机制解释\"}\n```",
+  "answer_sha": "2580b2451e5aa436201d3a9064676f6abd9c7050947dfccd66a551e0112741d9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:51+00:00",
+  "finish": "stop",
+  "hash": "e17510e70d03a0cce5d0dc885009dd21fd2bc2874986e44254ad15dfd1255203",
+  "key": "XF2-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:50+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 579,
+    "total_tokens": 609
+  }
+}

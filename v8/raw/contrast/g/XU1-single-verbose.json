@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":2,\"c\":0,\"w\":\"通过计算得出其余类别ETF净流入约90亿元，抵消了部分股票型ETF的赎回，支持了ETF净流出不完全代表所有类别失血的观点\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "6a9beb1932fdfbb2a83bf5bfd067dd9600d312efbfc844353f72d05f27ed56d5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:40+00:00",
+  "finish": "stop",
+  "hash": "f53aecfe550c6c4d926dc4c79d3fc2df0536471388348838217b789eff2ea74f",
+  "key": "XU1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:38+00:00",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 823,
+    "total_tokens": 913
+  }
+}

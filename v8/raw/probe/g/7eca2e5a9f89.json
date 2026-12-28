@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[11],\"why\":\"第11句明确写出了前三季扣非归母净利润与归母净利润的差额为3.11亿元，即非经常性损益及相关口径调整对归母的净影响约为-3.11亿元。\"}",
+  "answer_sha": "261b30ecfc42a1034fcb6d2ce484252bc94432c1524db0f44f97d0d5070f191d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:23+00:00",
+  "finish": "stop",
+  "hash": "b4864233509ea641eea5176832da3ba2bbd885de6367c6474027d203d5c8da95",
+  "key": "7eca2e5a9f89",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:18:21+00:00",
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 781,
+    "total_tokens": 837
+  }
+}

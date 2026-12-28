@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙增加高波动日停止准入条件，甲未提及，属新机制\"}\n```",
+  "answer_sha": "66cb906190b23007dc393a8a28a9d0d6e6b28950e16750df35315cd6fb8bbabd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:37+00:00",
+  "finish": "stop",
+  "hash": "7da949e264d53235bf0a860da131fc0bf4a4ecb2c91ac2850b5251ce67ab9599",
+  "key": "ZS1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:36+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 644,
+    "total_tokens": 677
+  }
+}

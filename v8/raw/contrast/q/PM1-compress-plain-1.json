@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确区分信息可得时点与政策反应，避免用相关性代替因果，分析更严谨。\"}",
+  "answer_sha": "4d841a1347e825048d8f6a80a83e8966c9bbd4bf37fcf18553878b1a342590f9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:04+00:00",
+  "finish": "stop",
+  "hash": "51c114b8f9c574ac0818f2fae7e78f53af3b45e2fb519aa7151cfe15fa692036",
+  "key": "PM1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:02+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 678,
+    "total_tokens": 713
+  }
+}

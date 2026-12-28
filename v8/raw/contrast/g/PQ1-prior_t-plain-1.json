@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能检验信号有效性，乙仅计算账面收益无法判断实际交易可行性。\"}\n```",
+  "answer_sha": "add9bd7b6c875e7d82af3d1ce3f0fe4653744e61b916bf490f3cc00446f8ce64",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:16+00:00",
+  "finish": "stop",
+  "hash": "c0ac055a252a5138c73d27dc5266e1e181a4bc9a753791e40f10a88a1758dc65",
+  "key": "PQ1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:15+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 531,
+    "total_tokens": 566
+  }
+}

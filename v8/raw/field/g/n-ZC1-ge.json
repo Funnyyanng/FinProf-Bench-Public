@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":15,\"c\":22,\"w\":\"结论基于收入结构变化和客户规模变化，但未考虑未履约订单的影响，可能低估了订阅业务的实际增长。\",\n\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "7b740191c3a02dc955eabb468c0646975f1ca3047e044cd20f6c1cd1a1464412",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:54+00:00",
+  "finish": "stop",
+  "hash": "ee30e310e86031527f430bd63537bfe72f2d408476ca115375ffcdfb45f9eb21",
+  "key": "n-ZC1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:30:52+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1720,
+    "total_tokens": 1801
+  }
+}

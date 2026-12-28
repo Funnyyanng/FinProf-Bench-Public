@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":17,\"c\":44,\"w\":\"结论基于当前PMI数据，但缺乏环比数据支撑大型企业动能和中小型企业趋势，限制了对改善持续性的判断。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "ecacfc701e204d65be78d9b69b747199d9b6e989021c5a5d4365f379b89b3b8c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:47+00:00",
+  "finish": "stop",
+  "hash": "15adfab7dc8b94306f59d7fca0db15e16b068fb17a6e16bcff7793b856170fa8",
+  "key": "n-YM2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:21:45+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2091,
+    "total_tokens": 2173
+  }
+}

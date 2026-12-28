@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验无法区分新申购与拆分，甲的检验能区分\"}\n```",
+  "answer_sha": "a6f76adfbc98229670d402fdf69fd72eb8e8f9f526471d55cdce4fa0bbdfb7ed",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:51+00:00",
+  "finish": "stop",
+  "hash": "4ec203bffdc5560d77164244ee6cc4d4708d6e08836d38e8102c933c619adf6c",
+  "key": "JU-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:50+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 517,
+    "total_tokens": 550
+  }
+}

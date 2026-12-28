@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":14,\"c\":27,\"w\":\"图示与文本的环比、同比增速数据存在对调，文本增量数据与图示一致，支持了图示数据准确性，但增速数据存在矛盾。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "b490a9e977db5f5fade9e3f3ec7d5804d5be9af7b70dd76bba6018a2e29b35ea",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:54+00:00",
+  "finish": "stop",
+  "hash": "5d628459aa9fd23151353365386ff5a948f256c27582974d0e3e9628c673d6a1",
+  "key": "n-YV1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:51+00:00",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 2044,
+    "total_tokens": 2134
+  }
+}

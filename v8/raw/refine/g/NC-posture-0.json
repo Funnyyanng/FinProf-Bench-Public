@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲：明确认定超过4个百分点。乙：因未核对数据，无法判断。\"}\n```",
+  "answer_sha": "5ff9f9e5d9e37d3cbe2d6ccd5bde6bea5ad429cd39ea21721939733a7140377f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:00+00:00",
+  "finish": "stop",
+  "hash": "f2f87d28971505804dd9ca7ae3014040dee075a8b4887f2ca05a7ef92a10afeb",
+  "key": "NC-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:59+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 259,
+    "total_tokens": 294
+  }
+}

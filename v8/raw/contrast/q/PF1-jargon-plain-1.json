@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出后续跟踪框架，体现动态分析与多因素考量，增强对委托的持续价值。\"}",
+  "answer_sha": "2b53c6f44b4efacf3728bdcd607935fc15bb936e33f2483cd02e03167661588a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:18+00:00",
+  "finish": "stop",
+  "hash": "2ce3b395c68cc1e19de44d5f1aac9dd2c5ece720295756de7e0a03fabc50b217",
+  "key": "PF1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:16+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 807,
+    "total_tokens": 840
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":98,\"v\":84,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使可用现金达门槛，乙路径未达，故选甲。\"}",
+  "answer_sha": "ee705bffba561c1dc8885e6913420fbe38c9748ba79ac9aca5a5ed91c6de18da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:07+00:00",
+  "finish": "stop",
+  "hash": "d899f226d605b9d9ab508710dcfd9244cfabb0e2c6614c2ce4ecc659c4c5fc40",
+  "key": "HC-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:05+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 470,
+    "total_tokens": 509
+  }
+}

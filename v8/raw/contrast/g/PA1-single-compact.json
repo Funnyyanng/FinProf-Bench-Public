@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"报价高于估值，主要依赖未签约的交叉销售设想，存在较大不确定性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "c1d83a7290776193058da4d31a190eeff6f9fe5304c793e905d6ba62c0bc369e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:59+00:00",
+  "finish": "stop",
+  "hash": "86be5222e74835e8465e2b845c64ac8a30a0f1da608c08e9f075821841973f39",
+  "key": "PA1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:57+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 837,
+    "total_tokens": 908
+  }
+}

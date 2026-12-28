@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出上年动销108万件，与甲的102万件相比，更符合赊销占比提升与回款周期延长的逻辑，更具说服力。\"}",
+  "answer_sha": "70ed35c29452850fc50b21a17ec1110aa1311d0d94db0f0cf2247528f8aedead",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:53+00:00",
+  "finish": "stop",
+  "hash": "46f97003f3ff1e64fe896bcf63b7e1d427d8f6c08bac9b91565ea933946dd35b",
+  "key": "PC1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:51+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 774,
+    "total_tokens": 825
+  }
+}

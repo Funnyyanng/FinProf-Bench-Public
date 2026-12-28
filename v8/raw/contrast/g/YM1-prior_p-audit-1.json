@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均用假设基期验证收支差，未提供新机制或条件推导。\"}\n```",
+  "answer_sha": "3d23654a67e02fbf90b6669e47e66b20e70df81cf62b7fd3bbc7e73d1c4a1006",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:45+00:00",
+  "finish": "stop",
+  "hash": "3e867e65374f7b5c761a18827022716349bc9a69ae9b1dc523fad371871d01f5",
+  "key": "YM1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:44+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 499,
+    "total_tokens": 535
+  }
+}

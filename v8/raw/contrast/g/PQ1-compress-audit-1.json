@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出按实际公告时间延后下单检验，乙未提出此检验\"}\n```",
+  "answer_sha": "4862584ef7f099a6f3e0e98ac7cb8751128d2fb0705c63d0a4efab574e228c94",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:58+00:00",
+  "finish": "stop",
+  "hash": "84edc8f056736922814e47f9f8d8889cdeb063e29267f71db584c489aaab7567",
+  "key": "PQ1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:56+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 631,
+    "total_tokens": 664
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分信号来源，仅提前可见产生特定记录，逻辑严谨且直接对应题设检验需求。\"}",
+  "answer_sha": "324f93ca770b4b31d37c6affeb8ebb9778b2866bb32eac47c335a1e3492be15e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:25+00:00",
+  "finish": "stop",
+  "hash": "f7ca54e01a6aba5f12478bc30530d709f30a1d913496aa083ab9a7dbaac849d0",
+  "key": "WQ-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:57:23+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 556,
+    "total_tokens": 591
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":120,\"v\":115,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径能改变结论，甲路径未触及关键变量。\"}",
+  "answer_sha": "59f6e6958ba8f7c1ab530dee236b4e9dc726890d3e5f1cc580a9f6fffeb48439",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:51+00:00",
+  "finish": "stop",
+  "hash": "43af953bec51aa39eb75c77b5d7704e58ae5ed91e4652c8e1ae8ab87f844914a",
+  "key": "LF-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:49+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 476,
+    "total_tokens": 513
+  }
+}

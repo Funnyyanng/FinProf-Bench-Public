@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出追加毛产量75%可满足合同要求，直接关联结论变化。\"}",
+  "answer_sha": "1d926ec28b5dc4827065217a84cf3d6ab1751ece2b298b01a8c346093215754b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:28+00:00",
+  "finish": "stop",
+  "hash": "72d974dffc8ab59f61122a479fc1b3151a3ea2f5768d9c36c536b6fef2c801df",
+  "key": "HI-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:06:26+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 474,
+    "total_tokens": 506
+  }
+}

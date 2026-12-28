@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的费率复算结果与结论矛盾，削弱分析可信度。\"}\n```",
+  "answer_sha": "da39de7fcabebf21066d0ca3897a42556c569bdc66241f94d696ae8be5a39ef3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:01+00:00",
+  "finish": "stop",
+  "hash": "95eeb946507928162fe359bf0f71d265c6989a78876d9c1bb67284b09ae632c7",
+  "key": "PQ1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 690,
+    "total_tokens": 723
+  }
+}

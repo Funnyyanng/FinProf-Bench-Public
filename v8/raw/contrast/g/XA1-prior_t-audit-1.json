@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出新机制，通过改变母公司持股比例推导穿透权益变化，可检验条件对结果的影响。\"}\n```",
+  "answer_sha": "08f116125f9476754844070259a3386aac2a75c73d0dc373f98bdb78d93aeedd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:28+00:00",
+  "finish": "stop",
+  "hash": "c3ec580026189bf787ce25646e47dd61e855e8b7d1c1c33a0224a890cfbd3f8f",
+  "key": "XA1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:27+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 498,
+    "total_tokens": 538
+  }
+}

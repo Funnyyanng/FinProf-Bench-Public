@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 2,\n  \"b\": 4,\n  \"c\": 3,\n  \"w\": \"稿件通过库存变化与动销计算，结合赊销周期和验收时间，提供了可检验的区分性预测。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "6554652ec6f2a6c36dae236572e0ed7ff0fd9839d5c0fb8d5e0628d5f7ce0e8f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:13+00:00",
+  "finish": "stop",
+  "hash": "fb735393d3aa2274630303c40c122fa0037fdecb28c6e19addd6ae95e561b77a",
+  "key": "PC1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:07+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 990,
+    "total_tokens": 1106
+  }
+}

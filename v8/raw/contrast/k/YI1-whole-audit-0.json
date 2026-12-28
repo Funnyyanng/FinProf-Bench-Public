@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙新增β=0.5压力检验，复算残差-0.855个百分点，显示扣除市场暴露后优势可转负，直接约束选股归因；甲无此推导。\"}\n",
+  "answer_sha": "cd4fd88ce89b4f6e9a418e89eb793fb635bfe0cc8d1e5af4acaf75bff23d30d0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:32+00:00",
+  "finish": "completed",
+  "hash": "4a62d74833a8b356a3557fe13d5b1153bca348ef02f961f90f197ca6e009994c",
+  "key": "YI1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:17+00:00",
+  "usage": {}
+}

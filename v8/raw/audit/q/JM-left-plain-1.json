@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分所有剩余解释，而甲仅排除折算影响，无法区分订单回升与提前报关。\"}",
+  "answer_sha": "a83d41471497bb7582ec093f087951fbe27f3ee7cf9ebb6d5103d63d4e7f220c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:48+00:00",
+  "finish": "stop",
+  "hash": "79b68c60f995a365edb7fe7924d4a6091767a6ec6d9b5b5f0703b55b0cfb3992",
+  "key": "JM-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:28:46+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 551,
+    "total_tokens": 589
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出具体成本降低方案并验证达标条件，乙仅重复计算未提供新分析\"}\n```",
+  "answer_sha": "9d4dc6fbb449ba26f8495f788f89c624bd4dc33e5bc849bdb0fef8658ec6f3f5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:53+00:00",
+  "finish": "stop",
+  "hash": "7da59468a10a3de0e6eeed81d138b63abe56c96bab8e62f96ae0ff6fabe5afa0",
+  "key": "ZS1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:52+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 671,
+    "total_tokens": 707
+  }
+}

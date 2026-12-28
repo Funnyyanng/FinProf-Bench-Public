@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲指出股票型净流出超全部ETF合计，揭示核心矛盾，乙未强调此点。\"}\n```",
+  "answer_sha": "91485175da616657aabcb4022bd01dbd49a66a5873bb4749d61785b35876691e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:32+00:00",
+  "finish": "stop",
+  "hash": "c795c13ed105cc1dadb749196d2d0661a61af008b950f088287671ae7ec029e3",
+  "key": "XU1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:31+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 634,
+    "total_tokens": 672
+  }
+}

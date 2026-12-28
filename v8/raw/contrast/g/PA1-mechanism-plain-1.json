@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更深入分析压力检验条件\"}\n```",
+  "answer_sha": "04c6cd1154adf1c286eae626d0862803b4dac7f51b6310e574e34753f0446a53",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:56+00:00",
+  "finish": "stop",
+  "hash": "4621a8f1534411a62aece454f20550d00ceaf7bd71c216107d6df9e07903d561",
+  "key": "PA1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:55+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 647,
+    "total_tokens": 671
+  }
+}

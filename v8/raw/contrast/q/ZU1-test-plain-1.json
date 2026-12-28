@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙通过抽样验证提供更严谨的判断依据，避免单一假设带来的偏差。\"}",
+  "answer_sha": "0649f73e42180458fa96410aa90c5ad3cbb5c7988a0f7ad957235965da1397a5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:03+00:00",
+  "finish": "stop",
+  "hash": "88379a533555d1a301c79d5d3a90b6d023a719a46f5a02443beb525831b057c1",
+  "key": "ZU1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:01+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 638,
+    "total_tokens": 668
+  }
+}

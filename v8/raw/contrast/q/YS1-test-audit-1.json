@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第5句引入授权文件信息，乙稿未提及，但实质相同，资料不足以取舍。\"}",
+  "answer_sha": "8db9e9fcb2393ea64e8e01df4b1578a0785f379961d86588282763ca21ae8938",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:47+00:00",
+  "finish": "stop",
+  "hash": "3e5c29aeda83765c66e091f95d39a69b5cafe2b2bab48ae84c185ac74a4f959f",
+  "key": "YS1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:45+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 665,
+    "total_tokens": 701
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均无法单独改变结论，均需结合题设条件判断库存是否保持在安全线以上。\"}",
+  "answer_sha": "bb2196307eaaaef9d739bede06d78bd4d400b920aacb7aca5cce7b727c11375c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:34+00:00",
+  "finish": "stop",
+  "hash": "9466fd12148621ecd7d36838fd66ff157411126c6edafd9cbdc1bfc40a7581b7",
+  "key": "LI-west-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:32:32+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 505,
+    "total_tokens": 542
+  }
+}

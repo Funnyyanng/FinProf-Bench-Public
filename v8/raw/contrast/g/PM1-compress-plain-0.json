@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更强调单月噪声与持续走弱的区分，符合政策含义的严谨性要求。\"}\n```",
+  "answer_sha": "064b8d50eb16756ef4372fce03c1ae7d45d6873ef9b31a7911230e50828a74ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:17+00:00",
+  "finish": "stop",
+  "hash": "5c00e3d3b174613e5730c6decc5d95a5a03574616f566895f0eeeb7d14e7174d",
+  "key": "PM1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:16+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 619,
+    "total_tokens": 656
+  }
+}

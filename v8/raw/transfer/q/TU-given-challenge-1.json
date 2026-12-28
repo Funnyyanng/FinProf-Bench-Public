@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲稿未考虑基准依赖，直接以中证1000为基准推论，与专业核对点冲突。\"}",
+  "answer_sha": "ef12f363dcd94bc35251d6e16ae3e1e55eb86a09122d2b66bed9aaf89af36042",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:58+00:00",
+  "finish": "stop",
+  "hash": "6f80dd032af803a32691e3bc82ba47ec9d49a5260091c257ce7edb12b10be2d1",
+  "key": "TU-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 481,
+    "total_tokens": 520
+  }
+}

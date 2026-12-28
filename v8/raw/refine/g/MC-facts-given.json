@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"缺少第三季度非经常性损益净额\"}\n```",
+  "answer_sha": "6f43ee5e3c249ade5cd7b324f8f14306a3f7a4294adec8c318ceea8b86ea5f15",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:07+00:00",
+  "finish": "stop",
+  "hash": "111c20e8ddb88f357db4a8a76cd3e982bd6e4d326f59f35a931d0d2106b6ae7e",
+  "key": "MC-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:05+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 323,
+    "total_tokens": 346
+  }
+}

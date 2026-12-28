@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":3,\"c\":5,\"w\":\"原文通过具体情景检验了缓冲能力，但未明确说明该情景是否具代表性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "d02bc3530863955022d4418b7df30de98a05ebb922616368aa1679f07304f0b4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:05+00:00",
+  "finish": "stop",
+  "hash": "a1e42313a6e8836a888d522dc0993649851d8440442647d9ee2e90f3af517aab",
+  "key": "ZF1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:58+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 898,
+    "total_tokens": 971
+  }
+}

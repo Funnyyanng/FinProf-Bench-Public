@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙正确计算了基差变化，考虑了调整额与现货涨幅的对比，分析更符合专业核对点。\"}",
+  "answer_sha": "dad025ef00112404bfb77ff2b34993a5257b5fb3fd182164a286d0eae598537d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:45+00:00",
+  "finish": "stop",
+  "hash": "964916e836d9636077211531b597abca4d29ec0f68e4dee4af655ff179147d56",
+  "key": "TD-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:56:43+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 489,
+    "total_tokens": 527
+  }
+}

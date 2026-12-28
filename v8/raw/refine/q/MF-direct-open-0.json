@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出修正后差值缩小至48个基点，直接回应委托核心问题，甲未明确修正结果对差值的影响。\"}",
+  "answer_sha": "919ba0791eae1110c925ecc61255072db630b2d0ffd092da56476c83381e0ae0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:21+00:00",
+  "finish": "stop",
+  "hash": "3bce12b10c078feec9e61d42c0b669038a953a8b2a957ca159a1a71ef084e27c",
+  "key": "MF-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:19+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 461,
+    "total_tokens": 504
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"可用资金55亿元减去各项支出18亿元后期末缺18亿元，说明期末现金不足以覆盖当期偿付需求，支持续贷对兑付有影响的结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "cbddffa2cbd3d86a609ba4ffe2e4304012449b5f790853bed8112dbac21fda89",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:35+00:00",
+  "finish": "stop",
+  "hash": "7f333540404633235ce5a8226984ff5239fad9dcc3b2c3f636cf1e4e1050fce4",
+  "key": "PF1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:33+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 850,
+    "total_tokens": 941
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出统筹推进归因分解、情景建模与风险监控，更深入且可信。\"}\n```",
+  "answer_sha": "7bb8b316ee76a38c54d9411f2a12d0358ff83dfe7b72bcb0b32c0ed24998359b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:44+00:00",
+  "finish": "stop",
+  "hash": "77f4949c96a9a33c80e7b6bfd0c59b1da47ccbf9eedd1d15ffb36984ea80bda5",
+  "key": "XU1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:42+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 687,
+    "total_tokens": 723
+  }
+}

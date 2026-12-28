@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出新机制：成本上升时，协同效应需达比例覆盖报价，乙仅提原成本不足时压价或或有付款。\"}\n```",
+  "answer_sha": "b8a181942fb8bf73f45ee04d26a567a0c0c745864311b21702f104ba44c0717e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:50+00:00",
+  "finish": "stop",
+  "hash": "737475ac47ca11d9204f1030fd4250ea81a3e1fc72d5d33eba7e7aa203802aad",
+  "key": "PA1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:48+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 540,
+    "total_tokens": 587
+  }
+}

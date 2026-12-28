@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过名单是否改变直接区分成因，而甲依赖收益集中度，可能受多种因素影响，区分力较弱。\"}",
+  "answer_sha": "34cbc5e5f75163fb4768bd837d46d175d26ce5f1831e91aa8543fa1cb7096754",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:47+00:00",
+  "finish": "stop",
+  "hash": "26fe13c728c8f965b289c8fb25ff8ac390d033378f1e2f7fa74ff24dca162fc3",
+  "key": "WS-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:44:45+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 556,
+    "total_tokens": 596
+  }
+}

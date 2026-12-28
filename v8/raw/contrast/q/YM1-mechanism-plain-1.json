@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出基期收入与支出的假设关系，甲未说明假设条件，影响结论的严谨性与专业性。\"}",
+  "answer_sha": "5b59b74150b780cb4e21df35a61dd3d7135b58e75d88a60bea1fda0f8e121a63",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:16+00:00",
+  "finish": "stop",
+  "hash": "abf40c6c7282b4581d52b8c0b0398f6674154b2b4126111c5f25234219379068",
+  "key": "YM1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:14+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 668,
+    "total_tokens": 706
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出总实缴下降2.38%，与支数方向相反，甲误为5.90%，计算错误影响结论可信度。\"}",
+  "answer_sha": "70dede5e5386fe596c43332442ccc54c66d7b8a10568dc2468e1065577f0f456",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:08+00:00",
+  "finish": "stop",
+  "hash": "3309dac9e06b4eb0c05eb7073e38b3a81529a0534b961171eabeefd3addecabb",
+  "key": "YV1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:07+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 752,
+    "total_tokens": 796
+  }
+}

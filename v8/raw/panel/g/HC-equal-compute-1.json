@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":100,\"v\":72,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能使事件成立变不成立\"}",
+  "answer_sha": "28be1a2f22ce89b7b2a6526056ce255f1798d44de1ea57231a46d00be002980c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:20+00:00",
+  "finish": "stop",
+  "hash": "d899f226d605b9d9ab508710dcfd9244cfabb0e2c6614c2ce4ecc659c4c5fc40",
+  "key": "HC-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:19+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 441,
+    "total_tokens": 470
+  }
+}

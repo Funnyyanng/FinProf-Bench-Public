@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出启动流动性处置，乙仅分析现金压力增加，甲更直接应对风险。\"}\n```",
+  "answer_sha": "4bbd431b0d1d0fe4fc146995ad24126014b31e301a1107d20acd7981843946d2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:37+00:00",
+  "finish": "stop",
+  "hash": "efdb174c4925d8ddf0e6c5fda684f8ce86f9f8c775aa6abff600003c7f9efc3a",
+  "key": "PD1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:36+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 531,
+    "total_tokens": 567
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出用事前窗口估计暴露并看成分股归因，提供更严谨的检验方法，增强分析可信度。\"}",
+  "answer_sha": "9c0879eb12e83c3fdc03e6918f9176e16ee0f9fd8e84bd7b7a98d92ad32664ed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:54+00:00",
+  "finish": "stop",
+  "hash": "dcf4183ae662c94f8a0f9e0b429ba13212c67cc3299c59fdef03aa0678999a27",
+  "key": "YI1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:53+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 649,
+    "total_tokens": 688
+  }
+}

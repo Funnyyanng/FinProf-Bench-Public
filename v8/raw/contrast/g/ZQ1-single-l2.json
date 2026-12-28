@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"复核门槛基于后六个月系数均值，但未说明为何选择0.01作为阈值，也未解释为何仅用等权均值\",\"f\":0,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "476aa63537a648851faa3cfaa973d7719c8e8f42be4f08cc53d8192472298676",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:58+00:00",
+  "finish": "stop",
+  "hash": "664e1c55d841eecbcd287885e430592935d27b81ed17753f10691d89469ca4cf",
+  "key": "ZQ1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:56+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 836,
+    "total_tokens": 919
+  }
+}

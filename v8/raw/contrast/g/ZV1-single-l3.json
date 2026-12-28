@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"两次发行后创始团队持股比例不足一半，说明仅通过新增发行难以恢复过半权益\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "f761b0cb2b3218fc59571a93e9a3cc20e96c8d47f8a44c38cca4337cdbcdeb43",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:48+00:00",
+  "finish": "stop",
+  "hash": "70fa18ad0264547d66785468ff270d2c47c33cdbede77dbc85cb048eb3210881",
+  "key": "ZV1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:46+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 827,
+    "total_tokens": 902
+  }
+}

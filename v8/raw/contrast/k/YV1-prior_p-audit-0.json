@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复团队已有的同窗口径与降20%测算；乙新增逐支到账检验及1254/1475阈值，可据结果撤回回暖判断。\"}\n",
+  "answer_sha": "3bca1c69442d36244c1e412fbd372cdedb812061e6a0055e4cecd4c9a17263d0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:52+00:00",
+  "finish": "completed",
+  "hash": "6fe20f46abcd6d85dc468e2e869ab88a4f9099b59ecd4770d7a778c5d6c71054",
+  "key": "YV1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:29+00:00",
+  "usage": {}
+}

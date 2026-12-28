@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿通过具体数值推导出增速差不能直接判断收支缺口，甲稿未提供类似检验\"}\n```",
+  "answer_sha": "ae31a7137b28c1e2d40d8d591721c617d95579f7b43fa511a0191125e2d720ae",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:21+00:00",
+  "finish": "stop",
+  "hash": "137d3e331e78d7e6c9b29c4424512aca83b93b84a86b46bff137805e1b196c55",
+  "key": "YM1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 552,
+    "total_tokens": 590
+  }
+}

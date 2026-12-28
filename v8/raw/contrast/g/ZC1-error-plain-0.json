@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的预测收入更接近实际，说明其分析更准确可信。\"}",
+  "answer_sha": "cd78081d29b6cecaace1a2475bb274693e47e21a51009f83b85203bf4a272990",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:45+00:00",
+  "finish": "stop",
+  "hash": "df0763c2f44fbf2f1d9a7c1117571597c62ef21ffda42e672e0ea0e15f8b7c58",
+  "key": "ZC1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:44+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 655,
+    "total_tokens": 683
+  }
+}

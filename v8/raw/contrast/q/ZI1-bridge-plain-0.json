@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出具体提升开工比例的方案，能直接补足缺口，而甲未给出明确改善路径。\"}",
+  "answer_sha": "7f7764d37fa198a0c3c8b299b57c66f1a72fc6e804fae05685751435246a7ba5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:57+00:00",
+  "finish": "stop",
+  "hash": "a559ec8a8279d8942a2a41765135deb4055ba99652dd02bd94f65abaa3b9e6ff",
+  "key": "ZI1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:55+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 719,
+    "total_tokens": 754
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[],\"why\":\"原文未明确给出品种扩容后的数量是扩容前的多少倍\"}",
+  "answer_sha": "fa93db3322b336f3491431d6deac1800663a69bbc520c5d4d09622a2cc612a2a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:46+00:00",
+  "finish": "stop",
+  "hash": "8a9ae65ac0de5423cdaed2461eb47d3aa6571be1deac170cd1456a2df0ceb6de",
+  "key": "d606a53e4b27",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:17:45+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 444,
+    "total_tokens": 467
+  }
+}

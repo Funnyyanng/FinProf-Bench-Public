@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出用到账流水核对实缴比值，能直接验证总募资变化，而甲仅假设平均实缴下降，缺乏实证依据。\"}",
+  "answer_sha": "1fb29e79ca5a386c62a49d85250f30d4e3deb80bb23c70ef8ed9c7ed86a8fdaf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:47+00:00",
+  "finish": "stop",
+  "hash": "6fe20f46abcd6d85dc468e2e869ab88a4f9099b59ecd4770d7a778c5d6c71054",
+  "key": "YV1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:45+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 586,
+    "total_tokens": 631
+  }
+}

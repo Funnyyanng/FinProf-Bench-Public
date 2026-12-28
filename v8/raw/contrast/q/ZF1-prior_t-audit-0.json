@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出提前解封与授信延迟的相反解释，揭示实际可动用款不足，甲仅设定条件未检验结果差异。\"}",
+  "answer_sha": "74beee584672cc6e0a4254fdffa14b0feb895f98a0171899d6fb066834fdc037",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:46+00:00",
+  "finish": "stop",
+  "hash": "bacae7557c1582b3cfdb29cd419089120159e139f248ab5b2f2fec4a8351ada2",
+  "key": "ZF1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:44+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 571,
+    "total_tokens": 612
+  }
+}

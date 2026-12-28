@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以成交量除以期末持仓构造并比较周转代理，直接回应成交活跃与新增敞口之别；甲仅列数量差额，分析增量较弱。\"}\n",
+  "answer_sha": "6ecb7ebd6535f39992b40300bfb6c51309e0392a66290cbe67c90c78a468e5d2",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:55+00:00",
+  "finish": "completed",
+  "hash": "32ca5ff3ac6147ba1e5b36748d96039289a834a4331f1988e8c7062f2c4e7e8b",
+  "key": "XD1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:49+00:00",
+  "usage": {}
+}

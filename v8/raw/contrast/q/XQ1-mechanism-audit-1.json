@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增第5句，提出样本外成本差持续影响的检验条件，提供更具体的决策依据。\"}",
+  "answer_sha": "2061602dd1e35472ca55aceb0ce54ddd80f0481df0a7aa76c66e1c04a9e05f59",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:30+00:00",
+  "finish": "stop",
+  "hash": "2acf511207c1912415845722a85b2c75f3a5ac6f28ace096e9e6df2c6efa8fbd",
+  "key": "XQ1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:28+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 688,
+    "total_tokens": 724
+  }
+}

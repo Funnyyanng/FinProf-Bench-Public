@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出开工与良率是不同路径，乙未明确区分，影响分析严谨性。\"}",
+  "answer_sha": "fffdef519217e3111b837bb76a161bb751144171addd91b3da7aba1eb0906538",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:33+00:00",
+  "finish": "stop",
+  "hash": "c100719def92c9b4b7218ac01b231ece1567692a194500e3bd1d6211d6cfedae",
+  "key": "ZI1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:31+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 697,
+    "total_tokens": 729
+  }
+}

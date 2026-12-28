@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"101\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在同质普涨时消失，其他解释不改变信号，区分力强。\"}",
+  "answer_sha": "18dd6cb4443cc1382e01e5d54be9e17d02b0ac7ef500d69995f3d5a2a45badee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:47+00:00",
+  "finish": "stop",
+  "hash": "73758886067f9ceab6112f8bb4bab42330279dd598a5964fe8d21e50378b06a9",
+  "key": "JI-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:34:45+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 567,
+    "total_tokens": 617
+  }
+}

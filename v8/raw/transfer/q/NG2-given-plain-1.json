@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确区分单位强度与绝对排放，指出需对齐实产前别据单位指标才能断定总量下降，分析更严谨。\"}",
+  "answer_sha": "0854286ee26eef2e58844c92814db5302e6b16a488bb2a74a6209a3b0d684c18",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:49+00:00",
+  "finish": "stop",
+  "hash": "ce9508e1433c7c1c1809483c3fccfd33016aada0943ef3adc36efdef894f795e",
+  "key": "NG2-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:47+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 428,
+    "total_tokens": 470
+  }
+}

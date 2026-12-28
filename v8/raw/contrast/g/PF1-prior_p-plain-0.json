@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接分析续贷落地时间对兑付的影响，更符合委托要求。\"}\n```",
+  "answer_sha": "36589af50158cb05dfb8e36ff485d99b63ed66b5ee1459ef77ee314813b3fda2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:28+00:00",
+  "finish": "stop",
+  "hash": "e8ef28fba01c644615d6fe973b929d1d22578f8840a17736c76af09108b7d354",
+  "key": "PF1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:27+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 535,
+    "total_tokens": 569
+  }
+}

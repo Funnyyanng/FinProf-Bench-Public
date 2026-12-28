@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":41,\"why\":\"甲以等长窗口、均额降20%的条件假设算出总实缴约降5.90%，直接检验支数与募资背离；乙仅重复环比复算。\"}\n",
+  "answer_sha": "1490d69bf7bb87946f8b3ca37dfa19f0677ff9ff8c32c440215b0377a9982060",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:25+00:00",
+  "finish": "completed",
+  "hash": "d1028939d5e906cad48041ced811976f4c24532e2abf08d68776e49f0e6ae218",
+  "key": "YV1-whole-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:16+00:00",
+  "usage": {}
+}

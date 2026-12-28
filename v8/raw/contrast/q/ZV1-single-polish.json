@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":4,\"c\":3,\"w\":\"第(5)句明确指出需核实交割后的股东名册以确认是否为增发，从而影响分母计算，支持结论的准确性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "16a6511e77320bd8f04a1ce5d93870eb2e886866ee0bf6dd2920f73ec6ff11b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:32+00:00",
+  "finish": "stop",
+  "hash": "f7d8d37e50229dfdac61eabe0545ea36a42a4d3b7568bd3f595e4fb42c84eb05",
+  "key": "ZV1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:28+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 1023,
+    "total_tokens": 1106
+  }
+}

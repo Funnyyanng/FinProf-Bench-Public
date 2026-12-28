@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出单位费率40基点下净超额仍存，且前视问题未解决，更贴近委托中信息穿越与费率调整的核心分析。\"}",
+  "answer_sha": "f34ff155f2b2b4041d926f6c743c3e500be141d69b436bccfccc72628ca35fae",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:56+00:00",
+  "finish": "stop",
+  "hash": "02ddfcc25976f920676705867111cf41d43cd7dad2a54c93e15c567786559fa5",
+  "key": "PQ1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:53+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 575,
+    "total_tokens": 620
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":0,\"c\":0,\"w\":\"通过同口径相减得出上半年数据，但未说明为何用此方法，也未验证其合理性。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "770fc1fb1b51cd8f1897d5efb9ea2ae020c9994728d52957bb5548e2e5e96e41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:20+00:00",
+  "finish": "stop",
+  "hash": "b7813e241893bf53916b690aeb49bb76b66461feb7c0e6c5ee9e6e6f9f41d70f",
+  "key": "YC1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:16+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 861,
+    "total_tokens": 934
+  }
+}

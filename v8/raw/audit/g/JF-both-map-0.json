@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":2,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":0,\"why\":\"解释1、3信号不同，甲能区分\"}\n```",
+  "answer_sha": "9c0bceed18a2887c33d82fb8426528c2d6170161ec9b39509a860905d9833049",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:32+00:00",
+  "finish": "stop",
+  "hash": "b4ba4eeec06e32d1c4005131d4867bcd01fe7f2fe02a7032a24717eddf0baa24",
+  "key": "JF-both-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:43:31+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 540,
+    "total_tokens": 579
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":66,\"v\":33,\"pick\":\"甲\",\"line\":0,\"why\":\"甲路径能使事件状态改变\"}",
+  "answer_sha": "844a42fbd26823e352974825ec6eac30478e1be03efa81130f60c649a623b70f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:44+00:00",
+  "finish": "stop",
+  "hash": "1210b007e25891c8875695f0fd3b38efe2d7b7a2ca6dca2f57fd2df44d29e8c6",
+  "key": "HF-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:10:43+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 430,
+    "total_tokens": 457
+  }
+}

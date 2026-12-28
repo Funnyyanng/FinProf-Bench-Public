@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出基于逐笔冲击记录的复测条件，更符合准入评估的严谨性要求。\"}\n```",
+  "answer_sha": "a3099084a4d771527fc1aa721dc073c2b0cd941cf17654817fed1a1310a9abde",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:30+00:00",
+  "finish": "stop",
+  "hash": "b273e2407b75b038d0f28f695784e1f6f9e40dc6866c62eea184b6f05d8e886d",
+  "key": "PS1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:29+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 540,
+    "total_tokens": 578
+  }
+}

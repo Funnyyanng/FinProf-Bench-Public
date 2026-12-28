@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲的8万片假设更符合新线投产后的实际进展\"}\n```",
+  "answer_sha": "9b855b500e03b3ab85c9736ae677054340359bd5bb1f0219914583ce31199cfa",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:42+00:00",
+  "finish": "stop",
+  "hash": "b8411cf17fe0007749987e629ec26e24429bb6f116d0111f261d544bb3ee3fbd",
+  "key": "PI1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:39+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 691,
+    "total_tokens": 722
+  }
+}

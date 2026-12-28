@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿直接给出计算结果，乙稿提出条件变化下的不确定性\"}\n```",
+  "answer_sha": "6fabaa6226106fb13b77937127dc9b2804bf5f352f8901d21522385228f52810",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:12+00:00",
+  "finish": "stop",
+  "hash": "ad5250dd1d168297d1c3263aaf8a437286427e34752c5e3868d4c1131a509df5",
+  "key": "NR1-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:23:11+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 414,
+    "total_tokens": 445
+  }
+}

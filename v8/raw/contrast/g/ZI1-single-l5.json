@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"计算显示单季合格品供给不足，方案通过提高开工率可弥补缺口，但需验证提速后良率是否达标\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "c567d43951e4d224714a26951d3b38a361fc0545521dad728aa73f66206e7da4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:55+00:00",
+  "finish": "stop",
+  "hash": "cf3f1c3ebfeef92aa224c493d608ae676edbc88214bd8bc1f60f06dff59151e1",
+  "key": "ZI1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:53+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 892,
+    "total_tokens": 974
+  }
+}

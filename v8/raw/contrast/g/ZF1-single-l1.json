@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"未提供分析过程和依据，无法判断结论的可靠性\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "b4ceeacb3beb76712cb2446a9539fe157e1a34e73ff5412b9557808da9983069",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:34+00:00",
+  "finish": "stop",
+  "hash": "1bc12a5a6063c6069728da7b34922b99102f880c2d094922007f8791f06139e4",
+  "key": "ZF1-single-l1",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:32+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 789,
+    "total_tokens": 856
+  }
+}

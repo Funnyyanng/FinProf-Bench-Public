@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":22,\"c\":25,\"w\":\"证据主要支持A判断，但存在竞争性解释和证据缺口\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "d1a905757e4fb1bf255e59cdaa6c594819c92b78b073848ab58f585a805fc09b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:29+00:00",
+  "finish": "stop",
+  "hash": "9db483ff5628d907aeab9cced3bd7caea2a38462ffb0e84912e6ed9b4173973c",
+  "key": "n-XQ1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:27+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 1752,
+    "total_tokens": 1821
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过名单是否改变直接区分成因，而甲依赖收益再计算，无法排除其他因素影响。\"}",
+  "answer_sha": "017411c7592798fc106eb0532b1eb9a92025d146298b9039d010f7db43418104",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:21+00:00",
+  "finish": "stop",
+  "hash": "585bad30e66bb074fd0ef6bfd4078593c4764b4c6e5b75a31fa45d326dbcdd79",
+  "key": "WS-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:12:19+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 556,
+    "total_tokens": 591
+  }
+}

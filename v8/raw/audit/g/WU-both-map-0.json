@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"甲的信号在解释1和解释2中不同\"}\n```",
+  "answer_sha": "9f689a65d93f04268d453cab2487f73fe10ef97c64b3dc1ca991a43459047bad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:21+00:00",
+  "finish": "stop",
+  "hash": "bed44c26414fd1ebb8622583dd1049a8a6ba25d0dcf25d05c25fc3a494fbf78b",
+  "key": "WU-both-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:46:20+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 532,
+    "total_tokens": 572
+  }
+}

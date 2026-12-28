@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算出净利息收入变化，甲未提供具体数值，缺乏直接的量化分析。\"}",
+  "answer_sha": "8ca27c90480da5267b3b01da27304c5d93131fa86605e79ca22175760c5868b3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:58+00:00",
+  "finish": "stop",
+  "hash": "58615831edf2ff8700ab276a6c4447b1ed9c3e56fb6a28753f37e9fdf9dae7d1",
+  "key": "NB1-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:56+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 445,
+    "total_tokens": 478
+  }
+}

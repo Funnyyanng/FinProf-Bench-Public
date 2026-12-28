@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接改变交易净现值结论。\"}\n```",
+  "answer_sha": "d9f52491ec01bc89403a7698914c7efcf9e7f4f5dc167e5485226dd8d7d29358",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:37+00:00",
+  "finish": "stop",
+  "hash": "ce87c6f161954ede964b351c5591c8051a4b1bb0c3d926033bce850fc49add57",
+  "key": "HA-equal-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:36+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 427,
+    "total_tokens": 457
+  }
+}

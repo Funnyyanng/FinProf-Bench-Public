@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"第7句明确写出了上季实际重仓占比与本季标准比例的差值，即3.57个百分点。\"}",
+  "answer_sha": "fe7c026ab086a6b3bd4a1001a75ff4d5f1dd127f68c01fe67051d9dd876aef5f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:23+00:00",
+  "finish": "stop",
+  "hash": "422fedf20ef7690806b57e59ccc840e9642a841269f16e5bfa2bc54fb856d3f4",
+  "key": "3d2e99db8d87",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T07:59:22+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 596,
+    "total_tokens": 631
+  }
+}

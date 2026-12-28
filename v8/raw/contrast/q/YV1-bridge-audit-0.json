@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出平均实缴下降对总实缴的影响，提供相反解释与检验，增强分析可信度。\"}",
+  "answer_sha": "a9947c93e83237b984625df6cbd82f0c251280c8abbac73c18ab476b3bca7e0d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:03+00:00",
+  "finish": "stop",
+  "hash": "357fa12af656c01a16fb82c56ac99c4aba8e504d073d7a7a330b4f139a6b606a",
+  "key": "YV1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:02+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 753,
+    "total_tokens": 788
+  }
+}

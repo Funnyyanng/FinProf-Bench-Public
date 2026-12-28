@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算规模增长与只数增长的比率，得出平均每只规模下降的结论，但未提供反证或后续核查。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "043f58938b54020208d7ed02d5523559a703ba440e8e9dac2477f14b07c05d07",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:47+00:00",
+  "finish": "stop",
+  "hash": "fb5c589279ed2fc6cff72c05b0c101bdcfa7818243e25f660a88a3999acd3928",
+  "key": "XF2-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:44+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 823,
+    "total_tokens": 902
+  }
+}

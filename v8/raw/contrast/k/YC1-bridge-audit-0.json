@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲复算误用使半年营业收入低估7.46亿元、差距由17.04扩至24.50亿元；乙仅重述累计差。\"}\n",
+  "answer_sha": "096acea7da3ecc0c5d23bb8ca21ebddab678746ea3dfcc07a0e061ba315f1ba2",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:52+00:00",
+  "finish": "completed",
+  "hash": "79ad3ded202412b0ad341e6c687e0267b844f95af649f5cc981d499e5638ef46",
+  "key": "YC1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:43+00:00",
+  "usage": {}
+}

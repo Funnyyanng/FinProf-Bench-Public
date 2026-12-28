@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[5],\"why\":\"该句明确计算了品种数量增幅的百分比\"}",
+  "answer_sha": "5815a0ae857dc159665832ec689ff11e34b61001c2a6c49b75c8da9575125323",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:16+00:00",
+  "finish": "stop",
+  "hash": "f0e78052f79de91ab4681ae109d54e45c5c745b77d627b05ea85b42c22b0eef4",
+  "key": "863df9546e01",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:10:14+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 448,
+    "total_tokens": 467
+  }
+}

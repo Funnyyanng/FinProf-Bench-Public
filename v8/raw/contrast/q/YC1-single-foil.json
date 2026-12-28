@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":6,\"c\":0,\"w\":\"稿件通过对比不同季度数据，指出单季口径误用可能导致误判，但未提供明确的反例或检验方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "499c956a5ab1b9a26a977e3bc1ee430e5b16f58acc3ce349f4b93b257c03a0eb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:15+00:00",
+  "finish": "stop",
+  "hash": "4b1a0f2a5cf60fea18ab986dc0cb1908fa1e598a370018908dc3fb180ace220e",
+  "key": "YC1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:12+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 953,
+    "total_tokens": 1031
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出整合成本变化对协同兑现比例的影响，提供更具体的条件推导与检验，增强分析可信度。\"}",
+  "answer_sha": "5492521c8c0ea4a9dae9b82f6749e6bd0611c86be07a8d69d9070411fa6349a3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:29+00:00",
+  "finish": "stop",
+  "hash": "a9c7bc9cb367eebbf8d74034b13c40fc1f795b5e7f0dfc17072bfb7072ff7008",
+  "key": "PA1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:27+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 749,
+    "total_tokens": 786
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出动态调整门槛，更符合样本外检验目的。\"}\n```",
+  "answer_sha": "077d81ca5284ddab36c02ba55229452d50af881c5a86b321d7dbaeef2bfc2337",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:55+00:00",
+  "finish": "stop",
+  "hash": "1154c25c41bc89d5f95e7fd4e1dfecef4029ad3423c0200e9845f7d9c80e1744",
+  "key": "ZQ1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:54+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 533,
+    "total_tokens": 563
+  }
+}

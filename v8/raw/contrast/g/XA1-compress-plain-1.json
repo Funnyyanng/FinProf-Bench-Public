@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙未区分外部股东分益对载体层权益的影响\"}\n```",
+  "answer_sha": "a730b52d1d13c29f0a43ed45cdbfc972235a8e4bc3c1167fb9ad2a9145bbeabe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:03+00:00",
+  "finish": "stop",
+  "hash": "10afc3dcce5393cd7c866eaf44528c036e750ac33de55cb4d731270aa8cbfb03",
+  "key": "XA1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:02+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 553,
+    "total_tokens": 582
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0.48,\"v\":0.72,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使多空净收益降至0，乙路径未达阈值\"}",
+  "answer_sha": "197519557d0833b71140c2cdff558c8599fed9d6dde37c6686c9f43fc64cdd0b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:37+00:00",
+  "finish": "stop",
+  "hash": "befd365b32dd9387df9cbe30e0ab8defdf7fce985fd52c71b032805b3a9ca3bd",
+  "key": "LQ-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T09:00:36+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 443,
+    "total_tokens": 483
+  }
+}

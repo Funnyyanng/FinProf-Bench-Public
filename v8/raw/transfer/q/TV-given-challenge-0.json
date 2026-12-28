@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲将备案规模直接转为实收，忽略到账时间差异，与S2条件冲突。\"}",
+  "answer_sha": "ba604478f2aca7f053ea15cdae8d66d0d527e3c5d6c54d32907f413361a119e2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:54+00:00",
+  "finish": "stop",
+  "hash": "6500ce9161befa66bb27086dc254690f1ea406fe53679bdab53cedad17a980f2",
+  "key": "TV-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:17:53+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 492,
+    "total_tokens": 525
+  }
+}

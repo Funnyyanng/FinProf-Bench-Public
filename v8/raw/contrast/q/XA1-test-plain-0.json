@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿补充了优先分配条款的核查，增强了分析的严谨性和对委托价值的判断依据。\"}",
+  "answer_sha": "264291ff54bd495352a0ece8819c08f42278a3769aabd22cefbd7bb3716aa1bd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:15+00:00",
+  "finish": "stop",
+  "hash": "9b55858c0e41fe19f2612713abcb1f778d15c1cc2af9fee9a0a2619bb6d3ebd9",
+  "key": "XA1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:13+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 637,
+    "total_tokens": 671
+  }
+}

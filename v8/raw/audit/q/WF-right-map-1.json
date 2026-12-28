@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在解释1不成立时消失，区分力更强\"}",
+  "answer_sha": "8813be5d485426dc980b6262b19f298d867d4832f91167199cbb3e56fc7da1f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:06+00:00",
+  "finish": "stop",
+  "hash": "f63203832b2ebf11935b0cf5a543fd91d282223b85fc66bac75fe1d2b99bd417",
+  "key": "WF-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:45:04+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 564,
+    "total_tokens": 607
+  }
+}

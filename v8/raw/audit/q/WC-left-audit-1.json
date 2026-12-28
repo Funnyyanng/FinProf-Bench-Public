@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出早于验收确认收入是唯一能区分的信号，而甲未明确区分机制\"}",
+  "answer_sha": "26e910b0cc3f9e31872e67ca1e1bd97a0bad8b820659dc1b27014336a25d3a10",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:30+00:00",
+  "finish": "stop",
+  "hash": "59c9b4edec81c644c678bbe929296e6112d2588faffc00ed3ee525525a8d0baa",
+  "key": "WC-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:32:28+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 562,
+    "total_tokens": 594
+  }
+}

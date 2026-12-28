@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件第2句正确计算了经济权益比例，但未提及专业核对点中的重复计量问题。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "71029cc1e55d23c2a336414eecd4aee3af5cf486f86814cb89189ec732322cbc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:40+00:00",
+  "finish": "stop",
+  "hash": "5c1064256c5e27f5693b42ee0db1ae9ebf03f9c8efb4ca302ddbd5e504d8bbe8",
+  "key": "XA1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:37+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 866,
+    "total_tokens": 939
+  }
+}

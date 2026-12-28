@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":3,\"w\":\"稿件通过区分信息可得性与交易成本，提出可检验的撤回条件，支持结论的可靠性。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "52617798d02a0165c3e7d962f5f506528a1dc55fcd49778935a3e5ccdc914fcc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:01+00:00",
+  "finish": "stop",
+  "hash": "e144ab67340c4e23f2d0a39f8143d784bfd754486409c89378eaf66d777c7553",
+  "key": "PQ1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:57+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 891,
+    "total_tokens": 965
+  }
+}

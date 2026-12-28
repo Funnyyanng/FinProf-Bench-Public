@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过假设条件反推净申购，揭示规模信号与净值收益的潜在关系，更具专业性和说服力。\"}",
+  "answer_sha": "14d88c24b3e0b5b72ea748c165fe086c49af2609984676a0d2f9827c420f81cc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:24+00:00",
+  "finish": "stop",
+  "hash": "2c910256689e5a4953b3d517f641e6577e7410769be5718fbd2f040be735a561",
+  "key": "ZU1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:20+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 537,
+    "total_tokens": 574
+  }
+}

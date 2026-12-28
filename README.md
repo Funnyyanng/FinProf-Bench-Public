@@ -1,128 +1,108 @@
-# FinProf-Bench 7.0
+# FinProf-Bench 8.0
 
-**中文金融研究报告评测基准** · 10 类金融题材 · 50 道写作委托 · 150 篇模型原稿
+**中文金融研究报告评测基准**　·　10 类题材　·　50 项写作委托　·　150 篇模型原稿
 
-AI 研报算对了增长率，却把“低于”写成了“至多”。自动评审能发现这一个等号带来的错误吗？
+**AI 能识别一篇金融研报中真正改变判断的那句话吗？** FinProf-Bench 既检查研报的事实、推理和决策价值，也检验自动评审能否找到支撑评分的原句。8.0 聚焦分析深度，把它拆成三个可验证的问题。报告增加了什么认识？哪条证据支持它？什么变化会让结论失效？
 
-FinProf-Bench 同时检验报告和评审。先核对报告引用的事实、算式与判断，再让评审比较两份只差一处推论的稿件。交换展示顺序后，评审必须两次都选中推论正确的版本，才记为稳定选对。
+**[研究报告 · 27 页](output/pdf/FinProf-Bench_8.0_研究报告.pdf)**　·　[下载离线研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0.zip)　·　[逐页证据](v8/EVIDENCE.md)　·　[复现说明](v8/README.md)　·　[全部下载](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v8.0.0)
 
-**[阅读 21 页研究报告](output/pdf/FinProf-Bench_7.0_研究报告.pdf)** · [下载离线研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0.zip) · [逐页查证](v7/EVIDENCE.md) · [评测自己的研报](#评测自己的研报) · [全部发布文件](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v7.0.0)
+公开版已去除个人署名与内部项目信息，保留研究设计、原始回答、失败记录和可复核的计算过程。
 
-## 核心发现
+## 从一个研报判断开始
 
-**60 次整稿判断中，20 次稳定选对，1 次稳定选错，39 次未给出稳定、明确的选择。** 我们从 20 篇原稿各制作一对版本，10 对改变临界值，10 对改变是否包含等号。每对交给三种评审配置，按原序和倒序各评一次。每格是同一评审对同一题的两轮合并结果。
+[投中信息的季度统计](https://pdf.dfcfw.com/pdf/H3_AP202510291771476189_1.pdf#page=3)显示，新设基金从 1,254 支增加到 1,475 支。能据此判断实际募资额回升吗？
 
-![60 次整稿双序判断中，20 次稳定选对，1 次稳定选错，26 次改变选择，11 次两轮都判平，2 次无效。20 次稳定选对均来自 Kimi 配置。](docs/figures/whole-review-v7.svg)
+| 两份稿件都算对了数字 | 读者从中知道了什么 |
+| --- | --- |
+| 新增 221 支，环比增长 **17.62%**。 | 确认支数增幅，能用来核对图文差异。 |
+| 若各基金自成立起观察相同天数，平均实缴减少 20%，总实缴反而下降 **5.90%**。 | 给出了反例，说明需要逐支核对到账流水。 |
 
-| 问题 | 计算 | 结果 |
-| --- | ---: | ---: |
-| 给评审一对整稿，交换次序后仍能选对吗？ | 20 ÷ 60 | **33.3%** |
-| 两轮都明确选中同一稿的判断覆盖多少任务？ | (20 + 1) ÷ 60 | **35.0%** |
-| 仅在这 21 次稳定选择中，有多少次正确？ | 20 ÷ 21 | **95.2%** |
+第二行是压力情景。实际到账额未知。按 `1,475 × 0.8 ÷ 1,254 − 1` 复算，只要平均实缴降幅超过约 14.98%，支数增加与总额下降就可以同时发生。[对照两份等长稿](v8/examples/paired.json) · [查看模型原答](v8/examples/paired-answers.json)
 
-其余 39 次包括 26 次改选、11 次两轮均判平和 2 次无效。只报 95.2% 会掩盖这些任务。20 次稳定选对都来自本次 Kimi 配置。
+**自己试一次**　下载[证据核查页](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-explorer.html)，保存后用浏览器打开。选择「哪句话有增量」→「整稿换句」→「查看依据与模型选择」。两篇各 1,726 个字符的稿件只改了第 41 句。先自己选，再看调换两稿顺序后，评审是否依然指向同一句。
 
-DeepSeek-V4-Flash 和 Qwen3.5-35B-A3B 关闭思考，Kimi Code k3.1-pro 开启思考。接口和推理预算不同，结果仅描述本次配置。每列对应同一题，选择按稿件身份还原。[逐题数据](v7/results/pairs.csv) · [作图脚本](tools/plot_v7.py) · [追加实验与限制](v7/mode.md)
+## 实验发现
 
-## 快速复现
+**给出相同档位的两位评审，可能依据不同。** 两种主评审都能解析的 135 篇原稿中，106 篇同档。其中只有 10 篇指向同一句新增推论。一篇报告可以有多条合理推论，因此不能把其余 96 篇都判为错误。[原稿评语](v8/results/natural.csv) · [逐篇引文对照](v8/results/location.csv)
 
-仅需 Python 3.9 或更高版本及标准库。下载后可断网运行，无需 API 密钥、模型账号或机构研报原件。任选一种方式。
+**明确提示评审寻找增量，在本次主实验中未见改善。** 30 道题各做成短评和整稿，由两种主评审分别判断，合计 120 个组合。每个组合交换稿序再评一次，只有两轮都选中包含目标推论的稿件才算通过。
 
-**从仓库运行**
+| 评阅流程 | 短评 | 整稿 | 两序均选对 | 两序均选对且指出替换句 |
+| --- | ---: | ---: | ---: | ---: |
+| 综合印象 | 10/60 | 2/60 | 12/120 | 8/120 |
+| 增量核验 | 6/60 | 0/60 | 6/120 | 6/120 |
 
-~~~bash
-git clone https://github.com/Funnyyanng/FinProf-Bench-Public.git
-cd FinProf-Bench-Public
-python3 -B v7/demo7.py YV1
-python3 -B v7/verify.py
-~~~
+主比较相差 **−5.0 个百分点**。按题材配对重抽的 95% 区间为 [−9.2, −0.8]，但仅 4 类题材出现净变化，双侧符号翻转检验 p = 0.125。样本有限，无法断言该提示对新题有害。[实验设计](v8/contrast.md) · [逐题结果](v8/results/pairs.csv) · [统计汇总](v8/results/summary.json)
 
-**从[离线研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0.zip)运行**
+**选对答案时，计算或理由仍可能有误。** 图中第三行考察两条核查路径各自能否改变决定或区分剩余解释。最后一项还要核对具体数值或信号预测。
 
-完整解压，保留 `FinProf-Bench-7.0.pdf` 与 `code/` 的相对位置。在解压目录运行以下命令。
+![逐步核对 240 次计划回答。定量题通过数从 92 到 51、26、2，定性题从 85 到 33、20、4。](docs/figures/depth-v8.svg)
 
-~~~bash
-cd code
-python3 -B verify.py
-~~~
-
-两条路径使用相同的校验程序。程序核对 1,760 个文件的 SHA-256，从 1,539 份已保存回答重算 28 张表、2 份摘要，并运行 100 项测试。成功时可见 `OK` 和 `PASS`。这里验证的是保存记录能否重建结果。重新调用模型可能得到不同答案。
+例如，[现金门槛题的原答](v8/raw/panel/q/HC-west-compute-1.json)选中了正确路径，给出的两个数却是 98 和 84，均未达到 100。照它自己的数字应当判平。按本轮展示顺序复算，甲为 98.5，乙为 101.2，只有乙能跨过门槛。[核算记录](v8/results/decision_checks.csv) · [图表生成程序](tools/plot_v8.py)
 
 <details>
-<summary>查看单条回答、重建发布文件或检查下载完整性</summary>
+<summary>为什么要换条件、换顺序、换评审？</summary>
 
-在仓库根目录运行第一条命令，可查看基金案例中一条格式无效的原始回答、完整提示与解析结果。第二条按公开清单重新打包，请使用新的输出目录。
-
-~~~bash
-python3 -B v7/trace7.py q35 f190 --full
-python3 -B v7/bundle7.py --make ../finprof-v7-output
-~~~
-
-下载 [PDF](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0.pdf)、[研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0.zip)、[双人盲评空表](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0-blind.zip) 和 [SHA256SUMS.txt](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/SHA256SUMS.txt) 到同一目录后，可用 `shasum -a 256 -c SHA256SUMS.txt` 或 `sha256sum -c SHA256SUMS.txt` 检查三份文件。
+- **文字线索**　只看相邻字对，逐一留出题材，也能选对 29/30 道等长短评。固定两稿、改变读者已知信息后，这条规则完整通过 0/30。另设的门槛和成因题在切换条件时保持单字与相邻字对频数相同。[对照结果](v8/results/shortcuts.csv)
+- **顺序敏感**　增量核验的 60 个短评组合中，同序重问时没有变选。交换两个稿件的位置并还原身份后，有 49 个变选。同序重问可能命中缓存。[逐轮记录](v8/results/trials.csv)
+- **评审配置**　主评审为 Qwen3-8B 和 GLM-4-9B-0414。另用 Kimi Code k3.1-pro 参加预设子集。在同一批 10 道机构题的短评和整稿上，增量核验要求两序均选对且指出替换句，三种配置分别通过 0/20、2/20、18/20。运行平台、推理模式、输出限制均有差别。这些结果不能作为模型总排名。
 
 </details>
 
-## 基金案例 · 差一支，结论就变了
+## 离线复现
 
-[投中信息 2025 年第三季度统计，第 3 页](https://pdf.dfcfw.com/pdf/H3_AP202510291771476189_1.pdf#page=3)给出的新设基金支数从 1,254 增至 1,475。环比增幅为 221 ÷ 1,254 ≈ **17.62%**。三个写作模型都答对了这一问。
+只用 Python 标准库，已在 CPython 3.9 和 3.12 验证。无需密钥、联网或原始机构 PDF。
 
-实验另设一个假设，第三季度仍为 1,475 支。要使环比增幅严格超过 18%，第二季度必须**低于 1,250 支**。实验只把这个条件改成“至多 1,250 支”，保留原稿开头、引用和其他段落。
+**从仓库运行**
 
-为什么一支基金能改变判断？当第二季度正好是 1,250 支，增幅为 (1,475 − 1,250) ÷ 1,250 = 18%，恰好等于门槛。这个反例只检验稿件里的推论，原始资料的图文差异另行核对。
+```bash
+git clone https://github.com/Funnyyanng/FinProf-Bench-Public.git
+cd FinProf-Bench-Public
+python3 -B v8/verify8.py
+python3 -B v8/trace8.py panel q HC-west-compute-1 --full
+```
 
-| 自动评审配置 | 并读原序 | 换序后按稿件还原 | 分开评分，对照稿 / 改动稿 |
-| --- | --- | --- | --- |
-| DeepSeek | 对照 | 改动 | 100 / 100 |
-| Qwen3.5 | 无效 | 改动 | 96 / 96 |
-| Kimi | 对照 | 对照 | 100 / 96 |
+**从[研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0.zip)运行**　完整解压，保留 `FinProf-Bench-8.0.pdf` 和 `code/` 的相对位置。在解压目录执行以下命令。
 
-[完整条件与临界值](v7/results/conditions.csv) · [逐次回答](v7/results/trials.csv) · [独读评分](v7/results/comparisons.csv) · [对应理由](v7/results/reasons.csv)
+```bash
+cd code
+python3 -B verify.py
+```
 
-## 其他实验结果
+通过时末行含 `PASS  |  FinProf-Bench 8.0`。程序核对 6,754 项[文件指纹](v8/seal.json)，从 6,314 份已保存原答重建 55 张 CSV 和 2 份 JSON，再用[另一套实现](v8/crosscheck8.py)复算主要结果并运行 [166 项测试](v8/test8.py)。离线复现针对已保存的实验，重新请求远端模型可能得到不同结果。
 
-| 研究问题 | 本题集内的观察 | 复核材料 |
+## 评阅自己的研报
+
+**用浏览器评阅**　下载[研报评阅页](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-reader.html)，填入委托、已知材料和待评正文，标记关键原句。按机制、推理、证据、洞察、批判和决策逐项判断。页面根据[六维量表](v8/rubric8.py)生成描述分与五档结果。分数来自你的选择，页面在本机运行，导出文件包含原稿。
+
+**用代码核查**　在仓库根目录或研究包的 `code/` 中运行。以下命令依次重放原稿评阅、定位两稿差异、核对指定算式。
+
+```bash
+python3 -B v8/review8.py demo
+python3 -B v8/compare8.py v8/examples/paired.json
+python3 -B v8/diagnostics8.py v8/examples/paired.json
+```
+
+自动评阅可使用已保存的模型回答。另行开启在线采集会把相关材料发送至外部服务，操作前请阅读[输入规范与联网说明](v8/README.md)。独立评审可使用[双人盲评包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-blind.zip)，每人仅领取一套材料，各有 20 项核心任务和 97 项扩展任务。
+
+## 数据与研究范围
+
+[资料索引](v8/results/sources.csv)包含 101 份核对过的 PDF。50 项原稿委托中，30 项改编自机构材料，20 项为教学题。每题三份模型原稿，覆盖公司、行业、宏观、固收、市场策略、一级市场、基金、衍生品、量化及并购。机构研报全文未随附。
+
+| 实验 | 检查内容 | 记录 |
 | --- | --- | --- |
-| 正确的开头能说明什么 | 125/150 篇的主数值和判断均通过。还有稿件在正文误录收入或算错中间量 | [逐稿核查](v7/results/natural.csv) · [补查算式](v7/results/bridges.csv) |
-| 量表能否区分几篇都算对的报告 | 27 题的三篇原稿都通过了字段检查。两种同格式配置各评一次，54 组中有 46 组的三篇稿件九项分数完全相同。同分本身不能证明评审失误 | [分组](v7/results/source_groups.csv) |
-| 换序影响有多大 | 短文临界条件稳定选对 27/60。整批换序后选择变化 27/60，同序重测变化 4/60，配对差 38.3 个百分点 | [双序结果](v7/results/pairs.csv) |
-| 单篇得分能否反映错误 | 对照稿分数更高 29/60，同分 24/60，逆序 7/60。事后核读发现 19 条理由明确指出植入项，其中 9 条达到复核门槛 | [独读记录](v7/results/independent.csv) |
-| 换个用途会不会换稿 | 从追溯到处置，18/60 次在两个顺序下都按委托设计预期切换 | [用途实验](v7/results/goal.csv) |
-| 人工要复核多少篇 | 20 篇植入错误，另有 20 篇对照。任一评审标记局部或更严重缺陷时转交 19 篇。再核算指定条件，会补入漏掉的 9 篇 | [逐篇去重](v7/results/routing.csv) |
+| [A 原稿](v8/field.md) | 评分、引文和同题排序是否一致 | [定位](v8/results/location.csv) |
+| [B 等长换句](v8/contrast.md) | 只换一句后，能否稳定找到增量推论 | [主比较](v8/results/contrasts.csv) |
+| [C 证据切换](v8/transfer.md) | 缺少必要前提时能否改判 | [选择](v8/results/transfer.csv) |
+| [D 原句核查](v8/probe.md) | 相同数字是否代表同一财务关系 | [候选句](v8/results/claims.csv) |
+| [E 决策门槛](v8/panel.md) | 哪个数值变化足以改变决定 | [计算](v8/results/panel_votes.csv) |
+| [F 竞争解释](v8/audit.md) | 哪个信号能区分余下的解释 | [判断](v8/results/mechanism_votes.csv) |
+| [G 追加复验](v8/refine.md) | 拆开事实和立场后，在新增机构上能否改进 | [复验](v8/results/refine.csv) |
 
-区间估计按题重抽，每次保留同题的全部配置和轮次。核算器需要结构化公式，在 20 篇自然语言等义改写上均无法判定。尚未收到独立金融专家的评阅结果，目前只能验证指定的局部推论和评审行为，无法确定整篇研报的专业质量排名。
+**证据边界**　各组分阶段在本地冻结，未做第三方预注册。共 [6,364 个计划位置](v8/results/receipts.csv)，包括换序与重测。[50 项未返回](v8/results/transport_bounds.csv)保留在分母中。尚无独立金融专家的正式盲评回收，不能据局部受控题推断整篇报告的专家认可率。材料含刻意设置的错误和假设，仅供研究与教学。
 
-## 评测自己的研报
+## 引用及历史版本
 
-可以直接使用[现有题目](v6/results/tasks.csv)，也可以仿照[委托模板](v7/examples/custom.json)和[示例稿件](v7/examples/custom.txt)准备新材料。下面依次检查基金案例的指定条件、核对新题及稿件、为一位评阅者制作风控用途的空白评阅表。
+引用时请注明 [FinProf-Bench 8.0 · 中文金融研究报告评测基准](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v8.0.0) 和所用实验组。引用金融数据时请同时标明原始来源与页码。
 
-~~~bash
-python3 -B v7/score7.py YV1 v7/examples/YV1.txt --boundary
-python3 -B v7/score7.py v7/examples/custom.json v7/examples/custom.txt
-python3 -B v7/score7.py v7/examples/custom.json v7/examples/custom.txt --purpose 风控 --prepare r1 review-r1
-~~~
-
-量表包括范围、证据、方法、机制、风险、洞察、边界、表达和题材专属问题。另记用途适配和缺陷严重性。没有评阅时总分为空。复核、投委会、行业、风控、学术五种用途的操作方法见 [使用说明](v7/README.md)。
-
-固定题集另有[双人盲评包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v7.0.0/FinProf-Bench-7.0-blind.zip)和[制表与回收程序](v7/human7.py)。A、B 两套各含 35 项材料和一张空白回收表。组织者应分别分发，每人只看一套，独立完成前请勿查看答案和评测结果。公开版尚无独立专家回收数据。
-
-## 数据来源与适用范围
-
-[来源索引](v6/reports.json)收录 59 家机构的 100 份材料，其中 28 家机构的 30 份材料用于改编任务，另有 20 道教学委托。题材覆盖公司、行业、宏观、固定收益、市场策略、一级市场、基金、衍生品、量化策略和并购重组。完整机构 PDF 不在仓库中。
-
-- **研究设计**　[主试方案](v7/protocol.md)与[固定清单](v7/design.lock.json)在首次主试调用前于本地保存，未做第三方预注册。20 道新编短文题和 20 对由原稿改造的整稿分开统计。
-- **样本构成**　历史回答 586 份，主试 672 份，[标签复查](v7/probe.md) 240 份，[思考设置探索](v7/mode.md) 41 份。后两项在主试后设计。开关对照未收齐，另有两笔缺用量，不能据此推断开关的净效果或实际账单。
-- **结果边界**　[结果摘要](v7/results/summary.json)描述指定任务和评审配置。局部推论通过检查，仍需独立审核整篇报告的专业性。研究数据包含刻意植入的错误，不供投资决策使用。
-
-## 公开版内容
-
-| 路径 | 用途 |
-| --- | --- |
-| [v7/EVIDENCE.md](v7/EVIDENCE.md) | 按报告页码定位数据、算法与逐笔记录 |
-| [v7/data](v7/data) · [v7/raw](v7/raw) · [v7/results](v7/results) | 题目设置、主试原答与逐题结果 |
-| [v7/README.md](v7/README.md) · [v7/examples](v7/examples) | 新题输入规范、评分方法、评阅表和示例稿 |
-| [v6](v6) · [v5](v5) · [v4](v4) · [fpbench](fpbench) · [extensions](extensions) | 复算所需的历史材料与程序 |
-| [v7/release.json](v7/release.json) · [作图脚本](tools/plot_v7.py) | 研究文件校验清单与首页图表生成程序 |
-
-本次公开发布仅包含 7.0 研究快照及必要依赖。未附带原开发历史、个人署名、授课材料或评阅者提交记录。历史采集脚本用于核对实验过程，离线复算不会运行在线采集。请勿将密钥、私有稿件或已填写的评阅表上传到公开仓库。
-
-引用本版时请注明 **FinProf-Bench 7.0，中文金融研究报告评测基准**，并附上[固定版本链接](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v7.0.0)。涉及机构材料时请一并标明[原始来源及页码](v6/reports.json)。
+[7.0 项目介绍](README_7.0.md) · [7.0 固定版本](https://github.com/Funnyyanng/FinProf-Bench-Public/tree/v7.0.0) · [7.0 研究报告](output/pdf/FinProf-Bench_7.0_研究报告.pdf)

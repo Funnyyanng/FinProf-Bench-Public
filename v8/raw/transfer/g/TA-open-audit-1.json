@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未提供上期总数，无法判断件数方向变化\"}\n```",
+  "answer_sha": "1b3f818b569ba96bc1cd8a88735ec27204471e1688a895bfb0471bbdde2eb90e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:17+00:00",
+  "finish": "stop",
+  "hash": "c5e0100b895d6f0a1522551a40e3d89912fd898cda98a38562f870ab9086e62f",
+  "key": "TA-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:28:16+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 423,
+    "total_tokens": 455
+  }
+}

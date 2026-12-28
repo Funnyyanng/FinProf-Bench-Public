@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 2,\n  \"b\": 4,\n  \"c\": 5,\n  \"w\": \"稿件通过计算净现值并提出降本假设，展示了整合成本对交易判断的影响，具有明确的逻辑推导。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 1,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "e04019a7c26e9db0b4f1441e03b71b667fee690f72c849744a2f18932bea77fa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:06+00:00",
+  "finish": "stop",
+  "hash": "9ae375d8b7de0948b48007c609c2c1b38e4a3420e9797b783c391cf0870335c2",
+  "key": "ZA1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:01+00:00",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 999,
+    "total_tokens": 1117
+  }
+}

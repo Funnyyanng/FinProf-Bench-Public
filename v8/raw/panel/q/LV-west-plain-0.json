@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出调减额对本期资金的实质性影响，更贴近委托核心问题的判断依据。\"}",
+  "answer_sha": "add8f96fbec350b01a1966271430931b15524086abfa23453e2585223f20eede",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:29+00:00",
+  "finish": "stop",
+  "hash": "535023f125c7ac83ac64bbdc83ceae8d15b07b4e941b959a812b171e2a4a8baf",
+  "key": "LV-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:59:27+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 478,
+    "total_tokens": 511
+  }
+}

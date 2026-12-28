@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"成本上升和换手率下降对净超额的影响被量化，但未说明交易拥挤和回撤如何影响准入决策\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "c171a8226ae9481c64b4f90b5e49cae2be3530fc925db7e5b06b33580b83f2ee",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:54+00:00",
+  "finish": "stop",
+  "hash": "d3103a7363cc86e574afd5cad1b3c877c5fa7aacc0c54f109f3bf85a41c68d42",
+  "key": "PS1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:53+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 874,
+    "total_tokens": 955
+  }
+}

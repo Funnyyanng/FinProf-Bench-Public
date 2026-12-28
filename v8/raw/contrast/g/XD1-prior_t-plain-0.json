@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲能结合团队已有方案，更直接判断新增敞口是否突出。\"}\n```",
+  "answer_sha": "0dce569a2757df10969a02a9cca0bae970f42e84151a85b4900b71f7a831d8d3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:49+00:00",
+  "finish": "stop",
+  "hash": "cd4516088743ab915e23047f690896f6b26241e96a559dcd1ce7e64eda650dd7",
+  "key": "XD1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:46+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 514,
+    "total_tokens": 547
+  }
+}

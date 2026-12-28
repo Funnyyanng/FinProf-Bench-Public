@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙直接核对开平标记与持仓，更贴合委托要求，甲仅用比率推断缺乏实证依据。\"}",
+  "answer_sha": "bd0bc70b9433ff53a0f2e65e11d1405df6ee3c7e85399a7810b4fa62542c8f3a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:58+00:00",
+  "finish": "stop",
+  "hash": "612616d1a243a4147f84f9088672952bc2997b102f95522802b17affc0fc1e82",
+  "key": "XD1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:56+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 560,
+    "total_tokens": 599
+  }
+}

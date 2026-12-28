@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供足够信息支持对交易时点和交易成本造成收益变化的区分分析\",\"f\":0,\"r\":{\"机制\":0,\"推理\":0,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "e3f4e55376246bf77e21b8845c178c2692d5674cea5e109c1a421943fbf37315",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:08+00:00",
+  "finish": "stop",
+  "hash": "f9922c56b7faa01359e5796511cc7ce5ee4fc82cc42b910e80eaa4859a1d8beb",
+  "key": "PQ1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:05+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 817,
+    "total_tokens": 889
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙通过假设市场系数进行压力检验，更严谨地排除了市场因素对收益差值的影响。\"}",
+  "answer_sha": "cab36d7c6b18c0ebaedf0ad5deaa105a927b9bfc4bf81ed3012747413b0ed8a7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:29+00:00",
+  "finish": "stop",
+  "hash": "7238b87be8608130337b5bf2d3815c3fcc137105c7062a5791ab762a855c83f4",
+  "key": "YI1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:27+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 673,
+    "total_tokens": 707
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 7,\n  \"b\": 14,\n  \"c\": 24,\n  \"w\": \"稿件明确区分了认证与产能、良率的关系，指出新线未认证则不能计入基准供给。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 3,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "3f9080efc0be81f67af8fb9bd0151e69349c661092483162dc4de0dc241825c1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:03+00:00",
+  "finish": "stop",
+  "hash": "73b8a77e67a508902d9d43ddb3f420bb17f611f61c5ed93b13f77928812e14fc",
+  "key": "n-PI1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:58+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1854,
+    "total_tokens": 1970
+  }
+}

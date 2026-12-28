@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙提出重估对冲比率的新机制，甲未提及\"}\n```",
+  "answer_sha": "6239f59db479e93c6822a09bdea28f076b39167b614c178b7253964464ff7c0f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:26+00:00",
+  "finish": "stop",
+  "hash": "beefbffc04b69477bab2c4f1b9e9eda78830500233f2e366c97ec5cec3d29864",
+  "key": "ZD1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:25+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 670,
+    "total_tokens": 700
+  }
+}

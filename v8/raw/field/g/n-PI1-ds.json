@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":19,\"c\":40,\"w\":\"新线未完成客户耐久认证，不能纳入基准可售供给，判断A具有充分依据\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "e1ad00dcd5652f94b5b5e7ac1f9fe072aeb1b44ec0d17f6191dc940c32a9083b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:33+00:00",
+  "finish": "stop",
+  "hash": "6a9b2ec54c4aa0505ca08465891c334966c46e29bd54f4955a2cb40ae2309066",
+  "key": "n-PI1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:31+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 2155,
+    "total_tokens": 2231
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的22基点成本计算出的净超额（0.74%）高于乙的（0.54%），对降低成本的要求更宽松。\"}\n```",
+  "answer_sha": "301def9b3c882d0254c35190e5a7f3920432bf65f15660faddf60311d44d6492",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:18+00:00",
+  "finish": "stop",
+  "hash": "05b3132ebbde97746a441157fb82d0a7ce107f75f20a1ff7b632cd39e6b60084",
+  "key": "ZS1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:17+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 673,
+    "total_tokens": 721
+  }
+}

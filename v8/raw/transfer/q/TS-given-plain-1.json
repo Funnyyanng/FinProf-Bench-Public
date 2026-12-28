@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出直接相减高估收益，更符合跨币种回报计算的严谨性。\"}",
+  "answer_sha": "9aaf5ed5c1badd26c31b6991ccac204299639d69da1e4abb33890c3040ee8d24",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:05+00:00",
+  "finish": "stop",
+  "hash": "a7c5df2727129d90aff09fb563507c91dc96e1e8ba8eace2a978d16d2886ec46",
+  "key": "TS-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:58:03+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 508,
+    "total_tokens": 540
+  }
+}

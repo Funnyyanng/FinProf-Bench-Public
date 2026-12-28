@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"资料未提供足够信息以支持关于终端需求增长的结论，特别是关于账期和验收的具体影响。\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "dbbea8c9bed3b35bbb55e6b1eaba459042d89d65110ccc6664f8f39da6ea83cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:41+00:00",
+  "finish": "stop",
+  "hash": "8cb425afacf44e67c5ff7befb2116cac5b275219b93c788732cc603b1630d26c",
+  "key": "PC1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:38+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 830,
+    "total_tokens": 907
+  }
+}

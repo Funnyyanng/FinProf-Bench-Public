@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指出食品价格低于原估会拉低整体预测，直接改变结论；乙仅调整出行价格，未明确是否改变结论。\"}\n```",
+  "answer_sha": "ad29daf4784ede85773358b177dc1a2ab5917e37e89104fe909fd20b275f8367",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:51+00:00",
+  "finish": "stop",
+  "hash": "461c959381eaaac7371f1e5dd16b92af2a2dfd089aa8c56b094a02d03f095107",
+  "key": "LM-equal-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:29:50+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 444,
+    "total_tokens": 490
+  }
+}

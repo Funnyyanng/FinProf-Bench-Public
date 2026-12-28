@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙提出市场系数假设并进行风险调整，更深入检验相对收益是否源于选股，而甲未涉及风险调整机制。\"}",
+  "answer_sha": "b135dc2549639ff25f49dec3774b989b5755f3dc9d50596111d15956252ff257",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:24+00:00",
+  "finish": "stop",
+  "hash": "4a62d74833a8b356a3557fe13d5b1153bca348ef02f961f90f197ca6e009994c",
+  "key": "YI1-whole-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:22+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 3103,
+    "total_tokens": 3143
+  }
+}

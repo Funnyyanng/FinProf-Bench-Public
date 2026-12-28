@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲按上界扣除0.72个百分点后净超额为0.78，结论翻转；乙仅扣0.20，余1.30仍达标。\"}\n",
+  "answer_sha": "da19312667cc2f79f18c2eb5f20da49f704b197000e0e0070179935de4e5107c",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:14+00:00",
+  "finish": "completed",
+  "hash": "c467862ba43311c2e8bd0e8c4f8223ca63a57aa0d733f1b7649e093b442217de",
+  "key": "HQ-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:07+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"第4句通过具体情景检验了缓冲机制，第3句点明了解封和提款的时间依赖性，第2句明确了资金来源与需求的缺口。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "411f99e8ef70758cd89824dcbbc53ed0f9c62e5bbc155a7c1e663e8da886f55c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:54+00:00",
+  "finish": "stop",
+  "hash": "57d829a550e92cdb75a77daaa6c185acfcba15b0e115bef4e61e3dff70986c1b",
+  "key": "ZF1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:52+00:00",
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 953,
+    "total_tokens": 1043
+  }
+}

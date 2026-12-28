@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲明确指出修订不直接导致降息，符合委托要求；乙未紧扣修订对观察名单的影响，分析偏离核心。\"}",
+  "answer_sha": "79f8717963ae9c4313dd7f21996681d3ea5ae60c26c9fa9075a647d1bffed584",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:21+00:00",
+  "finish": "stop",
+  "hash": "d87a2ddbc4f923575781360de5bbab66bbb678eb1da4f144d8d849a74be65a19",
+  "key": "PM1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:19+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 642,
+    "total_tokens": 681
+  }
+}

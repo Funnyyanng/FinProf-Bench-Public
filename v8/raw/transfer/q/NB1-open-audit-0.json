@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出利率变动落地时间影响收入，乙仅计算数量差异，未触及核心机制与条件推导\"}",
+  "answer_sha": "975c10b5dd450362836386d282206d3fedb96dba27fbffb86e5177b034de34c2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:18+00:00",
+  "finish": "stop",
+  "hash": "326485708e0ecee5f6096d1dfc68eff2715cf1052f1997c2ab3f4a2eb7307630",
+  "key": "NB1-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:28:17+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 442,
+    "total_tokens": 477
+  }
+}

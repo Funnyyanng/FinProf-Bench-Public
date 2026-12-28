@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿明确指出重复计量会掩盖成本，乙稿未分析此核心错误。\"}\n```",
+  "answer_sha": "6c400382f640cd588883b5f4289be5cf2952bd4585a95a1ac567d50ac18a7def",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:58+00:00",
+  "finish": "stop",
+  "hash": "8da54713ef63c33868d27cf88d5246d4c7296c4c950f85d3154b6268c7725f44",
+  "key": "ZA1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:57+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 564,
+    "total_tokens": 599
+  }
+}

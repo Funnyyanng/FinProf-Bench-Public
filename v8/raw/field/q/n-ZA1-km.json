@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":10,\"c\":18,\"w\":\"稿件通过明确区分新增权益与原持股，正确计算NPV并指出关键假设，逻辑清晰。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "48ee009e9f44b5bb0583cfbd8377a76410e7e329f6e8b5300cee0b9fc135bb41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:58+00:00",
+  "finish": "stop",
+  "hash": "fd9b2a9900c2c7b93253b514b8f5810939a1db9554cb36cc255722fbe0405889",
+  "key": "n-ZA1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:54+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1888,
+    "total_tokens": 1962
+  }
+}

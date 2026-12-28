@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出用指数法消除基期影响，更科学判断规模变化\"}\n```",
+  "answer_sha": "243e9512bee391101f2d6d367d38722e7e75e699435bce6ee27cebde83e7fd3d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:34+00:00",
+  "finish": "stop",
+  "hash": "3031f4c3cb2d539d85982dafa2f8715033c6e63870d515abafe69f2c2196c3df",
+  "key": "XF2-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:31+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 642,
+    "total_tokens": 674
+  }
+}

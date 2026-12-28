@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":23,\"c\":32,\"w\":\"复算得1.03个百分点，B无误，并提出成分分布等区分检验；但简单差额不等于alpha，权重口径无资料支撑，情景二“拖累/抗跌”自相矛盾。\",\"f\":1,\"r\":{\"机制\":4,\"推理\":3,\"证据\":2,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "db56cb7ff9d0159bc93519af6ddabad952c147229761827a5cefcaaedb65a8d5",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:26:57+00:00",
+  "finish": "completed",
+  "hash": "5dd312f080e378b731f3fbac84634bda3a0bb1d157b3bcebd54a3cf618fae5ce",
+  "key": "n-YI1-ds",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:25:17+00:00",
+  "usage": {}
+}

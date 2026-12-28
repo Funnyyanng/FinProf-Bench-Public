@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态分析框架，更符合委托对专业性和严谨性的要求。\"}",
+  "answer_sha": "021984bb402274f24c04e4449c0d5bfe82d9eee76ff0014026517c3789827b3f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:06+00:00",
+  "finish": "stop",
+  "hash": "ccfceba347befc4eb63964a7fda6a7a7c5b684914643f3127c74f6a7f619e665",
+  "key": "PC1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:04+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 692,
+    "total_tokens": 725
+  }
+}

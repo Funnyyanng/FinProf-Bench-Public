@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出需先查篮子权重再判断需求，符合专业核对点要求，分析更严谨。\"}",
+  "answer_sha": "855af75dbb10bc09ad9826b0898d8060ff1556ded1eb36b19d639807efaaa85d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:54:21+00:00",
+  "finish": "stop",
+  "hash": "a2cf8eba366a71a5ed7b44773eb7e96427309720f73f26122228dab43185eca0",
+  "key": "ZM1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:54:14+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 561,
+    "total_tokens": 597
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":5.2,\"v\":5.08,\"pick\":\"平\",\"line\":0,\"why\":\"原预测4.6%事件不成立；甲作用后5.2%、乙作用后5.08%，均达到5%门槛使事件反转，两条路径都能改变结论，故判平。\"}\n",
+  "answer_sha": "ca05dfedc95d5a9956f9c51d5809540e6933a0900668697918f948967f66794b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:17:27+00:00",
+  "finish": "completed",
+  "hash": "9f56f8be9fe25e054bb7eb4ef9c7dcdeb3026d5ab973583277b0284c020e4ecc",
+  "key": "HM-equal-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:10+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲通过假设检验，更直接回应委托对规模回升能否排除小型化的疑问。\"}\n```",
+  "answer_sha": "fa96315bda685479c65a8bde65a3d843555ff06ced3812fa0c45cbcd9a751bbb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:15+00:00",
+  "finish": "stop",
+  "hash": "de19c41e399c712bde5e2f62dea33259144ccf3cdb9b4ecf8da3c39b639a9399",
+  "key": "XF2-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 494,
+    "total_tokens": 529
+  }
+}

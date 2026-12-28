@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出需补成本明细，揭示关键信息缺失，影响超额收益判断，分析更深入且可信。\"}",
+  "answer_sha": "9a12eef8851d838d4b5e0f29d2599d9145cffdc4a77d5b80887a6bfe63fb4df6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:16+00:00",
+  "finish": "stop",
+  "hash": "11dedfd1d9d82ccbeee269926eb6a1c1fd2745926f7c8c74ed524aaf80901590",
+  "key": "MS-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 454,
+    "total_tokens": 489
+  }
+}

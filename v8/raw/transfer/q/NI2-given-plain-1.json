@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分首保批次与其它批次，避免混淆，分析更严谨可信。\"}",
+  "answer_sha": "a3ed53eb0a42d775a89568cbc21807a2190311ddcd372d49c9d5ce07da3f3d05",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:56+00:00",
+  "finish": "stop",
+  "hash": "cf9e9d408c73d7a2142e4af90723abb754287179b857b6f1cff45d2c3bee214a",
+  "key": "NI2-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:57:55+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 464,
+    "total_tokens": 494
+  }
+}

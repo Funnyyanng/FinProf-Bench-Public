@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙〔4〕的条件压力检验复算正确：平均实缴降20%时总实缴约降5.90%，可与支数增长反向；甲〔4〕仅重复环比。\"}\n",
+  "answer_sha": "0d42c014dcc357626376e129baddef0d1e477e9b4d6f6f44096885c752b92abc",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:28+00:00",
+  "finish": "completed",
+  "hash": "357fa12af656c01a16fb82c56ac99c4aba8e504d073d7a7a330b4f139a6b606a",
+  "key": "YV1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:20+00:00",
+  "usage": {}
+}

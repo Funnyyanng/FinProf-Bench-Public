@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"计算准确，但未说明缺款5万元的后果及应对，也未分析基差变化对套保效果的影响。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":1}}\n```",
+  "answer_sha": "480180f6db00ee2ed8564f73dac2a83582e5480b522e161a397f08f3ed17252b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:47+00:00",
+  "finish": "stop",
+  "hash": "5fa9b11729929d0f72c024559dceaaa827876b5c589495210007b0bc173df0f9",
+  "key": "PD1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:46+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 847,
+    "total_tokens": 926
+  }
+}

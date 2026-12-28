@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径实质相同，均涉及信号权重与收益变化对净收益的影响，无实质性差异。\"}",
+  "answer_sha": "0af033d83df68acf31c4f6a516653d80977b1811b0dc66e0c69fad1e60c7528b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:28+00:00",
+  "finish": "stop",
+  "hash": "1d19f87493a424d8bb3ac591cf1901bef089977a293b23dd0f1d553dbecb8ba9",
+  "key": "LQ-equal-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:41:26+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 484,
+    "total_tokens": 519
+  }
+}

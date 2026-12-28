@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验在解释1出现信号，解释2不出现信号，解释3不出现信号，能区分解释1和解释2。\"}\n```",
+  "answer_sha": "a817756d2b982b3c1a7fab253d222d40a9c1db935b57fae80da85fe7accf6bc1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:22+00:00",
+  "finish": "stop",
+  "hash": "bb7e7ef9913ebc7ae8103d27354d9e0f978166cbd1a1c59c46729ec0e61b0dd4",
+  "key": "WV-both-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:41:20+00:00",
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 545,
+    "total_tokens": 603
+  }
+}

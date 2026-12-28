@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出认购调减额的八成影响本期资金，能直接改变结论，而甲仅说明调整时间，不直接影响储备是否达标。\"}",
+  "answer_sha": "9d17d5e24670722d8b6a8e50390415429951bc72f4b11e7dfc52aaa2c574df03",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:30+00:00",
+  "finish": "stop",
+  "hash": "80ffbf31e44476e4586826935356ecbea4f8e55b2d959709a7edccafc847bf7f",
+  "key": "LV-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:45:28+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 481,
+    "total_tokens": 524
+  }
+}

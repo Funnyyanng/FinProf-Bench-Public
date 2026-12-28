@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲提出重估对冲比率，更深入分析基差风险\"}",
+  "answer_sha": "73a5078f76ca17f444593326711579733c971a6c556346763830e03b0129f683",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:35+00:00",
+  "finish": "stop",
+  "hash": "d9a31b283e58f4a9fec63b7b0238a8943bf08a5f24b738eac1da94118c2365f1",
+  "key": "ZD1-identical-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:34+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 700,
+    "total_tokens": 727
+  }
+}

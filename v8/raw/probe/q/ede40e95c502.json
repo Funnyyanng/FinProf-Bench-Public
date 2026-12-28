@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[40,41,43,44],\"why\":\"原文明确写出十一月可比的供给指数为50.17%，并用于计算月度环比变化\"}",
+  "answer_sha": "5d15cf08766f226d0e771d689cc13055f84ce1cb4056b8a835846fe7ef7c7897",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:20+00:00",
+  "finish": "stop",
+  "hash": "59ab30af2a59d3601bf241bdd4b9cb9db7705a21b20b80a764c23f2520c00ef5",
+  "key": "ede40e95c502",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:02:18+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 845,
+    "total_tokens": 887
+  }
+}

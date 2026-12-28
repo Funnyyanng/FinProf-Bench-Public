@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出订阅收入下滑但总收入增长，说明授权收入提升抵消了订阅下降，甲稿未明确此逻辑，分析不够完整。\"}",
+  "answer_sha": "31b58196d35e00dd632218584566188d04d68237ef43668cb76fedd6266b4cbb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:32+00:00",
+  "finish": "stop",
+  "hash": "fc35baad7d2b507798913aaa8a52e091a31421acc128f361d8b459e69e3049fd",
+  "key": "ZC1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:30+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 700,
+    "total_tokens": 743
+  }
+}

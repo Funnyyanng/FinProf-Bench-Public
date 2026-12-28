@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":4,\"a\":5,\"b\":25,\"c\":26,\"w\":\"计算逻辑清晰，但未说明超额收益是否为算术差或几何差，存在方法论模糊\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "e5dafaa7aae7534107ea12d868cacaf3364501c83a20f9148d49ae13424c51b1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:11+00:00",
+  "finish": "stop",
+  "hash": "70e25d327c3312fd7bfa9b29832692db8e66fe4b3bcfc847f61b4f2c36da6b97",
+  "key": "n-YI1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:08+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1881,
+    "total_tokens": 1955
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":700,\"v\":800,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径触发剩余缓冲低于0，改变结论；甲路径未达门槛。\"}",
+  "answer_sha": "c6bd39d11df42f086a7beb39699ed3d773ab6ff3907d6d918cb860ab8ee8e1fd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:51+00:00",
+  "finish": "stop",
+  "hash": "36dba9751b5e2cc1a7a96f1fbace49343c3bb4cdc592bdea3b8552e80e1cd807",
+  "key": "HD-east-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:48+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 478,
+    "total_tokens": 519
+  }
+}

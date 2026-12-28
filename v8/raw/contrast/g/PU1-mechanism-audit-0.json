@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出风格暴露低估时主动选股收益会消失，改变行动检验条件。\"}",
+  "answer_sha": "1a7f1750a2021fac37091be664e03ced9fa9abccd43e42a2088bfa117c66710f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:55+00:00",
+  "finish": "stop",
+  "hash": "c5b5854e6c94576aea2b24593384e92f138c38e174021bbfcafd42fcc68fa18a",
+  "key": "PU1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:54+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 628,
+    "total_tokens": 659
+  }
+}

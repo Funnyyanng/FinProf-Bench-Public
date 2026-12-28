@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿补充了授权文件依据，明确否决达标结论，增强了结论的可信度与合规性。\"}",
+  "answer_sha": "4406716bbe00435231e0c91c9b3212b14b76fba38ccd3e548608405f4ca8c682",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:41+00:00",
+  "finish": "stop",
+  "hash": "54bf1ab51efe02b5454ef05ac2c35b2e691b5ac32c05bdd8dcd7f1efaa9108a4",
+  "key": "YS1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:39:40+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 662,
+    "total_tokens": 697
+  }
+}

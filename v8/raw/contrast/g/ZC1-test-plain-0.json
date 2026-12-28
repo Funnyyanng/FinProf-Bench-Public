@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲稿更侧重收入结构分析，乙稿提出具体合同复核建议但未展开\"}",
+  "answer_sha": "65034d758f9ceb8b8627fb9d64cb83c0f86772b0028ced69bb2c49b7bd2a973f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:50+00:00",
+  "finish": "stop",
+  "hash": "617510773893f67c8101ed6d8449c466bb85a85300cef4af5e7005c5444615b5",
+  "key": "ZC1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:49+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 621,
+    "total_tokens": 652
+  }
+}

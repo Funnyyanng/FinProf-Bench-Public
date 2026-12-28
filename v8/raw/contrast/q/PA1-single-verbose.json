@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"第2句明确基准估值计算逻辑，支持结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "8412d5c8ea544f0384956a3fc4423aa945e644b7bc1ce40bde00e7f1fa4238b7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:46+00:00",
+  "finish": "stop",
+  "hash": "2fe3622dcfb015f4d3b9a595d861824039d7d595204f767c1d987cea77421ec3",
+  "key": "PA1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:43+00:00",
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 942,
+    "total_tokens": 1003
+  }
+}

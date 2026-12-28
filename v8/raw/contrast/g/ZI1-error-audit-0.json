@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的8.16万吨计算更符合75%稼动率条件\"}\n```",
+  "answer_sha": "20af40e036d7e39e5ee8a65f0b764b0d3e1d23f2b8d764601b1f7a1545f8f849",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:05+00:00",
+  "finish": "stop",
+  "hash": "cd9281fab4d805c3468895c741f334201c6f2117c5a4849e9143ed9a2d2a3339",
+  "key": "ZI1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:04+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 680,
+    "total_tokens": 712
+  }
+}

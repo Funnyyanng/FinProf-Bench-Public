@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"服务收入下调时成本可冲回，能改变利润结论\"}\n```",
+  "answer_sha": "91774180903a6d7817ee03b84de5bd3a083ab53b8bcc36b15dc033208ba7ef77",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "8bc7d7991647e218e0928f3b31a1c33820835d3ac824349a843362d34b3ed471",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:02+00:00",
+  "finish": "stop",
+  "hash": "af313d50fa860575b5efc33f145806be76e38a338ef03f1f9afca2cc5da9055d",
+  "key": "LC-equal-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:12:01+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 449,
+    "total_tokens": 479
+  }
+}

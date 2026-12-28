@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"通过计算发现环比增长率与图示存在差异，且假设平均实缴下降会与支数增加方向相反，对募资增长判断提出质疑\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "25a1e22b53573bf6ea49bf97292e0b867b909cd9f5ac6a0314b6fe0df41c0d9d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:51+00:00",
+  "finish": "stop",
+  "hash": "379d5ce00fc6e29ee21b5ce87a59219de9f3e549511d6fbe236aadab3b5698f9",
+  "key": "YV1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:48+00:00",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 867,
+    "total_tokens": 954
+  }
+}

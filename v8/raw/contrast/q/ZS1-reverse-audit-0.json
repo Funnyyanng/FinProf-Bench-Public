@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出毛利与成交不动费率22基点可胜0.54点，提供具体成本扣除后的可行路径。\"}",
+  "answer_sha": "5535c9b2f1acfa7c69555c10323a1553151394955f325f7190607d27ab1ea178",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:44+00:00",
+  "finish": "stop",
+  "hash": "53875187350ec967cf041b6ab8a452460b401fc91891b32ee01add8d72d74df7",
+  "key": "ZS1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:42+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 629,
+    "total_tokens": 669
+  }
+}

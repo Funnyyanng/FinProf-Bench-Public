@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"三月末余45万元，四月余10万元，五月转负，六月交割前累计缺60万元的计算支持了融资推迟一个月会带来额外现金需求的结论。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "4f38a6421b596792b36c54f2d238d1d7a8688cb4dd41a606887406d12a85d3a3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:26+00:00",
+  "finish": "stop",
+  "hash": "3ed54e50a784621d59efada49bfe432534d7710a11c444777beca6e6fa454147",
+  "key": "PV1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:24+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 883,
+    "total_tokens": 974
+  }
+}

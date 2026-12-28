@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提供具体数值和机制分析，说明误用单季数据对半年数的影响，甲仅描述流程未给出实质新分析。\"}",
+  "answer_sha": "ac51bb696780ceb54ab350406db53c55cdd8fe013a5cffd4d52e04fba3fa6c2c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:53+00:00",
+  "finish": "stop",
+  "hash": "244a45f6a0e6b848970ea426b39c07a7a148e39afa126669e5681d0d1cad0087",
+  "key": "YC1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:51+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 552,
+    "total_tokens": 593
+  }
+}

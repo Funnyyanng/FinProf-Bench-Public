@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算推导出净赎回额，并利用假设情景检验规模信号依赖性，但未提供具体证据支持分红和持有人行为分析\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "c8ed7adc9aceb8a0e309d3d72474cdd6f74e7395402931adceb93f2858840d1f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:02+00:00",
+  "finish": "stop",
+  "hash": "e032a0b920b063e102485ba9b53f2523e4a416e33d45975d8a785d78c33993e4",
+  "key": "ZU1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:58+00:00",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 868,
+    "total_tokens": 955
+  }
+}

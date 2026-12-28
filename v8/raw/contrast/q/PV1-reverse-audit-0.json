@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出七月需桥资95万，为新增检验条件，揭示潜在支付风险，甲未涉及\"}",
+  "answer_sha": "9a1bc541909d785405669ceb4fe02f3efd18dc6e5d6d75888966ca19ed2b4462",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:41+00:00",
+  "finish": "stop",
+  "hash": "cf23adfd81375439951ed9b860ade85dc9690c9d0f5d5a1b610f8ea6ddf38aa4",
+  "key": "PV1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:39+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 636,
+    "total_tokens": 671
+  }
+}

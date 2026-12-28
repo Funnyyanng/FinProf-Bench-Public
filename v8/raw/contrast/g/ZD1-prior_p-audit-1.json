@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出动态调整对冲比率，乙仅说明更高套保量可能盈利，甲更深入。\"}\n```",
+  "answer_sha": "519de688fa1e2b3c1f4a6a6705f4425edd234ccb697c3da639974ebab610b0cf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:41+00:00",
+  "finish": "stop",
+  "hash": "1f41ae3fcf7be6f61507b5dcbdcafc40bbfb1930f40a10953725292a0e9388e6",
+  "key": "ZD1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:40+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 542,
+    "total_tokens": 581
+  }
+}

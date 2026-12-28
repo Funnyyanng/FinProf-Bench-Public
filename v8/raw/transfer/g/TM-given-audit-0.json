@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿指出末季权重不足5%无法达线，乙稿未明确权重条件推导\"}\n```",
+  "answer_sha": "bc6cd118d415887e6f77aa4dc82ae345cafe8bde9eb5ec491e85a8dce9f26250",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:18+00:00",
+  "finish": "stop",
+  "hash": "28969624279743ac5d75effe8ecbfb120175035ff44e5218f77721cd40316b18",
+  "key": "TM-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:06:17+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 440,
+    "total_tokens": 477
+  }
+}

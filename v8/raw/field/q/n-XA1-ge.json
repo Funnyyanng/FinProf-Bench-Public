@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 18,\n  \"c\": 23,\n  \"w\": \"稿件通过多层股权连乘计算穿透比例，明确区分了经济权益与控制权概念，逻辑清晰。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 4,\n    \"推理\": 3,\n    \"证据\": 3,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "cff1754d9f23b0cb40aff344c1dbacc7fb32a144d69e022adf9d40e6b07623da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:07+00:00",
+  "finish": "stop",
+  "hash": "14a091b15aeddd59d8e31e8737bcee16a31639142a9cf9d06e834bdfd022a699",
+  "key": "n-XA1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:02+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1840,
+    "total_tokens": 1957
+  }
+}

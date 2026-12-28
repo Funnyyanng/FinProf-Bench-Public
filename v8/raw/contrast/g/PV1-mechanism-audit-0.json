@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出意向融资的不可靠性，乙未强调此核心风险\"}\n```",
+  "answer_sha": "87ea29f7585cb754d5b8810ac5e3c7949410f05f815b845691d07ccb7131897e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:35+00:00",
+  "finish": "stop",
+  "hash": "d7dd82262d602f732d87e659023d8fe5130fb56df59fd6ee89876fd0f5fe7e3b",
+  "key": "PV1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:34+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 628,
+    "total_tokens": 660
+  }
+}

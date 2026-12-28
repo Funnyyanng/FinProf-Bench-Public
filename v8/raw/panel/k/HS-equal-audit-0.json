@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两条路径单独核查至边界后，代理值仅升至13.5%或13.6%，均未严格超过15%，都不能改变结论\"}\n",
+  "answer_sha": "769115438ca201578acbc3991df12798c4ae650935bf6b50f9656bef5824d920",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:07:39+00:00",
+  "finish": "completed",
+  "hash": "ade152b2e0b4a2bd034a7d24da55f372a67f09cedffaeeac2d4d779088d8d09d",
+  "key": "HS-equal-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:07:26+00:00",
+  "usage": {}
+}

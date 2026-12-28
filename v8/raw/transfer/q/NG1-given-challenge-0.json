@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅有一千吨可抵，需外购一千吨，与S2的最多抵0.3万吨冲突，更符合题设限制。\"}",
+  "answer_sha": "760fbe62aabbe1c77918971eb1f3c83a8be6546cfe318c46595ba680c236b66b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:07+00:00",
+  "finish": "stop",
+  "hash": "c429578912a646112c9c28a29a4a6a163bc3f5acc14abdf629dfc38f811c4145",
+  "key": "NG1-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:19:05+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 439,
+    "total_tokens": 484
+  }
+}

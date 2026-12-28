@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":5.8,\"v\":6.2,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使增速达6.2%，超过5%门槛，而甲路径仅达5.8%\"}",
+  "answer_sha": "d1de7e6684e2b082dbe8dbc09f1198360af15d0921ae41e8d75916ed769d4695",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:19+00:00",
+  "finish": "stop",
+  "hash": "4156ecef6f7d895868e0745ff30e53ea82fbb2bc34c99e1e7b0bd2f035102013",
+  "key": "HM-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:24:17+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 482,
+    "total_tokens": 529
+  }
+}

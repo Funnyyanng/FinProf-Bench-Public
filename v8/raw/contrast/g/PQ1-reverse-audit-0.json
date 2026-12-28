@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙稿未分析信号获取滞后对样本外净优势的影响\"}\n```",
+  "answer_sha": "d17ecdada69391424916a9eabb1274f66c2c1a143dcff72ec0aa64b2c57f1e8c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:58+00:00",
+  "finish": "stop",
+  "hash": "564ee56645338066515814490f554770075c6ef0ebfee30cfd69d0d61eb84d9a",
+  "key": "PQ1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:57+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 599,
+    "total_tokens": 629
+  }
+}

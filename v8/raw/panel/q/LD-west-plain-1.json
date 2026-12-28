@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头覆盖量与期价跌幅对盈利的影响，更贴近题设中保护余额非负的核查要求。\"}",
+  "answer_sha": "5ac423f19bffde0c1df6e7787e1eb865df405d9aaa5ac0c28d2cd397c299aad1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:32+00:00",
+  "finish": "stop",
+  "hash": "8b3e97f3fa615eb3b3c6f4d26fe120439a2da5b28adb0d9387ba632836f9afd4",
+  "key": "LD-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:03:29+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 500,
+    "total_tokens": 540
+  }
+}

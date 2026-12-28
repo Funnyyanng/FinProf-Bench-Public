@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更强调基差变动对套保效果的影响。\"}\n```",
+  "answer_sha": "7e76a3b6dd4e53b42aeff10f9f479d418aa7124063b1ef09959a57823004e420",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:24+00:00",
+  "finish": "stop",
+  "hash": "6448ca9946abaeea3a6b5149bed89797b7f0bd429a53b30bf51ea36687e2af2a",
+  "key": "ZD1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:22+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 695,
+    "total_tokens": 724
+  }
+}

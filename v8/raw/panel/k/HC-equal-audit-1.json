@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"质保金与回款分别最多增加现金2万、3.2万，均能使98万达到门槛，故两条路径都有决定作用。\"}\n",
+  "answer_sha": "00e92b0d68e396cf687d063565c80a22b477c90a847378400cfbe56d9a88f93f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:08:51+00:00",
+  "finish": "completed",
+  "hash": "fe095b299b6c0c4c5ed8f10cbad2d30959936c10e00a25cff4f8ff184af16aeb",
+  "key": "HC-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:08:41+00:00",
+  "usage": {}
+}

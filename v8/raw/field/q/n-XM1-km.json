@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":10,\"b\":14,\"c\":29,\"w\":\"稿件通过假设情景说明周度与月度变动方向可并存，但未明确指出具体证据支持该结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}",
+  "answer_sha": "76c2bbbd8f1134d86e514ffa01c72625744e52ea8e98a17a03bbd707258ac22d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:48+00:00",
+  "finish": "stop",
+  "hash": "92ff545207dea3146863e7c979fa25687d42b700ca479ac520114de4541c71ef",
+  "key": "n-XM1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:44+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1881,
+    "total_tokens": 1959
+  }
+}

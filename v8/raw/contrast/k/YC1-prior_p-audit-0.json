@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复已知的0.83%偏差与差额高估；乙补充同名行仍不符时先查追溯重列、再决定是否修正估计的条件化核证步骤。\"}\n",
+  "answer_sha": "1680e72766e4ef9c8393a5b92db8c07f2891c5bc396a4072e5a7e95fda58fed6",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:32+00:00",
+  "finish": "completed",
+  "hash": "a91d0481fccd1dbb303092a1e5a1227791ee5076e3925c765547ac636633f521",
+  "key": "YC1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:19+00:00",
+  "usage": {}
+}

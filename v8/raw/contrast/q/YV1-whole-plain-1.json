@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":38,\"why\":\"乙稿明确指出正文与图示的环比数值不一致，且提出笔误假设，甲稿未明确指出此矛盾点。\"}",
+  "answer_sha": "4a96bdcc9df22d08b927b7802f77ccb3fda295add9143eeaeb40a308fadf6ed0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:49+00:00",
+  "finish": "stop",
+  "hash": "d1028939d5e906cad48041ced811976f4c24532e2abf08d68776e49f0e6ae218",
+  "key": "YV1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:46+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 3263,
+    "total_tokens": 3305
+  }
+}

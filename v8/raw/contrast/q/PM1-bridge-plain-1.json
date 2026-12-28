@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出单改八月不触发观察，更准确反映修订对政策含义的影响，甲误判均值变化。\"}",
+  "answer_sha": "2e3168aff2d622e9cd691026d16e2613755397e280d80610fb736f3ef7a3d14a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:22+00:00",
+  "finish": "stop",
+  "hash": "b21eb565e68eeb7b92c9bc6834d6e20f8702445a1688d2e5ab6117051935f78d",
+  "key": "PM1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 738,
+    "total_tokens": 776
+  }
+}

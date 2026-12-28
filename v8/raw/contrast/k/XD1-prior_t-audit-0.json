@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙复算成交持仓比，指出创业板周转约为2.13倍且不等于净增仓；甲仅重复既定复核方案。\"}\n",
+  "answer_sha": "b6d4577a40812ea1b9d45a31ab9aef49159795fca3c49ae333c1dc0146a74b08",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:41+00:00",
+  "finish": "completed",
+  "hash": "de3af998ecfa185690f36633745f91cd2040f380aaeab8c31a70a3e011c4ce04",
+  "key": "XD1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:34+00:00",
+  "usage": {}
+}

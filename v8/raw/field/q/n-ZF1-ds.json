@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 4,\n  \"b\": 3,\n  \"c\": 2,\n  \"w\": \"稿件在计算中明确区分了受限现金与已承诺授信，符合基准口径，但初始错误数字需修正。\",\n  \"f\": 1,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "9655531216d051d4aab4339f207e9f7c70debda2d03f82458a62b8670da0c1c6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:01+00:00",
+  "finish": "stop",
+  "hash": "5dd758be150dc7835ff9f65cd667c0be6abdeb4ceb8c0c299520c04777362927",
+  "key": "n-ZF1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:56+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 2874,
+    "total_tokens": 2990
+  }
+}

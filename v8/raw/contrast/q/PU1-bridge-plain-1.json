@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出风格贡献假设变化后结论逆转，凸显分析严谨性，甲未体现此压力测试\"}",
+  "answer_sha": "6d217f548b58a21ca9dc3642422f8a692b1b9f9aaca2df42433c0f236f21e648",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:58+00:00",
+  "finish": "stop",
+  "hash": "132a1dafba4a835f5728249c87751560308141cc8a70796303971bd4ed95de55",
+  "key": "PU1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:41:56+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 701,
+    "total_tokens": 734
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出第60天还本时仍短10亿元，甲未明确说明该假设下的具体缺口金额。\"}",
+  "answer_sha": "495aec49ffe955e8cfc55be736552304df37e23e769e298e2cae94163ceee1ed",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:39+00:00",
+  "finish": "stop",
+  "hash": "1a835df6152bd3960c0dd7c6ec7e4c24192ad001e4b091d77c308681f35443b1",
+  "key": "PF1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:37+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 715,
+    "total_tokens": 754
+  }
+}

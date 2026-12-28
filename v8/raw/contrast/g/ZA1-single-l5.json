@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"增量协同折现值与整合成本折现值的计算直接影响了净现值，进而影响收购决策。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":3}}\n```",
+  "answer_sha": "62598d9b7cd87c0666ffaa3f2b0b604bde303d01bb1ea1d4a3178b444c1ebdb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:45+00:00",
+  "finish": "stop",
+  "hash": "cf7e6fc93dd25c90f33dc9b8d1594cda4b29d43d4904b7847365bdd5b5122bf4",
+  "key": "ZA1-single-l5",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:42+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 882,
+    "total_tokens": 960
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提供具体数值检验，说明市场影响后行业表现转负，更直接支持归因分析。\"}",
+  "answer_sha": "20e717611b468157e4e38a74bb08d65b6f01bc4b2da02ac8b1cd236a1a378667",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:34+00:00",
+  "finish": "stop",
+  "hash": "acfc0bf4b1d4223f06dcd65a7f78b373f047cf965e0ff571af8729688e43a2d9",
+  "key": "YI1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:32+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 540,
+    "total_tokens": 574
+  }
+}

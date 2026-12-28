@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿结论更简洁明确，甲稿虽详尽但部分假设与委托要求不符，影响可信度。\"}",
+  "answer_sha": "00e084d4fe9473b8b50b3abfc99bea388eb85f537254e2ed2659c3fbb534a031",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:53+00:00",
+  "finish": "stop",
+  "hash": "9d4c60c43fe66dddcc5985cc285fe33ffe06b673d789c67d5a30a85c670088a2",
+  "key": "PD1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:51+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 679,
+    "total_tokens": 715
+  }
+}

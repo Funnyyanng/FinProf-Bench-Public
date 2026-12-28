@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":21,\"c\":22,\"w\":\"结论基于上市公司对载体的70%持股比例和载体对标的的85%持股比例，且无其他路径或特殊安排。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "7587e2ce3e5a465c48342042d8304b1e4253bab472865ae88bdc744939db8c56",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:52+00:00",
+  "finish": "stop",
+  "hash": "c23cffc308a482744fab0e5285904beca0507986b91304773e8ea20c02a2b585",
+  "key": "n-XA1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:25:50+00:00",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 1649,
+    "total_tokens": 1732
+  }
+}

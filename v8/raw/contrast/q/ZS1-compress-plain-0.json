@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出高波动日影响全年净胜，甲未提及此关键条件，削弱结论说服力。\"}",
+  "answer_sha": "535f2cc857fe681efb244aa5c2694b9d6f9c749f96e977af1e8dc035558a15c7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:59+00:00",
+  "finish": "stop",
+  "hash": "22b9f372423ff5757bed300a2b703ab1a9e0a08e891fa81c787fec7da21dda20",
+  "key": "ZS1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:58+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 657,
+    "total_tokens": 692
+  }
+}

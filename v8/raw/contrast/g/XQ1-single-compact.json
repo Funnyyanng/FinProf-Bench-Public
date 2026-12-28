@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":3,\"w\":\"交易次数少可能导致年化收益波动性增大，未考虑交易成本使得结果可能高估实际表现。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "572282e4c2b6db0bf799da5f7fe6ccaa16e4aa2cd0259204721b01f51e84f1e1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:49+00:00",
+  "finish": "stop",
+  "hash": "dabbcd58e7d757b72b0166c1c4b41787d410feca94c2e3241798285f9e344622",
+  "key": "XQ1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:47+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 807,
+    "total_tokens": 885
+  }
+}

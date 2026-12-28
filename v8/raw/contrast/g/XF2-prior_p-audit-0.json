@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出按评级匹配发行人分析结构变化，乙仅用假设数据说明总额增速不足扭转小型化。\"}\n```",
+  "answer_sha": "f9643f9d4c78e979a68d0e9496e690b82b73031207ac026fdb76d0351f05c0d1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:18+00:00",
+  "finish": "stop",
+  "hash": "b40c8ebc2781abfd4040fc64624a7e2aadebed5bb27fc42d9b092cdc39451341",
+  "key": "XF2-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:17+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 499,
+    "total_tokens": 540
+  }
+}

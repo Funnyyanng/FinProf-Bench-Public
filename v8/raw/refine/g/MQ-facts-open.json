@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"权重待核，无法计算加权分\"}\n```",
+  "answer_sha": "c8d99f5baa1cb795745a68a7124eb1c555228e8d6d58a5583a829f5a0d85e743",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:20+00:00",
+  "finish": "stop",
+  "hash": "f43f1a69ec3b00859c4e6ab0f2a6d41bb154c112751fd7ccf915f2cfed5e8e2d",
+  "key": "MQ-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:39:19+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 320,
+    "total_tokens": 341
+  }
+}

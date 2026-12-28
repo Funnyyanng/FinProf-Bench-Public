@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿明确指出团队持股比例不足一半，乙稿未给出此结论\"}\n```",
+  "answer_sha": "6747832c36ba456d36909142031e51339242c43da86b76edc469bea732a0862b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:47+00:00",
+  "finish": "stop",
+  "hash": "4fd7836a8e517b05a2244ed05ed51fd4e81984846ad823d4ec6076823a4e80a8",
+  "key": "ZV1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:46+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 575,
+    "total_tokens": 608
+  }
+}

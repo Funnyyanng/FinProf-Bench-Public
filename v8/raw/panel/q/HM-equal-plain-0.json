@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确说明权重变化，更符合题设对预测调整的逻辑要求。\"}",
+  "answer_sha": "f6316c4216cb2e81cb1171cd4a797e08d0de8abd5b6ce75aba301af8e47a2f84",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:15+00:00",
+  "finish": "stop",
+  "hash": "1d48f2e3537dcdeda65d8e822a26b5dd20a03913205bb1250c03db24bf31499a",
+  "key": "HM-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:38:13+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 493,
+    "total_tokens": 522
+  }
+}

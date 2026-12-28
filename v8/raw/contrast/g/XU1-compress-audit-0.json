@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用互斥分类的逐只份额变动与折算金额检验抵消来源，更具体可改变行动\"}\n```",
+  "answer_sha": "46186cd5d7dace691362d932e8922be61812c58eee46fa1fbe8efe65b6560fe6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:04+00:00",
+  "finish": "stop",
+  "hash": "4b83846766c893491f730c10d0fd3b1b1450805e7ff2a7b90d5003faf06bf96e",
+  "key": "XU1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:03+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 568,
+    "total_tokens": 610
+  }
+}

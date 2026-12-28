@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的8.64万吨高于乙的8.16万吨，对补缺更有利。\"}\n```",
+  "answer_sha": "fb08b6a1755fc8eaf658a9c5285d4f39a30872dc6fb02be8a1a963190a1bd764",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:21+00:00",
+  "finish": "stop",
+  "hash": "9a9d39f8ff48be2d16041c83b62af4ab0926827fd50566ac7ff07145bc1202db",
+  "key": "ZI1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:20+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 675,
+    "total_tokens": 712
+  }
+}

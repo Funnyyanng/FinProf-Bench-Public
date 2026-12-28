@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"交叉销售设想现值20亿元，但未签约，存在不确定性，限制了对报价的支持\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "2b8ac31b276ee54d843b69be237bd6d62acb36eca67f459353701185a60e70ed",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:23+00:00",
+  "finish": "stop",
+  "hash": "a34a41be50b4976c863f29c82aa89f0a4006d59163995820e14ff841dadf2db0",
+  "key": "PA1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:21+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 898,
+    "total_tokens": 972
+  }
+}

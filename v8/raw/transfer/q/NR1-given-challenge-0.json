@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出维修储备已从经营现金流中扣除，避免重复扣减，符合专业核对点要求。\"}",
+  "answer_sha": "3c5226ea25aac913ae53242318d39086870dbc5a2d38608f654169378a10852b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:36+00:00",
+  "finish": "stop",
+  "hash": "f37efa3ee176f5078f9b5010ab4d7562245fa23df64fda7cc7ee5a6af00b5f1c",
+  "key": "NR1-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:56:34+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 444,
+    "total_tokens": 480
+  }
+}

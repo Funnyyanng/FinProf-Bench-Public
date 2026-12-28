@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比修订前后数据，说明修订对观察名单的影响机制，但未明确说明修订是否影响政策决策。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "f7d303cf39ac5b8a989aa5efcea4159967bae58e2f05c1df63e191dde53ae49d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:41+00:00",
+  "finish": "stop",
+  "hash": "c0b760f0c898526c41e159603079a06a9cb2d6e741ffcde2f3a9b2f518b57c19",
+  "key": "PM1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:37+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 938,
+    "total_tokens": 1013
+  }
+}

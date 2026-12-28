@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分停牌沿用旧价与主动减仓，乙的检验不能区分。\"}\n```",
+  "answer_sha": "5485c4aa63779b504991c7cd40d081654e09124f4c1ac19b4f97c9bd4b7e6904",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:40+00:00",
+  "finish": "stop",
+  "hash": "f94aef0214493f33cad9d37823f9793a4cbe91617ab69a7f422f26a7cd76291b",
+  "key": "JS-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:39+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 525,
+    "total_tokens": 563
+  }
+}

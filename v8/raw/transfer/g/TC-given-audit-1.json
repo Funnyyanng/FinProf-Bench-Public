@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙提出需分季核对，但未说明如何检验条件，甲给出具体数值对比\"}\n```",
+  "answer_sha": "e22b0b6b37853b90ef0dc44911b2494f9b013d171885bf3ffa26227cd3283109",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:38+00:00",
+  "finish": "stop",
+  "hash": "bfa11dc8076bfce2894b508216eee49962418a1c05a9c035bd02246c322c6abb",
+  "key": "TC-given-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:35+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 469,
+    "total_tokens": 505
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分调度规则与日志问题，而甲的检验无法排除日志问题影响\"}",
+  "answer_sha": "5869def2760dc4033bafd33e9f9570d84e72c33112d95e40bc99aa61b6e454f8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:26+00:00",
+  "finish": "stop",
+  "hash": "249864386683034ac56e9c7a0e7b2ed8885a09691132c1fbd7b5bf79f5e97f8a",
+  "key": "JQ-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:35:24+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 570,
+    "total_tokens": 604
+  }
+}

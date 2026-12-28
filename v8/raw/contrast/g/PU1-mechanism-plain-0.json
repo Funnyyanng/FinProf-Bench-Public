@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出期限独立约束，更符合选人逻辑\"}\n```",
+  "answer_sha": "0cab2fe8d25711c1a362f68c161f191e443777b01793ba732b22bdea5100a949",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:54+00:00",
+  "finish": "stop",
+  "hash": "fb5d2d736313c87e978af26be73e18fce0b7a8bf55544da7846beb572de193b0",
+  "key": "PU1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:53+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 623,
+    "total_tokens": 651
+  }
+}

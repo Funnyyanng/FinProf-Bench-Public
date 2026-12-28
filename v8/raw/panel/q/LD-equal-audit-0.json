@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出空头规模与跌幅的关系，能直接改变结论，而甲未涉及关键变量的边界检验。\"}",
+  "answer_sha": "674bef3d2c1b062e8931c95cd7ea3752e93147eb4bba44f63bbb7a406326cef2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:31+00:00",
+  "finish": "stop",
+  "hash": "ce1bbd0309eccfc64dd86dd55fd8c77a2fcb81c4d40c14c1334aa1b59b825c4c",
+  "key": "LD-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:43:30+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 503,
+    "total_tokens": 540
+  }
+}

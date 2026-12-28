@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":6,\"why\":\"甲提出根据首批放行单决定行动，乙未提出\"}\n```",
+  "answer_sha": "c80ae14fccc7ee58fa17bbc67c767f79e9303971e0cf4e303a1fec67ff319bd8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:04+00:00",
+  "finish": "stop",
+  "hash": "4cbde8522378e3954fca226e9b920c8556702c52957aea75e328e47e241a0fb0",
+  "key": "PI1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:03+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 661,
+    "total_tokens": 691
+  }
+}

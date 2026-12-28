@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设市场系数更合理，残差判断更可信。\"}\n```",
+  "answer_sha": "2f3e1799d5c9fe59641c51eeafe99db96ddbf38a9e527b37f86a7f7271983114",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:17+00:00",
+  "finish": "stop",
+  "hash": "ea313877062991ef1f4fb857f1181da219fde313562cc547c192b5485e4af832",
+  "key": "YI1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:16+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 632,
+    "total_tokens": 663
+  }
+}

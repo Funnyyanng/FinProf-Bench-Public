@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更深入分析稀释效应及压力检验\"}",
+  "answer_sha": "067de64ae3de27c9f68c86101e64cef830540887509a883e996d051a7e248b03",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:40+00:00",
+  "finish": "stop",
+  "hash": "ebe16438b5d41a6a53deeed22b217790b1077a617187a2e1f4138e1ca116f95f",
+  "key": "YV1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:39+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 609,
+    "total_tokens": 631
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出控制市场后检验贡献，更深入可信。\"}\n```",
+  "answer_sha": "ac2f0fd4efc6c9fe8283f9e7111b84c0e1c0ee0431ba8e1574c7e86598b1a921",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:43+00:00",
+  "finish": "stop",
+  "hash": "106aa263e21e8d5af0ade0b113ed4c6db7feddb8a66d159c212131ddf615e1ab",
+  "key": "YI1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:42+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 496,
+    "total_tokens": 526
+  }
+}

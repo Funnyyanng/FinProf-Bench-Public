@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以5个百分点假设复算出6.21和4.03个百分点，区分相对领先与达标反转；乙仅重复既有否决口径。\"}\n",
+  "answer_sha": "0875d7505c99e6722281934c4d4936f5ea0f6670b72e641fa92128942509aa5b",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:28+00:00",
+  "finish": "completed",
+  "hash": "d0ee560b0aea67a4d2d6d7542eef01c3debb47e1a38f147734ca473b274ed3fe",
+  "key": "YS1-prior_t-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:16+00:00",
+  "usage": {}
+}

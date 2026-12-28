@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲更深入分析规模与只数增长差异，揭示平均规模下降\"}\n```",
+  "answer_sha": "b819cf9dc640116617c9a4877dc70e7d57c63c3cf42cf46bb91cba9de5d63cf6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:40+00:00",
+  "finish": "stop",
+  "hash": "b2bc01b64a6de6f2a33bc947f4f3a522bfe44a4ecbb678b940eeb59432af6232",
+  "key": "XF2-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:39+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 543,
+    "total_tokens": 575
+  }
+}

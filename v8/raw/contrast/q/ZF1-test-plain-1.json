@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更严谨，明确区分了已承诺与意向授信，且未将未签约额度计入可动用资金，符合专业核对点要求。\"}",
+  "answer_sha": "523c999440abf4e7ea570aeb6a80a7dd6b2bdc2b2f7a3130454450f6a29bb23b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:16+00:00",
+  "finish": "stop",
+  "hash": "15a310fc1be6c46d3e13a96b54700c3f7aa2b49751c2f8de1bc1da823c882d23",
+  "key": "ZF1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:14+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 676,
+    "total_tokens": 722
+  }
+}

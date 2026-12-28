@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙未提及需补取同期一般预算执行表，避免了对资料完整性的依赖，分析更独立可信。\"}",
+  "answer_sha": "7158291162056a317283c3143a7c153ad07ebf2cc654627d03e10d99161e9fdd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:57+00:00",
+  "finish": "stop",
+  "hash": "d11dede5b8642240e40c2a78aa84e45ea75b7c4e3946fdb00fa4bbeb2539bffe",
+  "key": "YM1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:55+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 664,
+    "total_tokens": 701
+  }
+}

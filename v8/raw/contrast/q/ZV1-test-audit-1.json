@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5句指出需查股东名册确认发行性质，提供更严谨的核实依据，增强分析可信度。\"}",
+  "answer_sha": "43851a3816de2c2f477fdc8262d12e5d3cc3aa606c38ce12cae101840c37a9e4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:48+00:00",
+  "finish": "stop",
+  "hash": "feb93ad28e0ccf7ca2cf3ec22ad4341f6766fc2a3772b92f7320df0977db9e4c",
+  "key": "ZV1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:46+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 710,
+    "total_tokens": 749
+  }
+}

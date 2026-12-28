@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲认为调整后差值不足50个基点；乙指出需确认适用曲线，未明确结论\"}",
+  "answer_sha": "0cdb42495010a4c60e88038da29300bab85c45d147b1eaadaac01f226ef68a05",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:01+00:00",
+  "finish": "stop",
+  "hash": "658d95f0ae24e24d11f11e28df9ad2e09e6b779b7ef9928a07eed866d246101c",
+  "key": "MF-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:59+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 281,
+    "total_tokens": 316
+  }
+}

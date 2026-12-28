@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"报关到装船间隔不变能区分提前申报，订单件数增加不能区分折算变化\"}\n```",
+  "answer_sha": "1903cc6f8c1346306b560ece898eda2ca4a0e1b67a7e09ee25ba324f3729a14f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:15+00:00",
+  "finish": "stop",
+  "hash": "79b68c60f995a365edb7fe7924d4a6091767a6ec6d9b5b5f0703b55b0cfb3992",
+  "key": "JM-left-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:23:14+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 514,
+    "total_tokens": 551
+  }
+}

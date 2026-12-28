@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿更简洁明确，直接指出均量下降归因于发行结构变化，而甲稿表述冗长且缺乏明确归因逻辑。\"}",
+  "answer_sha": "4d08692e008e225b10f834235270ad85fc7ff0695c2737505d616653c56a6e35",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:05+00:00",
+  "finish": "stop",
+  "hash": "e17510e70d03a0cce5d0dc885009dd21fd2bc2874986e44254ad15dfd1255203",
+  "key": "XF2-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:02+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 628,
+    "total_tokens": 671
+  }
+}

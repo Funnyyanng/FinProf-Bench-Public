@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿第4句计算穿透权益为46.75%，与甲稿的55.25%存在关键差异，且符合题面要求的穿透过半判断。\"}",
+  "answer_sha": "269bfb5a4f996ee077678da07e7b036784a425551a5beb363e81f0f3d7044a88",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:40+00:00",
+  "finish": "stop",
+  "hash": "d9e4407c2d52f66db7076f0cfc701d2c8ec4345d290d26e79d824abf76eea8af",
+  "key": "XA1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:38+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 673,
+    "total_tokens": 725
+  }
+}

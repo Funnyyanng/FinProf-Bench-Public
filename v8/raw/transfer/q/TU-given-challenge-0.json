@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲乙均未明确基准条款，无法判断数值主张是否成立，资料不足导致结论存疑。\"}",
+  "answer_sha": "4e338ed9946e99f041b42e54e0b0562f69f8e97394f1b8b1131d48d3e0a0e801",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:02+00:00",
+  "finish": "stop",
+  "hash": "e4cce669e79c414b0569d9baed03bab00a993616b63e42201256346859c3ca06",
+  "key": "TU-given-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:00+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 481,
+    "total_tokens": 515
+  }
+}

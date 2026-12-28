@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更强调区分周转与新增敞口，指出仅成交活跃不能代表新增敞口突出。\"}",
+  "answer_sha": "86d5037b45ca9c00be492b8da4651eae542b770396187c364ac711e0ea94849f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:19+00:00",
+  "finish": "stop",
+  "hash": "6aec323c9dde837ba0dcb74c2cb38ccd58b6fa1f68e3d9a78935da37521ae559",
+  "key": "XD1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:18+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 636,
+    "total_tokens": 670
+  }
+}

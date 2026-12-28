@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":15,\"c\":26,\"w\":\"计算准确，但基准成本忽略其他费用，未涵盖市场冲击、双边摩擦与税费，限制结论可靠性\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "8e56b17e875de54bebaa0f69bdd7b3803548040e57a2ed19a1ec849812ae054b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:01+00:00",
+  "finish": "stop",
+  "hash": "396683d517c927d832930183bb24cb8293bcc726ec9c4bab71f38c4439e0d9ce",
+  "key": "n-PS1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:28:58+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1725,
+    "total_tokens": 1803
+  }
+}

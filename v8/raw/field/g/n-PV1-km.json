@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\n  \"s\": 1,\n  \"a\": 13,\n  \"b\": 32,\n  \"c\": 36,\n  \"w\": \"计算基于明确的时间节点和支付顺序，假设条件清晰，但未考虑融资延后或支出变化的可能性。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 3,\n    \"决策\": 2\n  }\n}\n```",
+  "answer_sha": "c6eb1fce63eb06bdef9751d21f29e0031c82d59fb0aedac0256160c10630a299",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:55+00:00",
+  "finish": "stop",
+  "hash": "5d44b1b822a660f2211cedb29341a1706e5c5ebe24a1a12434643f385e7095a6",
+  "key": "n-PV1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:31:51+00:00",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 1846,
+    "total_tokens": 1966
+  }
+}

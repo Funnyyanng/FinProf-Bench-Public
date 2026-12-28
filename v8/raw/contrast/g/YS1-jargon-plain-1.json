@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更聚焦委托要求，乙引申内容偏离核心\"}",
+  "answer_sha": "1a2dab35a9f2bfad979b2ac10ba342ab2df07d78ef85c009835880abcfd65802",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:30+00:00",
+  "finish": "stop",
+  "hash": "482a53a5808e28f6c9f07ad3c9705d26546422f0dd7575b87be44b273fd854bc",
+  "key": "YS1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:29+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 691,
+    "total_tokens": 716
+  }
+}

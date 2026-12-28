@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙由毛差2.37个百分点推出成本反转阈值，并限定样本外、同规模及毛差不变；甲仅复述已知情形。\"}\n",
+  "answer_sha": "cd2756703e19cb2529ae0a0a71acc7e9c74a964ea88beda4de31330d522a011a",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:22+00:00",
+  "finish": "completed",
+  "hash": "7581748bdef2195274e6aa924b10118775bf45f31ac198e019a3f0efe3b91b41",
+  "key": "XQ1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:13+00:00",
+  "usage": {}
+}

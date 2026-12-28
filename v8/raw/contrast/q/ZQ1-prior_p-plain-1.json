@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出剔除最高值后均值转负，揭示潜在不稳健性，更符合专业核对点要求。\"}",
+  "answer_sha": "a21b8c07ce251754c889f7db30b357b59a13d6a04373f66fb1894814c942e21b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:48+00:00",
+  "finish": "stop",
+  "hash": "cc81bcff598f0c0e1c96c3cf0d877e2bece5d012b298281abd3173eadb315191",
+  "key": "ZQ1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:45+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 592,
+    "total_tokens": 630
+  }
+}

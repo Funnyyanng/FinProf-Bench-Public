@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第6句引入备选厂逻辑，但乙稿已通过第5句说明缺口情况，且无额外假设，分析更聚焦核心问题。\"}",
+  "answer_sha": "9195d4e02622015c655b6125455054dbae928aa6660978be1df6a4e57a45f54b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:06+00:00",
+  "finish": "stop",
+  "hash": "4cbde8522378e3954fca226e9b920c8556702c52957aea75e328e47e241a0fb0",
+  "key": "PI1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:05+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 714,
+    "total_tokens": 760
+  }
+}

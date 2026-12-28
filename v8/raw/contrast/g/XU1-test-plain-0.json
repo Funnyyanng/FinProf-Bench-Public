@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出验证单一品种抵消的假设，更深入且具可操作性。\"}\n```",
+  "answer_sha": "9a942e09c96149c619b762f0c7c39d90573be903ad870b531e98d81de6ea6869",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:37+00:00",
+  "finish": "stop",
+  "hash": "6d097bc9168dd99d648400fb6cd9fc15328b3769619e7c1f7599905b8945184b",
+  "key": "XU1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:36+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 598,
+    "total_tokens": 633
+  }
+}

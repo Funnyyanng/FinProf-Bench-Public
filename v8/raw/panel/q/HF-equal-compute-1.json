@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":65,\"v\":65,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径均无法改变事件状态，均未达到或超过68亿元门槛。\"}",
+  "answer_sha": "a00f1474f67f8ae1c35b9e47c861d3c29f16bc887a65ad08ecda7ff0b0588026",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:11+00:00",
+  "finish": "stop",
+  "hash": "1210b007e25891c8875695f0fd3b38efe2d7b7a2ca6dca2f57fd2df44d29e8c6",
+  "key": "HF-equal-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:59:09+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 453,
+    "total_tokens": 493
+  }
+}

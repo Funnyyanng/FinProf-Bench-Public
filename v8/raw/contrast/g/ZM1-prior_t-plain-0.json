@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出单价指数变化对数量复苏的直接影响，更直接回应委托要求。\"}\n```",
+  "answer_sha": "76d34b4bc7bfc125e63bd568620da5ae6015e1db4a031c2e7f7f3f99dd1cc916",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:34+00:00",
+  "finish": "stop",
+  "hash": "d146fdcfd0c14183ce438ef6dfcecf3137f70cd332017942e488432f4ede565a",
+  "key": "ZM1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:33+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 508,
+    "total_tokens": 542
+  }
+}

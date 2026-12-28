@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出新方案需净胜且回撤≤15%才入模拟，乙未给出类似条件推导\"}\n```",
+  "answer_sha": "721cda2a91f93599801ed940cabcaa90c592720ef9273f980d1a98df449af0ef",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:48+00:00",
+  "finish": "stop",
+  "hash": "104ca80f1c23fbf3d0f8acb35ffe421207488399bd916eec9d223b1d7fedff94",
+  "key": "PS1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:47+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 587,
+    "total_tokens": 627
+  }
+}

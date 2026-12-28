@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体核对方法，结合扫码记录与库存变化，更符合专业核对点要求。\"}",
+  "answer_sha": "782b0f4eb56041f4d54d80529ffee05ce695b12a9235fe93a537e1c1bc810f41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:44+00:00",
+  "finish": "stop",
+  "hash": "cc74bb0d65b027d1e2780f74832e2bc4801cbc17ed09d7dc8ce489d0ec8dbfff",
+  "key": "PC1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:43+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 602,
+    "total_tokens": 636
+  }
+}

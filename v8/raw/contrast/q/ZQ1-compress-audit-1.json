@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出剔除最高值后均值转负，揭示策略脆弱性，而甲未明确此关键检验。\"}",
+  "answer_sha": "fcda08212055003c55b9993a9a2209ff04e7532f305db5441cee7a15fc026dd5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:22+00:00",
+  "finish": "stop",
+  "hash": "47a1b648d8277f78ac633402a4d2ed642e5e527e9521955b6a1c9f3cfd44b424",
+  "key": "ZQ1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:20+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 733,
+    "total_tokens": 770
+  }
+}

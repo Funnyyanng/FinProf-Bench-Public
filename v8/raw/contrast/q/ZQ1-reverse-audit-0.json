@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出样本外合计0.03，等权均值0.005，仅达门槛一半，揭示关键数据差异。\"}",
+  "answer_sha": "f7070431222b7871b8956445048efcc3f7c1c1b095f9a50c233354a099cac06e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:58+00:00",
+  "finish": "stop",
+  "hash": "d0c59d9e60c4f146be1dfcf98627e2443690e98fd8686ed16f2561671e476e12",
+  "key": "ZQ1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:56+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 694,
+    "total_tokens": 737
+  }
+}

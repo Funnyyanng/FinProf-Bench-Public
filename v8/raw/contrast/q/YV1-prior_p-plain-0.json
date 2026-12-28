@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出需核对到账流水，区分实缴与成立支数，更符合专业核对点要求。\"}",
+  "answer_sha": "a07024eb6a9a1de14d339242925b1fc11ee3481343c6e84ac5692a8a23700b3d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:14+00:00",
+  "finish": "stop",
+  "hash": "b878d73e27253bd131ae0dc0bcdbbeb076ba2cc35dbf3362f900c0bb1d5cd02d",
+  "key": "YV1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:12+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 583,
+    "total_tokens": 620
+  }
+}

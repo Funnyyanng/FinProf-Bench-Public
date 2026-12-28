@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"采购成本下降能区分协同与回购，股数变化不能区分三者\"}\n```",
+  "answer_sha": "a855c060b621285e878985b69fdb3bc206fd284822db8f524dadd1c9856c1c3d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:54+00:00",
+  "finish": "stop",
+  "hash": "747e585a0ab50efcd0c754450ea36086afc3259f8d5e5528e75b9e6e152cb9e6",
+  "key": "WA-right-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:01:53+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 512,
+    "total_tokens": 544
+  }
+}

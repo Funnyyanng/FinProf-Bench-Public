@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿用指数换算更清晰区分流量与存量变化，有助于判断结构变化而非总量小型化。\"}",
+  "answer_sha": "8428bd7c43a3f033d9f40344aa51b94529554e5adbda9f032327ec66db675877",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:40+00:00",
+  "finish": "stop",
+  "hash": "394d71f6bf3f78445db67ac9a3fe906c72f8a882398c2d015a1d241294f6c64e",
+  "key": "XF2-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:38+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 693,
+    "total_tokens": 728
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为只要实际可偿债资金低于1440万元就不达标，乙认为覆盖倍数1.25超过要求，因此甲否，乙是。\"}",
+  "answer_sha": "3369c17a9c0ae1f0903dc1e738a81b2ad5cc0bd9918a1f781a5880565d7231ec",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:51+00:00",
+  "finish": "stop",
+  "hash": "81a128ecee8a22794bf0824b2448c3a70c5b6a31d8d26221af1ec9747c8f0b97",
+  "key": "NJ1-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:49+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 280,
+    "total_tokens": 328
+  }
+}

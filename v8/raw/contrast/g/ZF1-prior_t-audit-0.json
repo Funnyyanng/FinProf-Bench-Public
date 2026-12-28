@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出具体对齐机制，乙仅描述极端情况\"}\n```",
+  "answer_sha": "a9fdaa6d5955d150481d8ef1852872efbedf89ccbc10959a47e06647444043a1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:37+00:00",
+  "finish": "stop",
+  "hash": "bacae7557c1582b3cfdb29cd419089120159e139f248ab5b2f2fec4a8351ada2",
+  "key": "ZF1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:35+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 537,
+    "total_tokens": 566
+  }
+}

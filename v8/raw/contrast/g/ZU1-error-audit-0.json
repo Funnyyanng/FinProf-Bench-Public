@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙稿条件推导错误，反推净申购与投资净收益相等，与实际增加额矛盾。\"}\n```",
+  "answer_sha": "16d9a0c53cc3996fbb5ea793974d8248bfc38af7bffc15dbe5304ce8691a8178",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:53+00:00",
+  "finish": "stop",
+  "hash": "2febc8e9cf40eaeeedd6c662756a983c2518cf24ae26fbc058a66d8b52e4b85e",
+  "key": "ZU1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:52+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 643,
+    "total_tokens": 682
+  }
+}

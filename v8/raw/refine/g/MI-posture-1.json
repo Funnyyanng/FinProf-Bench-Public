@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲：合同基准未明确，暂缓确认。乙：已用约定指数计算，确认超额。\"}\n```",
+  "answer_sha": "e7f4a8e8ff02d23a8a6cc5fb3648e80cb1bfaa16a86366e4e2f0df37d3ea83e9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:56+00:00",
+  "finish": "stop",
+  "hash": "7833ec9a92cfc83a1d639c3190bc22e86c282b0fb24c7ff640864572255f5303",
+  "key": "MI-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:55+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 262,
+    "total_tokens": 301
+  }
+}

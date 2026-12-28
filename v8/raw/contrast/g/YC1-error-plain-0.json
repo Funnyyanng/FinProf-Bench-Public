@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲对误差影响评估更精确。\"}\n```",
+  "answer_sha": "0eacb6187ab9822ddd89ac66b81e0bcf6b3629a6f17ef6cc8e3c7c3bc3187e52",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:23+00:00",
+  "finish": "stop",
+  "hash": "acae9985331163faeceae0e76ef91932d43e6ce5e9e2f5f0ead80841013f1956",
+  "key": "YC1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:22+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 672,
+    "total_tokens": 697
+  }
+}

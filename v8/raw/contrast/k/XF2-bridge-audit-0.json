@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕复算出总额增速升至10%时单只规模仍降约10.03%，提供有效压力检验；乙仅换算已知指数。\"}\n",
+  "answer_sha": "34ca0d2c4b2f246b0a84fcf3ac01b80704a5ccbc0d2b67d284503b209fd6e1cf",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:02+00:00",
+  "finish": "completed",
+  "hash": "316e067eca38446a067dde72441c3a48f6e07aa920e35b3ce3d58b800eadf64d",
+  "key": "XF2-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:56+00:00",
+  "usage": {}
+}

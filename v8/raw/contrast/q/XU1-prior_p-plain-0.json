@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过具体核查份额变动，更精准区分资金流向，避免重复计算，分析更具专业性和可信度。\"}",
+  "answer_sha": "6224731bc0db62fdd4f58116812575d7c2d61cb4640725144fab9bd361b98aa9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:38+00:00",
+  "finish": "stop",
+  "hash": "e711f5b222dabae4d1504e2862ca5116f0bdc0447827ea276fd58b58b84d0813",
+  "key": "XU1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:36+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 539,
+    "total_tokens": 575
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析角度不同，均未直接解决出货与终端需求增长的勾稽关系，资料不足以明确取舍。\"}",
+  "answer_sha": "454e572ea27d42f195c58f102ffdc7aebf61b36077e7f8d0fc564856f6c402f6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:07+00:00",
+  "finish": "stop",
+  "hash": "ee43e89da521ad7b45120c712ed0ae6a97289517065ca7a0a652559febd2265b",
+  "key": "PC1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:04+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 603,
+    "total_tokens": 642
+  }
+}

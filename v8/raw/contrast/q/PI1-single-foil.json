@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过旧线产能与需求对比，指出基准缺口，但未明确新线对缺口的实际影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "986ad7d55ef3a8be452482a32555fec882ba50802ee95062c4a15543f9b8f25f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:12+00:00",
+  "finish": "stop",
+  "hash": "a840dcfcf12016039ce5f96017bf17aab127da6befadc429a22337047512ad79",
+  "key": "PI1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:09+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 967,
+    "total_tokens": 1040
+  }
+}

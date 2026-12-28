@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":31,\"why\":\"乙提出团队可从他人处买入股份维持权益过半，提供新机制与相反解释，甲未涉及\"}",
+  "answer_sha": "42a6c7dbc05abbd1f5b41b09169e8764eab8a465f0fc579c96cd47ae9d11357f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:59+00:00",
+  "finish": "stop",
+  "hash": "056fecf734f63488843462aab4580dc9162f60b4736796f7b95e0b543ff2b4b5",
+  "key": "ZV1-whole-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:57+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2744,
+    "total_tokens": 2781
+  }
+}

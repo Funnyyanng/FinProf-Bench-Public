@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少摩擦成本具体数值，无法计算超额是否超过0.5个百分点。\"}",
+  "answer_sha": "113c5ac41ff78497b88287b7470919274b9d03fab4355f09bf72ec33c0781d69",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:31+00:00",
+  "finish": "stop",
+  "hash": "c80f97bf7e6fba7327347fda2c8745aac35489812d1d9db2f2e73d88c4d73884",
+  "key": "MS-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:30+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 325,
+    "total_tokens": 349
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更深入分析敞口不足与基差变化对套保效果的影响。\"}\n```",
+  "answer_sha": "3ad2a6edbe9dacd3706f04bcef64a079e503d9f806d04ac2270316f7b363aea3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:14+00:00",
+  "finish": "stop",
+  "hash": "ba03fac73119a05b2357fe0f69d4031a7bea37c920198181a184ef0e9b71859f",
+  "key": "ZD1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:13+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 593,
+    "total_tokens": 627
+  }
+}

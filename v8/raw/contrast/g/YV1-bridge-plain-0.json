@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿压力检验更严谨，反向验证结论\"}",
+  "answer_sha": "4b1f0b5a7d8b0e96ed56f12ed46a7adec1cb215991baba56c856ec8eeda31a10",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:48+00:00",
+  "finish": "stop",
+  "hash": "e4f91be9b6fc66d073a3402190d4063e0a851e61b097475f5a1032b0458f7805",
+  "key": "YV1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:47+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 675,
+    "total_tokens": 698
+  }
+}

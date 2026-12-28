@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出改变空头品种一至边界，乙提出改变空头品种二至边界，甲能改变结论\"}\n```",
+  "answer_sha": "3a51df1c48010a8d02639c27429aed6ad3c7c69d50bd47db7ec0d18608306dd4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:40+00:00",
+  "finish": "stop",
+  "hash": "9c86e38f3bf618c8c16f80f24f232a449dc0b2c9a4a7fcd4701af2c7bb720aa3",
+  "key": "LD-west-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:25:39+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 460,
+    "total_tokens": 499
+  }
+}

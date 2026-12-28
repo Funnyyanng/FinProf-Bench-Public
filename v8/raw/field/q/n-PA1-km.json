@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 5,\n  \"b\": 20,\n  \"c\": 14,\n  \"w\": \"稿件通过基准估值与股权报价对比，明确指出缺口7亿元，且提供情景分析检验假设变化。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "ca2d4be455f0370f8b2d4adc27b56390b4c860e5734fa0ad7571ade6bc03a146",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:02+00:00",
+  "finish": "stop",
+  "hash": "c7fbf2c575d4c4d5d4b85be45d37580d95cf3a56fff449ad1684403dfad9fa22",
+  "key": "n-PA1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:58+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1767,
+    "total_tokens": 1883
+  }
+}

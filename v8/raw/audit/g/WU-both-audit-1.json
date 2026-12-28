@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"出借费信号能区分降费与调整基准\"}\n```",
+  "answer_sha": "78d8a23726298f41f1609f68c0525aaa68d35f0258900ebf31c18206bbd800ad",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:37+00:00",
+  "finish": "stop",
+  "hash": "6e7bc21d8b43d694873ab3fa279a5012087e74a12cd4a5214a43f27df7db1f20",
+  "key": "WU-both-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:18:35+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 522,
+    "total_tokens": 550
+  }
+}

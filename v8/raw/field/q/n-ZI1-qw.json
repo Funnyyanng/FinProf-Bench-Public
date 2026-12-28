@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":23,\"b\":36,\"c\":47,\"w\":\"计算过程明确，但未说明为何稼动率和一次合格率按顺序作用，存在逻辑假设未验证\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "a451b77946c6dd4f8f7ac87f54eb966d1b916aaacad0b78a4e3655aed25104ac",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:05+00:00",
+  "finish": "stop",
+  "hash": "0b54be3885bbfb0e522540cb05ac9a8f8a9c1797101963652b6c53f7d932ff61",
+  "key": "n-ZI1-qw",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:02+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 2079,
+    "total_tokens": 2156
+  }
+}

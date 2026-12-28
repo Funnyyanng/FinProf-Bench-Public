@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"资本形成单独上修使预测增0.6个百分点至5.2%，出口仅增0.16个百分点至4.76%，只有甲能改变结论。\"}\n",
+  "answer_sha": "05bf5f2af274e8b73443a86ef38747a23ad657acc8669c6a847aaab5df9bf4b0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:16:20+00:00",
+  "finish": "completed",
+  "hash": "960296eca209d2a2fbd14e56fa097a7df0f61c17df81e9adadbe353e836e00e3",
+  "key": "HM-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:16:10+00:00",
+  "usage": {}
+}

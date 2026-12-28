@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"句3通过假设条件推出净申赎，体现关键中间量推导\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "a5a76e9550fd46fc677b1df2643d99b26e86084143681edf5455c06b2b6112db",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:09+00:00",
+  "finish": "stop",
+  "hash": "4a60a2732351736c67426892c2b2eae8bd51addc15e34364c13c0eae1fae8d00",
+  "key": "ZU1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:06+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 847,
+    "total_tokens": 913
+  }
+}

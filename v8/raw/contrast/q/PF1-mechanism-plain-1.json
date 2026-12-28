@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿补充了银行放款时间表的获取与条件，增强了结论的可信度与操作性。\"}",
+  "answer_sha": "acf6979d5f07bf6ae76cfd9215763253d91e3aed71eb9447a12b0fd9d52e936c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:17+00:00",
+  "finish": "stop",
+  "hash": "2471b7997f6d2d7fb09554e7378bd8858aadca4bb1675dd4c1c3e7c530ec2005",
+  "key": "PF1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:16+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 720,
+    "total_tokens": 755
+  }
+}

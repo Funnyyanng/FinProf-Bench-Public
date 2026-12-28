@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":1.85,\"v\":2.15,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使通胀预测从2.3%降至1.85%，低于2%的门槛，乙路径则略微推高至2.15%\"}",
+  "answer_sha": "7ea6148a357574b87f586859e67e5ec4f2f4639c8a23d85251733f5c601f05d0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:45+00:00",
+  "finish": "stop",
+  "hash": "f0ba576ac0816df22924056cd2e0d0bc81873ac1f3a1df12963adaf5a3e57e74",
+  "key": "LM-equal-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:44:43+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 434,
+    "total_tokens": 491
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":5.0,\"v\":5.0,\"pick\":\"平\",\"line\":0,\"why\":\"两条路径均使预测增速达到5%\"}",
+  "answer_sha": "edfa7561c3bac2d8a8c212f9f7a946c244ea8308f827872440f3ebefab7578b9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:32+00:00",
+  "finish": "stop",
+  "hash": "9e8f89d4261bfa86b1d9c0e6eb4a84a993d9ef44f5f7f98cd82a4d2fa1985e2c",
+  "key": "HM-east-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:25:31+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 452,
+    "total_tokens": 486
+  }
+}

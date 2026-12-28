@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少风险简报比较指数的具体数值，无法计算超额收益。\"}",
+  "answer_sha": "879cc0ffadafa6c83ab1df70ba94b3e39ee113f258212196904e6ea52cebbdd8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:26+00:00",
+  "finish": "stop",
+  "hash": "c03d54e103d28c7aa9999383a18833b8039361ad6f4a096c32a330f881f96d9b",
+  "key": "MI-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:25+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 344,
+    "total_tokens": 366
+  }
+}

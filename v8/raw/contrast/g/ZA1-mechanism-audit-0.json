@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出整合成本降至8亿元时净现值转正，乙未提及此条件推导\"}\n```",
+  "answer_sha": "0bcdc4ed244cb15ab0b7bab11e925cb700e208ace1c89fdad64493f0c103b44d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:59+00:00",
+  "finish": "stop",
+  "hash": "8d14d745fb0a28a957d01ba04d190855fe29aef6d5d4d92a8dbc22a4795b218e",
+  "key": "ZA1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:58+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 632,
+    "total_tokens": 669
+  }
+}

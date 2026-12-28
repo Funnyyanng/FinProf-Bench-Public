@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出按报表科目追溯半年原表的分析，能直接验证勾稽关系，更符合专业核对点要求。\"}",
+  "answer_sha": "d3a3422f1e893d11bff6b2faf8267baa08e863a5110101bf691de305ece32eb2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:14+00:00",
+  "finish": "stop",
+  "hash": "2553cb93b80b603ea31be6f5157b8b46f0e9dca09bcab9be49baac27e367627c",
+  "key": "YC1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:12+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 552,
+    "total_tokens": 591
+  }
+}

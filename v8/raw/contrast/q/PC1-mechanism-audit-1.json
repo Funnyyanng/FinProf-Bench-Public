@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第3句引入假设'上年净去库存8万件'，但乙稿已通过材料S2提供赊销与回款周期变化作为依据，更具可信度。\"}",
+  "answer_sha": "01747d1ae94394417ce7c4d245d996273385b9f20399180f310cc2ec1fa72f85",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:41+00:00",
+  "finish": "stop",
+  "hash": "b89d08b950d679c8d705032b17fd1f826c2b3748d5ab96948062a32e86ae05ba",
+  "key": "PC1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:39+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 749,
+    "total_tokens": 801
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"剔除退市样本能产生唯一可区分信号\"}\n```",
+  "answer_sha": "18f5e20a0cd10511471f64405c6707d1b3280c0e856b688a7b0f25982b19b117",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:28+00:00",
+  "finish": "stop",
+  "hash": "e0bb9eb3ba4aca4adedfd08fe5d455001207afb5b412bf5c3c2533972ba7ab66",
+  "key": "WQ-both-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:44:27+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 523,
+    "total_tokens": 550
+  }
+}

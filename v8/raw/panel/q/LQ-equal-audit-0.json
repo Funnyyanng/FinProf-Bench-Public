@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径实质相同，均涉及权重与收益的分配调整，无实质性差异可取舍。\"}",
+  "answer_sha": "371680e2b5b139732ed840a4ca09a31a876ddf4038444a65243926d8809adcb9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:53+00:00",
+  "finish": "stop",
+  "hash": "dc479982804a922c6248df128f5a3426021df7603f8e0293124db320b9e5ceaf",
+  "key": "LQ-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:51+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 484,
+    "total_tokens": 519
+  }
+}

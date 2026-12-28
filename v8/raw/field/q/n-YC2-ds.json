@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":11,\"b\":35,\"c\":43,\"w\":\"稿件正确区分了利润与销量的逻辑关系，指出销量增速无法由利润增速与营收增速差值直接证实。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "07789e0186bcaa4cda73f856e30c6a5f363bbf6759b4c9aab8431a133252daca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:55+00:00",
+  "finish": "stop",
+  "hash": "d1a9349bc0c70d69dde5afb68dfb158a3128992dbc3a63efe97c2cee63b007b7",
+  "key": "n-YC2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:21:52+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 2166,
+    "total_tokens": 2245
+  }
+}

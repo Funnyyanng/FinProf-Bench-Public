@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过平衡式推导出上年动销数据，揭示出货与终端销量可能相反，提供新机制与条件推导，增强分析可信度。\"}",
+  "answer_sha": "a111e78a2b1752a186aedeaf1a586bfd3b3e30de878015760297ff66f1da401b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:28+00:00",
+  "finish": "stop",
+  "hash": "2271f8c94655c5e6f97c00da8fd1f7e4fa0cb91063c71aae922f748c09c19d72",
+  "key": "PC1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:26+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 606,
+    "total_tokens": 652
+  }
+}

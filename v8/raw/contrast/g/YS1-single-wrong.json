@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"比较基准的选择会影响对超额收益的判断，进而可能改变对风格或达标的评估结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "da92869f0ae19a4aad26535c377dc7ee4e6f5708ba5696feb0882b18e19d07c7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:40+00:00",
+  "finish": "stop",
+  "hash": "168d22223ff08939ce839cd1aff220e59b75a1f320e657ebc0f51b45cb17cec2",
+  "key": "YS1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:37+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 854,
+    "total_tokens": 929
+  }
+}

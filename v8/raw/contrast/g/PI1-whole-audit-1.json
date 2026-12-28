@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":35,\"why\":\"乙稿未区分认证时间对全年供给的影响\"}\n```",
+  "answer_sha": "89c8b1f34dbe4ef3779b73bc2e551d0ba12215b82aea3a0647aa9767e06e1335",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:24+00:00",
+  "finish": "stop",
+  "hash": "8ccfb8d4cbe60da8a2ee014cbf7e1de182ad144c9882940fc32452817376adfd",
+  "key": "PI1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:22+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2598,
+    "total_tokens": 2625
+  }
+}

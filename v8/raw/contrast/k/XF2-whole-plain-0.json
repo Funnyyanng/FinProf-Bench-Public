@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":40,\"why\":\"甲〔40〕新增有条件压力检验且复算正确，证明总额增速加快仍可单只小型化；乙仅重述指数，无新增判断价值。\"}\n",
+  "answer_sha": "4d4052e4d8af2b530fdcc7b475eb027d8e5de1dd83a1c669770bd1ff1931389d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:12+00:00",
+  "finish": "completed",
+  "hash": "a7281d0fa8a9358afbf01076837cc4543c55ffa64d5c6b979051ac3adc958213",
+  "key": "XF2-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:04+00:00",
+  "usage": {}
+}

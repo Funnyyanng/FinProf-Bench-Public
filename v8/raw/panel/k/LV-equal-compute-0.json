@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":95,\"v\":80,\"pick\":\"平\",\"line\":0,\"why\":\"甲、乙均使指标由不低于100变为低于100，单独都能改变事件结论，故判平。\"}\n",
+  "answer_sha": "d478d25b36829f7ce3db5679b91b97942283ade598e8a39d9c8df270bd9d5fac",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:15:05+00:00",
+  "finish": "completed",
+  "hash": "8300b6346323b8d4ef67146ae36417e715987f039c038362113d7c6a308f5128",
+  "key": "LV-equal-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:56+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出提前解封与提款延迟的抵消效应，更准确反映实际偿债能力，甲未考虑此动态平衡。\"}",
+  "answer_sha": "50a65bbffc03cd0b1702509d293d79c48de4e4933622357f09a4ef113a3df647",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:50+00:00",
+  "finish": "stop",
+  "hash": "43ad429edd7899f8ec1fade8d6dfafdffc22e60e37b67c52e36b1fa5f2e19c07",
+  "key": "ZF1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:48+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 703,
+    "total_tokens": 743
+  }
+}

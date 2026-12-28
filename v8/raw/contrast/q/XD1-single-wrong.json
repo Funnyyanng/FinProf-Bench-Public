@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":5,\"w\":\"稿件通过对比成交与持仓数据，指出成交倍数不等于新敞口，且提出用成交除以持仓作为周转代理，具有明确的检验逻辑。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "074a6fd2032cfea3e42288beca750e40d48603428d0cf7f863a5039551ff7b2f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:25+00:00",
+  "finish": "stop",
+  "hash": "5d010e3cfe3fcaaea7fdd7d22c51f62a10b2068ee69fece5fb2e00d5a59734fe",
+  "key": "XD1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:09:22+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 938,
+    "total_tokens": 1023
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确区分融资与投资，指出设备款会提前耗尽资金，分析更严谨且符合委托要求。\"}",
+  "answer_sha": "4195b9b8e753e522d3517d8ca0dcfd0660d88de36dc4d8f36516b1cc844db009",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:33+00:00",
+  "finish": "stop",
+  "hash": "00914327943739a4e5408edb7a8742f3cf316d418602ef0eff2d903ede4f170e",
+  "key": "PV1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:31+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 683,
+    "total_tokens": 719
+  }
+}

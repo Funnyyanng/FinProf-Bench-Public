@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":2,\"c\":0,\"w\":\"新发行和老股受让对恢复经济权益过半的影响不同，新发行会扩分母，老股受让不分母，这是判断的关键差异。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "80af77792945f73d57e55d7617d348b304f2eee8f2d65c7cf396a339d2aa9bbb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:20+00:00",
+  "finish": "stop",
+  "hash": "0d9f91a360034e713e8eb2998fbfe85af73db7581a5a317c98997fa42a52f023",
+  "key": "ZV1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:18+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 824,
+    "total_tokens": 913
+  }
+}

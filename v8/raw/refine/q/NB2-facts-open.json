@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"核销实际入账金额未提供，无法计算净生成率。\"}",
+  "answer_sha": "e896c8ad89298e9c5894ec9079a91d132f754f5c060794238e254af8aef87acf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:21+00:00",
+  "finish": "stop",
+  "hash": "0cf1efc2f3297e8cefc0b26baefe65823824949d8b69073afb4fc265219ee19d",
+  "key": "NB2-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:20+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 313,
+    "total_tokens": 336
+  }
+}

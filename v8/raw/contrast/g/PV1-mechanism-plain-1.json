@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"乙未区分意向融资与确定资金，低估了风险\"}\n```",
+  "answer_sha": "07e44510da1367d12b213b2178b919c709431b3ed38ba2c94e65e021d89afa78",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:10+00:00",
+  "finish": "stop",
+  "hash": "00914327943739a4e5408edb7a8742f3cf316d418602ef0eff2d903ede4f170e",
+  "key": "PV1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:09+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 623,
+    "total_tokens": 652
+  }
+}

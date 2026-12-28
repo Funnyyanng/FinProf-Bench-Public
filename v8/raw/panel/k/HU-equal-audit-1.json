@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"返还净上限0.6使收益恰至1.0，出借净上限0.84使收益至1.24，两条路径均能单独翻转结论。\"}\n",
+  "answer_sha": "885cd44de55d24cf67efd8dcebc7d81b8c7039b1a991cfd075e590247b881dcc",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:13:19+00:00",
+  "finish": "completed",
+  "hash": "6f1cfbccd218d84782cc38ad248b8f06a92445742b65d915f45401eb084e4819",
+  "key": "HU-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:05+00:00",
+  "usage": {}
+}

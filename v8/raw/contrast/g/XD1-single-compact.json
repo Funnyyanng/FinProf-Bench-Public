@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"成交与持仓倍数不同，无法直接判断活跃度与未平仓头寸的关系。\",\"f\":0,\"r\":{\"机制\":1,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "b41109131c7ffa44929699d9eb69ce32c3e84e2675bf433e168f4e21be57f4c4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:36+00:00",
+  "finish": "stop",
+  "hash": "5db057f61808249fd3ae62789aaf64c5912f6dc9d554373feadf805c7fa24f84",
+  "key": "XD1-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:34+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 807,
+    "total_tokens": 882
+  }
+}

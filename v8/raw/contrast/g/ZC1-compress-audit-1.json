@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出订阅收入与授权收入差额与实际收入差矛盾，乙未指出此矛盾\"}\n```",
+  "answer_sha": "06bfd9c6695731dccb9bf6076fe5e5fedadab12dbc737347f85af01b39afde1a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:57+00:00",
+  "finish": "stop",
+  "hash": "0097108d46390b4182d169d74f67833e5546387a37fef1fed2061015218233b0",
+  "key": "ZC1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:56+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 601,
+    "total_tokens": 637
+  }
+}

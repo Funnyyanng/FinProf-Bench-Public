@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出追溯原表并检查对不上情况的处理，提供可操作的核证路径，甲仅重复已知结论。\"}",
+  "answer_sha": "f0c357aef717f126ff19ffa316ce2cca1960960e8b8e629bea70356152ffb840",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:16+00:00",
+  "finish": "stop",
+  "hash": "a91d0481fccd1dbb303092a1e5a1227791ee5076e3925c765547ac636633f521",
+  "key": "YC1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:14+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 560,
+    "total_tokens": 600
+  }
+}

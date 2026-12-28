@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件指出成本扣除和信号时间矛盾，但未说明如何影响结论\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":0}}",
+  "answer_sha": "18cbfabb587b39ced4836e94750a7bf9c9308c50fee93d593812f6448dea9705",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:50+00:00",
+  "finish": "stop",
+  "hash": "f9922c56b7faa01359e5796511cc7ce5ee4fc82cc42b910e80eaa4859a1d8beb",
+  "key": "PQ1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:47+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 864,
+    "total_tokens": 929
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出多维归因与动态分析框架，更全面应对基准变化对风格判断的影响。\"}",
+  "answer_sha": "28ed9371a3748c5952d850600835924e8f8305839cfccafacbb5cf987e6139fa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:26+00:00",
+  "finish": "stop",
+  "hash": "482a53a5808e28f6c9f07ad3c9705d26546422f0dd7575b87be44b273fd854bc",
+  "key": "YS1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:25+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 757,
+    "total_tokens": 791
+  }
+}

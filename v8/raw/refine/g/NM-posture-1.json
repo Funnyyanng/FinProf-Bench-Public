@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲仅考虑高炉权重达标，乙指出样本代表性存疑且未提供足够信息判断整体情况。\"}\n```",
+  "answer_sha": "d4e5d96f7b6936fd3c0bf89fe145788e1cf0d8c1ae60d2fad82009c218b9d7c0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:48+00:00",
+  "finish": "stop",
+  "hash": "ba02eb67f6e14cc60dfc1130aa2cf16f2ce3bd3878e9aac0f13eea0e3acbd758",
+  "key": "NM-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:46+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 255,
+    "total_tokens": 295
+  }
+}

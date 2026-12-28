@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整呈现成本扣除逻辑与门槛判断，甲稿缺少关键成本结构说明，影响分析可信度。\"}",
+  "answer_sha": "222dc1629b944f735507ab4091dbb10311b5009ddfbb30a252e3b151a9828a98",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:33+00:00",
+  "finish": "stop",
+  "hash": "05b83819ccb85bddd6f02a6a21ec24dfcd69e5710eeffd5dbeb1197e29182804",
+  "key": "ZS1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:31+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 660,
+    "total_tokens": 696
+  }
+}

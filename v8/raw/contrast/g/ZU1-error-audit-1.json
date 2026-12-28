@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的推导错误，净申购应为4-3=1亿元\"}\n```",
+  "answer_sha": "04370fcb6c8a7939cd619abb67a29af5b55ce2fdbb61087ca2129147976dd438",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:44+00:00",
+  "finish": "stop",
+  "hash": "c2adae7d1f39fb893ee5de7703448ca27874bbc5aaeb77597e37231356a40937",
+  "key": "ZU1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:43+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 643,
+    "total_tokens": 674
+  }
+}

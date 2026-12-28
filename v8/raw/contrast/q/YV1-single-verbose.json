@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件指出图示与正文数据不一致，并提出核查建议，但未明确指出具体冲突点。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "18025c39ddd6f3eafcd6cf2cbe8e6237f2e711f77523328ebc6a1d3c9295720d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:24+00:00",
+  "finish": "stop",
+  "hash": "3e0f4e75bbee1c92eb67cfe65f6727178d38780835133145b61e4b2f651163b1",
+  "key": "YV1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:02+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 909,
+    "total_tokens": 981
+  }
+}

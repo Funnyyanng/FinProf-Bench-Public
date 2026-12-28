@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":5,\"w\":\"第4句明确指出在特定条件下可动用资金仍不足，支持结论的严谨性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "6ac36046cdb7b12c5ca5ce027a7939f70018aa1bcbbe9e83d26a044ddfe21842",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:36+00:00",
+  "finish": "stop",
+  "hash": "57d829a550e92cdb75a77daaa6c185acfcba15b0e115bef4e61e3dff70986c1b",
+  "key": "ZF1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:33+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1000,
+    "total_tokens": 1070
+  }
+}

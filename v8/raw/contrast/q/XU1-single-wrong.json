@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过拆分和假设检验明确区分了资金流向的结构问题\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "4f45e009874f3dfc6e9fc0c4c28132a11781c414ff24f18c21267a84af0dc63d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:07+00:00",
+  "finish": "stop",
+  "hash": "7c8fda8ae1ba0f2650daa558b5a69f331703613fff9e3bf740bcb9c41ac53487",
+  "key": "XU1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:05+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 904,
+    "total_tokens": 969
+  }
+}

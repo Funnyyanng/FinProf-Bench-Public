@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲按售价2亿、补两角复算为113.6%，跌破115%使事件翻转；乙额度降至7亿仅减3亿，117%仍达标，不能改变结论。\"}\n",
+  "answer_sha": "5529d94a353ca6481f46010f8e184720b50c790833136836f2117a41bbf93be5",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:18:38+00:00",
+  "finish": "completed",
+  "hash": "33caf60b2076ceba7791bcdda4f89889e1157d733f9180b621cb96e54785ad1d",
+  "key": "LF-west-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:16+00:00",
+  "usage": {}
+}

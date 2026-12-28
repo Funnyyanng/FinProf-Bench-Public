@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙通过库存与动销关系推导出上年终端销量，更直接验证出货与需求的差异，符合委托核心要求。\"}",
+  "answer_sha": "9953641c0a6356f5672e0154cddae346e1fa90b93545b53123b6893319660d5d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:14+00:00",
+  "finish": "stop",
+  "hash": "fbbdeaacb782a7ac369adbc47c61c63e10bfd34fcb57da30a533a4c3b2418522",
+  "key": "PC1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:12+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 602,
+    "total_tokens": 643
+  }
+}

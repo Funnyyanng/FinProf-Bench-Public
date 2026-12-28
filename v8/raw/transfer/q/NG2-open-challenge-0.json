@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"乙稿直接得出总排放减少6.5%的结论，但未说明其计算依据，与甲稿的分析逻辑不一致。\"}",
+  "answer_sha": "1ba6b545170a2d5a0a694e7ff9aa61ff2fc8f3410d69ebe656e37a2f5a00c801",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:23+00:00",
+  "finish": "stop",
+  "hash": "3400eae0d32d4f6302fad214d637688d03ec82c36afee141fadf964530b7a1e4",
+  "key": "NG2-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:21+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 426,
+    "total_tokens": 468
+  }
+}

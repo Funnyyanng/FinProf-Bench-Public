@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出后续分析框架，提供多维变化评估，增强分析深度与可信度。\"}",
+  "answer_sha": "762608bbb08c51d8933b31887bf14691be8c791a5d7d500e8bfa5cff41861e42",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:13+00:00",
+  "finish": "stop",
+  "hash": "46936a9dd71c763fd9a847f3654cca4620f4c8f40c74d1ddfcb24b96654e0b94",
+  "key": "YV1-reverse-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:11+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 630,
+    "total_tokens": 661
+  }
+}

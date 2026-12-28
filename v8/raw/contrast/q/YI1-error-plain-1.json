@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙的残差计算更准确，与甲的负1.885相比，负0.855更符合市场系数0.5的逻辑推导。\"}",
+  "answer_sha": "384953f522061576ff820e90addee896d70642272d5f21cee7820a35afa50580",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:33+00:00",
+  "finish": "stop",
+  "hash": "4bd242be6579a950cdf8a529f11d5afa2addb60cf739d79e1882e1c607acfe8e",
+  "key": "YI1-error-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:31+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 676,
+    "total_tokens": 725
+  }
+}

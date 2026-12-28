@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":14,\"b\":23,\"c\":26,\"w\":\"稿件依据确定来源定义排除续贷意向书，计算缺口合理，但未明确假设情景对结论的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "7d7bcd57fc7165bc469bf9e346a1adadec7cf2678684fcae95b58912c2aea705",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:10+00:00",
+  "finish": "stop",
+  "hash": "37e3ebe6ab03df16390760cd45c6ef1f69d4b6162512570906f8092407d98962",
+  "key": "n-PF1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:30:06+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1985,
+    "total_tokens": 2061
+  }
+}

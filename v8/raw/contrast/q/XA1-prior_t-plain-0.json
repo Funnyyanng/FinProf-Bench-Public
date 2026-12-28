@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出穿透权益可能跌破一半，提供具体数值分析，更贴合委托核心判断需求。\"}",
+  "answer_sha": "bcb3528d6def5d6451d081ed8128e24cf8a88ca08e059ca7f5d1cad78b9b0c7e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:13+00:00",
+  "finish": "stop",
+  "hash": "37592f812e9b7d24f7f5418f25887f423e364c181e8d22b438e6137e32c53336",
+  "key": "XA1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:11+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 538,
+    "total_tokens": 572
+  }
+}

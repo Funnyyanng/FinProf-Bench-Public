@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[9],\"why\":\"句子明确指出调整后Rank IC绝对值由9.67%降至4.35%，绝对降幅为5.32个百分点，符合所问的增量及表达方式\"}",
+  "answer_sha": "002d4855d6bdaa0d72bf55c62693607918682c267d245953ff4b8aa0b5541918",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:30+00:00",
+  "finish": "stop",
+  "hash": "75be6c013acafb4fc94d348097e9fac00f16d89819bed687b284c20a7dc517e5",
+  "key": "86cf065c40e9",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:08:28+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 526,
+    "total_tokens": 572
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":18,\"c\":34,\"w\":\"永久授权增量覆盖订阅收入下降，且客户数增幅小于订阅收入增幅，支持结论B\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "e53dfc572157633df09b845b885c0dc6e04ce0f4a7676932a3b6ad90dc6e6f2e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:54+00:00",
+  "finish": "stop",
+  "hash": "71a0ad8fdf5a84c5aae3824cfa7567bb4cdc764496eb87a531f3326ea9a173f9",
+  "key": "n-ZC1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:52+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1749,
+    "total_tokens": 1824
+  }
+}

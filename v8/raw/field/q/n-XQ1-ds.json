@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":15,\"c\":28,\"w\":\"稿件正确区分了未计成本与扣除成本后的收益，但未提供足够证据支持判断A的合理性。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "c6f23363c4b6c41b5e356fb3bda81d45573d41855eadeeb60223c6ab92b11419",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:32+00:00",
+  "finish": "stop",
+  "hash": "fa5963be58b3fec5c2177d92478eae973ee5152f14f509a8327b58184bf362c1",
+  "key": "n-XQ1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:29+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 1974,
+    "total_tokens": 2050
+  }
+}

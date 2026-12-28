@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"材料未明确受限维修储备的具体金额\"}\n```",
+  "answer_sha": "e7fa7c5dda6fbff60bfb34e9c976400330d18c65e95a08a79bc5a25e24ac0038",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:50+00:00",
+  "finish": "stop",
+  "hash": "08fba52aa2caaf6215712e3b783c3868d4ff25ad235ee19989771d4682eec9a8",
+  "key": "NR1-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:49+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 283,
+    "total_tokens": 304
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲根据暂算值判断低于1.2%，乙指出缺少前提无法确认。\"}\n```",
+  "answer_sha": "47ee18291055f58685e146246b2e062c6a73d5bb3c7b2d3a9ccfc8e70132865d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:42+00:00",
+  "finish": "stop",
+  "hash": "667223fe0d0bf76e20d642211ad872e619818644b7490defc8b709d210bfa877",
+  "key": "NB2-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:41+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 271,
+    "total_tokens": 306
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出若另锁25万元则仅够分35万元，与甲的42万元结论存在直接冲突，更符合审慎原则。\"}",
+  "answer_sha": "9f30272fa8307801220f6bb783a01fd8c73280556b2b4cfd06df5abdfc051485",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:27+00:00",
+  "finish": "stop",
+  "hash": "f0bdb7b59cab8d34d1c2b7cd7d9573d0a4e17e70e1ed190a0137f5a3d6fc60c7",
+  "key": "NR1-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:25:25+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 443,
+    "total_tokens": 488
+  }
+}

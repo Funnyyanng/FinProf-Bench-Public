@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出可改变行动的检验，即若五月支出前无法落实首笔补资，应协商设备款延期，此为新增实质分析。\"}",
+  "answer_sha": "34aa54fd17c6ef6495d4126c478651d359b8cae467da83f824977cea8891dff1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:26+00:00",
+  "finish": "stop",
+  "hash": "d55f36b03a80abeb675b296142e2c1a7cf4131d063705ad546ffdb8cd68c06ed",
+  "key": "PV1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:24+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 680,
+    "total_tokens": 724
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":10,\n  \"b\":25,\n  \"c\":21,\n  \"w\":\"稿件通过逐层相乘计算穿透权益，逻辑清晰，但未明确说明为何载体比例高于母公司穿透比例即选择B。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":2,\n    \"证据\":2,\n    \"洞察\":1,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "f7fefde2eafa51da8d35ed7036c3f59129b2a6aa257a33d57d76f14143a95f11",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:17+00:00",
+  "finish": "stop",
+  "hash": "c23cffc308a482744fab0e5285904beca0507986b91304773e8ea20c02a2b585",
+  "key": "n-XA1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:11+00:00",
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 1787,
+    "total_tokens": 1897
+  }
+}

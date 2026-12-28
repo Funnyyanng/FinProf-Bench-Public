@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":5,\"a\":6,\"b\":23,\"c\":31,\"w\":\"稿件通过复算指出正文环比增幅与图示不一致，且提供替代解释与检验条件。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "e89a031100fe0d6d7a7b2f71dace3f52066bf50ebceb3b546f74541d09693a9e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:30+00:00",
+  "finish": "stop",
+  "hash": "79cb33a2a9ac16319017d970c6f733d010f56fbc58dce80f496dedf56943b1f6",
+  "key": "n-YV1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:27+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1844,
+    "total_tokens": 1918
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号与解释有明确区分，而甲的信号无法排除其他成因\"}",
+  "answer_sha": "61037717b9808c7b2ff418b0829c09607f4bd30647082ff4f2ba586a4864c654",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:01+00:00",
+  "finish": "stop",
+  "hash": "e13519ba0c7d988b29063cef99e5eb7cc7d7172f62b6c84ef860d4f2dfdfa95c",
+  "key": "WF-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:07:59+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 552,
+    "total_tokens": 582
+  }
+}

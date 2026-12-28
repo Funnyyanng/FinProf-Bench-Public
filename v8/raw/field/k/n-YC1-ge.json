@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":23,\"c\":18,\"w\":\"复算与差额勾稽无误，并给出翻转阈值和核查路径；但收入差额构成未经附注验证，机制解释有限。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":4,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "d1375273a7344067ac012b1fb425a7a4f1ff1c938fa8f9bf57ad3e069b955ee9",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:32:14+00:00",
+  "finish": "completed",
+  "hash": "ef72dbc136f56111c73c76290e3fe1edd732022fa7fe40d91997468319b2b3d6",
+  "key": "n-YC1-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:31:36+00:00",
+  "usage": {}
+}

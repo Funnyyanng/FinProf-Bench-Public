@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出第60天还本仍短10亿元，更准确反映偿债日资金缺口，甲误写为短8亿元。\"}",
+  "answer_sha": "5906de0a6d50a9cba8864b3111c814c50273ee5f61fe30d63870aa25532bc8cf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:25+00:00",
+  "finish": "stop",
+  "hash": "4f658ef7d7578845097892071b2413c6d346d08ddee11568398bd7489242b494",
+  "key": "PF1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:23+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 742,
+    "total_tokens": 785
+  }
+}

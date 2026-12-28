@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":2,\"w\":\"稿件指出信息提前使用导致收益失真，但未明确说明如何区分样本外与拟合期\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "00ad21c1c255c55b877d709b9002aeac0c5f93978f4aa2833850cc2700abbf07",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:37+00:00",
+  "finish": "stop",
+  "hash": "0a7a7a8db18679fd0d542d409ddfc530ba94bf6397247d197a1264bd8451cfbf",
+  "key": "PQ1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:34+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 925,
+    "total_tokens": 997
+  }
+}

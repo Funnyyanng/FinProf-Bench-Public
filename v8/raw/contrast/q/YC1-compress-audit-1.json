@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出误扣会夸大经营差距，甲仅说明差异被错认，乙的分析更具实质性和可检验性。\"}",
+  "answer_sha": "1a4082cf9a0d777a940f2f62efa744478a99254a772cc9f80316a09a299da586",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:00+00:00",
+  "finish": "stop",
+  "hash": "3a11126bfd54ada478dc62e61bff698b27bec80090c1a20a5eb812b8ea1e0625",
+  "key": "YC1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:58+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 684,
+    "total_tokens": 724
+  }
+}

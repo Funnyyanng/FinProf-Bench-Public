@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出只有同质普涨会使信号消失，而甲未明确区分不同解释下的信号变化\"}",
+  "answer_sha": "966dec0a686974e731a68049a82c2b02d56eb83d75ba29b83e99675db6e1a6d2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:08+00:00",
+  "finish": "stop",
+  "hash": "bd26aa1a7b605e72ee387cb2647cf0d10f404b110bacb08217e29204f71a5e6a",
+  "key": "JI-left-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:41:07+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 558,
+    "total_tokens": 591
+  }
+}

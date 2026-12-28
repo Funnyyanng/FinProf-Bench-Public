@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明0.6个百分点是否扣除0.2成本\"}\n```",
+  "answer_sha": "6c472051444186d44d6e85f0165466c7eb4ce429005b2a35186b3958ddb68755",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:46+00:00",
+  "finish": "stop",
+  "hash": "42345cba6a0eafb19feff4025d7c6adcd451a42a3b06dd5b61c4e39b1ac04fe3",
+  "key": "MS-direct-given-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:56:45+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 424,
+    "total_tokens": 454
+  }
+}

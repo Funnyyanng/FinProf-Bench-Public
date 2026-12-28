@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"第二句直接计算了补款缺口，第三句指出了基差变化对最终抵消程度的影响，第四句通过反推计算了备用金承受极限，但未给出明确的撤回条件限制结论。\",\n\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "47021077c5f79b430dc84c96c476a34ca325d73ac890ec7191a16f51ce4d8cc7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:57+00:00",
+  "finish": "stop",
+  "hash": "c713967d57604e36ef362b0dcd66138539bd640877c07352d1225fffc8992ef5",
+  "key": "PD1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:54+00:00",
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 876,
+    "total_tokens": 975
+  }
+}

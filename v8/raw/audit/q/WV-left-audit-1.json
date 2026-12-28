@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出信号仅在发行加价时出现，能有效区分其他解释，而甲未明确信号与成因的唯一对应关系。\"}",
+  "answer_sha": "56ef788f15df2afbbbdf617bfae28412b64193c0209a316f97706bf7af11dd38",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:33+00:00",
+  "finish": "stop",
+  "hash": "dc46b7d9e33b62f228d38a2b61cbb4bb8b34394c89a7715a380bf15a1ef89f59",
+  "key": "WV-left-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:06:31+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 565,
+    "total_tokens": 608
+  }
+}

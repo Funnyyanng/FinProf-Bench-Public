@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确计算当日现金损失，符合题设要求，而甲未说明如何计算损失。\"}",
+  "answer_sha": "81a9050520c433826344465bf17e5ee78a6c0c92bcbb7994d8a4df6a7237bc8c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:22+00:00",
+  "finish": "stop",
+  "hash": "1047154d7c355012fafa69277272b10eefe3feb7fbf2d189635d164ae0756426",
+  "key": "HD-west-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:36:21+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 488,
+    "total_tokens": 520
+  }
+}

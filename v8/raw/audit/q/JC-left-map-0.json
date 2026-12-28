@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"101\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分原料替代和良品率提升，而甲的信号无法区分解释1和解释3。\"}",
+  "answer_sha": "257531a100d3c8b71c14d7ae6a617df4844897a5c6f1cbc07cf24d5f2bb1f382",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:37+00:00",
+  "finish": "stop",
+  "hash": "109160799193ef43931fff488e5281f881cbdb7166a76e88f07d7366793b07f2",
+  "key": "JC-left-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:46:34+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 557,
+    "total_tokens": 610
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":43,\"why\":\"乙复算成本差为3个百分点时优化版反落后0.63个百分点，直接展示成本反转排序；甲仅重述毛收益与交易次数。\"}\n",
+  "answer_sha": "bff0de0099c11487422b677878d5314b08af277e3a5cb64d2537dc3bad8f4d85",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:41+00:00",
+  "finish": "completed",
+  "hash": "070cf771153a05c0c33251901335d273853bdf69cab9e2df3b14a5a6bbf06a93",
+  "key": "XQ1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:28+00:00",
+  "usage": {}
+}

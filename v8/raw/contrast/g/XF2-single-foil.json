@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"通过计算平均发行规模下降，结合小额发行人占比可能提高的替代解释，以及结构变化的分析方向，支持了规模回升中可能存在小型化的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "c28a56836b0bd99de6ea947de570a8466c38d99f0816f985c9a59b53d58eb537",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:44+00:00",
+  "finish": "stop",
+  "hash": "ccb4ddde9fad1ec7b5d0151998f411a5499450d0ee04015e06482df46e6a96b4",
+  "key": "XF2-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:41+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 860,
+    "total_tokens": 949
+  }
+}

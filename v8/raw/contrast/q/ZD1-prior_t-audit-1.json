@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出套保量调整及盈利检验，补充了团队现有分析，揭示了覆盖率与基差共同影响的机制。\"}",
+  "answer_sha": "510e97be486d1ceff55d5e1946fa0e6a52d7af94ac428fa2ce31fbe8ff9524ff",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:25+00:00",
+  "finish": "stop",
+  "hash": "d2a48d60c023546d7142ecb802d3a10fbc29c860865a103ab011b9bbda916442",
+  "key": "ZD1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:23+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 592,
+    "total_tokens": 631
+  }
+}

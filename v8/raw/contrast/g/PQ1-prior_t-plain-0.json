@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出的扣费后超额消失条件，更直接回应委托对区分交易时点和成本的要求。\"}\n```",
+  "answer_sha": "8adaacbf8e1ed07bcd166e6ef213f6fb7227e5a57fd2aa3668f0d73cc12a936d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:58+00:00",
+  "finish": "stop",
+  "hash": "f761dd97d79727e09439d89ff04023fb33000df3ee0c0115089b97861eb1926c",
+  "key": "PQ1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:57+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 531,
+    "total_tokens": 570
+  }
+}

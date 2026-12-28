@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕以5个百分点考核线复算，显示沪深300口径达标、深证成指口径差0.97，达标结论随基准反转；乙仅排序。\"}\n",
+  "answer_sha": "663038c06f289d83be6b97a4d19aab858638a6693e24829b15ff1340159fd701",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:51:47+00:00",
+  "finish": "completed",
+  "hash": "b2011f1c05c7ec197cbc16796cb3e0050d31872d90ee9f582dcb9cb40d7816d5",
+  "key": "YS1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:32+00:00",
+  "usage": {}
+}

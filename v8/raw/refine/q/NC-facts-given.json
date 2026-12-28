@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少第二季冲回贡献的具体数值，无法准确计算毛利率改善幅度。\"}",
+  "answer_sha": "a7978002379c46e085173f796cb5eef2bb0dc98c309f36b0939649f7e2a2b6eb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:13+00:00",
+  "finish": "stop",
+  "hash": "73e9a113638426ba6315276a0ad2dad5563e00bcea24245d049df10a1fbe7e84",
+  "key": "NC-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:11+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 346,
+    "total_tokens": 370
+  }
+}

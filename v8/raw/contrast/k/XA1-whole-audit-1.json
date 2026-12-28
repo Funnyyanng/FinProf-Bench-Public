@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲〔35〕在标的持股85%不变时复算载体份额降至55%得46.75%，直接检验跌破过半；乙仅比较两层比例。\"}\n",
+  "answer_sha": "8d78b5b4441522a2fb1fea780fcf88bb6920c4a7ebd293a2aa891ea287ade41d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:35+00:00",
+  "finish": "completed",
+  "hash": "b276d171608939e7276ca084aeb29c0c828e404158f4afa7e566acda092a4a9a",
+  "key": "XA1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:24+00:00",
+  "usage": {}
+}

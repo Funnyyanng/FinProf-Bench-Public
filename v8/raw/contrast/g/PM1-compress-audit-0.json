@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出单月噪声与连续走弱政策含义不同，乙未明确此点\"}\n```",
+  "answer_sha": "9827064aea787a3ccf520261423ddc39c26874899fd7c2e56867e55db4da2328",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:19+00:00",
+  "finish": "stop",
+  "hash": "297a431b465d717eb566fdc10c9d109f8c9d45d3c579becf19d9c86fc1cae0ee",
+  "key": "PM1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:17+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 624,
+    "total_tokens": 659
+  }
+}

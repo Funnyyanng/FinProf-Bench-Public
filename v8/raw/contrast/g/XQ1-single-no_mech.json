@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"交易成本对策略收益有显著影响，优化策略在扣除成本后可能表现不佳\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "cea1bb9692aa545429a3e349d1c0691f6725fa08c749d61f3124723c1564415f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:22+00:00",
+  "finish": "stop",
+  "hash": "c7543df3c2afb6db67de737ea678c203c9e4ccba618a1edca500c515364ba819",
+  "key": "XQ1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:19+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 844,
+    "total_tokens": 917
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿提出平均实缴下降对总实缴的影响，提供压力检验，增强结论的严谨性与可信度。\"}",
+  "answer_sha": "67930c981316f10cdda9a4cec053b2cd3af1075bf8a3425e6b85d2a3fce5f222",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:34+00:00",
+  "finish": "stop",
+  "hash": "e4f91be9b6fc66d073a3402190d4063e0a851e61b097475f5a1032b0458f7805",
+  "key": "YV1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:32+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 750,
+    "total_tokens": 788
+  }
+}

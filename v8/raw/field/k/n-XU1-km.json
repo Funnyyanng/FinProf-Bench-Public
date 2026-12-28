@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":9,\"c\":27,\"w\":\"同口径拆分复算得其余ETF净流入90亿元，并以回代、反例和修订情景支持B；但内部分化及口径冲突仍缺明细核验。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "919159f2632d42bef7cacc3f1ca800f0737895aea34714d68d5ba83823325524",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:42:12+00:00",
+  "finish": "completed",
+  "hash": "13c6c7cfea8c166e63fc0c4e26aa5eebc0d37c3290bf35d28d9af22d4919d91c",
+  "key": "n-XU1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:41:35+00:00",
+  "usage": {}
+}

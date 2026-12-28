@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"可用资金55亿元减去各项支出后期末缺口18亿元，说明续贷落地时间对兑付有直接影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "dfa67d57df70f0f998ff94697bac38eda6d6e1b6ba019bc2f8174ff958c64951",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:42+00:00",
+  "finish": "stop",
+  "hash": "026d891c3998f75c2ae1cfe675ed761a87712cd32c8f0e3e84275aa5750da594",
+  "key": "PF1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:39+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 970,
+    "total_tokens": 1050
+  }
+}

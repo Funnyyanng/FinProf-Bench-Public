@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":3,\"c\":2,\"w\":\"稿件通过旧线产能与需求对比，指出缺口，并基于新线投产时间与认证条件推导出可能的供给限制。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":2}}",
+  "answer_sha": "bcdc510a63c03bbf47bceda7627fc17c5dfc0023faa89e529b65a1a16198a5b1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:15+00:00",
+  "finish": "stop",
+  "hash": "7e3ab6b5cc3d1d93ce29de32921ac13a2d859e0ce019e2313c4a8247d4c1f420",
+  "key": "PI1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:11+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 903,
+    "total_tokens": 981
+  }
+}

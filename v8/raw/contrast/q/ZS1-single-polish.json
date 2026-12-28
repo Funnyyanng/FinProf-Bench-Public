@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"稿件通过计算摩擦成本并提出降本路径，支持了对执行成本敏感度的判断。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "4d6f9f2861980e8ad14e302834a7a15d78d874a12c223ba99306adf8c62ca936",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:02+00:00",
+  "finish": "stop",
+  "hash": "6cafd4c0fd36d15d259714a777bb9c79655b50ef0e6ffe0cc666d4ae5183720e",
+  "key": "ZS1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:59+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 999,
+    "total_tokens": 1070
+  }
+}

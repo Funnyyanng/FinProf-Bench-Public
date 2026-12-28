@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未考虑发行费\"}",
+  "answer_sha": "47f0764e63e2e068e23ebfc9d29d6575f2389878ef923e97db8fb3a863653ec4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:39+00:00",
+  "finish": "stop",
+  "hash": "8b328fe61952d5db96dbf06222839e5e1266e12401d081c60ccc9d222f66ddb7",
+  "key": "TF-open-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:38+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 455,
+    "total_tokens": 473
+  }
+}

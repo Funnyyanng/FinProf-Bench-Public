@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出利息已在经营现金流中扣除，无需重复扣减，符合专业核对点要求。\"}",
+  "answer_sha": "d927bf1429abf3c243d49e60d49230c187ee16fe70b95194432e28302e6a3bee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:21+00:00",
+  "finish": "stop",
+  "hash": "076e23090d92a73bb1c6ffe07059eab239a218c15eb80711db58976d6320466b",
+  "key": "NR1-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:06:19+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 444,
+    "total_tokens": 478
+  }
+}

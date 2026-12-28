@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿提出优先分配条款的核查，提供更严谨的检验条件，增强分析可信度。\"}",
+  "answer_sha": "fd45b6ce8248758760e4023f97ce9e735467ae6ddf00f51cf7d222cdf2f8e5b7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:35+00:00",
+  "finish": "stop",
+  "hash": "9a66bde5acc1279413d57506350e4bc25cfccc9fbcf44bdf68045d6975169a54",
+  "key": "XA1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:33+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 640,
+    "total_tokens": 673
+  }
+}

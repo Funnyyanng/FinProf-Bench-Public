@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查能直接推翻事件定义，乙的核查不能\"}\n```",
+  "answer_sha": "cdd8cbf4ef765ff3c4d3afedb7b82c3c97bb5da6f4d6481b4b696fcdc04aa4ac",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:16:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "098a25dda2f884e44ffe4cb204d84507098b390b50127523c19bc19ace1ec607",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:04+00:00",
+  "finish": "stop",
+  "hash": "eed3a81088a52c72069ca85100b068cada9be22a10ac0c493029230503ca9f4e",
+  "key": "HI-west-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:02+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 435,
+    "total_tokens": 465
+  }
+}

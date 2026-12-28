@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"是\",\"why\":\"甲认为无法保证到清缴日都能注销，需外购；乙认为凭证未超限，补足后仍有余量，无需外购。\"}",
+  "answer_sha": "9e6a1acba534beb42fd35dc9cf11c001dc1d00c2802d4b6c4df25e82114b0c82",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:07+00:00",
+  "finish": "stop",
+  "hash": "9ab6df3a7e1fd54aeab12a8abd0e0bd40c49dce64228422e8025c9e70315b313",
+  "key": "NG1-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:05+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 277,
+    "total_tokens": 322
+  }
+}

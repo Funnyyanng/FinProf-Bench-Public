@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":7,\"c\":0,\"w\":\"稿件通过基期假设和外推逻辑说明了收支缺口判断的条件，但未提供实际基期数据，无法验证结论。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "baf493e8c895641b187c70c88576ef46f8f248a10d43b9b06715fa5202c28ebd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:48+00:00",
+  "finish": "stop",
+  "hash": "69062729c775f20893fbd82af5b551b8c1661b3e4c63bd7daf816492d6c40a7c",
+  "key": "YM1-single-polish",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:43+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 976,
+    "total_tokens": 1055
+  }
+}

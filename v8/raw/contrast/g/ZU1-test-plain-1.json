@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出验证渠道吸金判断的实证方法，甲未涉及\"}\n```",
+  "answer_sha": "7fa42c772b64d784035fad9ff26a663bebe2046ea643fea13e60fd1f71a18b03",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:41+00:00",
+  "finish": "stop",
+  "hash": "88379a533555d1a301c79d5d3a90b6d023a719a46f5a02443beb525831b057c1",
+  "key": "ZU1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:40+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 607,
+    "total_tokens": 638
+  }
+}

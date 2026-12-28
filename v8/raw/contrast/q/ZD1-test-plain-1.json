@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出需重估对冲比率，考虑价差变化，分析更深入且符合专业要求。\"}",
+  "answer_sha": "bb229896e9ef0819831f9d5acc19ebbb1e175b2b81a2e9f3777a463d207e4e80",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:17+00:00",
+  "finish": "stop",
+  "hash": "3b963ded53c662970c1f9154375f68b4d05b73d7cf4934ef4314f9eee1dd1643",
+  "key": "ZD1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:15+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 738,
+    "total_tokens": 772
+  }
+}

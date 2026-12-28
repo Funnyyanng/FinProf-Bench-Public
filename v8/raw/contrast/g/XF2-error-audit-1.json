@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的推导更准确，12.26%优于12.26%\"}\n```",
+  "answer_sha": "9b1c178a477b0d88da3e277b22da5dab1e681f26e68ea0a4cf553bfd976d0ef5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:53+00:00",
+  "finish": "stop",
+  "hash": "a16921baad10f254c146f0a74368d9303f81996c9f91f39a259621a6a7cb820c",
+  "key": "XF2-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:51+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 640,
+    "total_tokens": 672
+  }
+}

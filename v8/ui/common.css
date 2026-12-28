@@ -1,0 +1,61 @@
+:root{--ink:#132e39;--sub:#486068;--sea:#00685e;--light:#e6f3ef;--copper:#94481b;--amber:#fff3e5;--line:#d5dfdc;--bg:#f3f5f3;--panel:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1190px,94%);margin:auto;padding:0 0 70px}
+.mast{padding:20px 0 15px}
+.brand,.top,.toolbar,.choices,.paging{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.brand{letter-spacing:.3px;font-size:16px;gap:7px}
+.sig{font:700 15px/32px Georgia,serif;display:inline-block;text-align:center;width:32px;color:white;background:var(--sea);border-radius:8px}
+.edition{font:600 13px/1.5 ui-monospace,monospace;color:var(--sea)}
+.top,.paging{justify-content:space-between}
+.top{border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:18px}
+.local,.micro,.detail{color:var(--sub);font-size:13px;line-height:1.55}
+.micro{font-weight:600;letter-spacing:.04em}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;line-height:1.35}
+h1{font-size:clamp(26px,3vw,36px);font-weight:800}
+h2{font-size:24px}
+h3{font-size:16px;color:var(--sea);margin:0 0 9px}
+.lead{font-size:15px;color:var(--sub);margin-top:7px}
+button,input,textarea,select{font:inherit;font-size:15px;line-height:1.5;background:#fff;min-height:40px;padding:8px 13px;border:1px solid #b8c9c5;border-radius:8px;color:var(--ink);max-width:100%}
+select,button{cursor:pointer}
+button.on,button.action{background:var(--sea);border-color:var(--sea);color:#fff}
+button:hover{border-color:var(--sea);box-shadow:0 1px 5px #0529271c}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #d9933f;outline-offset:3px}
+label.field{display:grid;gap:5px;min-width:0}
+textarea{resize:vertical;width:100%;min-height:92px}
+.grid,.twin,.quad,.metrics{display:grid;gap:14px;align-items:start}
+.grid{grid-template-columns:minmax(0,1.6fr) minmax(335px,1fr)}
+.twin{grid-template-columns:repeat(2,minmax(0,1fr))}
+.quad,.metrics{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.paper,.panel,.metric,details{border-radius:12px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.paper,.panel,.metric{padding:20px}
+.paper.teal{border-color:#acd0c5;background:var(--light)}
+.paper.gold{border-color:#e5cbb2;background:var(--amber)}
+.gold h3,.warn{color:var(--copper)}
+.text{line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}
+.stack{display:grid;grid-template-columns:100%;gap:13px;min-width:0}
+details{padding:12px 19px}
+details .text{margin-top:10px;font-size:15px}
+summary{cursor:pointer;font-weight:600;color:var(--sea)}
+.toolbar{padding:13px 0}
+.choices{gap:7px;margin:3px 0}
+.spread{justify-content:space-between}
+.paging{padding:12px 0}
+.metrics{gap:10px;align-items:stretch}
+.metric{border-top:3px solid var(--sea);padding:14px 17px}
+.metric strong{font:650 clamp(23px,2.2vw,31px)/1.6 -apple-system,BlinkMacSystemFont,sans-serif;display:block;letter-spacing:-.6px}
+.metric .detail{font-size:13px}
+.strip{background:var(--ink);color:#fff;padding:17px 20px;border-radius:12px}
+.strip .micro{color:#bde0da}
+.tablebox{width:100%;overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;background:var(--panel);font-size:14px;line-height:1.55}
+td,th{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{background:#e6eeeb;color:#25454a;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#f9fbfa}
+td:first-child{font-weight:600;white-space:nowrap}
+summary:hover{color:var(--ink)}
+@media(max-width:840px){.grid,.twin{grid-template-columns:minmax(0,1fr)}.paper,.panel{padding:16px}.quad{grid-template-columns:repeat(3,minmax(0,1fr))}.local{font-size:11px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:11px}.choices button{padding:8px 10px;font-size:14px}main{width:92%}}
+@media print{body,main{background:white;width:100%;font-size:11pt}.paging,.toolbar,.choices,button{display:none}.grid,.twin{display:block}.paper,details,.tablebox{break-inside:avoid}.text{line-height:1.55}}

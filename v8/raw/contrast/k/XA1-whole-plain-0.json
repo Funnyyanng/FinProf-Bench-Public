@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":35,\"why\":\"乙〔35〕测算载体份额降至55%时穿透为46.75%，直接检验跌破半数；甲仅比较85%与70%，未回应过半。\"}\n",
+  "answer_sha": "1f0fb6ebc0dc423d68632c4365ee81bce8b7c3de0a5e8c091b653bdfc4558f05",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:58+00:00",
+  "finish": "completed",
+  "hash": "ccb4b244a59bafd7c8b8399f4cd890aa4965f4087dda2e521d3ea47cf82a0ea5",
+  "key": "XA1-whole-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:45+00:00",
+  "usage": {}
+}

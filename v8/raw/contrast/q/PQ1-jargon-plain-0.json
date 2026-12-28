@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出样本外扣费后超额消失则撤回判断，甲未明确此关键条件，影响结论可信度。\"}",
+  "answer_sha": "69244d0aa6b5b6567dd98f7ce7ad7e88cabe2b973391a5405007de11d6a2d904",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:57+00:00",
+  "finish": "stop",
+  "hash": "689e94ed9d43971cec5ad08ceba8fbd4af8c5c7d483564575564b22a92726904",
+  "key": "PQ1-jargon-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:55+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 785,
+    "total_tokens": 824
+  }
+}

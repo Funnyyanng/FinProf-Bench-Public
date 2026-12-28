@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"4月25日交易时数据尚未更正，无法确认利润是否符合正增长标准。\"}",
+  "answer_sha": "80b9cf624780f66dfc0a899b8e3b4896397037558d4442bba7265d144cd0ac4b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:55+00:00",
+  "finish": "stop",
+  "hash": "c1f34bf973d59893b509666f097f76bead102c2787b15d28c333e9a30142dbab",
+  "key": "TQ-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:53+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 343,
+    "total_tokens": 372
+  }
+}

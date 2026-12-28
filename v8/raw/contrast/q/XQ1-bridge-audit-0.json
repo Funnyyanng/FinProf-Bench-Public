@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出收益排序与交易次数差异，提供更明确的决策依据，而甲未提及排序与切换决策的关联。\"}",
+  "answer_sha": "ac12043d6a92a64f0c4e88557f750e07f66e4ae6abb19f110616b3a903e8aaf6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:24+00:00",
+  "finish": "stop",
+  "hash": "a39ce2edec5530d3839000bfb2de56de91ac4fe9081bef7a5dfe16c37cc18eed",
+  "key": "XQ1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:22+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 716,
+    "total_tokens": 755
+  }
+}

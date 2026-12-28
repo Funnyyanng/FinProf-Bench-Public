@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑、数据计算及结论一致，仅在补充分析部分提及新线名义规模占比存在差异，但不影响核心判断。\"}",
+  "answer_sha": "c235a81aef4341098725dcee2a3a0d56f269de7347d72aabb2c0fd3a0d556511",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:16+00:00",
+  "finish": "stop",
+  "hash": "c102371623352a2b5162a652f0e82ed32240b76889721ca9e97d59566de8f63c",
+  "key": "PI1-whole-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:14+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 2878,
+    "total_tokens": 2921
+  }
+}

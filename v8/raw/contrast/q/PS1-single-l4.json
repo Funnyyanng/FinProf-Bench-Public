@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过成本与换手率变化对净超额收益的影响进行推导，但未明确基准情景与回撤约束的关联性。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "fe59e8da0df1ca62a0b474a7141764c50b01e27123ce8b510b4010663dd30c15",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:42+00:00",
+  "finish": "stop",
+  "hash": "399c5617dc3c4400a97d27fb64ba5a6c25f3812f51893cd64bef57f27a4225bb",
+  "key": "PS1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:38+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 924,
+    "total_tokens": 1004
+  }
+}

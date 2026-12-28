@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分融资与投资，考虑平均实缴变化，更符合专业核对点要求。\"}",
+  "answer_sha": "914e999c0067961ef3de4dea2d5f466736aa38cb749e9f5916c2bcbe120d9ac1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:54+00:00",
+  "finish": "stop",
+  "hash": "e0eb857b56e10e154b513a3af8668c07bfaaba9ed2d332fa5ff4384759e25ce1",
+  "key": "YV1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:53+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 586,
+    "total_tokens": 619
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 4,\n  \"b\": 7,\n  \"c\": 22,\n  \"w\": \"稿件通过复算对价占比得出64.20%的结论，逻辑清晰且引用了关键数据。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "c05bd9750a88e1eef7cee76f36fe2d768a5036c73cd133f94e6b49e8b6c2f54e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:52+00:00",
+  "finish": "stop",
+  "hash": "5460d06bc6f99a9d8934c3abac8f2a692905f54dca2f464f69ada9bad168c917",
+  "key": "n-XA2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:46+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1856,
+    "total_tokens": 1973
+  }
+}

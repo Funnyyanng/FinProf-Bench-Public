@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"南线最低投料仅使余量降至14吨，北线降至13.4吨，均仍严格高于12吨，两条路径都不能翻转结论。\"}\n",
+  "answer_sha": "b7d08357118eaaa2c5b439ea43f8aec870580155e937cecc2aed42d242a47801",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:15:21+00:00",
+  "finish": "completed",
+  "hash": "769e14257df1ca94f97ddc15bfb20d6efa296c2e103720e3a092e7d7c4f147d3",
+  "key": "LI-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:15:05+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙通过外部资金流动区分解释，甲仅能排除分红再投资，区分力更强。\"}",
+  "answer_sha": "a17e5e881ced0926e5d9bb668580bf2f05e02e416da2508d34cb20a7496c0a49",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:00+00:00",
+  "finish": "stop",
+  "hash": "2f2e3f935867f415c450f8518dac212d8246a11e018499767ac34786c52c14a3",
+  "key": "JU-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:39:59+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 544,
+    "total_tokens": 576
+  }
+}

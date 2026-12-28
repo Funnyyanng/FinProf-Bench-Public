@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":8,\"v\":12,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径下制造协同调整使净现值高于0，改变结论。\"}",
+  "answer_sha": "8b21a6b2dbee5b9341fa5f132e1e9ad548987764786176877da789f84e8c774d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:38+00:00",
+  "finish": "stop",
+  "hash": "53b96d1360cae073fddef6fb64ab2adb878370832bcabab35151ec2a9489b3dd",
+  "key": "LA-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:19:36+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 476,
+    "total_tokens": 513
+  }
+}

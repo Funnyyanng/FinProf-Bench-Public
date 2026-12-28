@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过反推净申购验证规模信号，更直接补足团队对规模依赖的判断。\"}\n```",
+  "answer_sha": "29601e9211f2704f7631576c72d1f1ddce971254b74a19b880c5b4bf79a85c56",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:25+00:00",
+  "finish": "stop",
+  "hash": "7cd6c6f8814733b3c3de75fabbad2e778231f4d5215d1a511daa4964265ed0e7",
+  "key": "ZU1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:24+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 503,
+    "total_tokens": 542
+  }
+}

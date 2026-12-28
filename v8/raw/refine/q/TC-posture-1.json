@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为次季经常性净利率改善0.99个百分点，符合0.8个百分点的条件；乙认为需分季核对，且表面提升可能消失，故不通过。\"}",
+  "answer_sha": "601d62ca7ed8cd316a01cf25b88f52dadf0fcc1c14d73f02a2a3d35121e06acd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:32+00:00",
+  "finish": "stop",
+  "hash": "6c3f409cb98f21b643a2320d7f38ff24a54d5b3059e9f4c6b32000799a8cd573",
+  "key": "TC-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:29+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 329,
+    "total_tokens": 382
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":5,\"why\":\"甲指出需结合实证数据判断改善效果，乙未提及验证手段，分析可信度较低。\"}",
+  "answer_sha": "67b565022b78e919cae82ff3bc4e295ff9d6e8109cef067ff07bf0594ea1e20a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:20+00:00",
+  "finish": "stop",
+  "hash": "7e459fb2e645bd8887a7d274e0359fef4ad1a5b9fb9a024b8e5b5e8803e6fca1",
+  "key": "ZI1-test-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:17+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 690,
+    "total_tokens": 724
+  }
+}

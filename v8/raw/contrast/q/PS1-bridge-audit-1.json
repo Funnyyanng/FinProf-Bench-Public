@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出回撤超出上限3个百分点，且持股数量仅20只，提供更具体的约束条件与对比分析。\"}",
+  "answer_sha": "f8a22d8c78fe4fb5219722f13c832f5f433a867a669d318ed59184bbfb6dec95",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:46+00:00",
+  "finish": "stop",
+  "hash": "e0160ccf901d66ae689429f39441995e94388e14f59e6aa3f8257fb55d2cab71",
+  "key": "PS1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:43+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 725,
+    "total_tokens": 764
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出具体假设检验，说明第61天到账仍无法满足第60天还本需求，揭示关键时间点的现金流缺口。\"}",
+  "answer_sha": "0d649ff615680f6b26e0b702de9269980c3472029a08e2089dd54d3c28aa4c17",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:58+00:00",
+  "finish": "stop",
+  "hash": "72fa77a278b927a35e9b18a997a9008f557c70e213392ae5f280b6e44a4dba39",
+  "key": "PF1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:56+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 687,
+    "total_tokens": 730
+  }
+}

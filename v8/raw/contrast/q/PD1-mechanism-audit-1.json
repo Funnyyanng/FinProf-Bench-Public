@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3句提供反推机制与压力检验，甲稿未明确此逻辑，影响分析深度与可信度。\"}",
+  "answer_sha": "b7189976cc20431d067b2ace584077ba7fd74a10495d547de5656bec7e27f2d8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:12+00:00",
+  "finish": "stop",
+  "hash": "edac3b79b03eae3e804e0db018ab15617d1b6a05b4428ee181746a50aecddcbd",
+  "key": "PD1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:10+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 725,
+    "total_tokens": 764
+  }
+}

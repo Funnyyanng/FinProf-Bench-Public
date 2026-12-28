@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出以二季度支数为对照计算环比，逻辑更清晰，与图示数据一致。\"}",
+  "answer_sha": "374fbd0d155a593ee2864070df4d314602d23ba769c1d9ce92d6ff8992a334ca",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:37+00:00",
+  "finish": "stop",
+  "hash": "e9101d275565412f9f2a07ef35a2f37191e846e005c7e17db44ec2cd0225c5fa",
+  "key": "YV1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:36+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 750,
+    "total_tokens": 784
+  }
+}

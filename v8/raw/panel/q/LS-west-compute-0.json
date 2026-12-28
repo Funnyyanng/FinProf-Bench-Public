@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":2,\"v\":1,\"pick\":\"乙\",\"line\":2,\"why\":\"乙路径使盈利贡献缩水至0，直接导致净超额低于0，改变结论。\"}",
+  "answer_sha": "8e97bff6909a835ce4a55401eb4adcb793a40eefc8294bcd80e0be34ee0f9f89",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:37+00:00",
+  "finish": "stop",
+  "hash": "4e4414ada585ec5991e8b2a02d99c49397ea1f46875ca03348715a1b2501393d",
+  "key": "LS-west-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:41:35+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 458,
+    "total_tokens": 497
+  }
+}

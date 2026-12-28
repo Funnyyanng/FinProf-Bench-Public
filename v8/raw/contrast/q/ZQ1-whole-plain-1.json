@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":38,\"why\":\"甲指出首月剔除后其余五个月均值为-0.6%，方向转负，乙仅作敏感性复核未明确方向变化，分析更深入且可信。\"}",
+  "answer_sha": "52bb0cea2e966e8936ee2a6a238e2e49168b5c5488900b45d7ed567a53a9d181",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:02+00:00",
+  "finish": "stop",
+  "hash": "9ff69df6edfedbeae4ea156d2e3ffb28509e0a0bd1a1a1a28a4d4e6881cdc293",
+  "key": "ZQ1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:00+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 2751,
+    "total_tokens": 2804
+  }
+}

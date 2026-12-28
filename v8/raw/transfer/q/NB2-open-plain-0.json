@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需核实核销实际入账，符合专业核对点，分析更严谨。\"}",
+  "answer_sha": "6c1d1ea4251aebc545aa2a50dc13a27410f8245ae656d0995ff201d32da916a0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:03+00:00",
+  "finish": "stop",
+  "hash": "92c3e7aa135717ab4c9509df55d2edf295cd79bf28d167032740bca9e49816ac",
+  "key": "NB2-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:29:01+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 454,
+    "total_tokens": 486
+  }
+}

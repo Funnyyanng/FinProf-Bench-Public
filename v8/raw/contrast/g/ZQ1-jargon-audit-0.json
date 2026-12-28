@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出动态恢复跟踪的条件，乙未说明\"}\n```",
+  "answer_sha": "56a5e2ba4e1525691939f78094ebe47d513dd6d978c511bb979c6a4a9ec329cf",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:11+00:00",
+  "finish": "stop",
+  "hash": "bf1daec5cab65c2868233850615beb24aa6be4e4df11fccc5ca3d50c0a3cef32",
+  "key": "ZQ1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:10+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 785,
+    "total_tokens": 812
+  }
+}

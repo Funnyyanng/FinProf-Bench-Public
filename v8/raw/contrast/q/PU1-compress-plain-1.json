@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出风格贡献修订后连收益门槛也不满足，凸显分析严谨性与结论说服力。\"}",
+  "answer_sha": "6d8db074dc8463fa89f896bc3460abd8b7cd15ee41e96005f1d068bb3b103559",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:42+00:00",
+  "finish": "stop",
+  "hash": "5824141b740673092450d1c4dcba602c01de490d91f09c0e53c4659730f9b93a",
+  "key": "PU1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:41+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 644,
+    "total_tokens": 678
+  }
+}

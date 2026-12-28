@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出核验各类车辆实际均价，提供更具体检验方向，甲未涉及\"}",
+  "answer_sha": "2bb2be8896db23dcdfcb6fc0221f90fe1492902f3d6fbf2100a5716488c42eee",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:43+00:00",
+  "finish": "stop",
+  "hash": "9fdd20703ae65613b454fc5b9f2e730cdcc551b7de284e220fed0c193ad0314e",
+  "key": "NR2-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:55:42+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 455,
+    "total_tokens": 485
+  }
+}

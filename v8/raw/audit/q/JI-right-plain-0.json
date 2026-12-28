@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出信号仅在同质普涨时消失，而甲未明确信号变化与解释的对应关系，难以区分剩余解释。\"}",
+  "answer_sha": "5e4c55450a09d8e4573827cbf21691d8b4bef683d52d0174de263a9faeac0831",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:19+00:00",
+  "finish": "stop",
+  "hash": "c09c81c356e20bb78c5198a1b689a8535b1b0ef392b81639a69cc7376acc3e4e",
+  "key": "JI-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:42:16+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 555,
+    "total_tokens": 596
+  }
+}

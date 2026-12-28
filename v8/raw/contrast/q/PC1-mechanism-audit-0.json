@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增第5条检验措施，提供更具体的行动指引，增强分析可信度与深度。\"}",
+  "answer_sha": "7b9b3c4238f57cdbdf8f91ebef0700ae69cd29db276ef6798b84603136ecb566",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:56+00:00",
+  "finish": "stop",
+  "hash": "543227d1c01c075e6f1f12e4bf18d1c724a3e5b3dee992caf1e2ebc17426dd22",
+  "key": "PC1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:54+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 749,
+    "total_tokens": 783
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分信号来源，仅回购改变分母，其他解释不产生此信号，更具专业性和严谨性。\"}",
+  "answer_sha": "ea6772d788e11612412ab13f99f669772293dadf727f0fdf789901cae7224dd2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:17:25+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e4d2e1d76c54edb4638559fc7ece77fc8abba67123e8d7b89deb8153646d2525",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:17:27+00:00",
+  "finish": "stop",
+  "hash": "6c544f4da2dbf54dc48b19f97ccb839fcdbbfb80db629a8bfef8fd2f166d319e",
+  "key": "WA-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:17:25+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 545,
+    "total_tokens": 582
+  }
+}

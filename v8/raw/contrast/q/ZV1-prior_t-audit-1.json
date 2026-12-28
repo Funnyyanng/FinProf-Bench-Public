@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出需核实分母并重算，符合专业核对点要求，甲未涉及分母核实与经济权益判断机制。\"}",
+  "answer_sha": "4c3ef1195e6eb123ff6bb426582d361d38e7fc39b7175d529a1f7d8f85127287",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:13+00:00",
+  "finish": "stop",
+  "hash": "ad703e50c52c4ccd9174d6c21d4cb29687538baad0ae63d494ecb6001192d564",
+  "key": "ZV1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:11+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 575,
+    "total_tokens": 617
+  }
+}

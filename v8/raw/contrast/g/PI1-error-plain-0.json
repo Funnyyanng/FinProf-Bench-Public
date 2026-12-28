@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲的假设更符合新线投产初期表现\"}\n```",
+  "answer_sha": "2af03043101f3cb76f378a54577e3bea5eb7daed36fe8199b655c40a1939bf5b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:49+00:00",
+  "finish": "stop",
+  "hash": "9ef1971112a78822715af6ec586fd2140324d49a059ff5eab0c860b725091a02",
+  "key": "PI1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:48+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 691,
+    "total_tokens": 718
+  }
+}

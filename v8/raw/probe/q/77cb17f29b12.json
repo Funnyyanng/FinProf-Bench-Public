@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[9],\"why\":\"候选句明确表达了归母净利率的相对降幅为15.55%，符合问题中要求的营收和利润各按上年同季基准计算的相对降幅\"}",
+  "answer_sha": "014ddeacb0b59116c8c22aa6d7188888b42b6c44a5bff01552df908daf52a6f5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:00+00:00",
+  "finish": "stop",
+  "hash": "837b8c5a3b9a4079e9a02bc89ec3ad7cc95672296522de10920815984b6a2a18",
+  "key": "77cb17f29b12",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:13:58+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 505,
+    "total_tokens": 549
+  }
+}

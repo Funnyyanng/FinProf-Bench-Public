@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态分析框架，提供更全面的检验方法，增强分析可信度与深度。\"}",
+  "answer_sha": "daf29c8b88ffcefa88cd9bbb471fa7bb51446ac66745576351995eb843d14bfc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:48+00:00",
+  "finish": "stop",
+  "hash": "c2f6608ee19f8ebab4fad4b65905e2eef68c8ce5db2c572a6f2e7c879f624e63",
+  "key": "PU1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:46+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 625,
+    "total_tokens": 662
+  }
+}

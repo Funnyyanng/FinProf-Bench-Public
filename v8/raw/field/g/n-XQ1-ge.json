@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":7,\"b\":17,\"c\":25,\"w\":\"计算基于未扣成本的年化收益，但未考虑交易成本对结论的影响，这是限制结论可信度的关键因素\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "eda7b80f1f26af109e132a02d9bab3a85bc95ce7e4566a49cd389b62ef524aca",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:49+00:00",
+  "finish": "stop",
+  "hash": "071c66b61eab6f32aa4842b5ac290c2f67a397dc5403ef34416986b809c79de8",
+  "key": "n-XQ1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:27:46+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1764,
+    "total_tokens": 1844
+  }
+}

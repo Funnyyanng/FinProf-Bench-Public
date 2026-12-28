@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出动态验证机制，能更有效防止样本外结果受个别月份干扰，分析更具专业性和严谨性。\"}",
+  "answer_sha": "9de6156b4d6231681eada051a074bddc16e6234afde1ff255106fcbb5f5b87c5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:32+00:00",
+  "finish": "stop",
+  "hash": "5e573b47abc12780906000c551a97751266846437a4fe9f0edeefea3d0494c42",
+  "key": "ZQ1-prior_t-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:30+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 597,
+    "total_tokens": 634
+  }
+}

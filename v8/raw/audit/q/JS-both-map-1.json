@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两份意见对信号的定义均无法区分剩余解释。\"}",
+  "answer_sha": "ee57036934c622ffdafc803533b92b778d1a973032e846952410be14fa811242",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:51+00:00",
+  "finish": "stop",
+  "hash": "d38e9f54216bc7fdd643bff0b7c92e1059dd41209df70ba68794218dbded91ec",
+  "key": "JS-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:17:49+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 565,
+    "total_tokens": 606
+  }
+}

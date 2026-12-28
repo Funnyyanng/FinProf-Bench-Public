@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":5,\"w\":\"稿件通过对比交易次数与收益差异，指出优化策略可能因成本差异而失效，具有明确的检验逻辑。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "73c085ae637157b5b1094b5d4b1e76cc442ddec860df937d72c1ec6c00f0a360",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:43+00:00",
+  "finish": "stop",
+  "hash": "8b17f969722dbf71cf5452a4057f48987b6a0ba230c0eac1cc2fb5ed80d6f96e",
+  "key": "XQ1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:40+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 933,
+    "total_tokens": 1008
+  }
+}

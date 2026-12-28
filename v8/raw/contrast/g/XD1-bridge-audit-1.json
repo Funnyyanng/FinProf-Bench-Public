@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙未提供周转率计算及解释\"}\n```",
+  "answer_sha": "1ce64ec03272ffa867272862d486c58e7e1eca3be9eedb5c69a2b9336f921a19",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:47+00:00",
+  "finish": "stop",
+  "hash": "87fc4ef33b354a6dce5f55b68db3087bea8b929db02eac9fd47590eb264a253e",
+  "key": "XD1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:37:46+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 666,
+    "total_tokens": 691
+  }
+}

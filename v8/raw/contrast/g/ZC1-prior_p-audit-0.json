@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出新机制：通过对比新老客户单价的变动，可检验留存方案的有效性，乙仅做收入推演，未提供可改变行动的检验。\"}\n```",
+  "answer_sha": "624149adb6e221c137388759db3d4729f0b86a1efc70f24562ab3602b18934ff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:21+00:00",
+  "finish": "stop",
+  "hash": "8ac77810a479d05949bdadd4ee84bd5da29a65bfea072489f590fb4e54722935",
+  "key": "ZC1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:19+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 519,
+    "total_tokens": 571
+  }
+}

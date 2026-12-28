@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出5基点差节省5万元，符合题设要求；乙未直接计算节省金额，且提及费用空间不足。\"}",
+  "answer_sha": "a77ef98972594c467d1f8f2f996eafa5b042033dca0a791b982589d5f39839c0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:44+00:00",
+  "finish": "stop",
+  "hash": "4fb2f97d67fccbc11ecaeddba3cf52c6635ae92e5aa68e9c4b9e0e71b6db6db8",
+  "key": "TF-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:42+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 485,
+    "total_tokens": 526
+  }
+}

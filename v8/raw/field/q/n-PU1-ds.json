@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":10,\"c\":12,\"w\":\"稿件正确计算残余贡献并指出记录时长不足是核心判断依据\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "61eaaa17dd4591437a62dd8cc8658e4521efba597634d9ccb4537912945adb94",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:59+00:00",
+  "finish": "stop",
+  "hash": "61eb3bf05c34aeb952366a97c9d94db21b0be914eea100e2aa95fd508ae8fc9c",
+  "key": "n-PU1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:56+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 2081,
+    "total_tokens": 2149
+  }
+}

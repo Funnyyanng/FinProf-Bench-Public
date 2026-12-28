@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未提供足够材料支持基准改变对风格判断的影响分析，无法明确取舍。\"}",
+  "answer_sha": "f9df2f1c873e6ae84b6a66e43962822915e1912867d1838e749d56ea42e868a5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "d3febbed9137ed3556b5d1b9676ecf440d096610e238c0a239d232c646036073",
+  "key": "YS1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:40+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 537,
+    "total_tokens": 570
+  }
+}

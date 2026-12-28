@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":8,\n  \"b\":25,\n  \"c\":22,\n  \"w\":\"稿件正确区分了修订前后的数据版本，明确指出九月末未触发观察规则，且未倒用后续数据。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":4,\n    \"推理\":3,\n    \"证据\":3,\n    \"洞察\":2,\n    \"批判\":3,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "9f7e71a9ab7b1d5a2e4e098aa1f9a429442d7e918fa63fb3072b64617bd9e0d4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:51+00:00",
+  "finish": "stop",
+  "hash": "33ebad42e67638fcedd85140ad6fbcd003e763e9e5147570c677fa89c3f87252",
+  "key": "n-PM1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:22:47+00:00",
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 1881,
+    "total_tokens": 1988
+  }
+}

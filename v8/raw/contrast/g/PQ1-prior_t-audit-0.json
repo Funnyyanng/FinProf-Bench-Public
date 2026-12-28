@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出延后下单检验，可改变行动并补足对前视问题的认识。\"}\n```",
+  "answer_sha": "cab99020e84c25d6959877584c465669290df6f202723cb5512a018450402c8f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:51+00:00",
+  "finish": "stop",
+  "hash": "c029eab427738ec4fb3d9c482dbd0297cdc0c349dd6886e50a86b9eb03b70dbf",
+  "key": "PQ1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:50+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 536,
+    "total_tokens": 573
+  }
+}

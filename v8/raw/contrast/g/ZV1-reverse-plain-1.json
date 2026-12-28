@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲稿明确指出买老股不扩分母，计算更符合委托要求。\"}\n```",
+  "answer_sha": "93bcb7de30db2f65d88285affe7006329ec65ad58578f8d5335e0ecc4f1ed62c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:27+00:00",
+  "finish": "stop",
+  "hash": "060d141d36c6819cc7c403e1c611d9404f02f58e4e1ea9971494913aacbc7ca7",
+  "key": "ZV1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:26+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 570,
+    "total_tokens": 605
+  }
+}

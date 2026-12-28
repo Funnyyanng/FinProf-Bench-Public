@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":100,\"v\":98.8,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使指标升至100并达到门槛，乙路径仅升至98.8，事件仍不成立。\"}\n",
+  "answer_sha": "4918a6b1d1925df8d8ce6cbf811ec7a503ab4a6058325d33cddbd62cb9cb2235",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:16:39+00:00",
+  "finish": "completed",
+  "hash": "3e27e91a0a60a7a79c50986c887bf6d9c5f37711f8198245193dcdacc8222af4",
+  "key": "HC-east-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:16:30+00:00",
+  "usage": {}
+}

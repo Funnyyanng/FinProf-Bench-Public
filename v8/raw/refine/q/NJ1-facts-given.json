@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"是\",\"why\":\"净现金流1500万除以到期本息1200万，偿债覆盖倍数为1.25≥1.20\"}",
+  "answer_sha": "b2a9b6985de23c3e5ca9e84550ca9e4e29b8100d73d785cf2dc4cb40cd0465f2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:36+00:00",
+  "finish": "stop",
+  "hash": "dd62785abf0701d3083f4134ba83c6dd370eaf494715b84d5437211be3589fc7",
+  "key": "NJ1-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:33+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 301,
+    "total_tokens": 342
+  }
+}

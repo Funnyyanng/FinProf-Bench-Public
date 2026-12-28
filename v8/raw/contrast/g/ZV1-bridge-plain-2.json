@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出假设检验，更直接关联委托要求\"}",
+  "answer_sha": "9bb25d4cdab2d93411bcb310d7a3af9544c706f95596c3bc0b853889e9a2f050",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:44+00:00",
+  "finish": "stop",
+  "hash": "92373363f460ad1fb1e473edaddc48e504d9a0f86f7dc2e9d4622f4981fc4d4e",
+  "key": "ZV1-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:34:42+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 659,
+    "total_tokens": 682
+  }
+}

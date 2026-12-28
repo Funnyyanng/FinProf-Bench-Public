@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":15,\"c\":18,\"w\":\"计算准确，但未说明样本外推限制\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "93326e21f35ce06094594c66ca7fb237d8898d7626e254a890f98d393831c58a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:48+00:00",
+  "finish": "stop",
+  "hash": "29bda26c0b7386d985f9003887656c48c0ecfc82436b44ef72f4b03bed1826d2",
+  "key": "n-XQ2-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:45+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1588,
+    "total_tokens": 1653
+  }
+}

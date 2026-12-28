@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":2,\"c\":4,\"w\":\"报价需考虑签约协同、整合成本及未签约协同，未签约协同需有兑现条件支撑\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "cede4674f4c42c2e704a1650910cbaa622d44f089861a6c794751403842ff27a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:05+00:00",
+  "finish": "stop",
+  "hash": "0409d648bb5661e205e997a7c1b845063f21b4674685c03035742c9bf13d5732",
+  "key": "PA1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:04+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 876,
+    "total_tokens": 952
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出降本可改变交易判断，更直接回应委托要求\"}",
+  "answer_sha": "d7584818975e29720875cb1f9a2df3de6037d44d24bd18967703609103d4b636",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:16+00:00",
+  "finish": "stop",
+  "hash": "f2c1bb2fb15b2d5f9638e023928ac39eeb26cd577192807a9ebbe19c3a8dbbdb",
+  "key": "ZA1-bridge-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:15+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 653,
+    "total_tokens": 680
+  }
+}

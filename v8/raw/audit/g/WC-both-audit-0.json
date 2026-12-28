@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验无法区分提前入账与银行延迟，甲的检验能区分提前入账与放宽赊销。\"}\n```",
+  "answer_sha": "46f858f43230647cd5afedfeee8a70be50a6bce07796132ad8050b1818b4b8c7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:06+00:00",
+  "finish": "stop",
+  "hash": "be92a16bdb69dfc04b0fb02e08390db49e61b34726efb114f8e47e7015fc5ede",
+  "key": "WC-both-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:23:05+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 534,
+    "total_tokens": 577
+  }
+}

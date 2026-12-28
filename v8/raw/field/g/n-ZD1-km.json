@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":18,\"c\":28,\"w\":\"期货盈利未能完全覆盖现货损失，因为200吨现货未获期货收益支持。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "dbca6da9db85ece3c4ca63cebaa3b4384a592d96f5d846948b1bfe0b301620c9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:50+00:00",
+  "finish": "stop",
+  "hash": "362b19c023a066170ad05c1f186b14e1edd468e63a521d14a5f9cde33d2da04e",
+  "key": "n-ZD1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:48+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1620,
+    "total_tokens": 1693
+  }
+}

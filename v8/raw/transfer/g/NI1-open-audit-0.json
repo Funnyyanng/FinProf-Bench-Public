@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲给出新机制，通过扣除准备金净增量判断盈利，乙仅讨论增量变化未给出判断机制。\"}\n```",
+  "answer_sha": "08d10f66d017e602421e3f8827b66719897e6d45d5fdce684f91d49a8af1e930",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:02+00:00",
+  "finish": "stop",
+  "hash": "da5c2a521a74e6ff595607b53a548b206e643ffcdd797b1e0aeffd6a910aae72",
+  "key": "NI1-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:06:00+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 407,
+    "total_tokens": 448
+  }
+}

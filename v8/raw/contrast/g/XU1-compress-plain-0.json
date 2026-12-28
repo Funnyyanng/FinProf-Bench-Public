@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲更深入分析单一品种抵消对普遍承接的挑战\"}\n```",
+  "answer_sha": "3e56447e4e5be431f88d7ff74ec2cd06ceaed045683d39e66209cfb7f4fcc78f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:40+00:00",
+  "finish": "stop",
+  "hash": "5cca4c1b0ea750e7c4b64641d68f52d5615e66e887ca570fe157dff4e66b2286",
+  "key": "XU1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:39+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 563,
+    "total_tokens": 593
+  }
+}

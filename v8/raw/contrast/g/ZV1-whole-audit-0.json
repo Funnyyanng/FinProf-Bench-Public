@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":31,\"why\":\"乙稿提出团队从他人手中买入股份可改变结论，但未说明此机制或条件推导，甲稿更深入。\"}\n```",
+  "answer_sha": "0f70b7f8fc9409871a2b1563e4f9a729b429d882d7543b93d4d0552a273b1f08",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:19+00:00",
+  "finish": "stop",
+  "hash": "056fecf734f63488843462aab4580dc9162f60b4736796f7b95e0b543ff2b4b5",
+  "key": "ZV1-whole-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:17+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 2399,
+    "total_tokens": 2443
+  }
+}

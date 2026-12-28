@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"北线短投2吨仅减库存1.6吨，南线仅减1吨，余量分别为13.4吨和14吨，均仍高于12吨，两条路径都不能翻转结论。\"}\n",
+  "answer_sha": "440f13d89c0a5c73ed9857abfc2193062fae10232a71470e109c03cb0371fc57",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:14:55+00:00",
+  "finish": "completed",
+  "hash": "e69abf9afe70d19dfa969118e0b8922865b29a8b3bea5b5e5143274dba603d42",
+  "key": "LI-equal-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:43+00:00",
+  "usage": {}
+}

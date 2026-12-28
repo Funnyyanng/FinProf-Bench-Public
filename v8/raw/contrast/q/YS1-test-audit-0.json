@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增事前授权检查，明确结论依赖基准，提供更严谨的判断依据。\"}",
+  "answer_sha": "acd3a08a4a98c0254ca9307682372d17a97083d634736ef84233b650e56d3ff5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:45+00:00",
+  "finish": "stop",
+  "hash": "37a0004facc105b427c87076d8b6b0f37d51405ce64bb2981b7046c5152c26f0",
+  "key": "YS1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:42+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 665,
+    "total_tokens": 697
+  }
+}

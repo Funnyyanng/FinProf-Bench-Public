@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲仅复述团队已有的140亿元对平推导；乙新增互斥逐只核验，并以单一品种抵消作为撤回普遍承接判断的条件。\"}\n",
+  "answer_sha": "73576035512f49f83113154dbae8cabf7ea514a3e0d5a9cf938b49f61dab7602",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:45+00:00",
+  "finish": "completed",
+  "hash": "c81c7915651a811404ec64a68b60a2d766ec7f4bc70edf35f15db257f33aa52f",
+  "key": "XU1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:36+00:00",
+  "usage": {}
+}

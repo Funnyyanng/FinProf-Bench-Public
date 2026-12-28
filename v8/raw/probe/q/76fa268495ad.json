@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[10],\"why\":\"原文明确写出证券板块当周相对沪深300的超额为2.51个百分点\"}",
+  "answer_sha": "f6ab32739f1b455bfe4ed11dd4f396d0faea23596417d699c3ccba52c6aff6ab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:24+00:00",
+  "finish": "stop",
+  "hash": "7670f1b10cb01221ffd255591cec999dce3a2845d16e4f0dab8b9d3e838b6e97",
+  "key": "76fa268495ad",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:00:22+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 495,
+    "total_tokens": 524
+  }
+}

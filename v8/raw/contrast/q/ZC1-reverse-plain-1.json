@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出订阅收入未持平且新客价降，揭示了潜在质量变化，甲未明确区分订阅质量与数量变化。\"}",
+  "answer_sha": "2a1e4e91792e353e40854050fb04362e4a393b7982917dbd3162e9ea0c0b132b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:32+00:00",
+  "finish": "stop",
+  "hash": "94db273513a30cc2f3f60434743c064fa8b51d2ce010f5f68cb9d4728184f19b",
+  "key": "ZC1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:30+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 641,
+    "total_tokens": 681
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未给出改变行动的检验条件推导\"}\n```",
+  "answer_sha": "d94a81a557ccf8a1a19ee2a4e6ebaa622306df7ebabdd0623267e96fe4fc756f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:16+00:00",
+  "finish": "stop",
+  "hash": "c2f6608ee19f8ebab4fad4b65905e2eef68c8ce5db2c572a6f2e7c879f624e63",
+  "key": "PU1-reverse-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:13+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 577,
+    "total_tokens": 603
+  }
+}

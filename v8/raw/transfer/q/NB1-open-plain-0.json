@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出净利息收入增加0.18亿元，有具体数值支持，分析更深入且可信。\"}",
+  "answer_sha": "bb82d31314702586580f56e1e66f3304200e02255071b7d3f9b06e11a027534d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:35+00:00",
+  "finish": "stop",
+  "hash": "c513287cc2abf7cec2fc9d9c56a1262b0bfb263e09d94b40bdc53cc9b923a5f1",
+  "key": "NB1-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:24:33+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 439,
+    "total_tokens": 475
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指明具体不达标资金界限，乙仅给出达标倍数，未说明未达标情况\"}",
+  "answer_sha": "32645738cb023c04ddeab49664c29dafb5fdd612e90f592fc01447a008abde02",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:26+00:00",
+  "finish": "stop",
+  "hash": "1f426591e8afaf617de2a99c186a0cfd13a8c34230aeb6a4c6c652c08ec0ffc9",
+  "key": "NJ1-open-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:22+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 394,
+    "total_tokens": 428
+  }
+}

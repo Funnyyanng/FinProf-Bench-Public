@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":1,\"b\":2,\"c\":4,\"w\":\"均量下降表明即使规模增加，单只规模依然减小，支持小型化趋势。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "5bf1de3cf9bd8c7e2078ddae8a625f42a5541474694e27fd8acfa46a52e97062",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:56+00:00",
+  "finish": "stop",
+  "hash": "e1907b6118faeaa47101aa2135f8ff824ae9a1606ef560749a068a957e8c2dcb",
+  "key": "XF2-single-compact",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:54+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 797,
+    "total_tokens": 871
+  }
+}

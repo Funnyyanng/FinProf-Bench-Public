@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出初报数值可能被更正，而甲未考虑数值修正对信号的影响，更符合专业核对点要求。\"}",
+  "answer_sha": "d1000479216a705eaeb222bcecf4d8b889843eb28f12cd22c5e977d53a6080f6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:48+00:00",
+  "finish": "stop",
+  "hash": "d0e514430023d32524e8ff611347769ff3f4ac0602734fe71b4ce4f11693c65b",
+  "key": "TQ-given-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:18:46+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 483,
+    "total_tokens": 523
+  }
+}

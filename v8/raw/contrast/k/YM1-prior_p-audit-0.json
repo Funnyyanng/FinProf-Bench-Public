@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲给出基期收支与增速共同判定支大于收的门槛并要求补表，乙仅重复团队已有的7.71元情景。\"}\n",
+  "answer_sha": "b83ea4c60e40efa0409642422b106d0d1924a5639709d69e9498cf6920089f24",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:47+00:00",
+  "finish": "completed",
+  "hash": "4b89eff8e60086363134d213135a147edfe5666dcfc516b19b827e41bae78dd1",
+  "key": "YM1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:35+00:00",
+  "usage": {}
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"引用了收入数据，但未区分订阅与永久授权变化对结论的影响\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "0835a0b49ab69b5e3a929f1be48398c3811f63d64e3db17d32800dfbdb7bbee7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:06+00:00",
+  "finish": "stop",
+  "hash": "ab3176ec1a13e010bf72b19855d5cf3581366488b4bd695e1429fb27c35c085c",
+  "key": "ZC1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:03+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 826,
+    "total_tokens": 892
+  }
+}

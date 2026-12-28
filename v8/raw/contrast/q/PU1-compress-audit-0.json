@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出风格少计会高估主动能力，提供相反解释与检验条件，甲未明确说明\"}",
+  "answer_sha": "5c9f4a2152d1a486e4abb5d680b8b7e0277401af4dee35fb3b345cb5e21eccbd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:59+00:00",
+  "finish": "stop",
+  "hash": "fe6cae43ad07f6d93f0f504ab7faf6e055b12dec5136a8c8742e4ba28b4fed9f",
+  "key": "PU1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:57+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 647,
+    "total_tokens": 682
+  }
+}

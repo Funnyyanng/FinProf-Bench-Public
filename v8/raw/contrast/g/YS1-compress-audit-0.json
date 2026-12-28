@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿提出替换基准会改变达标判断，更深入分析基准依赖性。\"}\n```",
+  "answer_sha": "6ec4e12836c561111c89b1ef0b00850c4ba65ecb5616d5040d314d241dc329b8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:46+00:00",
+  "finish": "stop",
+  "hash": "aae9c456fa1e389f2c5d5166fbf2ae2d7e176102a09389e2257344cce23d3765",
+  "key": "YS1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:45+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 573,
+    "total_tokens": 607
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":120,\"v\":100,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径考虑财务方交割分阶段，更贴近事件定义的期末储备要求。\"}",
+  "answer_sha": "1c2f6dcee1747d344735e27a606f46d15514fe76daba448deec8e75d1b4f0a41",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:05+00:00",
+  "finish": "stop",
+  "hash": "85bd92182d5f2bc5a915e15bdb9e0d59060cfbb85b24f6f56fffff8253cdfaa8",
+  "key": "LV-west-compute-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:03+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 468,
+    "total_tokens": 511
+  }
+}

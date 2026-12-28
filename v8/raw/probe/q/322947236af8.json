@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[11],\"why\":\"句子明确写出当期平均每只基金募集金额为3.274亿元，符合要求的单位和对象\"}",
+  "answer_sha": "64d58edd143e4b2419da4eba36f78c152c4be490f0929d9941dbc0e6a48155d8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:22+00:00",
+  "finish": "stop",
+  "hash": "5e30fe807338d294a01c8384e8ce0b458e62b8390b7cb0e67d6f0b98b578f67a",
+  "key": "322947236af8",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:20+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 486,
+    "total_tokens": 519
+  }
+}

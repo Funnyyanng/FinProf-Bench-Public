@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":16,\"c\":23,\"w\":\"稿件明确区分了保证金补款与最终损益，指出现有备用金不足，但未提供直接证据验证补款金额是否确为20万元\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "a3c4232c7e8cebd3dfb7cb3c684ca0ab968e39c075199cbad46504fa3fdf6c8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:05+00:00",
+  "finish": "stop",
+  "hash": "dbfc0741981e9d928d284d02dfa775740eb2d17da6a6cdf2eb97ccccf35c049b",
+  "key": "n-PD1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:01+00:00",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 1820,
+    "total_tokens": 1905
+  }
+}

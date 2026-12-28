@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过具体数据变化更清晰说明单月修订不触发观察条件\"}\n```",
+  "answer_sha": "d4d3a235c4fd5dbf68ae881c42a7178ca2a780fa7cbf17873fa3db319e1eb17d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:16+00:00",
+  "finish": "stop",
+  "hash": "d1c106fefb23df713e7bb4c32aaf7201e81bcd9189f9fdc6d051e1cc5b697a2c",
+  "key": "PM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 535,
+    "total_tokens": 568
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"乙仅复算S4已知的负0.855个百分点；甲新增事前暴露与成分股归因检验，可据控制市场后的结果撤回选股判断。\"}\n",
+  "answer_sha": "72cd6bdd39a38ff191889f0d7595b6232e19e3c37668ac3bb87999e68c8bcbac",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:55:17+00:00",
+  "finish": "completed",
+  "hash": "d89e7a146d6512e72d2ec2049ae721bd21eabb2a79ec7bde0765bc9c39cbe7cb",
+  "key": "YI1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:02+00:00",
+  "usage": {}
+}

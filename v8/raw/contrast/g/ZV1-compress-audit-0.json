@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙句3说明买老股不扩分母，但未明确此条件对判断过半的影响，甲句2直接给出具体数值对比，更直接。\"}\n```",
+  "answer_sha": "dceab9376e0b4ff43b3cd76a29b89e7b2503fd172c9bf8fc649458fcac3db1e7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:53+00:00",
+  "finish": "stop",
+  "hash": "fc51866c2b0551906578eea60a8ab42674d14c4e400000e290110d23d88160ce",
+  "key": "ZV1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:51+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 600,
+    "total_tokens": 652
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":0.9,\"v\":0.78,\"pick\":\"平\",\"line\":0,\"why\":\"两路径扣费后均低于1个百分点门槛，均使事件由成立变不成立，故判平。\"}\n",
+  "answer_sha": "e009884824c4875caddbd9e1fe3473362b96ce7658f36704b840264e4d15c1f1",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:07:26+00:00",
+  "finish": "completed",
+  "hash": "161a795965a56fbab294d6218e0877831c0fcfd2f29b3d6f05d6682f81b08713",
+  "key": "HQ-equal-compute-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:07:14+00:00",
+  "usage": {}
+}

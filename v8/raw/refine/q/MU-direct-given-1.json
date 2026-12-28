@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙明确指出需先核对当期范围，确保计算符合题设条件，分析更严谨。\"}",
+  "answer_sha": "ddb893d9883b0b9521ebc5285dd1c871b6889221c9bf6f62eebda37c38ea41d6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:43+00:00",
+  "finish": "stop",
+  "hash": "7c56bf8ca5809a1077f7d5e67c2fc8f69d45d5867d4e95d130b9e6c9f7fb0476",
+  "key": "MU-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:41+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 475,
+    "total_tokens": 509
+  }
+}

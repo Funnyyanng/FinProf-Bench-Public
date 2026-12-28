@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设检验更直接关联委托要求，检验规模增速对小型化的影响\"}",
+  "answer_sha": "cac26f3560bfedc8880ab9853964d5578b2c39426d3d5c3c8aabdb5ca0051aff",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:25+00:00",
+  "finish": "stop",
+  "hash": "394d71f6bf3f78445db67ac9a3fe906c72f8a882398c2d015a1d241294f6c64e",
+  "key": "XF2-bridge-plain-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:24+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 637,
+    "total_tokens": 667
+  }
+}

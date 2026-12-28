@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑与结论实质相同，差异仅在第4句表述方式，未影响核心判断与分析深度。\"}",
+  "answer_sha": "3ab52ac99d1a1b67d629209d342a6edde01b930ef1787f1771623dfb90de8703",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:37+00:00",
+  "finish": "stop",
+  "hash": "c795c13ed105cc1dadb749196d2d0661a61af008b950f088287671ae7ec029e3",
+  "key": "XU1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:36+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 673,
+    "total_tokens": 711
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":12,\"c\":31,\"w\":\"稿件通过比例计算得出平均单只规模下降，逻辑清晰，但未说明是否考虑分期限、分评级等因素对结果的影响。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "8029199c5c00f0451ce95f20597f38552d0a7daff17469a317335e65a7daf6f6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:36+00:00",
+  "finish": "stop",
+  "hash": "4a730f8babcae7ed52c253c11d179863c55853928c9ee73fa453c3d518523ef6",
+  "key": "n-XF2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:32+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 2159,
+    "total_tokens": 2240
+  }
+}

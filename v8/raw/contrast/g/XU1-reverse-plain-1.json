@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出其余类别需流入140亿才能抵消50亿流出，质疑单一抵消不代表普遍承接。\"}\n```",
+  "answer_sha": "9c35365f37a34cb3ff17971e6f8795bf6357c20f272ee19c87f65e9980ccd2a4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:45+00:00",
+  "finish": "stop",
+  "hash": "c5d9428958f03ed6c1682f8cbc12c053905dac2d6eca4f61d9b2e53998cbbac4",
+  "key": "XU1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:44+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 528,
+    "total_tokens": 568
+  }
+}

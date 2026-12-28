@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更深入分析订阅下滑原因，区分续费流失与新客降价\"}\n```",
+  "answer_sha": "fc465f890c52dbed3bc5c9f2a80da2f509c4e1d109ab1415a98646b23fc822e2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:08:15+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "515070e74029fc040afc42354689fce43697e1da8118e0b23a08e51b8c3304b0",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:16+00:00",
+  "finish": "stop",
+  "hash": "e00e9345f797c4e7fe8dabbf1280c988a0619831c59af92b2fd95e02d7289313",
+  "key": "ZC1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:16+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 596,
+    "total_tokens": 628
+  }
+}

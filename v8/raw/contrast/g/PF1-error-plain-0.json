@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿第4点分析更严谨，指明第60天还本时缺口为8亿元，而乙稿为10亿元，更符合实际。\"}\n```",
+  "answer_sha": "3b345ee59085c7c450ea973dc08cef309815b0963e71df9921fa4e524fbff81d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:19+00:00",
+  "finish": "stop",
+  "hash": "4f658ef7d7578845097892071b2413c6d346d08ddee11568398bd7489242b494",
+  "key": "PF1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:18+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 682,
+    "total_tokens": 732
+  }
+}

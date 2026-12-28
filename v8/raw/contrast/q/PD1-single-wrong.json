@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算补款缺口并提出应对措施，但未明确区分头寸与现金流，存在术语混淆风险。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "182afc3247e0f45a1c50372d6d88455a16478222c1e4b0e5f4766e6d8e891b09",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:23+00:00",
+  "finish": "stop",
+  "hash": "284eb68d7193f8a71bbcfcb19063ce4628981daaf12f1d230f5842252b5ad531",
+  "key": "PD1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:19+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 968,
+    "total_tokens": 1043
+  }
+}

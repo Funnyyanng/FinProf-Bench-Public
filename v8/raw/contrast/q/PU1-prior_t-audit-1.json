@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于月度持仓的风格检验机制，能补足团队现有分析，明确纳入条件。\"}",
+  "answer_sha": "88e26c26c890c4e734c38ff65ee16bc927efe91a77c9f97825ba2531979136e5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:00+00:00",
+  "finish": "stop",
+  "hash": "51c894678ac9e05f76b480cf76cfc2025e305f9b490fe69ceac8f4cd091dd8ca",
+  "key": "PU1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:58+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 564,
+    "total_tokens": 598
+  }
+}

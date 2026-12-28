@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":8,\"b\":25,\"c\":28,\"w\":\"稿件通过逆推计算得出前周成交金额，逻辑清晰，但未说明为何选择沪深300作为基准。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "2cd3ba8f6f66aab23b87c90fed9763024035b23ccb913bb0fa4e14d68b16efc5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:18+00:00",
+  "finish": "stop",
+  "hash": "56bb50db525737c961dc69cbd7edf56043cd8155e5ab6ab8cebfbbd6fc01f439",
+  "key": "n-YS2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:14+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1873,
+    "total_tokens": 1951
+  }
+}

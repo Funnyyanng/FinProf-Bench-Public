@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出团队买入80万股总股数不变即可达过半，更具体地说明了恢复过半权益的条件\"}\n```",
+  "answer_sha": "c10dd832efac539fc8eb5de74d8dd91da1d478dbbd62a3906b86f503104f67f8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:02+00:00",
+  "finish": "stop",
+  "hash": "354475c59c9338bfef4f7ceb557c460c6ca89b8a09be00e956c964b6279900d1",
+  "key": "ZV1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:01+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 595,
+    "total_tokens": 636
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出多维变化分析与持续评估机制，更具专业性和前瞻性，弥补了甲未涉及的动态评估维度。\"}",
+  "answer_sha": "5d192bee83ec91be96b09e4e9bb3f483ec9bc760791290c9403bdb8f19c7420f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:12+00:00",
+  "finish": "stop",
+  "hash": "c6dd703088f625ca330103f893c96045d6d49adba3617444105a4d1aa8b40f10",
+  "key": "PS1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 633,
+    "total_tokens": 671
+  }
+}

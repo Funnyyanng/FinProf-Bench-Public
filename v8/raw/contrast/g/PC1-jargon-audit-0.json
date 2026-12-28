@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲稿提出通过调取门店扫码记录检验动销变化，乙稿未提供新机制或检验方法。\"}\n```",
+  "answer_sha": "4117305024c9b5083766b4a53e8e993ff316374eb77f24f92778e29a1f2a5bb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:10+00:00",
+  "finish": "stop",
+  "hash": "19a7762cd303ffc1ef4f3b400d5ad3dc93260c498caf89dfcaf3175396ce4b11",
+  "key": "PC1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:09+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 763,
+    "total_tokens": 804
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出成本可冲回，更准确反映利润变化，对结论影响更直接。\"}",
+  "answer_sha": "52c8fae419c2352ba086fb71b15467b8b9931970da07f5b9e1e102d8e5dbba16",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:31+00:00",
+  "finish": "stop",
+  "hash": "5352114605c3096f4de806adb977cc23af318b63619e4f3ed7cb01b0e26c6ee0",
+  "key": "LC-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:00:29+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 478,
+    "total_tokens": 509
+  }
+}

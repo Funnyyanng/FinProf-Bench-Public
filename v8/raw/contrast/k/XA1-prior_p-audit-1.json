@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复团队已有的46.75%测算；乙新增优先分配条款会推翻简单连乘的条件及核查行动。\"}\n",
+  "answer_sha": "a91d2b3f24088e39e3a7397f85b8087f269520b20991651fe81e1836b14c2ac0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:37+00:00",
+  "finish": "completed",
+  "hash": "d257063edec360965bfd6f5e5a285e051b1233766513d717fd41283d0e8058c6",
+  "key": "XA1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:25+00:00",
+  "usage": {}
+}

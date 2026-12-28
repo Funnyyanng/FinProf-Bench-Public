@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出超额收益超过合同观察线，提供具体判断依据，甲未明确比较基准与超额收益关系\"}",
+  "answer_sha": "23999840424be45b0674cf454cbc3cb354727c908e68fecf409d635b87f3a818",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:32+00:00",
+  "finish": "stop",
+  "hash": "e718d80ef59068ddf81d170d959161c29e50e3b816504dd959938b4e0c39699c",
+  "key": "MI-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:31+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 471,
+    "total_tokens": 507
+  }
+}

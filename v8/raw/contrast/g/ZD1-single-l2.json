@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"计算未区分基差影响，无法判断套保效果是否因敞口不足或价格错配导致\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "40e39f752d41114ebfb3b18d402064e97e57556d404d5c981bbc717b9c154039",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:51+00:00",
+  "finish": "stop",
+  "hash": "5ff5c19098405b297d8c4c6d22e998d2da9deceffcd735608a30bf7c4fa6dd3f",
+  "key": "ZD1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:50+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 815,
+    "total_tokens": 892
+  }
+}

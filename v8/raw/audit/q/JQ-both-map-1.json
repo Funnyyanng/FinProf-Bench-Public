@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"110\",\n  \"v\": \"101\",\n  \"pick\": \"乙\",\n  \"line\": 2,\n  \"why\": \"乙的信号仅在解释2成立时消失，而甲的信号在多个解释下可能消失，区分力更强。\"\n}",
+  "answer_sha": "36da0164c60cedfdda4cd59d6692f43e9eac68650cb038e2c928d9e3d7e3e9c0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:54:21+00:00",
+  "finish": "stop",
+  "hash": "0d661f011bc1c3de408db04ee4420c95094dd010abc99e2d1e97e5ea4869ccb3",
+  "key": "JQ-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:54:16+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 579,
+    "total_tokens": 652
+  }
+}

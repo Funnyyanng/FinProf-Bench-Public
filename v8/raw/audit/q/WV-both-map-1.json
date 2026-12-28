@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"101\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在解释1成立时出现，能有效区分解释1与2、3。\"}",
+  "answer_sha": "0f6950c3a873d380349299ac85f4990a8f2a03120a36aeca518e27c1bbd2a4dd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:14:40+00:00",
+  "finish": "stop",
+  "hash": "11c9221edb967610d0414d3fb65b3cc2bbf72776d5793840a61199d939a4d2be",
+  "key": "WV-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:14:38+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 574,
+    "total_tokens": 623
+  }
+}

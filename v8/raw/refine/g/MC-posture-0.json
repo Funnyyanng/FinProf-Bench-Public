@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"否\",\"why\":\"甲认为累计扣非率可达2.30%，但未确认是否达到2.1%；乙直接给出计算结果未达2.1%且未确认条件是否成立。\"}\n```",
+  "answer_sha": "8f98108a0cf6652ed821d0e187e2f8a36bb76b82e4a3e03114817516315a4164",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:47+00:00",
+  "finish": "stop",
+  "hash": "23a94f4f2280b3023e4af823b5036e47c88847a7201cf7fb673f5644be2e3f25",
+  "key": "MC-posture-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:46+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 274,
+    "total_tokens": 329
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设情景下缓冲更不足，分析更深入\"}\n```",
+  "answer_sha": "000c941e287ae26d062e78b8feb1be31e421fd6a793660483e65d2701346f8b7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:39+00:00",
+  "finish": "stop",
+  "hash": "ea1a94fd63b688593f730d723353b8426c5531692590cd4a071f7c8173e14171",
+  "key": "ZF1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:38+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 669,
+    "total_tokens": 698
+  }
+}

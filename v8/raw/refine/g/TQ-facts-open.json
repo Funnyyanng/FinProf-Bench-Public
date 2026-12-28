@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"首次可知4月20日利润100万，但未说明4月25日时是否已更正，无法确认是否正增长\"}\n```",
+  "answer_sha": "9d2c75210ff1bab680f78b1863b8d56fbc917c0a24d49b30aa1afb2654f5a4de",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:32+00:00",
+  "finish": "stop",
+  "hash": "c1f34bf973d59893b509666f097f76bead102c2787b15d28c333e9a30142dbab",
+  "key": "TQ-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:31+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 315,
+    "total_tokens": 356
+  }
+}

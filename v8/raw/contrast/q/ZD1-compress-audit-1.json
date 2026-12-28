@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出按同样价格提套保量至95手的假设检验，提供可改变行动的条件推导，甲未涉及。\"}",
+  "answer_sha": "b269bb5bd62ee4ebcfad9df5aba4cafc6010aa2e52ef652defe123e63268fa5a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:40+00:00",
+  "finish": "stop",
+  "hash": "3a810e04781b5d4e031e784bc86c586cbb57ab45308f6b7a2f52334d092bc034",
+  "key": "ZD1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:38+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 703,
+    "total_tokens": 745
+  }
+}

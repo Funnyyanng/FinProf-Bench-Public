@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分退出分配（破坏信号）与循环出资（消失信号）\"}\n```",
+  "answer_sha": "975aa526e2231476158ee301317fd9501387d019f18a32e4ef688d5ba19a415c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:44+00:00",
+  "finish": "stop",
+  "hash": "6ffef8c21f95b1e46b11cc67dffe6d78e09b660a01e85861a5b28a4dddc7072a",
+  "key": "JV-both-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:03:43+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 528,
+    "total_tokens": 563
+  }
+}

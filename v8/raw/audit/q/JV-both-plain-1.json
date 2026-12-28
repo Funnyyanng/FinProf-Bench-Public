@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分退出分配与借款，而甲未明确区分两者，分析更精准。\"}",
+  "answer_sha": "b0b46886882958a51659f2aceb065480f7059df3eec4ce7bb26e39d4a5a50947",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:55+00:00",
+  "finish": "stop",
+  "hash": "27e21bf0349de29c4f29a974b8798ad0bb22865737566a37b6083076bd87a6d5",
+  "key": "JV-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:45:53+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 551,
+    "total_tokens": 584
+  }
+}

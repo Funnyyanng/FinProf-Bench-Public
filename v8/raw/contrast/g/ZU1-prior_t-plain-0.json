@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过反推净申购，更直接检验规模信号对净值收益的依赖，补足团队对规模变动原因的判断。\"}\n```",
+  "answer_sha": "50ed2c1f583390a60192f386322a8b9d5497ef0a077d80a304e5d0e4a91f518e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:55+00:00",
+  "finish": "stop",
+  "hash": "2c910256689e5a4953b3d517f641e6577e7410769be5718fbd2f040be735a561",
+  "key": "ZU1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:54+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 505,
+    "total_tokens": 551
+  }
+}

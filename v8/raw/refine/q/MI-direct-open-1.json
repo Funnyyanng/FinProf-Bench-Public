@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出用约定行业指数作差，且结果超过合同观察线，提供关键判断依据。\"}",
+  "answer_sha": "4f8f8de42613cdffe794376be4505be03a6bdfc9ebf5b46d3fbb9d695d4de066",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:06+00:00",
+  "finish": "stop",
+  "hash": "9439e1168e3bfee01b0f35fd600c91e0a1d1a4f90a73320f83e608dc7ba644c8",
+  "key": "MI-direct-open-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:42:04+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 471,
+    "total_tokens": 505
+  }
+}

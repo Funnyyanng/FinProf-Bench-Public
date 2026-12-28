@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出七月放行可取消补单，乙仅说十月认证则全年仅4万片，甲提供更灵活的行动检验条件。\"}\n```",
+  "answer_sha": "417230415a765ce6c6e19170182e644a9d31da4c2277fd64036841264cc6a765",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:12+00:00",
+  "finish": "stop",
+  "hash": "763187ee291df867c4f0cc659538735be6d60f8bd26390c7b257533cf39489b9",
+  "key": "PI1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:11+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 541,
+    "total_tokens": 588
+  }
+}

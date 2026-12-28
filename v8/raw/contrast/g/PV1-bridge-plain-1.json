@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出压力检验更具体，考虑了投资款到账时间对需求的影响。\"}\n```",
+  "answer_sha": "5353dcbb84374d61fd9456e7262981a4e6584470bf2164939a6ae7bb12eb00bd",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:32+00:00",
+  "finish": "stop",
+  "hash": "f49bd49944ccf93ccbaab17ac4804517e51611de98f324ced9017b3727f52777",
+  "key": "PV1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:31+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 648,
+    "total_tokens": 683
+  }
+}

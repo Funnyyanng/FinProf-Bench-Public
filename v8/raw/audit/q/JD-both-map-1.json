@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 2,\n  \"u\": \"101\",\n  \"v\": \"110\",\n  \"pick\": \"乙\",\n  \"line\": 2,\n  \"why\": \"乙的信号仅在标的修订时出现，能有效区分剩余解释。\"\n}",
+  "answer_sha": "a8fabd89a131f8ca1831d1656761a877dd0fd483927881b372bf8def24d9aa59",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:39+00:00",
+  "finish": "stop",
+  "hash": "148b538c02e8b3bf6e425af2dbb058a653ab996ba1b4bda96c0be64df2d38057",
+  "key": "JD-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:16:36+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 584,
+    "total_tokens": 647
+  }
+}

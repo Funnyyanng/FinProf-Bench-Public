@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":35,\"why\":\"甲明确指出认证提前对当年可交付量的影响不同，乙仅提及名义产能占比，未体现对缺口判断的关键影响。\"}",
+  "answer_sha": "731365f3d759f1903bdd37fb1354f24d0bd47d0f73154d1da114edde02dcf341",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:52+00:00",
+  "finish": "stop",
+  "hash": "43f7e0d7f2467756d37d6c8c1d124adaec3b5e83a06c97243ae73d3a64ac6c2a",
+  "key": "PI1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:50+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2875,
+    "total_tokens": 2916
+  }
+}

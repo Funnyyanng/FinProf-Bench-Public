@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙指出载体外部股东分享收益，揭示了经济权益变化的更全面机制，而甲未涉及此关键点。\"}",
+  "answer_sha": "1d3f7fb75dbb03a045e037613104980728856485d7440a6e39ff532ec1f0133f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:25+00:00",
+  "finish": "stop",
+  "hash": "51642158b220c7c022e2f7bb01b0d43cfef4665fbe4da6d0ca957c440b6cfdb2",
+  "key": "XA1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:22+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 643,
+    "total_tokens": 681
+  }
+}

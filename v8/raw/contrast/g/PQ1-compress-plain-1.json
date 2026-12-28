@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出了信息提前进入信号对可执行收益的失真影响，乙未深入分析此问题。\"}\n```",
+  "answer_sha": "7bafcd3997914f683e54df11faf71423fe203a7bc80d1df46db15af974e55c68",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:28+00:00",
+  "finish": "stop",
+  "hash": "9f057a7d88e99fae0703cee52283f50bbf567f404ed813b465bdbb6fd900e877",
+  "key": "PQ1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:26+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 626,
+    "total_tokens": 666
+  }
+}

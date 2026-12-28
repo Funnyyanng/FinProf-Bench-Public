@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为毛超额和净超额均超过0.5个百分点；乙指出需更多信息，如跟踪成本和成本明细，无法确定净超额是否超过0.5%。\"}",
+  "answer_sha": "bb9fe81dfab358adcf495d76945de6611bac2050082c8526f369e4861ff29e22",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:39+00:00",
+  "finish": "stop",
+  "hash": "35791777ccfb936105130971e9866b003f414545442f7571773a38a725a075dd",
+  "key": "MS-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:37+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 278,
+    "total_tokens": 327
+  }
+}

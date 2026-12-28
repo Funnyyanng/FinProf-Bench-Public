@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算出扣非后归母净利润13.03亿元，相对收入为1.93%，直接回应委托问题，甲未给出具体数值。\"}",
+  "answer_sha": "663aa65f51e3f320275708233abeae6bd90935d8581cd6269f816f4306e170ba",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:45+00:00",
+  "finish": "stop",
+  "hash": "7a001abaae394ca7cf47673170e346d947475d1c2b3ceceb2a886244d93eb663",
+  "key": "MC-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:57:43+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 498,
+    "total_tokens": 546
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出剔除首月后均值转负，显示结果不稳健，甲未体现此关键差异。\"}",
+  "answer_sha": "792c104362d97a1835b0335ec3e253702be86bdc91f950b4c621b9b460971bf9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:55+00:00",
+  "finish": "stop",
+  "hash": "5c2690ffefda4417af91607262909ca9959db069073c467ab150016112d5a6dd",
+  "key": "ZQ1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:53+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 810,
+    "total_tokens": 846
+  }
+}

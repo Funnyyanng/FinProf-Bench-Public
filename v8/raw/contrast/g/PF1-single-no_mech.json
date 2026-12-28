@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"可用资金55亿元不足以覆盖所有支出，假设续贷在第61天到账仍不足以在第60天还本，说明续贷落地时间对兑付有显著影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "f025fbbeab29e629c2fc87c07132f3d0eacbb1c0789be0301b5638366e4ada5e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:34+00:00",
+  "finish": "stop",
+  "hash": "bf197abba66312fa89ad893dc623bbcb0fc9ab91a1d77a4f2ae9a1dec5280118",
+  "key": "PF1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:32+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 883,
+    "total_tokens": 974
+  }
+}

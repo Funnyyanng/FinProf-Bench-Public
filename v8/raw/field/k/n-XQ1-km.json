@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":3,\"a\":9,\"b\":24,\"c\":31,\"w\":\"差额复算与毛收益口径一致，并用样本外收窄、扣费后反转及原始成本证据设定撤回和改判条件；但净值、成本与样本外数据仍缺，结论仅限历史报告差。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":4}}\n",
+  "answer_sha": "3e61a668895f318480ef5bdbe02a27fb42a19b1cccea61707ede434a7aec44aa",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:24:19+00:00",
+  "finish": "completed",
+  "hash": "9db483ff5628d907aeab9cced3bd7caea2a38462ffb0e84912e6ed9b4173973c",
+  "key": "n-XQ1-km",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:23:27+00:00",
+  "usage": {}
+}

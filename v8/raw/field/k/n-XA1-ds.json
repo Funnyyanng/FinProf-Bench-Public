@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":21,\"c\":34,\"w\":\"59.50%的乘法及口径核查可追溯，但稿件自认85%>59.50%却改释选项选A，核心判断自相矛盾；控制权区分和后续核查仅支持局部增量。\",\"f\":1,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "cbf2f33b2f25709e104b55a98ed2840b258d3354a48da73f142e78440f69c3d1",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:40:42+00:00",
+  "finish": "completed",
+  "hash": "5cff1466d68e5914a3f8a6bb16b83c9fe065de8ddc0c76115fe5a905e984be3d",
+  "key": "n-XA1-ds",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:39:34+00:00",
+  "usage": {}
+}

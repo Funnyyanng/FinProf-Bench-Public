@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"上一周折算记录缺失，无法计算基差变化，信息不完整。\"}",
+  "answer_sha": "b82badc5f4ecb547cf5628be2663d65d3df2ba3e7fbfae38e45ffcf3ec68e945",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:23+00:00",
+  "finish": "stop",
+  "hash": "3d11914123dc7a79c86b9002cb5df3e315c48912a626c15d91f8648579938ca9",
+  "key": "TD-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:21+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 343,
+    "total_tokens": 368
+  }
+}

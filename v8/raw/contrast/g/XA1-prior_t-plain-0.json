@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过压力检验指出了穿透权益过半的临界点，更直接回应委托要求。\"}\n```",
+  "answer_sha": "5bd9103f121e67591920c32e31cdeaa62557b44fad7e0c84bccbb5d0d5ff435e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:58+00:00",
+  "finish": "stop",
+  "hash": "37592f812e9b7d24f7f5418f25887f423e364c181e8d22b438e6137e32c53336",
+  "key": "XA1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:57+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 493,
+    "total_tokens": 531
+  }
+}

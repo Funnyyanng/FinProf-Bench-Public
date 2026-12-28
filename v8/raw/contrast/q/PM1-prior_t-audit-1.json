@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出单改八月不触发观察，提供具体修订影响的分析，甲未明确修订对均值的影响。\"}",
+  "answer_sha": "46b715587ad8fcb4a9772b528153759ab1febe67a7285428b7a17a1943a91f64",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:30+00:00",
+  "finish": "stop",
+  "hash": "64852339ed72be6a0b12f51633e6fac17090eae909641654f243b495f0c6fbf1",
+  "key": "PM1-prior_t-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:28+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 588,
+    "total_tokens": 626
+  }
+}

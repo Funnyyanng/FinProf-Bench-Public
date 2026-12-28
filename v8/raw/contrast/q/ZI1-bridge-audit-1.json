@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲明确指出提高开工比例可补缺口，乙仅重复产能分配逻辑，未提出改善路径。\"}",
+  "answer_sha": "ab98e65736b7dee349b793a4a34303e7c8a2ba0c800dd333be0e4ab6433d72a8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:40+00:00",
+  "finish": "stop",
+  "hash": "e68ed4ccc97f18b2eec806efd4d258add43ef4a7f0e7b61564ec9e646a98710a",
+  "key": "ZI1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:38+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 722,
+    "total_tokens": 756
+  }
+}

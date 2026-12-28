@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出事前授权的重要性，乙未提及\"}\n```",
+  "answer_sha": "b55cbaf43a3a799c1587bd269a793943848d40ec2069e52e303fced96bbcb8fc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:15+00:00",
+  "finish": "stop",
+  "hash": "756d983ec531906fe7375afa49cdfd76352ae84231b9af92fa841167a86d8095",
+  "key": "YS1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:14+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 599,
+    "total_tokens": 626
+  }
+}

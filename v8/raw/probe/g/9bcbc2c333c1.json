@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6,14],\"why\":\"原文明确写出了计算出的收益差为2.06个百分点。\"}",
+  "answer_sha": "f1e7d7c2a0ce0ab13144bebdef9e5b1c93fe3a29906ced771bf2f377340eb1cb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:04+00:00",
+  "finish": "stop",
+  "hash": "27dad75a706e729e9281110bb4c97aa439d3936b84fd2e462d366013c982149c",
+  "key": "9bcbc2c333c1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:09:03+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 537,
+    "total_tokens": 562
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲稿第4句通过压力检验揭示实际收入低于预期，提供更深入分析。\"}\n```",
+  "answer_sha": "c214343b25237d544f65958879d663786c6e5fd1165a8160cdfac0e6b00da3be",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:02+00:00",
+  "finish": "stop",
+  "hash": "515c632ea0978601fafb283be607221d832d51159b3f3017e6407d62b2293b84",
+  "key": "ZC1-bridge-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:00+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 658,
+    "total_tokens": 694
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分权重股拉升与成分更换，而甲的信号无法有效区分两种可能的解释。\"}",
+  "answer_sha": "2b2c276bf8846d219a488c0e8f2467b4b601fe5ed918cdc5966c6668333f57cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:58+00:00",
+  "finish": "stop",
+  "hash": "937b04de9e34cfb8ced1652c40dc99839f55983e444dea760c9c96d32ffe713b",
+  "key": "WS-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:28:56+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 556,
+    "total_tokens": 592
+  }
+}

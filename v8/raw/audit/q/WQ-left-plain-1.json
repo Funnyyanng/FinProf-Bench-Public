@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分信号来源，仅提前可见产生特定记录，逻辑更严谨，能有效排除其他解释。\"}",
+  "answer_sha": "c56510d819f236bd0cbc26ded1a9b431a212797d216a64a8e0777156e0d53dd0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:49+00:00",
+  "finish": "stop",
+  "hash": "f8823dfb31822b8a0f1fe49c1e5c5504e9b70e126c90fc4e9d443c7804c819a2",
+  "key": "WQ-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:22:47+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 556,
+    "total_tokens": 591
+  }
+}

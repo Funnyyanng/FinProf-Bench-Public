@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙稿未给出跟踪成本，无法计算净超额\"}\n```",
+  "answer_sha": "86da8d31ec0d6567213a6622204f48adf3c6e765aaa5d946a0a69f511800ca13",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:14+00:00",
+  "finish": "stop",
+  "hash": "eccf48633b42f583d0241a84328b2de16b847f2c4a47091dbaa44a486af77815",
+  "key": "MS-direct-open-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:13+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 424,
+    "total_tokens": 452
+  }
+}

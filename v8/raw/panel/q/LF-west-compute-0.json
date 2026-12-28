@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":120,\"v\":115,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径核对关键补偿项，能改变结论，甲路径未触及核心指标。\"}",
+  "answer_sha": "f828faaa7e987aa11c377559c170e20c68c0a11ae578bed8c1352a5c32f87ebe",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:16+00:00",
+  "finish": "stop",
+  "hash": "25a125bfffd53cfbd2b9c9c10dc23bdf7ef9f5651120109ba2f4e1f2168baf85",
+  "key": "LF-west-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:32:15+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 476,
+    "total_tokens": 519
+  }
+}

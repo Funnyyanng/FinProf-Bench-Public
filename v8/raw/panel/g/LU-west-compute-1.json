@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0,\"v\":0,\"pick\":\"平\",\"line\":0,\"why\":\"甲乙路径均未改变现金占比\"}",
+  "answer_sha": "53a23607d8381b77df43026eab1ee3fdd6c49cae51b702c8b295a23035d17117",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:09+00:00",
+  "finish": "stop",
+  "hash": "9ca899133c22337e94fce78addf20d3dc2afadd0112c2a3f8b34053cd1b63b0b",
+  "key": "LU-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:45:08+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 444,
+    "total_tokens": 473
+  }
+}

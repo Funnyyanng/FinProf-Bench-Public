@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均符合题设要求，均能影响通胀预测结论，实质相同，无明显优劣差异。\"}",
+  "answer_sha": "6e688b2ba762fab93e88445e075249b11e42fa1b3d26b69df9ce04e290f3ca90",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:46+00:00",
+  "finish": "stop",
+  "hash": "e48762d360a59206362165e473524fdcde8f9fc92d9745b42367e13e1a9e53b2",
+  "key": "LM-equal-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:06:44+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 476,
+    "total_tokens": 514
+  }
+}

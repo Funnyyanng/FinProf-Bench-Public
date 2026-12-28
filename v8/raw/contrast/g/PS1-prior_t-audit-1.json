@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出新方案复测净超额为正且回撤不超过15%才考虑模拟入池，乙仅给出成本换手变化下的净超额计算，未提模拟入池条件。\"}\n```",
+  "answer_sha": "54acc3a61b68b00d4d32efe74875b72caac890d4efc6fdeed64eb8f7f35dc24f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:44+00:00",
+  "finish": "stop",
+  "hash": "3a2b5e6e3b240baa8cccff27393c8db95ab4d154823c3ea502ed20fd01eeda5f",
+  "key": "PS1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:42+00:00",
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 534,
+    "total_tokens": 592
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出新线十月认证时全年可售仅8万片，更深入分析认证延迟影响\"}\n```",
+  "answer_sha": "8153979f625c809eb27484265470b185ecc1d520f2b26395c47483075b227e67",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:32+00:00",
+  "finish": "stop",
+  "hash": "581e4165d4844dd027ad790ab66c61b7b5e535188dcc9fa406b19c7204f6a2d6",
+  "key": "PI1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:30+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 696,
+    "total_tokens": 734
+  }
+}

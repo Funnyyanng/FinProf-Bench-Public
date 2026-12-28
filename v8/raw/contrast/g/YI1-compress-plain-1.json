@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更明确区分风险敞口与选股贡献，避免混淆\"}\n```",
+  "answer_sha": "1db3ac5238c5f21249ee5e5a972dbfff93abbf054cacf6bc7151e8dc3378b2b4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:51+00:00",
+  "finish": "stop",
+  "hash": "bab1901448eb8bb79442e2d96dd7a7a32b5c9ca997c3bb46999729c26dae2a6b",
+  "key": "YI1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:51+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 570,
+    "total_tokens": 601
+  }
+}

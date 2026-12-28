@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"疑\",\"b\":\"疑\",\"why\":\"甲未明确说明结余与盈利的关系，乙未提供完整计算依据，均缺乏明确结论。\"}",
+  "answer_sha": "165ed9605929dc88a47c1ea8ac2d438fe8493450a397131a2ffa53ad5d7a7ec2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:19+00:00",
+  "finish": "stop",
+  "hash": "bc2418ff386165e24a3be319491094522f18e04c6ce3a8a7fe6e0013785ec2dd",
+  "key": "NI1-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:47:17+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 275,
+    "total_tokens": 309
+  }
+}

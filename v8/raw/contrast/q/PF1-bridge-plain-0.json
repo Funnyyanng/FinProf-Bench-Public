@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出压力情景假设，更具体地分析了续贷到账时间对第60天兑付的影响，增强了结论的严谨性与可信度。\"}",
+  "answer_sha": "b47471db7dbda64b364ad28781dc7be3876aab34f246da55c48e17d53eabeb8d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:30+00:00",
+  "finish": "stop",
+  "hash": "98d1110fcad8a2b7895aa5f5ab081c19d664f655925f65486402f5d8626d90b2",
+  "key": "PF1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:28+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 739,
+    "total_tokens": 784
+  }
+}

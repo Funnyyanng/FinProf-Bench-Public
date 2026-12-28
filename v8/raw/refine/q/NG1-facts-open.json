@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"凭证0.25万吨不足抵扣0.3万吨，且无其他凭证补充。\"}",
+  "answer_sha": "11c25ad00bcc063cad7bfab5ef3c4ffde9c50b4e11812a339a91f77a1b7be00e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:45+00:00",
+  "finish": "stop",
+  "hash": "6ecf1c509bc03d2111c908214522d2557a5ab228faafe70215e1608565732af9",
+  "key": "NG1-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:43+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 302,
+    "total_tokens": 330
+  }
+}

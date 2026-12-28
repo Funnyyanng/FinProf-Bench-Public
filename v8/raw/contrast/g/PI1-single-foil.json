@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":4,\"c\":6,\"w\":\"新线投产时间影响其当年有效供给，但稿件未量化分析其对全年缺口的具体影响，也未提供足够证据支持不同认证时点的具体影响差异。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "caf040be6260a017e60748799a84910b1bd7d81885e14ca249776bf5cafd0a39",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:29+00:00",
+  "finish": "stop",
+  "hash": "a840dcfcf12016039ce5f96017bf17aab127da6befadc429a22337047512ad79",
+  "key": "PI1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:27+00:00",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 906,
+    "total_tokens": 995
+  }
+}

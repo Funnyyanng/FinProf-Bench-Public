@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲路径最高使现金增至101.2万元，乙路径最高增至100万元，二者均能单独使事件由不成立转为成立。\"}\n",
+  "answer_sha": "2d0123536fd9fc74eab21493b2ff7cd2551ff66c28bcdb869a1f9131f0791bbe",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:14:56+00:00",
+  "finish": "completed",
+  "hash": "582eb7f894fd135e360e99c16c7f19844852fec2c23fb9610471ff48c6ff6123",
+  "key": "HC-equal-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:46+00:00",
+  "usage": {}
+}

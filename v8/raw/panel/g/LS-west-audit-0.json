@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙句未提供改变结论的路径\"}\n```",
+  "answer_sha": "f3116096603cb1651e780e204c979fb3db214032e4f2b19cbaccc682fc7cf27e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:25+00:00",
+  "finish": "stop",
+  "hash": "4cb8a784afa8cb856d820538e0be0cbad56d888ffd6ad56d966981e394694cb7",
+  "key": "LS-west-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:59:24+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 440,
+    "total_tokens": 465
+  }
+}

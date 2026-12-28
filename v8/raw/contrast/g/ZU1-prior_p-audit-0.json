@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过反推净申购与投资收益关系，给出相反解释，甲稿仅提出检验渠道口径的假设。\"}\n```",
+  "answer_sha": "ae1794dd220fb916262ebaafd8705c7706b1a0cc5ea0e693e395e6c5e8fb8c10",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:37+00:00",
+  "finish": "stop",
+  "hash": "b90d20ab98d84165373dd5c093076f89df33b3c332e78a3f1bf6185f0d35c8fa",
+  "key": "ZU1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:36+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 508,
+    "total_tokens": 551
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲关注实际增发对分母的影响，更贴合委托要求核实分母\"}\n```",
+  "answer_sha": "a04c2c9dec90c51cf2876e2ee47558b25584053833dff8bde09f185e8487e557",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:57+00:00",
+  "finish": "stop",
+  "hash": "0186d72097cd27030df8dbe0a80c8e552f19ed05364b2af5336b076a39c04309",
+  "key": "ZV1-prior_t-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:56+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 520,
+    "total_tokens": 554
+  }
+}

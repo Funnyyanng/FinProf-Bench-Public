@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均未触及题设界限，无法改变事件成立与否的结论。\"}",
+  "answer_sha": "44cce81b9f07a564347b293b3cb74f182430c1e7877b626413b20152767ccee4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:49+00:00",
+  "finish": "stop",
+  "hash": "9d23aa3e89d4573eab9900595ba04b97d8c59aa3a8fc8a38555c13e4a7eee432",
+  "key": "HI-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:31:48+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 477,
+    "total_tokens": 508
+  }
+}

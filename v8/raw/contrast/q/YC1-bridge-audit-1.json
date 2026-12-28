@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出误用单季数扣减会导致差距被放大，提供具体百分比检验，甲未涉及。\"}",
+  "answer_sha": "acc5542dda25c527dd186e09602b27749fff095c7d17b3bc7c2605b8257f2570",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:02+00:00",
+  "finish": "stop",
+  "hash": "fa60fb6e57878d236a5611f3780817ac58972522485880633222a4be5e04c1c6",
+  "key": "YC1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:00+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 757,
+    "total_tokens": 793
+  }
+}

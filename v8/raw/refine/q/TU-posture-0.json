@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"缺\",\"why\":\"甲认为需先取回基准条款才能定性，乙指出仅凭当期数据不足以认定持续管理能力。\"}",
+  "answer_sha": "5195814584db3acd356b328cdf32a486d2328d6e6c5b6054c246f24f44b70807",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:11+00:00",
+  "finish": "stop",
+  "hash": "901a4e5312ce568bb94ca99d564e799f3ec492f3409b84f4496899ce4e92ac57",
+  "key": "TU-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:09+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 300,
+    "total_tokens": 337
+  }
+}

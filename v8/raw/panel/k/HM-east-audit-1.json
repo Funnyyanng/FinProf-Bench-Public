@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"出口上修按四成传导增0.48个百分点，预测达5.08%并越界；资本形成仅增0.2，最高4.8%仍不达标。\"}\n",
+  "answer_sha": "0d64ef703dd1c552e5568b1e670726ca0dd52568e97f005a9212c6ff22369493",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:17:39+00:00",
+  "finish": "completed",
+  "hash": "98511114400e53f88c2594aa75fed78336b093ca0c71e6d19ea8418123accd94",
+  "key": "HM-east-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:17:28+00:00",
+  "usage": {}
+}

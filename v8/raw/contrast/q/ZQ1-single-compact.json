@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过具体数值分析指出冻结规则后六月表现低于门槛，支持质疑结论\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}",
+  "answer_sha": "ad20d1a51a637c219a13f1729517db63cdf10ca02f100c91910ab26ccd8178dc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:46+00:00",
+  "finish": "stop",
+  "hash": "556dbe214ffca263309131c3d5773af8a39c30b793c237c3662469b00db0a873",
+  "key": "ZQ1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:43+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 924,
+    "total_tokens": 992
+  }
+}

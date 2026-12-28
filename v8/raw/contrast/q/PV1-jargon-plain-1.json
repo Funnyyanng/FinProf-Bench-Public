@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":6,\"why\":\"乙稿提出系统性研究管理建议，增强分析的深度与可操作性，弥补了甲稿在方法论层面的不足。\"}",
+  "answer_sha": "6f50b1d5b86028b79fa81faca3db6597313c1577a7e31d29ef8301c354fe393f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:47+00:00",
+  "finish": "stop",
+  "hash": "00de0b8e254bae0d8060d6d9ecc114b5ed6ce729466925f13dea81da9a06521f",
+  "key": "PV1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:45+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 764,
+    "total_tokens": 805
+  }
+}

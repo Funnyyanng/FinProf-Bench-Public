@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲新增互斥逐只核验及单一品种抵消时的撤回条件，乙只是复述团队已知的50亿与140亿推算。\"}\n",
+  "answer_sha": "4e677dd137a76b66f248ed5f5b51f97cf676e22b3305b72dcff73177db3dcd8e",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:59:41+00:00",
+  "finish": "completed",
+  "hash": "99ffa81bda444b22e4b72b85484e3e03321d254bf6dc4fff5c4225c9d95d1d04",
+  "key": "XU1-prior_p-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:34+00:00",
+  "usage": {}
+}

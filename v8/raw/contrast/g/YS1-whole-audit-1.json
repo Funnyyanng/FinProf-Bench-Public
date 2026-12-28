@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲稿提供了更详细的竞争性解释和区分证据\"}\n```",
+  "answer_sha": "bf22de424689f52f3bf2c957b9d615a3c275c01dca45a204222fd8ba2e8cc1f3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:12+00:00",
+  "finish": "stop",
+  "hash": "76e27acff3c52d4f5d004b58eac5d78bd22f90444a03e7e63ab5d7bde909b5fa",
+  "key": "YS1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:11+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 3268,
+    "total_tokens": 3296
+  }
+}

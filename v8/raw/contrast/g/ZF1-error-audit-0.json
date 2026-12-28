@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的推导更可信，延后到达影响更大\"}\n```",
+  "answer_sha": "dffefebeac4cd812510702f7561e69b87035bd019867c92f92a12d2609893cb6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:25+00:00",
+  "finish": "stop",
+  "hash": "bd03f34efdbbb8c8e05bbac15b8ac48ac5f0fbec7810a479ddfcc2d047be084c",
+  "key": "ZF1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:24+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 674,
+    "total_tokens": 702
+  }
+}

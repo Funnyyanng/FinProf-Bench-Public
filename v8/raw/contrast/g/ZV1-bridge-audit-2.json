@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出团队未参与的新增股数与转债转股数相加，更直接关联权益变化。\"}\n```",
+  "answer_sha": "6bb5ff87a1ba7556cb6b7a3d312aaaba80c913525acf58e69d200db21933e6a9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:28+00:00",
+  "finish": "stop",
+  "hash": "8ffb80307eb8ecf1557dd70ce3f5ede5494733543b53bccbff175baf36196207",
+  "key": "ZV1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:27+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 664,
+    "total_tokens": 704
+  }
+}

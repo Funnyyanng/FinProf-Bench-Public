@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出套保量不足仍可能盈利，符合委托区分敞口不足与价格错配的要求。\"}",
+  "answer_sha": "e9e20d1a564f3f6f9b88aeab077fca5193e40562b20c79c5d17b384189a3e859",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:16+00:00",
+  "finish": "stop",
+  "hash": "8c6231ccf39941d034ae8a62cadc29e5127812bd7bae6aa4ba5ba04668e2fe11",
+  "key": "ZD1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 584,
+    "total_tokens": 619
+  }
+}

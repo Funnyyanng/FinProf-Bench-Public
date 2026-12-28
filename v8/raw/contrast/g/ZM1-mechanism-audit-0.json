@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出测价偏高会夸大数量跌幅，更深入分析价格测量误差影响。\"}\n```",
+  "answer_sha": "bd540bab7e85212a7f6df0a6b6b0ea5777c9a5444e8f47d55cf6a3058c7c0f2a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "4dfeb407b7481712fbf66ba78f45da9290d702ae42bd335af6bd00e8948d5813",
+  "key": "ZM1-mechanism-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:40+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 612,
+    "total_tokens": 648
+  }
+}

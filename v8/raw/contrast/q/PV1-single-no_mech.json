@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过假设检验和分阶段计算，明确区分了融资到账与支出时间的先后关系，支持了支付风险的识别。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "fc1c6aec45c58823e0f3281ea68635ef091b00dc1ce77348019cee50702d1f9c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:19+00:00",
+  "finish": "stop",
+  "hash": "0dd78a809985f9bb494b939b2945b87546385a5a2cdb7da64a7024e7997e85f2",
+  "key": "PV1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:16+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 915,
+    "total_tokens": 993
+  }
+}

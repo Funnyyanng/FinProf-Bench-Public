@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出剔除最高值后方向转负，更深入分析异常月影响。\"}\n```",
+  "answer_sha": "8745fb4a8adb106d4541f977b364573ce99993aa84e5ff5b664aab1c377aaabc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:59+00:00",
+  "finish": "stop",
+  "hash": "eab33acb6280046f9816d42f067c90b2bc2cef03659bd3a4279c4ade4e0824fb",
+  "key": "ZQ1-error-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:58+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 722,
+    "total_tokens": 756
+  }
+}

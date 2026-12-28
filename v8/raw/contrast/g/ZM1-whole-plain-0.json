@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":27,\"why\":\"甲提出量化情景假设，更深入分析价格指数质量调整对数量指数的影响。\"}\n```",
+  "answer_sha": "cea5a743764bec3373492045f740a1f000f4af98d34c2acf62e78e915c64e52d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:11+00:00",
+  "finish": "stop",
+  "hash": "0241821ccb49031fe7d8dcc6b9e6a033a7a5e47322ccec8646a3029f356b4384",
+  "key": "ZM1-whole-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:10+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2537,
+    "total_tokens": 2572
+  }
+}

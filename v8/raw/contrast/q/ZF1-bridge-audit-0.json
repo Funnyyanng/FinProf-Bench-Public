@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出提前解封与额度延迟到达的相反影响，揭示了更复杂的资金动态，增强分析可信度。\"}",
+  "answer_sha": "86caa258e1ddba4189136e3c685cf8579a1ce9f81677e88135f7b1519ac7612b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:28+00:00",
+  "finish": "stop",
+  "hash": "c46605a774f5860483f119b56692d8a51767d41bdd9deefbf0b8ba3dbc3b71c8",
+  "key": "ZF1-bridge-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:26+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 706,
+    "total_tokens": 743
+  }
+}

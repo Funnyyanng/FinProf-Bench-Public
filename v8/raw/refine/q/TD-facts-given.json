@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"调整额相同但现货与期货涨幅不同，无法确定基差是否走强。\"}",
+  "answer_sha": "e12e3b01e4f9026fcc2d590302f5692f57881ff85d55bc32265a12cf83dacb7d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:13+00:00",
+  "finish": "stop",
+  "hash": "1e8b59ecb1a2096e468858360ab627bd8230840dee926facc949bd7b2ceb2448",
+  "key": "TD-facts-given",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:08:12+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 340,
+    "total_tokens": 366
+  }
+}

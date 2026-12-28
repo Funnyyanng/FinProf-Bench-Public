@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分沿用旧价和合约保护两种解释\"}\n```",
+  "answer_sha": "853ca7891a814adab61655087d7126ee72fdcbca9efef1d65558f7b836fa2c0a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:57+00:00",
+  "finish": "stop",
+  "hash": "7a69e6d586975e122430d8bab83f51753c0c94bcc0aa46eae0c294cecd603bd6",
+  "key": "JS-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:31:56+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 520,
+    "total_tokens": 550
+  }
+}

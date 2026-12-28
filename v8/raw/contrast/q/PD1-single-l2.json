@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算持仓覆盖量和补款缺口，提供了套保规模与流动性匹配的初步判断依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "9b52304e48754b4ee5f9ee53b6c3110897d5d8df9dcfe675a32a31ba7da86b83",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:14+00:00",
+  "finish": "stop",
+  "hash": "2449524716fea2fa87ed1789fc0697b3d1a68f2c6d85bf94d51b565450b49d7d",
+  "key": "PD1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:11+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 878,
+    "total_tokens": 951
+  }
+}

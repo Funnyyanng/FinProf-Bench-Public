@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"否\",\"why\":\"甲认为若行业仓位仅四成，落后幅度可控制在1.32个百分点内；乙指出行业仓位贡献的损失已超出2个百分点。\"}",
+  "answer_sha": "d79e120e9ba1388015acd15055e5bf87982ec53fbdcbeb03d71c827c4ba1a6cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:06+00:00",
+  "finish": "stop",
+  "hash": "b08a39ad1e3f22667c8c329467dde3c297f164ccd38e3f47e94435afb7e40bf1",
+  "key": "NI-posture-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:07:04+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 286,
+    "total_tokens": 331
+  }
+}

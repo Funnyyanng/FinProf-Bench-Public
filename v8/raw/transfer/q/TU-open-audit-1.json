@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出基准条款缺失，强调比较对象需事前确定，更符合委托条件要求。\"}",
+  "answer_sha": "6bc41ccb45bdc015423b86142acf73e71366c541311858c7f7373ba34339e50c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:18+00:00",
+  "finish": "stop",
+  "hash": "44230a6fcfc4848ff95bf5dfdd38a347d8229ac83ede84a17707ae8c7a6f66b5",
+  "key": "TU-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:31:16+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 486,
+    "total_tokens": 518
+  }
+}

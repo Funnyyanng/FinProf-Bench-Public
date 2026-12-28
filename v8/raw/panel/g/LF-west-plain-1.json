@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查路径能直接改变覆盖率结果\"}\n```",
+  "answer_sha": "ecc5ab838ec3d0008c60c55e7ba1a1a860bbd03e2b9c294ecdb7f87ba36a259b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:51+00:00",
+  "finish": "stop",
+  "hash": "aa657aba5376b41cecfb3cfc0f0680a3e2b81ed8f08fc4640321425825c3fd43",
+  "key": "LF-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:50+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 447,
+    "total_tokens": 473
+  }
+}

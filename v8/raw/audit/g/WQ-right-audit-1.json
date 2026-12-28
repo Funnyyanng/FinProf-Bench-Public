@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分成本漏计与剔除退市样本，乙的检验不能区分\"}\n```",
+  "answer_sha": "dc71a24742bfd74e10f75d39adfeed1e172d15855718a6ff7019bb598cb27118",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:07:08+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c552dada1ba05e356c795e86698935d4d2c04e8982024d7bc32dc9129b271d60",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:04+00:00",
+  "finish": "stop",
+  "hash": "a26cc372b54e1db67f28a52f6a8b6f8bb6b63b808eb7e56700b14c2a0afdfb15",
+  "key": "WQ-right-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T09:09:02+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 528,
+    "total_tokens": 564
+  }
+}

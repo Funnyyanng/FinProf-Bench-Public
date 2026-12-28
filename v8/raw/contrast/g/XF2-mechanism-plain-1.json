@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出小额发行人占比提高也能拉低总体均值，更深入分析结构变化对小型化的影响。\"}\n```",
+  "answer_sha": "59d597bdddd5b4abb36c7bf6cc68c092bb5f02c0509668fdbbca78e83400d694",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:54+00:00",
+  "finish": "stop",
+  "hash": "d69f2131d3b552b653017677a5026e9c9df429eff1335d55601b026a0e5c0c50",
+  "key": "XF2-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:07:53+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 613,
+    "total_tokens": 653
+  }
+}

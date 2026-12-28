@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅收入若维持上期水平则总收入应达1450万，高于本期实绩，揭示了订阅质量可能下降的机制。\"}",
+  "answer_sha": "b1238430dcbf107bc8a1c6d5094ddaded5c4a891446eaccd9f9648b51d9e4047",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:36+00:00",
+  "finish": "stop",
+  "hash": "0097108d46390b4182d169d74f67833e5546387a37fef1fed2061015218233b0",
+  "key": "ZC1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:33+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 676,
+    "total_tokens": 721
+  }
+}

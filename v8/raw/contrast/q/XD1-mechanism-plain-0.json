@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5点补充了净增判断逻辑，更严谨地区分了成交与新增敞口的关系。\"}",
+  "answer_sha": "3ca40dbe09ff1f3a369b3434e52e411d3a74ad914683ebf2020266933d662119",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:47+00:00",
+  "finish": "stop",
+  "hash": "4b31f47f01b1763f8bcbc8b8b6e624cdc323fa8f5f958ad40236badefa19edc8",
+  "key": "XD1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:45+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 695,
+    "total_tokens": 731
+  }
+}

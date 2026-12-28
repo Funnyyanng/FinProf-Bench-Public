@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙新增第5句明确入池条件，提供更清晰的决策依据，增强分析可信度。\"}",
+  "answer_sha": "974654451ee0cb520470437351178133bcae9ea182d126939cc202b3d3b7d3da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:44+00:00",
+  "finish": "stop",
+  "hash": "d75baa0dd46cdd91fbe9db02502cdfc6004940ea09a6626ebd0222a4eecb9f10",
+  "key": "PS1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:42+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 704,
+    "total_tokens": 738
+  }
+}

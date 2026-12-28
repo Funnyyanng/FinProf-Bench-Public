@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出股票冲击与组合代理值的非线性关系，更贴近题设的事件定义。\"}",
+  "answer_sha": "8a70e0a4960a5e8a9cc751795f787bd50f13cb62e7762e11408201494f10604e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:29+00:00",
+  "finish": "stop",
+  "hash": "10c63fdcc108e8b1fa11c255a5c57fc6072a3262dac900398f1c74c330f4ae35",
+  "key": "HS-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:19:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 483,
+    "total_tokens": 518
+  }
+}

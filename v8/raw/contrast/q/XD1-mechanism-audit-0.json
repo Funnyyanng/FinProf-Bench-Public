@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5句补充了对净增仓的判断依据，更完整地解释了如何识别新增方向仓位主导的情况。\"}",
+  "answer_sha": "54a41cb001f660084863131b197410b95bc8d82436dd03d9d835d298af143e5e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:20+00:00",
+  "finish": "stop",
+  "hash": "394645a4687849c625290658a616cd7b960dd064c5b3501b24c9d3446c5ebe19",
+  "key": "XD1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:18+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 698,
+    "total_tokens": 738
+  }
+}

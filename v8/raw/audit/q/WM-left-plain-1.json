@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了补贴与其他资金来源，通过专项编号实现精准识别，而甲未明确区分不同成因的信号差异。\"}",
+  "answer_sha": "b46bd0bbe6431d643eb3e68067a51e90c64f9580fd2ff122c8336c0f0eeb3dd4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:41:37+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "cd5f702599eb4758fdba33a70a06474b16ce02f9b2314216d15ab7028426f419",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:05+00:00",
+  "finish": "stop",
+  "hash": "041a78a072aa328c55b81f8bb564c80f5180517b76e6931dc715a42d9f891d9d",
+  "key": "WM-left-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:56:02+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 547,
+    "total_tokens": 587
+  }
+}

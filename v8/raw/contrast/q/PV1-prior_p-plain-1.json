@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分融资与投资，考虑到账时间对现金流的影响，更符合专业核对点要求。\"}",
+  "answer_sha": "9062cab479957cef0d99ec30cc3240041ee07f52a5481906309519f1f8b253b4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:48+00:00",
+  "finish": "stop",
+  "hash": "898270a4da682d72a43a5483292c4bf4452326e9d1d1f5ba4df10ee97c99d501",
+  "key": "PV1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:46+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 562,
+    "total_tokens": 596
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿考虑了优先分配条款，更全面\"}",
+  "answer_sha": "4890b7b6d8f2be3fcd791cf7ebe4e631829e7acd02d16924af2a8c0d295074bc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:20+00:00",
+  "finish": "stop",
+  "hash": "9b55858c0e41fe19f2612713abcb1f778d15c1cc2af9fee9a0a2619bb6d3ebd9",
+  "key": "XA1-test-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:19+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 585,
+    "total_tokens": 608
+  }
+}

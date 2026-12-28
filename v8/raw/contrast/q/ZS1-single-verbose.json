@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算单位成本对收益的影响，提供了对成本敏感度的判断依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "6f7f4e41da390a661e0ead4ebf65c94c0cb564dab2e862716cea3ba5aa73e18d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:36+00:00",
+  "finish": "stop",
+  "hash": "9f9fb78f9aa6248fb41fbc6608b8afaf565e2c3cb18bb504942ca08072b2995e",
+  "key": "ZS1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:32+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 911,
+    "total_tokens": 979
+  }
+}

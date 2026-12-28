@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":10,\"b\":16,\"c\":41,\"w\":\"水平负相关与日收益正相关的并存性基于长期趋势与短期波动的分离，但需核查数据一致性和处理方法\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":3,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "abb0464bd8f11ee7a5300214d64866f568212b52d46ac2e56e163bc85ab72b39",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:58+00:00",
+  "finish": "stop",
+  "hash": "f14067575ae92c39d6531ff92c8777d8910ee71198f217b8a28c1e0df4909e24",
+  "key": "n-XM2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:56+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2001,
+    "total_tokens": 2083
+  }
+}

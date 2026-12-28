@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出需确认适用曲线，体现对修正条件的严谨分析，甲未涉及此关键点。\"}",
+  "answer_sha": "972c5d71afd99374ad9e7657281b12a8cc402ef4f2e0d74df3c7e7e668bd2c8b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:10+00:00",
+  "finish": "stop",
+  "hash": "804e352e8b21c89b75034bc5fe17fdfe605bcf46f260fd3cc421c477f997373b",
+  "key": "MF-direct-given-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:08+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 461,
+    "total_tokens": 495
+  }
+}

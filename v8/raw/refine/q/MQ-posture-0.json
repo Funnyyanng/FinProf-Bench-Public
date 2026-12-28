@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"是\",\"b\":\"缺\",\"why\":\"甲认为评分达到30分，乙指出需核实规则且未明确结论\"}",
+  "answer_sha": "4e39f27c5818741a31899cb6e0ee17f87c4a9087a2746c82e78aad83012fc265",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:43+00:00",
+  "finish": "stop",
+  "hash": "9acc7022242deb63504d44741e1f6d7bcec93ace16779ec0551b50561dc985f6",
+  "key": "MQ-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:41+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 277,
+    "total_tokens": 306
+  }
+}

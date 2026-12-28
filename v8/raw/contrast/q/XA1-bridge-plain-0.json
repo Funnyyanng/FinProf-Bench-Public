@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出若母公司在载体份额降至55%，穿透权益将跌破一半，更准确地揭示了潜在风险。\"}",
+  "answer_sha": "a1fcfc592c6e530b803cb441fd742665ec1a4b6b73aeedfdf5bcf71182a1d625",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:34+00:00",
+  "finish": "stop",
+  "hash": "0dd42368ef9b98e2f01c51dc8c10ad8adcad48327ce3670a84a9fa1882b0f602",
+  "key": "XA1-bridge-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:32+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 674,
+    "total_tokens": 711
+  }
+}

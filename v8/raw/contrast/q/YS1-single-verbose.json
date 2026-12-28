@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过算术差值说明创业板相对领先，但未提供具体分析或检验条件。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "cfa151dd9bf3e77faea6114353eb3d884be20051982f4c8e74748fbf3902c956",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:15+00:00",
+  "finish": "stop",
+  "hash": "399e2daf6611657f934b80c91b93f7bb48e606f58dc7e67bf478da6ce43d8dec",
+  "key": "YS1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:12+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 887,
+    "total_tokens": 957
+  }
+}

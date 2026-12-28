@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过假设市场系数和扣项操作，展示了归因分析的逻辑，但未提供反证或后续核查。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "ad55ceba1b0101395725e1356c2daa0d5c7d5ee3c0aab309231e5a87d6ae5cea",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:11+00:00",
+  "finish": "stop",
+  "hash": "048a887aeddc8bfc182eda2f87eaf6be374c2669ac9bc5d89bb6a8d90ba91e98",
+  "key": "YI1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:07+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 876,
+    "total_tokens": 952
+  }
+}

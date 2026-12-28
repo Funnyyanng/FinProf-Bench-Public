@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":19,\"c\":29,\"w\":\"计算过程正确，但未考虑样本长度对结果的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "4ee2da82c3472b513c104bb9d0d2a460b034f5d90b5dd6c6d6dfb17a02237133",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:09+00:00",
+  "finish": "stop",
+  "hash": "abaab9cf0a8c43f75380c080b16e2bd6cf67370416770cac464bac10ab02dcea",
+  "key": "n-ZQ1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:32:07+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 1630,
+    "total_tokens": 1697
+  }
+}

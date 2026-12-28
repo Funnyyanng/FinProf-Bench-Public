@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能明确区分出借收入与费率、基准调整，而甲的信号无法排除出借影响\"}",
+  "answer_sha": "963227a077ef5e969cc0c2ae16c52797bbe145e8e4467009ffcf58646e1bcc4f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:13+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "96d1796eb14dc524eaf401d0827d816d42e3adb93de49c48856fa90fbc57fe72",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:45+00:00",
+  "finish": "stop",
+  "hash": "273898e86227508bcf712534c382e9202e503b84456f977e291175ea8143a939",
+  "key": "WU-both-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:01:43+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 546,
+    "total_tokens": 582
+  }
+}

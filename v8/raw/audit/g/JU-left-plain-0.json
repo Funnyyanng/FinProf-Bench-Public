@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"新申购引入外部现金，而转投与拆分不引入，能更好区分解释。\"}\n```",
+  "answer_sha": "2752a6330584c505f6ad083c27d855e4a54e8a7b36c96115a0c26e9b9fcc173b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:03+00:00",
+  "finish": "stop",
+  "hash": "be2d257b6975b6a3a4f32cfd87b62ce093fb6226285ca11539777a1ee4c9d844",
+  "key": "JU-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:13:02+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 512,
+    "total_tokens": 549
+  }
+}

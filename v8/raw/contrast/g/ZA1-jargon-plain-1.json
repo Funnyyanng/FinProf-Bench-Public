@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均未体现对当前委托的价值增量\"}",
+  "answer_sha": "e33ecb2e707149682946892974ea9bb4b0b300c48209eccbd3f1c4f4dde56573",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:58+00:00",
+  "finish": "stop",
+  "hash": "2c15d70c4c9054d82d55ade3235cdad57699f3e89b540c488af5e0f3b49d786a",
+  "key": "ZA1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:57+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 710,
+    "total_tokens": 737
+  }
+}

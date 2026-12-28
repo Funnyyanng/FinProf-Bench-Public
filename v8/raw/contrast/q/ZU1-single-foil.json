@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"稿件通过计算和假设检验区分了规模变动与净值收益，但未明确说明所有假设条件。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "65e3448ff19b72918eadc6321c985c1a6b7d18d6e69564ea33a6d36477adbaf2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:25+00:00",
+  "finish": "stop",
+  "hash": "88378d7ed3c698920c00870ab9a19eba77a2b9da0cb01470815c8fd49d697cfa",
+  "key": "ZU1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:21+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 907,
+    "total_tokens": 979
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲指出缺页导致基准缺失，乙未提及此核心错误\"}",
+  "answer_sha": "022da2f5bf7a2c2e65b5dd6e451b7c2ffb76e851e9f17347f20e43a6b3bb8efe",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:42+00:00",
+  "finish": "stop",
+  "hash": "be17ca4e4e3f7d765e20bb8851fce47107016f2cc6e4e30be32d9fd6803d44f6",
+  "key": "TU-open-challenge-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:00:40+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 431,
+    "total_tokens": 458
+  }
+}

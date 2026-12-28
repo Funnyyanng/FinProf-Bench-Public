@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"101\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分解释1和2，因退出分配会破坏信号而借款不会。\"}",
+  "answer_sha": "595ceec870220f6184d595dc052ae80158361c04df5968ece5e6e92d94d5c64d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:32+00:00",
+  "finish": "stop",
+  "hash": "a9df374448127039cc48ca37aff232502cfe98da98bfb85ec869d26bf0dd7d54",
+  "key": "JV-right-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:20:29+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 563,
+    "total_tokens": 611
+  }
+}

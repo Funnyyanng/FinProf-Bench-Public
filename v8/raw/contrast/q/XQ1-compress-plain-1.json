@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更全面，涵盖毛收益、交易成本与样本外情况，且逻辑更清晰，结论更具说服力。\"}",
+  "answer_sha": "49dc87c8b696460e822f962d06a52c371ecce0351ca4639f4f1d0789f6bf4d10",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:01+00:00",
+  "finish": "stop",
+  "hash": "91916d97530da82f064b0e4ecb61efd1908bc2bba414917a20648d01e4ed59ef",
+  "key": "XQ1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:59+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 646,
+    "total_tokens": 685
+  }
+}

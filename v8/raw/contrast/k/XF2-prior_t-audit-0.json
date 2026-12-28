@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲重复已拟结构复核；乙用1.10÷1.2226−1复算，证明总额增速升至10%时单只均量仍降约10.03%。\"}\n",
+  "answer_sha": "7231ffaad638d74e93310151b3866cbbeb01043e4ed3f6e29eefbc3caa8398d2",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:49+00:00",
+  "finish": "completed",
+  "hash": "8a1786eadd3658f773979c413d6e2f73a752f62d69ff41138d9d154f37013db7",
+  "key": "XF2-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:37+00:00",
+  "usage": {}
+}

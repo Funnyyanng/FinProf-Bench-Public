@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出低暴露抗跌机制与系数调整检验，提供可改变行动的归因分析，甲未涉及\"}",
+  "answer_sha": "0a51dfa3a3d6de4ed5838c126238fbe4f49fbd3e51100e79c60d25c9f55e4eb6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:26+00:00",
+  "finish": "stop",
+  "hash": "bfda92ca39e849e195c71eb57962febf44ff6e56bffa042a6829ccec9df1f90f",
+  "key": "YI1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:24+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 583,
+    "total_tokens": 619
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"lines\": [11],\n  \"why\": \"候选句11明确写出11月供给指数为50.16%+0.01个百分点=50.17%，符合要求的增量计算及%表达。\"\n}",
+  "answer_sha": "f7a68129ee946e0257dddfa5fa585420f5c20c814537d749956d35cc787a8bb9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:56+00:00",
+  "finish": "stop",
+  "hash": "9fdd28985963778a35405d48e5b6974c48863c3a325c83fd4d732f901f562c59",
+  "key": "5f5e51144708",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:04:54+00:00",
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 785,
+    "total_tokens": 841
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出生产增加可能导致总排放上升，更全面分析了单位排放与总排放的关系。\"}",
+  "answer_sha": "c52040e41183b0f9a7bb6455550a7d2a060419e2173f6a8520814918e899bd43",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:26+00:00",
+  "finish": "stop",
+  "hash": "ee7e90f9e36aeca454798f4a214f654e75d8b264b090927dfdc54b07175fb489",
+  "key": "NG2-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:25+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 426,
+    "total_tokens": 458
+  }
+}

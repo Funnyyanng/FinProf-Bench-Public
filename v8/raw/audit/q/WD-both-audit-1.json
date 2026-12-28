@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出费率不变可区分解释，而甲未涉及费率变化的检验。\"}",
+  "answer_sha": "8942543c29999595ee85a796648dec29c33e81201d7565f2dbc11ec34ccd74cd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:19+00:00",
+  "finish": "stop",
+  "hash": "9e54c7a1a4ced0570746a0147184cf6886eaf20ded89f7e4e2ca6c814a202d34",
+  "key": "WD-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:40:18+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 559,
+    "total_tokens": 589
+  }
+}

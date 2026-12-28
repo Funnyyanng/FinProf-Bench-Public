@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出六成额度当天可提款，直接关联兑付能力，更具决定性。\"}",
+  "answer_sha": "1a00e3925b64da789bad2b47c5ae5dda940e38c0d1c0447fdeb6ea8b6ec27d9d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:52+00:00",
+  "finish": "stop",
+  "hash": "0db35b7794c3c7461c96528983238a6536827286270bfd13e51f8231f561152e",
+  "key": "HF-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:27:50+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 463,
+    "total_tokens": 495
+  }
+}

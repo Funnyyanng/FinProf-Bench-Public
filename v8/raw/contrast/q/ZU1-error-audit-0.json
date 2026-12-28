@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出若投资净收益为4亿元，反推净申购为4亿元，与甲的2亿元存在关键差异，影响结论可信度。\"}",
+  "answer_sha": "6849989c2aedd0ae81f5050ca4722ce24802278fbd1cf7e388f7d7b69a6164c2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:05+00:00",
+  "finish": "stop",
+  "hash": "2febc8e9cf40eaeeedd6c662756a983c2518cf24ae26fbc058a66d8b52e4b85e",
+  "key": "ZU1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:47:04+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 673,
+    "total_tokens": 717
+  }
+}

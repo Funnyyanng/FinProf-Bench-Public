@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"稿件未提供关键数据或分析，仅重复了资料中的事实陈述。\",\"f\":1,\"r\":{\"机制\":0,\"推理\":0,\"证据\":0,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "0b8a38b282cf39817d49f6157a9c763bbf0e94c9481491112c95dbf472a9e41a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:32+00:00",
+  "finish": "stop",
+  "hash": "5368edf759a663b187420ab89bb2f03b1e98ed33f74f41462e296dd1dc0b1249",
+  "key": "ZV1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:29+00:00",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 840,
+    "total_tokens": 906
+  }
+}

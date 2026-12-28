@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":47,\"why\":\"甲47在β=0.5假设下复算得残差-0.855个百分点转负，显示抗跌可由低暴露解释、不能归因选股；乙47仅重复已知差值与排名。\"}\n",
+  "answer_sha": "a7d6a07f976d13590ed0e7ca22817e5aba55c78d25dfd5f5869c6b36555c2cdc",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:12+00:00",
+  "finish": "completed",
+  "hash": "f21b637dec0e3436dc4ed4568af2cd555e7c4a8497ef1d887f147fdcf0a450fb",
+  "key": "YI1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:54+00:00",
+  "usage": {}
+}

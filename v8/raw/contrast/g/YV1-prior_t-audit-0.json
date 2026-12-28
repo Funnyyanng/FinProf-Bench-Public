@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出平均实缴下降20%的假设检验，更直接关联募资总额变化。\"}\n```",
+  "answer_sha": "17ca1fea4ab7009a602085997ec6553e53eb5ddaf359030ede5f1ed8e14e1d0d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "a4421beba0d56feeababc8015fbeb02df65f088b57b80765d42b79f21e2bc79e",
+  "key": "YV1-prior_t-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:41+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 541,
+    "total_tokens": 578
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的翻转条件计算更准确\"}\n```",
+  "answer_sha": "31fe614ba801a3da24e4e0dca1e2946767ac3fd1ee95dc5de68cbe7a04a2d9d7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:41+00:00",
+  "finish": "stop",
+  "hash": "785ce27a21851f5bc9a7910a58961302186dcf051d567ec74b8ac18d269023d8",
+  "key": "ZM1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:40+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 636,
+    "total_tokens": 660
+  }
+}

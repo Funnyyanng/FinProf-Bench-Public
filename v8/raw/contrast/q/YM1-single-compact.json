@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"第3句明确指出需比较基期数值，支持判断收支缺口需基期数据，但未提供具体数值。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "bcaf0399194c59c2b05e5dd4f42fcafceb169aee7faa47d422b9157897d0e7b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:32+00:00",
+  "finish": "stop",
+  "hash": "aaa9a1c44c899c1cf5b7aae1e7cae29588c70607ebfe0ce7c3fac75ff8494650",
+  "key": "YM1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:29+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 857,
+    "total_tokens": 933
+  }
+}

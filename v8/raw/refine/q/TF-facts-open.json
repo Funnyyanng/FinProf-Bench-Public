@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"发行费未定，无法计算全成本，无法判断是否节省4万元。\"}",
+  "answer_sha": "d3af2ad0fbb39247d2e39d9832ca67d91478d633d620b3b68c8e1f68eec637e1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:42+00:00",
+  "finish": "stop",
+  "hash": "0a0245488caa6f975cfbea4ee39fe5cd04f9464146da5e925f5c4188107f4cbb",
+  "key": "TF-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:40+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 334,
+    "total_tokens": 359
+  }
+}

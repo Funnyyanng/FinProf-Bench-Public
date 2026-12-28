@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"渠道库存上升可能反映经销商主动备货而非终端需求增长，需还原上年动销进行对比分析\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":2,\"批判\":2,\"决策\":1}}}",
+  "answer_sha": "d179a5312a4a82d5e26b4446f49cf11a6012109a9023ab5495de06bee8d893f8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:39+00:00",
+  "finish": "stop",
+  "hash": "33b8dfbcb6ed39b9949f2e712cec4fb951d369627a15f00cef745de74c0e0639",
+  "key": "PC1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:37+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 858,
+    "total_tokens": 931
+  }
+}

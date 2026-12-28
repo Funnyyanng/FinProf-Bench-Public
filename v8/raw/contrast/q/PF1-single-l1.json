@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":1,\"b\":0,\"c\":0,\"w\":\"说明了受限资金和未签约续贷的金额，但未涉及时间影响分析\",\"f\":1,\"r\":{\"机制\":1,\"推理\":0,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "aff65d85536ae07f90e05fe7f2960703b80d8f1fd783bcd58f842bbad9c92a9b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:58+00:00",
+  "finish": "stop",
+  "hash": "0897a1d6c58346545fa25b35ebdbb3e20d76608921eafe484bfad01008b112e8",
+  "key": "PF1-single-l1",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:55+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 847,
+    "total_tokens": 915
+  }
+}

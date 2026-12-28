@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出单车少收一元未能抵消车次增长，揭示收入变化的实质机制。\"}",
+  "answer_sha": "f1cc8d368a048a03f8ca45c53d27b4284360a89dfe2fbab91e45ffe6150144e0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:24+00:00",
+  "finish": "stop",
+  "hash": "504ecbc6ca44c7af8e38572e4a67ea92b3d932a48ab7045ddc7dcc0ac80fc3c4",
+  "key": "NR2-open-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:04:22+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 455,
+    "total_tokens": 489
+  }
+}

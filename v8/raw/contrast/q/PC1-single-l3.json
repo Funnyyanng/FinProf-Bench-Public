@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"指出尾批验收跨年影响动销计算，体现对验收时间的重视\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "68d616b4330f7b7f451c750c6a00733f4a11088118ca5db21aee7a8a699e1872",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:30+00:00",
+  "finish": "stop",
+  "hash": "33b8dfbcb6ed39b9949f2e712cec4fb951d369627a15f00cef745de74c0e0639",
+  "key": "PC1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:26+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 926,
+    "total_tokens": 993
+  }
+}

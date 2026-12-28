@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的协同比例要求高于乙，对报价支持更审慎\"}\n```",
+  "answer_sha": "b2c93aaa295fcecd4487a7d7efdc2d3e82aff56d61a19af765bfbb9ea12c1ec3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:46+00:00",
+  "finish": "stop",
+  "hash": "a3bfaff22b59dd58734902cd4b1acfba1c8f8de3eddbc7a6fb578866cb8cb922",
+  "key": "PA1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:02:45+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 675,
+    "total_tokens": 706
+  }
+}

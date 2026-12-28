@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿用成交除以期末持仓计算周转率，更准确反映市场活跃度与头寸关系，避免了甲稿的简单减法偏差。\"}",
+  "answer_sha": "dc995f5d297195487201cf65ef194be09ab13928afa457bb6b45cc2e1b8811fc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:09+00:00",
+  "finish": "stop",
+  "hash": "32ca5ff3ac6147ba1e5b36748d96039289a834a4331f1988e8c7062f2c4e7e8b",
+  "key": "XD1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:07+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 725,
+    "total_tokens": 770
+  }
+}

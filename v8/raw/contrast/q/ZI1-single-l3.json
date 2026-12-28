@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过计算说明产能缺口未被填补，但未提供反证或后续核查依据。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":0}}",
+  "answer_sha": "4be67cf2505daddda5fa1dd81f470bc344b553da86eb2df0503ec97990a52a96",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:42+00:00",
+  "finish": "stop",
+  "hash": "29c108e718bec6b172a64bb8706d3d0cce17f752c7ec376465dbad3a9ee53a64",
+  "key": "ZI1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:39+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 872,
+    "total_tokens": 942
+  }
+}

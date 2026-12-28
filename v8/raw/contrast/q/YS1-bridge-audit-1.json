@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿指出基准排序差异，揭示不同基准对达标判断的影响，更具分析深度。\"}",
+  "answer_sha": "b6c43bcf408f2e7ab27a21f5571d53a4d286d1142c4612d5f2ddfde3fef24d17",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:56+00:00",
+  "finish": "stop",
+  "hash": "b2011f1c05c7ec197cbc16796cb3e0050d31872d90ee9f582dcb9cb40d7816d5",
+  "key": "YS1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:54+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 701,
+    "total_tokens": 732
+  }
+}

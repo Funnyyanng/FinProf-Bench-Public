@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出检验机制，若延后下单超额消失则撤回部署，乙仅说明费率下的账面超额，未提供检验条件\"}\n```",
+  "answer_sha": "553039d7663525724b144db35664cbc86324bac0e3852f0471d26acfb4c7f758",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:27+00:00",
+  "finish": "stop",
+  "hash": "6dcd8aed6e77be9edfa3da70ca6f8736cd754cbd997f19b4a99a754d79948b1c",
+  "key": "PQ1-prior_t-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:26+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 536,
+    "total_tokens": 583
+  }
+}

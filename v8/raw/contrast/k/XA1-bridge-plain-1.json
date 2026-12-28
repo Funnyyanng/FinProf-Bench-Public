@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以有条件的稀释假设算出46.75%，直接检验是否跌破过半；乙仅比较两层比例，未回答权益变化的影响。\"}\n",
+  "answer_sha": "96450945771f0dd1d622b3a98ff257fb82e9802be5b381345f1da7fae11dbb12",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:00:05+00:00",
+  "finish": "completed",
+  "hash": "2131696b81747169238fad7684c69a77d489f53bf2dbc66ccbd473fbcc05d4cb",
+  "key": "XA1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:58+00:00",
+  "usage": {}
+}

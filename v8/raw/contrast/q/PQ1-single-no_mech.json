@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比成本与信号时间差异，指出关键信息缺口并提出检验条件。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}",
+  "answer_sha": "9045f3e5949bdba977dede35d3644dc9dfc64bf12600db23c945c56d53bf37d4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:51+00:00",
+  "finish": "stop",
+  "hash": "b30a427a00d76693d998425e18fb89b32971201ba66e54674637b929e1ea2223",
+  "key": "PQ1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:36:47+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 927,
+    "total_tokens": 995
+  }
+}

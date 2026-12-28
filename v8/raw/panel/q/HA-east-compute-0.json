@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":6,\"v\":3,\"pick\":\"乙\",\"line\":1,\"why\":\"乙路径使毛现值低于门槛，改变结论；甲路径未达门槛，不改变结论。\"}",
+  "answer_sha": "70d6525dbde3ef761080cf31d617c277bb1f21cce73d8e6e6edead92641e952a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:09+00:00",
+  "finish": "stop",
+  "hash": "ea6cb773826c067b1dd6b9444ddae58c517609f131ee725946af771d7e3cc78e",
+  "key": "HA-east-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:47:07+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 451,
+    "total_tokens": 493
+  }
+}

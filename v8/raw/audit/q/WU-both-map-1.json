@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 3,\n  \"u\": \"100\",\n  \"v\": \"110\",\n  \"pick\": \"乙\",\n  \"line\": 2,\n  \"why\": \"乙的信号仅在费率下调时失效，可区分解释1和2，而解释3不成立。\"\n}",
+  "answer_sha": "1b70f69e3c14e58a8f98d16202048cca7ffa33276ba3eba072d266b5bd38e035",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6b1862bc0a8e20e170d9a29ef3c5ae677f5d10bd2dfec37cc6a4e827a8146ed8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:20+00:00",
+  "finish": "stop",
+  "hash": "efb677f28af13b6c74b3512d1f853b3a176ccbbae5b82e2822d87b209e78931c",
+  "key": "WU-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:17:17+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 558,
+    "total_tokens": 628
+  }
+}

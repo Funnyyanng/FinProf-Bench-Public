@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过两层持股计算得出59.5%的经济权益，但未说明计算逻辑是否符合专业核对点要求\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "d3f95ade1f1278349360709a0f7ad6b59bdea93b6cf8fe1a465b80cfda70807b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:53+00:00",
+  "finish": "stop",
+  "hash": "d85084bd6eaa5a08fd6c98ffe489edfe745cfc17f6848d47e6e1a104b46ca125",
+  "key": "XA1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:50+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 836,
+    "total_tokens": 914
+  }
+}

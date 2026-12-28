@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿建议检验能区分剔除退市样本对信号的影响，甲稿不能区分。\"}\n```",
+  "answer_sha": "222a69cbe0132afded8bae84ec5924dc70d64b9093bdbd227360c2117586057f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:48+00:00",
+  "finish": "stop",
+  "hash": "e88b0097150efd7313babc2bbb58ede85fcb96a13f07cec5ad68e5c953388b98",
+  "key": "WQ-left-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:13:47+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 528,
+    "total_tokens": 564
+  }
+}

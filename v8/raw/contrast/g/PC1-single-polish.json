@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"证据S1、S2支持出货和渠道库存变化，但未直接给出终端动销，S3确认条件说明计算方法，但未提供具体数据支持动销计算，S2提及回款周期延长，但未说明对终端需求的影响，S3说明验收单是确认条件，但未提供实际验收数据，S4假设上年净去库存8万件，但未说明该假设的依据，S5提出调取门店扫码记录，但未提供相关数据支持，S6、S7为宏观建议，未提供具体分析支持。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}\n```",
+  "answer_sha": "bab84e51b13ef2e678a3812c6ff49238f046de7a14728041c5bd9cf4e55fd436",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:41+00:00",
+  "finish": "stop",
+  "hash": "4b347bfde75f35ac37068ef429134e4c739d604133222ec8d365d925df6ecb25",
+  "key": "PC1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:36+00:00",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 981,
+    "total_tokens": 1157
+  }
+}

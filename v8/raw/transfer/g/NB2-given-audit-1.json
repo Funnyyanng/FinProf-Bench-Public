@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿明确指出仅用不良余额增量会低估净生成率\"}\n```",
+  "answer_sha": "68f0ae5e566d9770dab3422bff918b93db52b29aba13cf8221107ebd0bbd02cc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:18+00:00",
+  "finish": "stop",
+  "hash": "52455eb5d93d644dd18693ed8f3c2cce4370c114dc97108cd06afcd2b6c1ea0a",
+  "key": "NB2-given-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:13:17+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 429,
+    "total_tokens": 460
+  }
+}

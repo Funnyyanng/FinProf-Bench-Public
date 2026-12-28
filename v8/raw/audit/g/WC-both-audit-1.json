@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分收入提前入账与其他解释\"}\n```",
+  "answer_sha": "780108f027c0ec31023780cfa19af02b315ea4a801125713f121a83d26f0f59f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:31:28+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "71e196e1568bcb1ca07fcebd18cc5da49e634bc7d193e598eaf7e3229e665dad",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:26+00:00",
+  "finish": "stop",
+  "hash": "65dcc00bcc279104d4330d80b81ddd2fd5f8177ca971d5b7976040efe296a95a",
+  "key": "WC-both-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:34:25+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 534,
+    "total_tokens": 562
+  }
+}

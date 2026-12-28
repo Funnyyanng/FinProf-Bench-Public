@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[5,7],\"why\":\"原文明确写出了创业板指与科创50的跌幅差为1.76个百分点，以及创业板指相对万得全A的超额为-3.29个百分点，符合题目要求的量化推论。\"}",
+  "answer_sha": "9f488821df50d1b6ed465720164cbfac40d59e7080db785b82b5e9c409af9f31",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:16+00:00",
+  "finish": "stop",
+  "hash": "91bc1463a2ad0f8997b5dc5a3ce25bf7dde8137d5b6e3b823b5f415f6d97b9d3",
+  "key": "20893efad8c1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:07:15+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 772,
+    "total_tokens": 825
+  }
+}

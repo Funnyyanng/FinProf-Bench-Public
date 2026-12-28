@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿给出具体覆盖倍数，乙稿给出不达标条件，甲更深入\"}\n```",
+  "answer_sha": "dab30adb1dff560f5ec9efe329ea846b8328f2db79f985623e0df2945a99ce5a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:34+00:00",
+  "finish": "stop",
+  "hash": "7c2575b8b7d317f47d8b3aaca1fe59c46eab4dec84b46a3cf99fa399c33f6371",
+  "key": "NJ1-given-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:06:33+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 405,
+    "total_tokens": 440
+  }
+}

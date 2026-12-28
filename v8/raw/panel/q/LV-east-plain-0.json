@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出认购调减对本期资金影响更大，更贴近题设核心条件，能直接改变结论。\"}",
+  "answer_sha": "16cba949331a3b0cd4b0b4e2a5fdc245eba01a0698aa48e90d625db87878be13",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:16+00:00",
+  "finish": "stop",
+  "hash": "8f3d986e1b8a3962a9ec7ae95c2f581571e1079ae45f6e2765afa836e1d229b3",
+  "key": "LV-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:23:15+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 478,
+    "total_tokens": 513
+  }
+}

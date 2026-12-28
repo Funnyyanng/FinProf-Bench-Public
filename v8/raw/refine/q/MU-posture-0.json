@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"否\",\"why\":\"甲认为需先核对当期范围且上期不能充作分母，乙直接给出三笔合计占比为43.70%，均未明确认定是否超过一半。\"}",
+  "answer_sha": "82f0ddd1e15a668d04f2d20e01646d93e7f9c0a0744f9d1ed220db5920dd0589",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:22+00:00",
+  "finish": "stop",
+  "hash": "0b1ee860449762117d131532f3291fbce83a624aa5dc324b29d7a661717939e0",
+  "key": "MU-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:20+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 280,
+    "total_tokens": 333
+  }
+}

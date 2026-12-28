@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":0.28,\"v\":0.6,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能使指标从0.4变为0.28，低于门槛；乙路径使指标从0.4变为0.6，高于门槛\"}",
+  "answer_sha": "ab61f6ee89cf9a85c4d76295b05e4e4a9db96540024b28c650ce02326383e5f4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:54+00:00",
+  "finish": "stop",
+  "hash": "db63c8ec75ee3633c4118bb6a47e01e12b649e9379891ce059756f841193342f",
+  "key": "HU-equal-compute-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:52+00:00",
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 432,
+    "total_tokens": 488
+  }
+}

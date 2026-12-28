@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"上期总数未披露，无法判断基数变化对事件数量的影响。\"}",
+  "answer_sha": "210db09d4f81a6afabcbaa930f3e5414c8af4d80468407fdceee322d98e6727c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:27+00:00",
+  "finish": "stop",
+  "hash": "9b6f75d5955bc262df453dae97a4e8259302b73a560b7d278cb32b8acb478ba3",
+  "key": "TA-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:26+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 307,
+    "total_tokens": 330
+  }
+}

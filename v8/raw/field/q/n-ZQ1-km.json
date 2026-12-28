@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 21,\n  \"c\": 29,\n  \"w\": \"稿件通过计算六个月系数总和和均值，明确支持样本外均值未达门槛的结论。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "7cd15081026c3ba8fd38432e693867c14abd7d03a188bbd6d4cfb3ba929272f0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:07+00:00",
+  "finish": "stop",
+  "hash": "abaab9cf0a8c43f75380c080b16e2bd6cf67370416770cac464bac10ab02dcea",
+  "key": "n-ZQ1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:02+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1784,
+    "total_tokens": 1900
+  }
+}

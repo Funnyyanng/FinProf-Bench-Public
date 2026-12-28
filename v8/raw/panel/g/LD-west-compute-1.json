@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":4,\"v\":5,\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径使指标从5变为4，乙路径使指标保持5\"}",
+  "answer_sha": "699c35ff808235ae5e28bd33999081695676d6e6f6e438123d48bc4d862bf4c0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:02+00:00",
+  "finish": "stop",
+  "hash": "0f6ad98550412478738d4799a4a54b858c169d0d36f5a17e11ecf3385e6e0b8d",
+  "key": "LD-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:41:01+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 451,
+    "total_tokens": 487
+  }
+}

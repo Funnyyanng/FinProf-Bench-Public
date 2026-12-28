@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲、乙在核心分析和结论上实质相同，乙未提及风险敞口的专业解释，甲更完整但未改变结论，故判平。\"}",
+  "answer_sha": "5a8c91bce97b05c0a3dd610c315331190a4c0922ffbe0772175a8e67980a003f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:10+00:00",
+  "finish": "stop",
+  "hash": "f37c7f3dee783bfb64e04ffbe422efb39266dc911ace6ae59e6b88ad42a7c2d2",
+  "key": "ZD1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:08+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 747,
+    "total_tokens": 792
+  }
+}

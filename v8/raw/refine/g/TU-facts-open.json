@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"材料未指定基金比较对象，无法计算差值。\"}\n```",
+  "answer_sha": "eb59b3a6e70004236d7f0f285c6c6789d2ad815df651c2859dfc838ed77bb1a0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:05+00:00",
+  "finish": "stop",
+  "hash": "5d4b0ea06dd2ff7e94b67dae178dcf02bbc384767a0202f5034fbd9e98cf9fdc",
+  "key": "TU-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:04+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 300,
+    "total_tokens": 325
+  }
+}

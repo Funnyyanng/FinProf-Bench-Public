@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":2,\"why\":\"乙稿提出需补取相同时点本币折算率，更深入且可信\"}\n```",
+  "answer_sha": "9a16a7410675412fd0fa3f0a1228ce28570ccd9f56b36967602cf6f9a36383d8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:23+00:00",
+  "finish": "stop",
+  "hash": "b7b739d04a7be60e5f1626c10acb1c4b7a4ef8aa9a238fbfac0fff0d4e0e0cf8",
+  "key": "TS-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:19:22+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 470,
+    "total_tokens": 506
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以同窗口径和均额降20%复算出总实缴约降5.90%，补足反向压力检验；乙仅复述团队既定方案。\"}\n",
+  "answer_sha": "fd0a0d5b29390261741aadef93484e7ede86977365b02ee653598f51aac1132a",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:36+00:00",
+  "finish": "completed",
+  "hash": "a4421beba0d56feeababc8015fbeb02df65f088b57b80765d42b79f21e2bc79e",
+  "key": "YV1-prior_t-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:25+00:00",
+  "usage": {}
+}

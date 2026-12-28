@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙稿第3句提出替代方案并说明效果，甲稿未提供，分析更深入。\"}",
+  "answer_sha": "2451ac023a81330cd21833804cdfa787330cd2b8e72dad4accc0bfa92bddd806",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:01+00:00",
+  "finish": "stop",
+  "hash": "8f8a7023a30d6ca0ed82c5565f2c3b157702c5efc66b90cca7ecf2429fce8052",
+  "key": "ZV1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:00+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 715,
+    "total_tokens": 748
+  }
+}

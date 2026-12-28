@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用具体基期数值举例说明，更清晰地展示收入与支出关系，增强分析可信度。\"}",
+  "answer_sha": "6d6f262f91877266254d96ebcee3c2d56fee6c58f74717e5f0088057216a1798",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:15+00:00",
+  "finish": "stop",
+  "hash": "8d2a5dc5b960e15fc43deb4585d9785a42942b46bbe61cf6f7c7328841b474cb",
+  "key": "YM1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:14+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 689,
+    "total_tokens": 724
+  }
+}

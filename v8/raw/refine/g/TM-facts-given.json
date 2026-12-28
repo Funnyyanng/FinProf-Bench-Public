@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"前三季加权增速5.2%，第三季增速4.8%，缺第四季数据\"}\n```",
+  "answer_sha": "2c5a05163b482e54a78d0f64762edbd8e406212b3cf3675be31b5796d0d6427f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:37+00:00",
+  "finish": "stop",
+  "hash": "e25cffcf2acf0cbbf3c550ec43d2b01fca36ecb03bba9e3b99895d90b1eeeb4a",
+  "key": "TM-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:35+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 296,
+    "total_tokens": 328
+  }
+}

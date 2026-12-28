@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 18,\n  \"c\": 32,\n  \"w\": \"稿件通过复算链明确区分了订阅收入与永久授权收入，逻辑清晰，支持结论B。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 4,\n    \"证据\": 3,\n    \"洞察\": 3,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "9017816c222ebb05af5252b9dbf4002d9d12868d3a9d7ca41c6ef293c5cb7811",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:04+00:00",
+  "finish": "stop",
+  "hash": "71a0ad8fdf5a84c5aae3824cfa7567bb4cdc764496eb87a531f3326ea9a173f9",
+  "key": "n-ZC1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:59+00:00",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 1892,
+    "total_tokens": 2007
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过假设检验说明归因需控制市场因素，体现对机制的深入分析。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "9ab99994a2b60be1128631ce07d2087bbd08809a53ceccfd5e96ec32f27f753a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:16+00:00",
+  "finish": "stop",
+  "hash": "82eb057c1998629c301da90adc5d81af53878e0d8e831523f14120f835434e29",
+  "key": "YI1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:13+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 906,
+    "total_tokens": 975
+  }
+}

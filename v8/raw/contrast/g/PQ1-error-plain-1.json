@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙未说明40基点成本下超额变化原因，甲更严谨。\"}\n```",
+  "answer_sha": "476fde3cba9b17fb137103bb73f5c5b55eae7a0c6b95af14e4b6ba81a50a878a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:04+00:00",
+  "finish": "stop",
+  "hash": "6a32fb3ee4a7d4da3a066188a5188d8e4c861eae623be4b20f617121735441be",
+  "key": "PQ1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:03+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 685,
+    "total_tokens": 718
+  }
+}

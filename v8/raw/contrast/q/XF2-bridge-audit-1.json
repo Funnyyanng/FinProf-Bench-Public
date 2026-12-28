@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出压力检验，说明即使总额增长，小型化趋势仍存在，提供更深入的分析依据。\"}",
+  "answer_sha": "02bc0f76bf34246770c8bf0d272a737c06376a683e603fd6a7d37c5d75f46702",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:05+00:00",
+  "finish": "stop",
+  "hash": "3031f4c3cb2d539d85982dafa2f8715033c6e63870d515abafe69f2c2196c3df",
+  "key": "XF2-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:03+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 696,
+    "total_tokens": 731
+  }
+}

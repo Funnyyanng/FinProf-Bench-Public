@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"dead\": 2,\n  \"u\": \"100\",\n  \"v\": \"010\",\n  \"pick\": \"甲\",\n  \"line\": 1,\n  \"why\": \"甲的信号能区分出借与费率调整，乙的信号无法区分解释1和3\"\n}",
+  "answer_sha": "411e1defd0179f226a6440defe66c5b19d02dedd47e16edba79242c0b6bcdce9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:22+00:00",
+  "finish": "stop",
+  "hash": "f80cd894b4c242f32740382516cc31921a3fec64d33e0dc585d5045a417db539",
+  "key": "WU-right-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:08:19+00:00",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 558,
+    "total_tokens": 625
+  }
+}

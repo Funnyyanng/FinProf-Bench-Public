@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出毛超额0.8，净超额0.6，符合超额超过0.5的条件，甲未直接给出计算结果。\"}",
+  "answer_sha": "9a05a82fe9e87a037d78a0ef6ff4dbbac8ae457c72dc5b7cd571ddc3934dcbc4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:12+00:00",
+  "finish": "stop",
+  "hash": "42345cba6a0eafb19feff4025d7c6adcd451a42a3b06dd5b61c4e39b1ac04fe3",
+  "key": "MS-direct-given-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:00:09+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 454,
+    "total_tokens": 497
+  }
+}

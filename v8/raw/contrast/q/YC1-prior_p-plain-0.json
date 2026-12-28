@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出追溯原表及修正估计的步骤，更符合专业核对点要求，分析更具操作性与严谨性。\"}",
+  "answer_sha": "33d05d212893c77737b18cab9019f37ab5d53d744d6f441774f3064ea58defc2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:14+00:00",
+  "finish": "stop",
+  "hash": "845e3c86912a9e0ce76b156c09c2e54c9392f21224194cd1a2fa66e231e2069f",
+  "key": "YC1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:12+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 557,
+    "total_tokens": 596
+  }
+}

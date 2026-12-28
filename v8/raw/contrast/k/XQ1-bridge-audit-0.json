@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕在明示扣减假设下复算出成本差3个百分点会使优化版净收益落后0.63个百分点，乙〔4〕仅复述毛收益排序。\"}\n",
+  "answer_sha": "16dfdab8fa1a2eae5a1c90b53e27f035589effe0989f69d00006117c91d88a60",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:56:57+00:00",
+  "finish": "completed",
+  "hash": "a39ce2edec5530d3839000bfb2de56de91ac4fe9081bef7a5dfe16c37cc18eed",
+  "key": "XQ1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:50+00:00",
+  "usage": {}
+}

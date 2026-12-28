@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分循环出资与退出分配，乙的检验不能区分循环出资与借款\"}\n```",
+  "answer_sha": "3d0617bb3bf18744027e8dd12521d1e0e345772905f61e0251ded4843566f8b0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:22+00:00",
+  "finish": "stop",
+  "hash": "ac48627d1804de88e4b8c01378979e044f2ef923ccd29141194541e30ea829e0",
+  "key": "JV-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:19:21+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 528,
+    "total_tokens": 565
+  }
+}

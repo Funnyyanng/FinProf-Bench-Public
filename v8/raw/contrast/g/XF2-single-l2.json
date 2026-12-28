@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"通过计算平均每只发行规模，可以推断出发行规模与发行只数的变化关系，从而判断小型化趋势。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "4ccba012ef3dcfc4d4791eaf0e66d77365e8ff6d0224db6336d77b2e3c6a9e9d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:31+00:00",
+  "finish": "stop",
+  "hash": "fb5c589279ed2fc6cff72c05b0c101bdcfa7818243e25f660a88a3999acd3928",
+  "key": "XF2-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:23+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 771,
+    "total_tokens": 852
+  }
+}

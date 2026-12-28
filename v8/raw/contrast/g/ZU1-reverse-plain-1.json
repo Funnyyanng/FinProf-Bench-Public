@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未区分规模增加来源，甲明确指出渠道口径易高估资金流入\"}\n```",
+  "answer_sha": "bccbabf79ebe710067d8227d5154893e2e228ff457eca5eefae17f34123925d6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:25+00:00",
+  "finish": "stop",
+  "hash": "57483adc524f94068268432c443f0b5f46b722e462d3b14055cc2013fec0492c",
+  "key": "ZU1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:24+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 549,
+    "total_tokens": 583
+  }
+}

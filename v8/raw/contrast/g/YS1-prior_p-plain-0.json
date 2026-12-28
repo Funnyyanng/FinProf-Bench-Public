@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿直接点明基准对结论的影响，更符合委托要求\"}",
+  "answer_sha": "bf681307449163554b155f869288908597e9fc1f3b3fe731a96510b42d7ad94f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:55+00:00",
+  "finish": "stop",
+  "hash": "b66e52e6c13651861ebbeec8bbfe8bd4265ffa97166c4a8dfe77f1dae4453f6c",
+  "key": "YS1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:54+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 487,
+    "total_tokens": 514
+  }
+}

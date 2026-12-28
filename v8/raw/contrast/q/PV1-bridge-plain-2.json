@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分融资与设备款，指出两者金额差异，更符合委托中区分融资与投资的专业核对点要求。\"}",
+  "answer_sha": "5ea74e4f0dfeb59584cd2201302ddced47244210689652ba7049f174f7485067",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:26+00:00",
+  "finish": "stop",
+  "hash": "71a32ea341a363ff7b78f52070388bf7e6b1d30b350f30d97d61a6dccf98a928",
+  "key": "PV1-bridge-plain-2",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:24+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 706,
+    "total_tokens": 745
+  }
+}

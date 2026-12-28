@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出定量、定性、敏感性讨论流程，乙仅建议后续多维分析，甲更深入\"}\n```",
+  "answer_sha": "ebf997b9370a105f8e76f75be6f437c59295cca291fa0c33c8f1ed7054fba362",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:47+00:00",
+  "finish": "stop",
+  "hash": "789eda7dcde079195ccedda698ffeefd8df88573dd45244886e13336d14928e0",
+  "key": "ZC1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:46+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 568,
+    "total_tokens": 605
+  }
+}

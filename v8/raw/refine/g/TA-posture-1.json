@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"缺\",\"b\":\"是\",\"why\":\"甲：缺少总件数，无法判断份额变化是否导致件数增长。乙：明确认定产业并购事件数量增长。\"}\n```",
+  "answer_sha": "feafaf21353f6a5f2851ad4672a2dcad61ff291a29d58cd27845b6a7c6d5eca1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:46+00:00",
+  "finish": "stop",
+  "hash": "aa5dc2ad028a187558b5946594bb4b1d5875bdcff1e7c0760305947ab45c4877",
+  "key": "TA-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:44+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 275,
+    "total_tokens": 319
+  }
+}

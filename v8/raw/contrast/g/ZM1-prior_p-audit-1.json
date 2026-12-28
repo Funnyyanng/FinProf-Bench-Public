@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出反向验证机制，乙仅说明条件翻转\"}\n```",
+  "answer_sha": "af7898a7ed4d895da3685e4de16ca98162233b5be5c80c4a7513db1c59799655",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:30+00:00",
+  "finish": "stop",
+  "hash": "64893eb31d1b0e4cf2dcc9becda9136eb26f39f783cb4ec983e6191bec78fe4f",
+  "key": "ZM1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:29+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 514,
+    "total_tokens": 542
+  }
+}

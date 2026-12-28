@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分卖出与风险口径变化，乙的检验不能区分\"}\n```",
+  "answer_sha": "3ad692072c5655747d12f79e1b742131c32217ca90e2fc07f527a69a958e1015",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:39+00:00",
+  "finish": "stop",
+  "hash": "9324b25a1b273364a91a0374add2a9e89162fb1ab16179a699fae6274e4fa64d",
+  "key": "JF-right-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:11:37+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 530,
+    "total_tokens": 563
+  }
+}

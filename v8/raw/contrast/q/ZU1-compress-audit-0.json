@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙第4条通过假设检验明确指出收益变化对申购赎回的影响，逻辑更严谨。\"}",
+  "answer_sha": "db5dbb824ac3cb73eb6a5a9c47a3c6f7eb5fb9ffc0e5d940ff1a14502a925b05",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:52:49+00:00",
+  "finish": "stop",
+  "hash": "2e351629d132c22f0a5d4666e1de57f13664ea892dccee77b927fd94080f7a59",
+  "key": "ZU1-compress-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:47+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 613,
+    "total_tokens": 645
+  }
+}

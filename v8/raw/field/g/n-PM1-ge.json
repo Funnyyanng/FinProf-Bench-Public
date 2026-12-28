@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":17,\"c\":27,\"w\":\"计算依据S1，增量推论在S17提出竞争性解释，核查优先级在S27给出\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "42893a870aa61f55cc355849f0a4c687bcb7204fd5f82dac4d267cc9a0834d2b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:48+00:00",
+  "finish": "stop",
+  "hash": "ec9632825ef6dfc9c9f90059251237a11819b6348e855494052a8e73c463a92d",
+  "key": "n-PM1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:22:46+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 1673,
+    "total_tokens": 1751
+  }
+}

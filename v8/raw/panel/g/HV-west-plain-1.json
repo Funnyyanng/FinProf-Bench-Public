@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查能直接改变结论，乙的核查不能\"}\n```",
+  "answer_sha": "1894688b9cda48f8ff7707abd02f4e54cbd7e68b95ca6a0fc04b628fd1dd3161",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:06+00:00",
+  "finish": "stop",
+  "hash": "1d358da422eba4ff2669b720ce5b1ca7f0075ca380f527ee53a2d96f8b6249bd",
+  "key": "HV-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:40:05+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 426,
+    "total_tokens": 455
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增约束性报价检验，提供具体行动依据，增强分析可信度与决策相关性。\"}",
+  "answer_sha": "21bd8c77b7083f04c334670bc30c44285d5e66faafa22733fad681455551acc2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:36+00:00",
+  "finish": "stop",
+  "hash": "e4c992686b889b088fa4760cc81589a29736987319d440aec7564b9ff7f017e7",
+  "key": "ZA1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:22:33+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 692,
+    "total_tokens": 726
+  }
+}

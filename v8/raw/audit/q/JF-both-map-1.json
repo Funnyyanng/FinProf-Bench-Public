@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"110\",\"v\":\"100\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙检验能区分解释1和2，因行权日提前与风险模块变化不产生卖出信号。\"}",
+  "answer_sha": "5d453c15fe897244e5135f14627c31f929cf39192b802beae37ff7af15f77318",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:39+00:00",
+  "finish": "stop",
+  "hash": "dac4362697c09a73dd611bf01576f0db9dac4edabe3b8ec9e9c6f8684b9a9a0f",
+  "key": "JF-both-map-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:31:37+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 570,
+    "total_tokens": 621
+  }
+}

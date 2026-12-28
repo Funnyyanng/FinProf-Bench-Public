@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用逐支到账流水核验，乙未提出\"}\n```",
+  "answer_sha": "12c1b09bb271ccc855748d0ca873e84535671c98ef9324eaff7fa32ef2b9533a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:24+00:00",
+  "finish": "stop",
+  "hash": "cc5882b5564604189751eae67a043aa08c65d33f32e1fd0e865bdbecff5f1203",
+  "key": "YV1-jargon-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:23+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 739,
+    "total_tokens": 770
+  }
+}

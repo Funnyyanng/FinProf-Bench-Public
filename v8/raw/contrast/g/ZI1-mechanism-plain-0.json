@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲稿更直接指出提高开工率至85%即可补齐缺口，乙稿未明确量化改进效果\"}",
+  "answer_sha": "a39763071607e3d1c3a3f9e87e88a17c82559435ba03c07184b057f7890873c0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:13+00:00",
+  "finish": "stop",
+  "hash": "0d070ea21487735838430e9f3d83b27e0f761078caccd8d0fdec3c319197a8f8",
+  "key": "ZI1-mechanism-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:11+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 648,
+    "total_tokens": 684
+  }
+}

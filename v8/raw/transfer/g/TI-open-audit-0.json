@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接计算得出单价下滑超5%，乙仅提出需固定权重重做，未给出具体数值判断。\"}\n```",
+  "answer_sha": "f85381525fdc2dfdc83dedcabff315277eedabadbca72f480999e412d8b95d7d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:14+00:00",
+  "finish": "stop",
+  "hash": "e60964a4f2362626451f1f584a874b10613d1809b3a10ef08e38b8470abb9030",
+  "key": "TI-open-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:07:13+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 431,
+    "total_tokens": 472
+  }
+}

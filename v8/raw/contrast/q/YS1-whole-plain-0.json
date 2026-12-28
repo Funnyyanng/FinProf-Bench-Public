@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":48,\"why\":\"甲明确指出替换基准可能改变达标判断，乙未强调此关键点，分析深度不足。\"}",
+  "answer_sha": "460c49741d46cf89cb38eb3d0f55a24900302bd082611ad0a9b708d4a8fdca0f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:55+00:00",
+  "finish": "stop",
+  "hash": "01b8ad41339d9b067c51f5f2c507eb098399dbc9b9d4b32f4425aa7f7fe95580",
+  "key": "YS1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:53+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 3597,
+    "total_tokens": 3631
+  }
+}

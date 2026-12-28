@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"通过计算净赎回，验证了资金流动的平衡性，但未提供新的可检验预测。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "3f67b7dd65987ec68e2c7bad3ece497a2f97403e7fd095e680930e66cd9efa5e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:34+00:00",
+  "finish": "stop",
+  "hash": "d4a93ee95afbde13506e2fde55ed13f1fc2a2ffd33e616f329f4084ad5482ca7",
+  "key": "ZU1-single-l3",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:32+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 806,
+    "total_tokens": 883
+  }
+}

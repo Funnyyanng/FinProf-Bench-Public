@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以各自持仓归一化成交并复算周转比约2.13倍，区分周转与净增仓；乙仅列原始差额。\"}\n",
+  "answer_sha": "5ddb55c79a95cc7baa578209d2e76494ee7499900db2e2cb21c4d50fcb76d160",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:04+00:00",
+  "finish": "completed",
+  "hash": "87fc4ef33b354a6dce5f55b68db3087bea8b929db02eac9fd47590eb264a253e",
+  "key": "XD1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:52+00:00",
+  "usage": {}
+}

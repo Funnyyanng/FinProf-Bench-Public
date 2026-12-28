@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"质保金全部计入可用现金，直接决定能否达标\"}\n```",
+  "answer_sha": "e2c46232f2dc84e5396f710e73ae2566b2bb33eb5e41000b1b5647ad4342b03f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:46:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4225c84721d4a11c451a9f7a25b65fc08aabd5401afa916e27f82ac17ea4ded7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:37+00:00",
+  "finish": "stop",
+  "hash": "e48434683889380e3df2e4eb76c554bf5b39d85cd45fd60b6dd05c8b2c232891",
+  "key": "HC-west-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:56:36+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 445,
+    "total_tokens": 474
+  }
+}

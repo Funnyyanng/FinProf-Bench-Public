@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[33,35],\"why\":\"原文明确指出科创50与创业板指的跌幅分别为8.13%和6.37%，并说明超额收益为两者之差，即8.13% - 6.37% = 1.76个百分点，因此候选句33和35直接涉及该数字及其含义。\"}",
+  "answer_sha": "1a974bc4a05ba0f72b6aada83942acbbbc528398fe274ef7898158334995b1bc",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:01+00:00",
+  "finish": "stop",
+  "hash": "050a79db518ad9a49a16d5dbd0d2fbefbc3ca19695d59c15bbfd01b8d139866f",
+  "key": "c396029f36b6",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:58+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 627,
+    "total_tokens": 707
+  }
+}

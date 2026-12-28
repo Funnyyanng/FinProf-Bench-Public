@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":2,\"c\":0,\"w\":\"通过计算得出两层连乘后的权益比例，但未说明该比例如何影响穿透权益过半的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "b732a04716d00b793fa87b7b94f1928aa21e716cac2f71d2586898a6425b6e55",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:11:04+00:00",
+  "finish": "stop",
+  "hash": "76cd698d543f42b423d038148bc9e83d43ed718cf577dc1e92dc0eac30044b02",
+  "key": "XA1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:11:02+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 764,
+    "total_tokens": 842
+  }
+}

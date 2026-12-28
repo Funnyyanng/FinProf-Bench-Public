@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 5,\n  \"b\": 20,\n  \"c\": 10,\n  \"w\": \"稿件通过复算链明确计算了品种数增幅，并指出成交量增幅无法直接由品种数推导，逻辑清晰。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "7f7e72937467c158a47dfe61a9374efff1bebf80f06d75269af1140f0d876747",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:23:47+00:00",
+  "finish": "stop",
+  "hash": "c85d43a6bd30ce1c8bec6aa52dc0f7901a7e1f84dbce198954b6b5ef3c1405e5",
+  "key": "n-XD2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:23:42+00:00",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 1743,
+    "total_tokens": 1862
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出新申购不引入外部现金，而转投和拆分会，能有效区分解释。\"}",
+  "answer_sha": "190c3f1dd6f706406be20a2a4688e9752f24ea72c60217bd5eddd82a6d5b2617",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:16:48+00:00",
+  "finish": "stop",
+  "hash": "aa4fb3eecc9addb37292cacaf666ef9f946c53776427739e1fa757ba37f175e7",
+  "key": "JU-right-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:16:45+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 547,
+    "total_tokens": 581
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲稿第5句引入了额外的流程性条件，但乙稿在核心分析上更聚焦且未引入无依据假设。\"}",
+  "answer_sha": "7b7123ce10777fffbd5a41b8e75171222c4019ea862152463b915e30b106fe2a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:31+00:00",
+  "finish": "stop",
+  "hash": "6d8acc1a551d27ecedcd2b667bf509420e67bdb2d70db74f2136a694eea4d4fb",
+  "key": "ZF1-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:28+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 679,
+    "total_tokens": 720
+  }
+}

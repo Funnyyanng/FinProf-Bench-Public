@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":2,\"w\":\"稿件通过计算路径说明穿透权益比例，但未明确区分不同路径的计量方式。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "ec71660f5c02e290b0272a71fe809e9266db330424acd96f87b3598292e1d955",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:53+00:00",
+  "finish": "stop",
+  "hash": "9a37a2195703d94a0e1ba7464a91660f5ab18ed06dead9628ac12836279a48f2",
+  "key": "XA1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:50+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 837,
+    "total_tokens": 906
+  }
+}

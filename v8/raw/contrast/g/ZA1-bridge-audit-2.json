@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙提出降本可改变交易判断，给出可改变行动的检验条件。\"}\n```",
+  "answer_sha": "d9f89f3b0ba0f375f913bead2a38a8ad71b3d1701e9204ab04754d40bfcaf9d4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:52+00:00",
+  "finish": "stop",
+  "hash": "41aea3699f00ac2f813ea78a47a6e25f306af2c9bf8f431a96bc9f635dba51c3",
+  "key": "ZA1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:51+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 658,
+    "total_tokens": 692
+  }
+}

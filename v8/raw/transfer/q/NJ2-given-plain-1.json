@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出新增100万元计入后占比达标，符合委托核心要求，分析更直接且可信。\"}",
+  "answer_sha": "9769b6162c4bbf0defa59da44101df3569558468356fa3f2fbef155853a16c0d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:14+00:00",
+  "finish": "stop",
+  "hash": "62ea47e3e8ebfb9ae1819a35a6cf7c4e29068b244ef9cf3c3a42bead12e0a052",
+  "key": "NJ2-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:03:13+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 467,
+    "total_tokens": 503
+  }
+}

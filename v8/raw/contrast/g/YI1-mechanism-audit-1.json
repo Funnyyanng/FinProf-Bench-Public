@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出低市场暴露也会带来相对优势，乙未提及此机制\"}\n```",
+  "answer_sha": "5da2e2dc82fa059d2bfbd2f38907cd9e02fd26d3807f25f3db0616744aba1001",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:21+00:00",
+  "finish": "stop",
+  "hash": "0348046c97786a7d86f9132de4fda21a63817a87c223728c7904e5d360ee52f9",
+  "key": "YI1-mechanism-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:20+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 608,
+    "total_tokens": 640
+  }
+}

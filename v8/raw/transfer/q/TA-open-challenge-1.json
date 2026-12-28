@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲指出需总数才能推导件数方向，乙直接用比例推算件数，但资料未提供上期总数，无法验证其推导是否成立。\"}",
+  "answer_sha": "97bb1cd62b4753ffcedf36c418204cd718ec9b7de561cc13d709281d1cf4079d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:33+00:00",
+  "finish": "stop",
+  "hash": "559e655b22160ea02fd881e6b90368652ca2173cf73a7fbdd42fb2dc30d93602",
+  "key": "TA-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:04:31+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 459,
+    "total_tokens": 507
+  }
+}

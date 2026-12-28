@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的假设检验更严谨，对总实缴影响更大，削弱募资增长判断力度更强。\"}",
+  "answer_sha": "24cab02f90c2ab96d209ed22869fdeb365637ae825e050cb44004c34bad86630",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:40+00:00",
+  "finish": "stop",
+  "hash": "8d764087398aaf8bac63a3c174934347515ce869c49a496efcca1b3a3a6f7e1b",
+  "key": "YV1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:39+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 679,
+    "total_tokens": 714
+  }
+}

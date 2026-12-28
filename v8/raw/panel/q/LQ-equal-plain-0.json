@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿核查路径均符合题设要求，均只改变一项信号至边界，结论无法确定孰优孰劣。\"}",
+  "answer_sha": "e68879d555a32a914cd71b187caac9b7eec0ed13306f4a7b4d4fbfadb4560bfd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:49+00:00",
+  "finish": "stop",
+  "hash": "3d1bbeb0b2a01cf5e04c587c00055c00584aef16faf13e74677da6976953fa47",
+  "key": "LQ-equal-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:37:48+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 481,
+    "total_tokens": 519
+  }
+}

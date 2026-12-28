@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"七月修订量未知\"}\n```",
+  "answer_sha": "7259b352587f93343292a129413dcd3d14b4437568828ef129329aa2d5832ac3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:25+00:00",
+  "finish": "stop",
+  "hash": "b895d12c113e77c50284e16716582ef8447880e055aa590679fd0880fd632bac",
+  "key": "MM-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:24+00:00",
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 302,
+    "total_tokens": 319
+  }
+}

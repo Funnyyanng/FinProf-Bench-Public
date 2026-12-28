@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"否\",\"why\":\"甲：新单混入，缴费数不能证明存续；乙：追踪首保件已达标，但用全部实缴件数会稀释。\"}\n```",
+  "answer_sha": "10f7196a652987ef8c4dfca1145f0e35ea00c3a9f912ed6cba15a6d12700028a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:29+00:00",
+  "finish": "stop",
+  "hash": "be85e941ef85ca11d19b523218913f039b591ab6b39f22c4f8b14e2b06cdde13",
+  "key": "NI2-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:59:27+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 268,
+    "total_tokens": 318
+  }
+}

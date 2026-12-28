@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未明确实缴与认缴区别，乙直接按实缴与合同承诺计算，符合专业核对点要求。\"}",
+  "answer_sha": "797e3970e26af5f57dee16776238d0d3646e9d63173f587ef34a434815715300",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:13+00:00",
+  "finish": "stop",
+  "hash": "2ced885bbf28cb4ea7ec35309646f3b46938a4d83f13e5b65b7a937314ab947b",
+  "key": "NJ2-open-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:22:11+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 463,
+    "total_tokens": 502
+  }
+}

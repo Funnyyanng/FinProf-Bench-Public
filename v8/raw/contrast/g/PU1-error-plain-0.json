@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的残余贡献0.2个百分点高于乙的-0.2个百分点，更符合选人门槛。\"}\n```",
+  "answer_sha": "e412f4337a0b875f4c930998cc24ebf2ad1f0e8aae6c067a88834baeabdd645a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:32+00:00",
+  "finish": "stop",
+  "hash": "be546cf4ab3d5901397e3d036316441ed078d9b53523f91a96b481d6afc0e616",
+  "key": "PU1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:31+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 649,
+    "total_tokens": 689
+  }
+}

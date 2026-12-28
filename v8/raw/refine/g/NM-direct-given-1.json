@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接计算加权平均，乙提出权重不确定性需查证。\"}\n```",
+  "answer_sha": "a75e9ffd9f274e690309652f9ff310f47ab5fdff46bba2531b45d2e58fa9a5bb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:26+00:00",
+  "finish": "stop",
+  "hash": "3411314efad2234fa23d9bc9a348454103d4fa67e6cf9ce1cff690c99430a448",
+  "key": "NM-direct-given-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:40:25+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 433,
+    "total_tokens": 464
+  }
+}

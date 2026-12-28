@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"新线投产时间未考虑对全年供给的影响，仅给出静态产能数据。\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":1,\"决策\":0}}\n```",
+  "answer_sha": "051a53286ebd6d092ad58713012807f9fd1b811954401c5a6b3d9693f97ef445",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:59+00:00",
+  "finish": "stop",
+  "hash": "84cca9effef3dac5ff86623616e8413426b23d5395b2e0e315002be98745acb9",
+  "key": "PI1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:10:57+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 871,
+    "total_tokens": 943
+  }
+}

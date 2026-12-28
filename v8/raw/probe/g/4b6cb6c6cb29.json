@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确计算了创业板指相对万得全A的超额跌幅为-3.29个百分点。\"}",
+  "answer_sha": "73da59be82618cab77b549db755cbc32de536836a3d6ef97454f45fa5ad6b43c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:34+00:00",
+  "finish": "stop",
+  "hash": "fddc297fd6091e8724433f8f63f3fb57ef9637dcad8c40c6c5b12b0275fe12de",
+  "key": "4b6cb6c6cb29",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:04:32+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 498,
+    "total_tokens": 528
+  }
+}

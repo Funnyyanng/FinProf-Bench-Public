@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出覆盖倍数达标，且强调支付日余款需谨慎，分析更贴近委托核心问题。\"}",
+  "answer_sha": "5e1c96443b6126178c6fb8cb6180fbb40cf2f16356f3ccc5764ccc8f105311c7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:49+00:00",
+  "finish": "stop",
+  "hash": "1f426591e8afaf617de2a99c186a0cfd13a8c34230aeb6a4c6c652c08ec0ffc9",
+  "key": "NJ1-open-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:48+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 432,
+    "total_tokens": 468
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出交易成本扣减后净收益可能落后，更严谨地检验了优化策略的实际价值。\"}",
+  "answer_sha": "567b294f44f9c7f45aeb1e847c4dc231933e808d1be3fa31fbe7fc4ae8f55fc7",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:57+00:00",
+  "finish": "stop",
+  "hash": "ad862f12b51b812ae67c48cd797b4d5d20636c3f58bf4bcabb835c3748944a5a",
+  "key": "XQ1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:55+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 646,
+    "total_tokens": 680
+  }
+}

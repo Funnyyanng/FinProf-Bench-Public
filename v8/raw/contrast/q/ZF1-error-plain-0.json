@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出缺口为2亿元，更符合材料中已承诺额度与实际提款日的逻辑关系。\"}",
+  "answer_sha": "963a7fbd8fa19429d905b80f30b08741b95a1a98860bc63feea25ece9d0a9b70",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:35:54+00:00",
+  "finish": "stop",
+  "hash": "ea1a94fd63b688593f730d723353b8426c5531692590cd4a071f7c8173e14171",
+  "key": "ZF1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:35:52+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 707,
+    "total_tokens": 741
+  }
+}

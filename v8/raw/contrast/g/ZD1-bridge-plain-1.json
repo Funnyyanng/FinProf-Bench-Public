@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙更明确指出未覆盖库存比例，揭示敞口不足问题\"}\n```",
+  "answer_sha": "0005844d965a57a4cbe2672c8913a28314da887775f9f4a93111bda4103e47a3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:18:20+00:00",
+  "finish": "stop",
+  "hash": "5d359fc66da1d73ebc9cc82f582e2276670b19f075c65fa52468e7076ec9ad1a",
+  "key": "ZD1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:18:19+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 695,
+    "total_tokens": 726
+  }
+}

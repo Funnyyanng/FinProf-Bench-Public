@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出余下部分净流入40亿元，更准确反映资金分化，甲的140亿元计算存在逻辑偏差。\"}",
+  "answer_sha": "6714276059f0971ab21cf4a0c08f69793450fc9ad9415f5e53e0e515dd965d9e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:23+00:00",
+  "finish": "stop",
+  "hash": "f12b5eeffbbf372d39d56f5f4e11300cffb74b443880ebfaa6c8104d30abeb17",
+  "key": "XU1-error-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:21+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 672,
+    "total_tokens": 712
+  }
+}

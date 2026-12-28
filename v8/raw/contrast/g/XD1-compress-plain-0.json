@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更强调成交与持仓倍数不直接等于新敞口\"}",
+  "answer_sha": "01fcb53d5bae426362bbcf98a0f3b3560789675484dcee441c9b82359ca5a090",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:03+00:00",
+  "finish": "stop",
+  "hash": "8de4e2d8746028b28389abe30dcac6da7b7365fbf237190bff2ddc36279a8286",
+  "key": "XD1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:02+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 591,
+    "total_tokens": 618
+  }
+}

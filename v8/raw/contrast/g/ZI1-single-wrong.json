@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":4,\"c\":5,\"w\":\"第二句直接计算了投产季度的有效合格产出，第四句通过改变参数展示了不同策略的效果，第五句提出了检验假设的观察条件。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "a4d085acf9885abefc8f7b6c4051991e649472aaaa3a8667197a706ee46ef1d4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:49+00:00",
+  "finish": "stop",
+  "hash": "2d0b0c516e25ef9bd3d28cce9cce464de756ef55da607649843797f69ac5083e",
+  "key": "ZI1-single-wrong",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:46+00:00",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 892,
+    "total_tokens": 978
+  }
+}

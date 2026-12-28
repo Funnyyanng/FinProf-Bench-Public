@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过假设市场系数并计算残差，尝试区分市场影响与行业自身表现，但未提供反证或后续核查。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":1}}",
+  "answer_sha": "2937c9816ff4ed9efc2640326fcc70568f5630dc7b750e08da8e3aae07e9e82e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:48+00:00",
+  "finish": "stop",
+  "hash": "2f4d7ed70491306034ce5d27354014b4139f075b1bcdfaa68b5e62e49319dee2",
+  "key": "YI1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:45+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 878,
+    "total_tokens": 956
+  }
+}

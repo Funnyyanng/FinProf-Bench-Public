@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过具体数值和条件说明了资金缓冲与偿债需求之间的关系，但未明确区分流量与存量的逻辑。\",\"f\":1,\"r\":{\"机制\":3,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":1}}",
+  "answer_sha": "3feeb2ffc1f6a216c87820b07b2608338d84a17ffc59d70b1e0ee8b6c1841966",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:43+00:00",
+  "finish": "stop",
+  "hash": "5fef48ea165e18d170967f7399606b836a8ea0b180110588a67dffbc7fd48f5b",
+  "key": "ZF1-single-wrong",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:12:38+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 941,
+    "total_tokens": 1018
+  }
+}

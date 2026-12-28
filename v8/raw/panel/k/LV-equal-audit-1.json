@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两项调减均为50万元；甲、乙分别使期末储备降至80万、95万元，均跌破100万元，故两条路径都能翻转结论。\"}\n",
+  "answer_sha": "d9c60dbbcb226b55da167b9b559892737006ed36fee684933f3b753754f8f43a",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:09:36+00:00",
+  "finish": "completed",
+  "hash": "f80e18cb5995dcf6b31299fba5450118776d69bb9afcd21e68fee8ea6afdbb30",
+  "key": "LV-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:09:24+00:00",
+  "usage": {}
+}

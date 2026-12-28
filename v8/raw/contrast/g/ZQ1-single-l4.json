@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":2,\"c\":4,\"w\":\"结论受偶然行情抬高影响，少数强月影响平均表现\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "c9bf4827a61fb30f24e5508ec0ba0975a09d65573e0933d45ff8b45cade13b3b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:36+00:00",
+  "finish": "stop",
+  "hash": "260db92bcac357111fe6153115f18208107137d07c2bcadc684d46cc3e65495b",
+  "key": "ZQ1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:34+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 898,
+    "total_tokens": 966
+  }
+}

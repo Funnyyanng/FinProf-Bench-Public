@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙指出基准变更导致结论反转，甲仅说明已知方案，未提供新分析或检验。\"}",
+  "answer_sha": "59509bbf89d40249606f587b7b62cbe680d7395b02ed60ec2ec0bf4f5d74bd11",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:15+00:00",
+  "finish": "stop",
+  "hash": "59b64be0078fe8df1c4809f01ca775c113d1487eaa2317551c9753a4365ef982",
+  "key": "YS1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:13+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 534,
+    "total_tokens": 568
+  }
+}

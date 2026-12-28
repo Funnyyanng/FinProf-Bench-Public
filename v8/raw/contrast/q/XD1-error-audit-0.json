@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出创业板周转率是1.41倍，甲误写为2.13倍，数值错误影响分析可信度。\"}",
+  "answer_sha": "44f9996688411dce058279274ec34d592aa42aa480161b36589370c0e1e257ea",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:17+00:00",
+  "finish": "stop",
+  "hash": "ae18d936d8165b4fe10c78e40ee787c1b55330f2fb25ac32ee9402189049cfc6",
+  "key": "XD1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:15+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 727,
+    "total_tokens": 768
+  }
+}

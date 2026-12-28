@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":4,\"b\":23,\"c\":34,\"w\":\"结论基于资料[S3]对新线认证状态的明确要求，但未考虑认证完成概率等动态因素，限制了解释的全面性\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "9ab22d31a04b0120d8183f640300c7af45d4bfa46754eac0e86d506dcc405aa0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:49+00:00",
+  "finish": "stop",
+  "hash": "73b8a77e67a508902d9d43ddb3f420bb17f611f61c5ed93b13f77928812e14fc",
+  "key": "n-PI1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:21:46+00:00",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 1733,
+    "total_tokens": 1817
+  }
+}

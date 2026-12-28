@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[10],\"why\":\"原文明确写出创业板指相对万得全A的超额为-3.29个百分点，符合所问的'创业板指落后万得全A多少'的增量要求。\"}",
+  "answer_sha": "d1a1633ebdda33d53b974fcd8e968a3aa5237865ddaac0b11b66f260be4c282e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c0ee3f2e267638db9ebbed64627d9b5be20c607c46e4009855319b395ed0bce9",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:07:13+00:00",
+  "finish": "stop",
+  "hash": "b57a48d61b0d506d6514eb16ae8387b41c87715566bcd33850fb124a3bcae235",
+  "key": "ab285c36618d",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:07:11+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 487,
+    "total_tokens": 534
+  }
+}

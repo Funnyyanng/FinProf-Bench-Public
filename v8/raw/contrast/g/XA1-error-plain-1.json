@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的穿透计算更准确\"}",
+  "answer_sha": "ecd7f6d1f7af83800f328862dd2c7880fd7976af8ee9d818dedf5d3c3f0695bb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:57+00:00",
+  "finish": "stop",
+  "hash": "e1b723b3a61036ab6b8cca28e949512c218e20dc4b41e9d9934a0483d6c6a1ad",
+  "key": "XA1-error-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:56+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 616,
+    "total_tokens": 635
+  }
+}

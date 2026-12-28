@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":20,\"c\":21,\"w\":\"稿件通过计算规模增速与数量增速之差得出平均募资额下降，但未明确说明计算是否考虑了统计口径一致性问题。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3e8d1f92eb8e06c3e10c2ebc761d5c86c0153fb665ffa2464ea574fe93acf0f3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:01+00:00",
+  "finish": "stop",
+  "hash": "38a7fff021d3c49eedddae4f5522e860f1bd5645118a9b427528e1072cd5d3a0",
+  "key": "n-XV2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:23:57+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 2154,
+    "total_tokens": 2235
+  }
+}

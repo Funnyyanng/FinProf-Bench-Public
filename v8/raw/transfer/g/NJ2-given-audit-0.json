@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲稿直接给出结论，乙稿提出需再实缴90万，但未说明为何需追加，且乙稿第2句与甲稿第1句实质相同。\"}\n```",
+  "answer_sha": "5bcfc41c1744d5bc64885afd97ee9ffba8346c8f99198775bf832cfb91b93ad5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f482640ee66d40dd31032b14138941aa7e169599caa43985e5f67207b907764",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:20+00:00",
+  "finish": "stop",
+  "hash": "e347d7a3d497b63aede0be0e703a0e078fb8356683f62ad5f5b715f057a6f16a",
+  "key": "NJ2-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:27:19+00:00",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 431,
+    "total_tokens": 486
+  }
+}

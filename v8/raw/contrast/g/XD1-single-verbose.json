@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"成交量和持仓量的倍数关系支持区分周转和新增敞口的分析\",\"f\":0,\"r\":{\"机制\":2,\"推理\":1,\"证据\":1,\"洞察\":1,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "665baea35b1d47d7bf3339e083df9c8b7b6b51fdb2b4427ec6cadd25516a97f4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:56+00:00",
+  "finish": "stop",
+  "hash": "db852b12cb540b8cf9ea40e57447cddf5be81442f0569aa276d6ded6da35e9a4",
+  "key": "XD1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:54+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 848,
+    "total_tokens": 918
+  }
+}

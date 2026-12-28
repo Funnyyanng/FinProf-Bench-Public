@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出末季权重影响结论，甲稿未分析权重对达线要求的决定性作用。\"}\n```",
+  "answer_sha": "83c919f6bf3edf43d33691c9fb2efae71dddb5047f34c594602a877925699c0c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:23+00:00",
+  "finish": "stop",
+  "hash": "c5780ef01dcc9da5f0d6290b0408ba1eb927b566141c7027a6e856c21ad6dd86",
+  "key": "TM-open-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:22+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 441,
+    "total_tokens": 480
+  }
+}

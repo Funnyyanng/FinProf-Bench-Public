@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出续贷意向书可能延迟到账的假设，提供了可改变行动的检验，而甲未涉及此情景分析。\"}",
+  "answer_sha": "2916131bf3a2fb4ab4ad6857711cd760bad43a5c9be3880b6b0ac2a14c0ba869",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:18+00:00",
+  "finish": "stop",
+  "hash": "b10b1075904f3f9fa12e4c2a5f5d2631fc0b51a1eab8dfbd8c2eccd8a5482c23",
+  "key": "PF1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:47:16+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 665,
+    "total_tokens": 704
+  }
+}

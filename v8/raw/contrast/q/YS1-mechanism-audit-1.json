@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增第5句明确指出需核查事前授权的比较指数，强化了结论的合规性与基准依赖性。\"}",
+  "answer_sha": "133a21ea8a4fad241abd0854d69ba05014663d1c5c04c58efbcb3d5b18eb94c5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:33+00:00",
+  "finish": "stop",
+  "hash": "12d7fb1f60e1cc44c819ff8d9dc1dc5c112153ac076b87d8449da3ad426a4b9d",
+  "key": "YS1-mechanism-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:31+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 669,
+    "total_tokens": 709
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲明确指出价格高估掩盖数量下降，乙未直接说明价格误差对数量判断的影响\"}",
+  "answer_sha": "0607ecf826ce55355fb7781352bb14b1c8e266c929dce4d1d982b92d51b1ff35",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:02+00:00",
+  "finish": "stop",
+  "hash": "5fa607ff239985eea08fadf038cc067bdfb7b2748ab8de5bd1110633583c77b8",
+  "key": "ZM1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:00+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 616,
+    "total_tokens": 648
+  }
+}

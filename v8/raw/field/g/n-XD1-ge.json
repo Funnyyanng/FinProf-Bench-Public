@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":16,\"c\":18,\"w\":\"成交持仓比显著低于1，支持持仓量之比低于成交量之比，但需考虑交易结构差异或数据错误\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "0b7bb930b624bbf8ad802641e2ed2b190e0445ed9bd0d4fd24a3511d4f25e2b7",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:31:51+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7c0e1669cba81ce00eda0c4f1711c8b0ce957dd2a47cca7a8fdbe6002acaae53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:25+00:00",
+  "finish": "stop",
+  "hash": "5909108ecf0820a69ff3b04b4c71bab051e9fb4e77855d408badb37477603228",
+  "key": "n-XD1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:38:23+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1653,
+    "total_tokens": 1734
+  }
+}

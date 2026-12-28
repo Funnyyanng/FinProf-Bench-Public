@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出误用单季数据导致半年数低估0.83%，与团队已有分析直接呼应，更具针对性和可信度。\"}",
+  "answer_sha": "8428be44459b383c2e526da171a3ea681e293c826ea5103fc192fa86fc320154",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:13+00:00",
+  "finish": "stop",
+  "hash": "7691dcba483e6ece0a1c69fcf42834174d01cddcde7c7f3b14503163d0bd75b4",
+  "key": "YC1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:11+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 557,
+    "total_tokens": 599
+  }
+}

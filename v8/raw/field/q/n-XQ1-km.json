@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 9,\n  \"b\": 16,\n  \"c\": 20,\n  \"w\": \"稿件通过明确收益差额计算和交易次数对比，支持A选项的判断，但未解决成本影响的最终确认。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 3,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "b4a2804fd8c683798ac1edaa9e6fb9b8c69b4dad354930394617ff7b3c88f901",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:27+00:00",
+  "finish": "stop",
+  "hash": "9db483ff5628d907aeab9cced3bd7caea2a38462ffb0e84912e6ed9b4173973c",
+  "key": "n-XQ1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:22+00:00",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 1905,
+    "total_tokens": 2025
+  }
+}

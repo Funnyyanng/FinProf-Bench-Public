@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":22,\"why\":\"甲提出提高合格率至90%可覆盖缺口，乙未提出此具体改进情景。\"}\n```",
+  "answer_sha": "0ba68239ff01e384e5cd006d744d77c4ead92c2499efa3686941c086cff0d208",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:36+00:00",
+  "finish": "stop",
+  "hash": "7ef3e3ddde5a6f7229f0f9e239fee4577ca1894404e8f894f5831e7ef7391bf1",
+  "key": "ZI1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:33:35+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2643,
+    "total_tokens": 2680
+  }
+}

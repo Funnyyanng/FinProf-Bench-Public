@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿均未提供可区分剩余解释的检验，核心错误相同且无法通过差异句判断贡献高低。\"}",
+  "answer_sha": "3a98ee7ef0bd7696fa88e4694b77c5de82a77f23c8eb1444da29c11d09a61ecb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:08+00:00",
+  "finish": "stop",
+  "hash": "6ffef8c21f95b1e46b11cc67dffe6d78e09b660a01e85861a5b28a4dddc7072a",
+  "key": "JV-both-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:33:07+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 554,
+    "total_tokens": 590
+  }
+}

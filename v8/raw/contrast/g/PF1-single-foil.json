@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":5,\"w\":\"可用资金55亿元减去各项支出后期末缺口18亿元，直接支持了期末兑付压力的判断。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "95688bc86c669741d4b1b7367df9429439a6087a61b6f5d7018dcd5aa3850103",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:48+00:00",
+  "finish": "stop",
+  "hash": "2545183403505db87d195cbbab7357235fcb90b21d34b18a3536e95f294a64fb",
+  "key": "PF1-single-foil",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:46+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 907,
+    "total_tokens": 986
+  }
+}

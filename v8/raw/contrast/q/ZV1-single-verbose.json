@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"第(2)句直接计算了团队持股比例，但未考虑是否为稀释后恢复过半的条件，仅陈述结果。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "4e7c8b73fdc3b3dd475fd413159cdfa65b4007fb95d8297521e09cbd269a2b43",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:45+00:00",
+  "finish": "stop",
+  "hash": "6a596561bb3fea399048aff2501d9149a28cc2c9e35824c3d7c58b3075bd0703",
+  "key": "ZV1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:41+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 932,
+    "total_tokens": 1012
+  }
+}

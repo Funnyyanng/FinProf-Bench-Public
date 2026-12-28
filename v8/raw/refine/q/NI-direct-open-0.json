@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出应追查目标账户权重，揭示关键信息缺失，更符合专业核对点要求。\"}",
+  "answer_sha": "5dc816aecf13cb114d00b5f7a73d0d382aeb3506b8be67be80e6555095efcc14",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:45:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "9bef2194f6b35b924f2791a2d7d3c549b4aa697e6404acfafb4d9a7170623ea2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:30+00:00",
+  "finish": "stop",
+  "hash": "4969fcec0575ae8bb51e5e68f27124607893fb91e501a12345d0d551e5d2cb88",
+  "key": "NI-direct-open-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:46:28+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 473,
+    "total_tokens": 507
+  }
+}

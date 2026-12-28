@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":10,\n  \"b\":21,\n  \"c\":28,\n  \"w\":\"计算基于逐笔支付且不可预支规则，符合现金流瀑布法，但未考虑利息成本和展期可能性。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "e9e393f4f72c8b6d311e410b9967e012a553f23e7f38ece6128a50c0157dc340",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:39:47+00:00",
+  "finish": "stop",
+  "hash": "55ba2f42d0a63ae4b4a9c9b2f890ada48f6db19a276a82ce9a6e010d81bd53d0",
+  "key": "n-PV1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:39:41+00:00",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 2011,
+    "total_tokens": 2119
+  }
+}

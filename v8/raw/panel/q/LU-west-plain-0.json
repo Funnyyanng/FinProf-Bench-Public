@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙关注存单成交深度与折现影响，更贴近事件定义中现金占比变化的关键点。\"}",
+  "answer_sha": "7c93dd58349473e29eff68fdf97dd4191c67678080057bed8d941b91eb7ef318",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:15+00:00",
+  "finish": "stop",
+  "hash": "1de8292ea690edc9cef2358c80eb74cfb6e04daff5142a88629da6e7a6c2e1af",
+  "key": "LU-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:46:13+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 486,
+    "total_tokens": 520
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两信号均不出现，无法区分解释1和解释2\"}\n```",
+  "answer_sha": "977f2bbdc5b5e314a1b803a6aa3e33e49c8bc468132a05f6819661f5e3f3fe6a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:57:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "11c903025223947a4bc130d47f49a3a7cee437ae8fd62532b07e6c91e2bc1c9c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:23+00:00",
+  "finish": "stop",
+  "hash": "c4548573e212475a9a91d32fc6461864741adafe70328259e5cc6152d2e6a1cb",
+  "key": "WD-right-map-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:57:22+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 540,
+    "total_tokens": 582
+  }
+}

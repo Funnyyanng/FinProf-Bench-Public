@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙的检验无法区分提前入账与银行延迟，均可能使付款天数与旧合同一致。\"}\n```",
+  "answer_sha": "0590db88c40da6e7539db30722c8340034b7c51204f194bd7a8ff11a3506253f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:41:30+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7880f5e8c474c6cbf13f00039674653e3d6a238af27f2d0491fdf86ca46a8c74",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:00+00:00",
+  "finish": "stop",
+  "hash": "058109aa8482a89071ea0847c7bab48c115d651e9bee7d7102fd6e260535d729",
+  "key": "WC-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:43:58+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 529,
+    "total_tokens": 568
+  }
+}

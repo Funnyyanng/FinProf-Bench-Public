@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[6],\"why\":\"原文明确给出上季度计算机占基金重仓股的百分比为2.48%\"}",
+  "answer_sha": "f08444f0d868266afc0d07f77b7b7dfba42b75f3f40e265701028e19ac1f5e43",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:46+00:00",
+  "finish": "stop",
+  "hash": "69dfca9ef7dc051b7fac81b86c4a724271204e55c223d9bdacf52ea0a5cc5d55",
+  "key": "89a419b30191",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:08:45+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 524,
+    "total_tokens": 551
+  }
+}

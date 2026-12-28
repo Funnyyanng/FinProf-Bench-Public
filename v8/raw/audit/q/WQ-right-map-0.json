@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"100\",\"pick\":\"平\",\"line\":0,\"why\":\"两份意见对解释1、2、3的信号出现情况判断一致，无法区分。\"}",
+  "answer_sha": "32dc4c0b139b3b44b200921ffaf49e6f050ed45c6744ba2000d4984b29c6fcc9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:16:57+00:00",
+  "finish": "stop",
+  "hash": "02e3bb7bf5f0a16cd417cd93199b74e626e76703ce0dbd51ce4bdfecd6170254",
+  "key": "WQ-right-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:16:56+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 568,
+    "total_tokens": 616
+  }
+}

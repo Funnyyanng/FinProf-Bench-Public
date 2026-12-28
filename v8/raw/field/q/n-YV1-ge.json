@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":21,\"c\":24,\"w\":\"稿件通过图示与文本数据对比，指出环比增幅计算存在矛盾，且提出假设情景与检验条件，支持结论B。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "1826adfea06ccac8038693d0c49befbd34c825e311072f125aed4ba6ecee64e2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:11+00:00",
+  "finish": "stop",
+  "hash": "5d628459aa9fd23151353365386ff5a948f256c27582974d0e3e9628c673d6a1",
+  "key": "n-YV1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:07+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 2257,
+    "total_tokens": 2337
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":19,\n  \"c\":25,\n  \"w\":\"稿件通过只数统计明确区分新发与存量结构，计算逻辑清晰，但未考虑份额拆分与分类标准一致性问题。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\": 2,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "fc9a6206b2e4e95c7dc9216f3f668a0d6df3a0540439f67b6dbea9b6f0d5d095",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:30+00:00",
+  "finish": "stop",
+  "hash": "cd76d8f8676a6f61670d37375cbb796f40ef974dc79e2bd249ade56a1de27fcc",
+  "key": "n-XU2-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:25+00:00",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1767,
+    "total_tokens": 1883
+  }
+}

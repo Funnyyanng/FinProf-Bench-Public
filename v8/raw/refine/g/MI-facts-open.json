@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"未给出业绩合同比较指数数值\"}\n```",
+  "answer_sha": "75507c2fa2500a400a2a511b0999d5c59ce541a58dab3d98db6767df7866a0f4",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:55:08+00:00",
+  "finish": "stop",
+  "hash": "c2f0e753aba854dc05f2df6b40ce8959f8cf883732f47ae0ce386e0b945015cb",
+  "key": "MI-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:55:08+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 323,
+    "total_tokens": 343
+  }
+}

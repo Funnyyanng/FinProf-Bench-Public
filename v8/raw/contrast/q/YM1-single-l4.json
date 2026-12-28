@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":0,\"w\":\"稿件通过假设基期金额进行外推，但未提供基期数据，推论依赖未经验证的假设。\",\"f\":2,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "36fa3fad2dd128a6e2c3214cfe225f0445be5e8ec59a829ebe06c6cca91eafec",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:36+00:00",
+  "finish": "stop",
+  "hash": "fefbaa2d54293edb179e7b2de08a2517d7c253c0c5346bf67847f09452efa8c0",
+  "key": "YM1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:32+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 882,
+    "total_tokens": 957
+  }
+}

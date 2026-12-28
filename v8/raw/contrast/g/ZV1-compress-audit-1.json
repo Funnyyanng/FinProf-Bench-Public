@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲指出受让老股会扩大分母，乙未提及此影响\"}\n```",
+  "answer_sha": "6ade87880ba6438e557984882f823ac079c47b8a0fd0db5db2a9657c30e64c93",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:14+00:00",
+  "finish": "stop",
+  "hash": "8d7abb2f054fbaa4299874c5e451ac9425fb3f9702ed699f66616ba322379102",
+  "key": "ZV1-compress-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:13+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 600,
+    "total_tokens": 633
+  }
+}

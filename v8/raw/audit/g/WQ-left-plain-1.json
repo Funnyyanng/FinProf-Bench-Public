@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分成本漏计与剔除退市样本，乙的检验仅针对财报提前可见。\"}\n```",
+  "answer_sha": "2b144ba1c4f78cc23683ef03136167680b042658de61bd0b8f0bc8a5536edfb8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:39+00:00",
+  "finish": "stop",
+  "hash": "f8823dfb31822b8a0f1fe49c1e5c5504e9b70e126c90fc4e9d443c7804c819a2",
+  "key": "WQ-left-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:26:37+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 523,
+    "total_tokens": 563
+  }
+}

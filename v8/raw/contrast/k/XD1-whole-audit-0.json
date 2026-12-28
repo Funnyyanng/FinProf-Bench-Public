@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙以成交/期末持仓复算出约2.13倍的相对周转代理，直接回应周转与新增敞口；甲的跨品种绝对差无此识别力。\"}\n",
+  "answer_sha": "8e9cfe9261b2f055df36a078ef05dd2488be200b2a3b61deb76dfedd2a61a130",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:51+00:00",
+  "finish": "completed",
+  "hash": "55e011770f82bf10c6dea586ebd5e160bc87bddf113dfe8d0a9d2c8cca81a4f9",
+  "key": "XD1-whole-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:40+00:00",
+  "usage": {}
+}

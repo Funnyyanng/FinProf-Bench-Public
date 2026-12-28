@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"甲、乙按边界复算分别仅少1.6万、2万元，余额仍为3.4万、3万元，均不能反转非负结论。\"}\n",
+  "answer_sha": "e7e8294de9154cd19deedaf6a700c61b3772c7308a7ecb1ca929108799d28d37",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:14:43+00:00",
+  "finish": "completed",
+  "hash": "8c3cde240e9089203176e5aed7d709e88373c7f06d2a7eeb4c94563955688949",
+  "key": "LD-equal-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:13:37+00:00",
+  "usage": {}
+}

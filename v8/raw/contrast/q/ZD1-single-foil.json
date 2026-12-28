@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":0,\"w\":\"稿件通过期货与现货跌幅差异说明套保不足，但未明确指出具体缺口或检验方法。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "d22ef0a1c4031b0bbcfa52c15fde7bc651cc863f96535611117945446e5d7f8c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:33:00+00:00",
+  "finish": "stop",
+  "hash": "a3dbd1b199f43a8a78d06f1ccbc883728d80c4c06ac4afdda1ea356669760269",
+  "key": "ZD1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:57+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 973,
+    "total_tokens": 1045
+  }
+}

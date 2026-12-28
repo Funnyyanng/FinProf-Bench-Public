@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":11,\"b\":29,\"c\":45,\"w\":\"直接比较[S2]数据，明确区分两档期限票面利率，支持结论B。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "f244ecfceafff5ae34332bb34dcc01361dd39fabafb7f0129a72388cd6b9bbc0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:39:59+00:00",
+  "finish": "stop",
+  "hash": "58602644e3ab687f9d1c2db142bd1df0087e06833da7fcfb2f1e37c09e449631",
+  "key": "n-XF1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:39:56+00:00",
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 2235,
+    "total_tokens": 2308
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号明确对应唯一成因，能有效区分剩余解释，而甲的信号可能与多个因素相关。\"}",
+  "answer_sha": "6c867b77d9287072b96196463d3e50fe8a021d8d316eddd2a031567a81ac79a2",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:46+00:00",
+  "finish": "stop",
+  "hash": "9f7aaa1c872eaf7762b123eece4171998e14c663d3a1fb5fd8c282295fb56354",
+  "key": "WV-both-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:36:43+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 562,
+    "total_tokens": 599
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出前视问题未消失，而甲未提及，更符合专业核对点对信息可得性的要求。\"}",
+  "answer_sha": "f5331e6d683bb7eadc8ec52a05895de00beea6eaee527ccbb577374802e4e376",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:43+00:00",
+  "finish": "stop",
+  "hash": "352c59e18b3a4619d532bebeebabf57fc49bddeb27f369554508f4ace61700d2",
+  "key": "PQ1-bridge-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:41+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 738,
+    "total_tokens": 776
+  }
+}

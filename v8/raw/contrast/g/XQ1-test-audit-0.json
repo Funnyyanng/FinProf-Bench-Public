@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出样本外成本差持续大于2.37个百分点且毛差不变时不切换，给出可改变行动的检验条件。\"}\n```",
+  "answer_sha": "94f680f9306055b6cbd04355cf817fa47bc066944557a9fd98d7af5ceeee3c32",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:42:36+00:00",
+  "finish": "stop",
+  "hash": "8b453ceb5dc7e34e80643d5cb17219006b80b3d3e67bd98e06d4825a9d803b5c",
+  "key": "XQ1-test-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:42:35+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 615,
+    "total_tokens": 659
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[9],\"why\":\"原文明确写出创业板指相对科创50的跌幅差为1.76个百分点，符合所问增量的计算要求\"}",
+  "answer_sha": "8ee9dd405c2ffe2f7ed8715650e316de9ef9733906a4963d08273fe4a2d8f920",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:19+00:00",
+  "finish": "stop",
+  "hash": "31b4bf15be75258e876c2e22894f62ab0e6b6f53fee1c3a6fdddbb95e3e67e3b",
+  "key": "efbe5d8b2180",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:14:17+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 568,
+    "total_tokens": 602
+  }
+}

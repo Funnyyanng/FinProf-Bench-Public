@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出成本差阈值判断，更具体地检验了成本变化对策略切换的影响。\"}\n```",
+  "answer_sha": "43155474d952ccb5c01532762ec05a464e32760e36496825f461a2644cd67b12",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:59+00:00",
+  "finish": "stop",
+  "hash": "5505e40e2d6b93badbbd4a2375231ca4ad47115fe82baac7ec0b2fd424a58b6f",
+  "key": "XQ1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:58+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 507,
+    "total_tokens": 543
+  }
+}

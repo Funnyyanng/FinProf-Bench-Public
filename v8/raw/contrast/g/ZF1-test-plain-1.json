@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲更深入分析了解封与提款时序对资金的影响。\"}\n```",
+  "answer_sha": "7a911d4aa47d61f309b2a750aeabd8c7036a34e05db211250902f129df3a49ee",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:57+00:00",
+  "finish": "stop",
+  "hash": "15a310fc1be6c46d3e13a96b54700c3f7aa2b49751c2f8de1bc1da823c882d23",
+  "key": "ZF1-test-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:05:56+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 639,
+    "total_tokens": 671
+  }
+}

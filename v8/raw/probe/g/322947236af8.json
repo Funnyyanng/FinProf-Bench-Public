@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[11],\"why\":\"该句明确给出了本年平均每只基金募集的金额，按亿元表达。\"}",
+  "answer_sha": "90b9a622a02bb4c82852daf73d913d71f49d68b2262b75cebe67ff314049948d",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:58:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "88548ec862fa57a64282151df1a573e478112952083149cfac8a3e5dd2af5d26",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:51+00:00",
+  "finish": "stop",
+  "hash": "5e30fe807338d294a01c8384e8ce0b458e62b8390b7cb0e67d6f0b98b578f67a",
+  "key": "322947236af8",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:01:50+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 455,
+    "total_tokens": 481
+  }
+}

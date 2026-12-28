@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙提出补偿机制，能改变结论；甲仅涉及提款条款，未触及核心补偿条件。\"}",
+  "answer_sha": "04e54562e9d6093bcfb69c5df6bb0bb1e647097016a078b2a8b032ebf383812f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:46:58+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f48f3b47ec8ef4646eae04f7d46afb4cc840f288c02272c98a2a607765a3d014",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:18+00:00",
+  "finish": "stop",
+  "hash": "8d3781b173a526e268068ff96fc655cd4245157d8180ecf7af81dc5570bb8e28",
+  "key": "LF-equal-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:47:16+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 490,
+    "total_tokens": 523
+  }
+}

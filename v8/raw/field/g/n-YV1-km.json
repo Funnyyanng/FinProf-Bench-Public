@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":6,\"b\":14,\"c\":28,\"w\":\"复算结果与图示数据存在差异，支持结论B\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}\n```",
+  "answer_sha": "cf90a91311d0f99a03a3866c127ba594e0c515728233dc4649ac62bd25eb9ea3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:46+00:00",
+  "finish": "stop",
+  "hash": "79cb33a2a9ac16319017d970c6f733d010f56fbc58dce80f496dedf56943b1f6",
+  "key": "n-YV1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:43+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1673,
+    "total_tokens": 1741
+  }
+}

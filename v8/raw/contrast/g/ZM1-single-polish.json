@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"单价指数变化影响数量指数计算，进而影响对数量变化的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "75b0c34df9f27e61d9c2d8d7f95e810fbb1143cacffff07705cd7dc5e8125884",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:07+00:00",
+  "finish": "stop",
+  "hash": "66e73ff0701a588010d0727e8859be96edb26d337381c7d2836b669b960f9ce0",
+  "key": "ZM1-single-polish",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:05+00:00",
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 930,
+    "total_tokens": 999
+  }
+}

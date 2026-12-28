@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出反推计算，给出备用金与头寸的匹配分析，乙仅提操作流程。\"}\n```",
+  "answer_sha": "41dc77037e6bfd2e4f83c421f6e9c2b8d0120c03bf01a7fa7d56aff8ede50445",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:15+00:00",
+  "finish": "stop",
+  "hash": "87de5e2f0e5555cba68cbc88ec9acedd21f93328d20fd923cf78cc6abb0a58ee",
+  "key": "PD1-prior_p-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:14+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 531,
+    "total_tokens": 570
+  }
+}

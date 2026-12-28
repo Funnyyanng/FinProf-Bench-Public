@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":2,\"c\":0,\"w\":\"稿件通过对比账面现金与偿债需求，指出资金缺口及未签约授信的不确定性，但未明确区分流量与存量的逻辑关系。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "67c32bbe9c3f599928d6a4d268025dbe0cfd8940a0c6c649568c222dc4812a58",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:31+00:00",
+  "finish": "stop",
+  "hash": "096e3198c70f83a5c66d58309a00304f0e284fd0ff53d11a705f4006baf9ccb0",
+  "key": "ZF1-single-l3",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:04:26+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 878,
+    "total_tokens": 960
+  }
+}

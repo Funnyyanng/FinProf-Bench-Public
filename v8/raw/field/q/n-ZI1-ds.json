@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":12,\"b\":23,\"c\":35,\"w\":\"稿件通过明确的计算步骤和假设说明得出结论，但未充分检验关键假设是否成立。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "1d4e6605fab5750bd99209eeb082a75411b5e68fb5e76ddf5d20853132d79262",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:56+00:00",
+  "finish": "stop",
+  "hash": "9595091b7e5c1a61f42f0d9dff7a0093bc662c3dfa9163afc22690c9dc19c048",
+  "key": "n-ZI1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:26:53+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 1891,
+    "total_tokens": 1965
+  }
+}

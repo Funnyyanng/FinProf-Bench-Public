@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":17,\"c\":26,\"w\":\"稿件通过算术推导得出上半年营业收入小于营业总收入，但未明确说明营业收入与营业总收入的定义差异，仅依赖假设。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "93465ea5aa23fea96f56bddb3bafca89edc3b204ade2105d7f4077a5df903b9e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:27:22+00:00",
+  "finish": "stop",
+  "hash": "c3fa0ce1cc71c2ca12422ebf630bddd8b6c269cde7fadd5e0e05a338ce77624d",
+  "key": "n-YC1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:27:19+00:00",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 2204,
+    "total_tokens": 2285
+  }
+}

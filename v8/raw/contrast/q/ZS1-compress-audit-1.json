@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确指出单位成本降至22基点可使净超额达0.54点，直接回应委托要求的0.50点门槛，甲未明确此关键数值。\"}",
+  "answer_sha": "b5c87790ddbba638e0480a5edca1900b3bbb6a2f4efcc0a751460f38b937763b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:53:36+00:00",
+  "finish": "stop",
+  "hash": "05a29b9aef1cc848df46bfce1ac72f7a3d3e7d7fdb65e0439089250681035b98",
+  "key": "ZS1-compress-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:53:34+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 660,
+    "total_tokens": 712
+  }
+}

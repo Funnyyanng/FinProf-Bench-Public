@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅反映当期表现，不涉及持续管理能力，更符合委托不推断经理技能的要求。\"}",
+  "answer_sha": "b15dc52d91a0379f355fa80d80881e5f4249c9c41a311c9cadafc1fbd3e8023d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:52+00:00",
+  "finish": "stop",
+  "hash": "ac474f93b11f9e22d04054e7cf20293ec92730c47a8c0498516abb8b32e4c060",
+  "key": "TU-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:16:50+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 481,
+    "total_tokens": 517
+  }
+}

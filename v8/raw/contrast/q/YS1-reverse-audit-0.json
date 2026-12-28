@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出多维归因与动态结构变化分析，提供可改变行动的检验框架，甲仅作简单数值对比\"}",
+  "answer_sha": "169af53fbc27dba1b99a9303061e0d687fa4a2984644d0286441aff32f06b664",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:11+00:00",
+  "finish": "stop",
+  "hash": "1af358ccf1447ab862751eb1790046e32321d5bb02787dd067c69edb74cbdcc8",
+  "key": "YS1-reverse-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 603,
+    "total_tokens": 641
+  }
+}

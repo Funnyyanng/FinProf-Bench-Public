@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲指出了数据对冲问题，乙未提及\"}",
+  "answer_sha": "4fbfb02960fcf77fccdf42f135448086e96567efc61fa222946084d9eca55ac6",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:46+00:00",
+  "finish": "stop",
+  "hash": "1ef6dd4b6a318f6bdecebf3512660fe1ac0f5eba266a184e2e08652b6d5a7662",
+  "key": "TC-open-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:12:45+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 465,
+    "total_tokens": 489
+  }
+}

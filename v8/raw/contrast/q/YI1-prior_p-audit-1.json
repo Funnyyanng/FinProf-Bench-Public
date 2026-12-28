@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出归因检验方法，能验证选股贡献是否真实，甲仅重复已有分析\"}",
+  "answer_sha": "b9102fabcbee4c7add936e39fec1c9e2f0f47cd7ef90fb6a6a8dde5aede711cf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:29:19+00:00",
+  "finish": "stop",
+  "hash": "106aa263e21e8d5af0ade0b113ed4c6db7feddb8a66d159c212131ddf615e1ab",
+  "key": "YI1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:29:18+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 539,
+    "total_tokens": 570
+  }
+}

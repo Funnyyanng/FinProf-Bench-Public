@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少年初未决赔款准备金余额，无法计算净增加额。\"}",
+  "answer_sha": "bbb08013263380c13007999afd71e476be40abadb83b551186f80ecdad20df1c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:00:49+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d972ef57dac87525df4de289c9c8992b9080ab45b64c778c7a68d71970a28917",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:03+00:00",
+  "finish": "stop",
+  "hash": "2cfc204f532edf311c21685a731a75953baa84e99e327cde52166c11392b0603",
+  "key": "NI1-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T09:09:01+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 302,
+    "total_tokens": 326
+  }
+}

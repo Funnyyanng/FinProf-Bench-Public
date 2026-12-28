@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"疑\",\"line\":0,\"why\":\"甲指出需按类别分别查到账，乙直接用合并数据推导，资料未明确支持乙的计算方式。\"}",
+  "answer_sha": "c09051729103e7f15547295e4739d953d6e47d684f90d1f53bf8c2d9ff0f34f0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:28+00:00",
+  "finish": "stop",
+  "hash": "c6201b68fa15b2fa4cb06855e0997dcb81cc950504e220a388f1e838097747a7",
+  "key": "TV-open-challenge-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:26+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 492,
+    "total_tokens": 530
+  }
+}

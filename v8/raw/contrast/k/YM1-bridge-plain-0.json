@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙用明确假设的基期金额外推出收大于支7.71元，提供可复核情景；甲仅重复增速口径，新增判断价值较小。\"}\n",
+  "answer_sha": "9197bf27e5f12a55b82520aaee74532893dfff23b694f5c56e2d9a84b41796ff",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:02:15+00:00",
+  "finish": "completed",
+  "hash": "8d2a5dc5b960e15fc43deb4585d9785a42942b46bbe61cf6f7c7328841b474cb",
+  "key": "YM1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:07+00:00",
+  "usage": {}
+}

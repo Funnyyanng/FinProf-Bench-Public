@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":25,\"c\":0,\"w\":\"稿件通过算术收益率差计算超额收益，但未明确说明是否考虑权重因素，存在数据可比性问题。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "7844a17112deb631e951a28a890c574a12dac2d37c845e0c66ef68fd41072904",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:56+00:00",
+  "finish": "stop",
+  "hash": "78c6100828abaf90d8c3ce5daf86ddc15e463d07152e1158e990b4e459220a32",
+  "key": "n-XI2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:52+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1981,
+    "total_tokens": 2058
+  }
+}

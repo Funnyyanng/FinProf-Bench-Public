@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":15,\"c\":24,\"w\":\"稿件明确区分确定与不确定资金来源，指出关键缺口及核查优先级，支持结论B\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "c1704afb5c90f0466560d32436d1ecab7793ee11c464bec0cae3d12dbd98bcda",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:32:24+00:00",
+  "finish": "stop",
+  "hash": "d028d8d2eeaee535217416d929eeb7b1e665ac8a494258cd7ad5fadb3d2e1ce9",
+  "key": "n-ZF1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:32:21+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 1823,
+    "total_tokens": 1895
+  }
+}

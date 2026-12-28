@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":14,\"why\":\"乙未分析交叉销售设想与独立估值的重叠问题\"}\n```",
+  "answer_sha": "3dc16357fd64901be7f39bdafa4013563beda33ede31f804eb34c4ee3da33716",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:08+00:00",
+  "finish": "stop",
+  "hash": "4d3b1c849f31536b6c89d93b0db3f3d5dbd93877de5b0343aa01e24c548f212c",
+  "key": "PA1-whole-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:07+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2395,
+    "total_tokens": 2424
+  }
+}

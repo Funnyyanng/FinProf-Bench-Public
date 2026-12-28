@@ -1,0 +1,28 @@
+{
+  "answer": "{\"answer\":\"缺\",\"why\":\"缺少当年可自由用于偿债的净现金流具体数值，无法计算偿债覆盖倍数。\"}",
+  "answer_sha": "3ffbf9e5b722cc19c77a99dc0ad33630e4ed69a335a0930b8da63920321b4aa1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:09+00:00",
+  "finish": "stop",
+  "hash": "b2b332a7425e7c557f5b543a3468fed79538282dd9cdeabe8f881e5ec36e8838",
+  "key": "NJ1-facts-open",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:07+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 297,
+    "total_tokens": 326
+  }
+}

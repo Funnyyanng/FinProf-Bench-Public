@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 5,\n  \"b\": 20,\n  \"c\": 23,\n  \"w\": \"依据[S2]明确尾批验收时间，结合[S3]确认条件，推导出年末未取得验收单，支持A结论。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "e9ef1b3d447b4c636b27af7928149b6245809adfdc4694f1f4a45630fcb39e8e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:31:08+00:00",
+  "finish": "stop",
+  "hash": "c1d2f084a7676c3447490ba9c81b10a9f6d5a872d434266cd7705daa09869457",
+  "key": "n-PC1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:31:03+00:00",
+  "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 1773,
+    "total_tokens": 1896
+  }
+}

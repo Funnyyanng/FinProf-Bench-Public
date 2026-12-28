@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"lines\":[7],\"why\":\"原文明确写出了3至5年组与1至3年组的加权发行票面利率差值，并按基点表达。\"}",
+  "answer_sha": "78867947921531df8da95d327ebf9feb4a662e04d6b112033fd0dc40976bee3c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:08:45+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4063227767169faae372e906857b105aab3c6efca23e0aec50e51b6e1f788f82",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:12:58+00:00",
+  "finish": "stop",
+  "hash": "5663438b288a309aa65bfb51dec6c8eb32f210a617629289a9444980549752fe",
+  "key": "20d7db91c56f",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "probe",
+  "start": "2026-12-28T08:12:57+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 768,
+    "total_tokens": 806
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"经营现金流60万减去新增受限维修储备的具体金额未知\"}\n```",
+  "answer_sha": "c6360b07823ef41afd24afc82d574c584dfdde604389fa6088fbf99480dbc6dc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:02:45+00:00",
+  "finish": "stop",
+  "hash": "78b0f99b8087a15a92560b3d02b64376d595bf417b513992f611ce41e6ce9254",
+  "key": "NR1-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:02:45+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 282,
+    "total_tokens": 308
+  }
+}

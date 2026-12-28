@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"甲路径最高净增3.2万元，现金达101.2万元并跨过门槛；乙仅净增0.5万元，仍为98.5万元。\"}\n",
+  "answer_sha": "017f048e0e621c9108284ba4f0f06eae042e32a608d24ece803c0aad353ab60f",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:06:54+00:00",
+  "finish": "completed",
+  "hash": "90b8e437c3aab598726252c3c6254b06438346404f7f206de35adbe1bff662bf",
+  "key": "HC-west-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:06:43+00:00",
+  "usage": {}
+}

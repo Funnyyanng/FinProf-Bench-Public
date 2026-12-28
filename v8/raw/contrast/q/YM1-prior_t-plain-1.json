@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明基期与同口径变化，避免相关性误判，分析更严谨可信。\"}",
+  "answer_sha": "e8a1ed2ad05e4e0104ac68882ad791022c23a6e2d63e71e5d39b26624e6eabe0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:46:13+00:00",
+  "finish": "stop",
+  "hash": "d8b1d17f04bc6d2ec0ec9ab2bae4b98ea8960374c71401d4e3ad3be779f8d7d4",
+  "key": "YM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:46:11+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 541,
+    "total_tokens": 574
+  }
+}

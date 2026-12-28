@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分信号来源，仅标的修订触发，而甲未排除模型或波动率变更的干扰。\"}",
+  "answer_sha": "8303f7fb74bf774c878584f21c2f985c7780f3719e9bebbc4fff24639094d3a9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:16:37+00:00",
+  "finish": "stop",
+  "hash": "8476175ae2fff0df0bfa8d2915892dbd71fb4098920e7de6d3eb8b17460796bf",
+  "key": "JD-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:16:36+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 572,
+    "total_tokens": 607
+  }
+}

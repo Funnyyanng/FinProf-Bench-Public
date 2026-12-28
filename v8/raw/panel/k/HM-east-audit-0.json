@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":2,\"why\":\"出口边界增量传入0.48个百分点，4.6%升至5.08%而越过5%；资本路径仅增0.2，无法改变结论。\"}\n",
+  "answer_sha": "fdd6e32246b94da189e666474cf45e3e4e1568ac839f04386eb736c6ca2521ad",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:18:17+00:00",
+  "finish": "completed",
+  "hash": "9605791b20d2158b010a40f52e2487f20706797b9fecb2efc3981f03bd717f66",
+  "key": "HM-east-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:18:06+00:00",
+  "usage": {}
+}

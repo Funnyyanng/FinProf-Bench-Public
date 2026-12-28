@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出七月上修0.8点会越线，提出需补七月数据，提供更明确的判断依据。\"}",
+  "answer_sha": "d74c046b825a2ebe55c36352c69eb449822fc44fca3e9aac8291e3866bc038d5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:37:49+00:00",
+  "finish": "stop",
+  "hash": "97fbe44d433723101c55ada8fdf85f5095d5116e2040737190631b74c1fbee2f",
+  "key": "MM-direct-given-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:37:47+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 452,
+    "total_tokens": 490
+  }
+}

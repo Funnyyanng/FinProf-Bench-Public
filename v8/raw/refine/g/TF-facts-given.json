@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"缺\",\"why\":\"材料未提供高点和低点利率，无法计算差值是否达4万元。\"}\n```",
+  "answer_sha": "2ad85e8bfcafb1036b95c40cea807756b15414dcedad47521f4722461b4c46f9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:33+00:00",
+  "finish": "stop",
+  "hash": "201a68f97ce8d556e16d1038061bb38e755c45216c370c3dadb565a9c612504d",
+  "key": "TF-facts-given",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:45:32+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 309,
+    "total_tokens": 340
+  }
+}

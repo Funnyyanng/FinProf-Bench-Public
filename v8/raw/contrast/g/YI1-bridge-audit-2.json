@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙的假定市场系数0.5无依据，甲仅用实际差值分析更可信。\"}\n```",
+  "answer_sha": "b73cd301fc63e16190be74db8b2c100e0ab534cefd151fa7afefcc85c7a0e246",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:24+00:00",
+  "finish": "stop",
+  "hash": "0ae443eb33f2fbbbd68befd3f71660605a9c0fd310e9a0c98919763e65b78c3b",
+  "key": "YI1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:23+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 633,
+    "total_tokens": 671
+  }
+}

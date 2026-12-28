@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙更准确区分了解限与提款时点，且结论更严谨，未将未签约授信计入可动用资金。\"}",
+  "answer_sha": "63c9ebe8537c9e3e0fec5b81941787677cbb018221f396a88644920cb76acf00",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:47:08+00:00",
+  "finish": "stop",
+  "hash": "c5209c3aa2217b2195486a56fe82b3bd1942bbca22ed12a70055fba020b35de9",
+  "key": "ZF1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:47:05+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 650,
+    "total_tokens": 690
+  }
+}

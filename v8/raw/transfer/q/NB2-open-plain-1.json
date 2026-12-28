@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确计算净生成率并指出方法差异，甲未明确计算且未提及核销授权与实际入账的差异。\"}",
+  "answer_sha": "d77f6704d7c5836e78c5aa37efc80072abb30442d1386d7283f26f8b47bf3a71",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:19+00:00",
+  "finish": "stop",
+  "hash": "b881097913696f2f9d6eb28e55c6ae14486f41b165ac84429430833a23af3948",
+  "key": "NB2-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:21:18+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 454,
+    "total_tokens": 494
+  }
+}

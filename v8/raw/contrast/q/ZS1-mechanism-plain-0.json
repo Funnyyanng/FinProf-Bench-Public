@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿第5点补充了高波动日对实际净胜的影响，更全面地评估了策略的稳健性与执行风险。\"}",
+  "answer_sha": "fbab30799ff97a3e697fcd79c7d3418db2509329f12ca3c9b71fbcc696e7bcb1",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:38+00:00",
+  "finish": "stop",
+  "hash": "61c622b77c3b22855651ca8c8a04c5ce8cdab28e6c26847775d78e8b58a8531b",
+  "key": "ZS1-mechanism-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:36+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 697,
+    "total_tokens": 738
+  }
+}

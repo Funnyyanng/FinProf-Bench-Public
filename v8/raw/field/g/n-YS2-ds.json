@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":10,\"b\":14,\"c\":44,\"w\":\"估算值基于四舍五入数据，存在误差，但结论B的逻辑链完整，证据交叉验证尚可\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "746e3ccc40595ee3437d4921aeb6753ab11cd5c340cd4fd1733004b2480d88c3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:26:59+00:00",
+  "finish": "stop",
+  "hash": "2a858627954e390a17ec93619a30366d51e00c317cf027eab4fb995b4eb7d05a",
+  "key": "n-YS2-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:26:57+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 2213,
+    "total_tokens": 2292
+  }
+}

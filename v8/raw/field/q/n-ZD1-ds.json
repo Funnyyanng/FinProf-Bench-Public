@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 21,\n  \"b\": 36,\n  \"c\": 49,\n  \"w\": \"稿件正确计算现货损失与期货盈利，明确指出数量不匹配是未完全对冲的原因。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 3,\n    \"洞察\": 2,\n    \"批判\": 2,\n    \"决策\": 2\n  }\n}",
+  "answer_sha": "c75ffa881a73efcb216bb19559f9f0bb98d2bc506d7036a299e59efad3228aac",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:31:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "58e91798373daca554898f18ec5e2f9c12c942b5bff38115df0590829949bd6b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:38:20+00:00",
+  "finish": "stop",
+  "hash": "65ed28d8e5df33a8e9f75219d1717c538287b0c2fec1d1db76c5a3486a41ff80",
+  "key": "n-ZD1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:38:14+00:00",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 2901,
+    "total_tokens": 3016
+  }
+}

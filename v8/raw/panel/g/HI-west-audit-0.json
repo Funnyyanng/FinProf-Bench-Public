@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲的核查能直接改变事件成立与否\"}\n```",
+  "answer_sha": "cc31d07fcbf0915413f4b731babde415c2c39cece0284c4f47fde307018c30b8",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:36:50+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "969931391413f39ed045d541ecf0ede0c331efe3720fc58b0e235a3a2804699d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:42+00:00",
+  "finish": "stop",
+  "hash": "88075db285d07187f1713a697bf4de9cfefd0a72223781ea2849f5ba26ef08a8",
+  "key": "HI-west-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:39:41+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 440,
+    "total_tokens": 466
+  }
+}

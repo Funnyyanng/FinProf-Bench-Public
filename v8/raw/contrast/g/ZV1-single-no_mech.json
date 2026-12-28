@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":3,\"b\":0,\"c\":4,\"w\":\"假设条件下，团队持股比例可超过50%，但实际需看增发后总股数和团队持股数\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":1,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "44ae6bdc0884325db641dc0fb957a5466aed9f945cf01d0b0943c67b286a9b28",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:14+00:00",
+  "finish": "stop",
+  "hash": "f32dd1a75e67e912ddd2a83c3d91c157edf5d21a70256b857ea12d4b5e7c3f66",
+  "key": "ZV1-single-no_mech",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:11+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 862,
+    "total_tokens": 941
+  }
+}

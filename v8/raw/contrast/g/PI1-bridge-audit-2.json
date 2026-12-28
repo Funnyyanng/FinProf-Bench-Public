@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙提出十月认证情景，更具体地检验新线贡献并区分条件影响。\"}\n```",
+  "answer_sha": "ebce79bc1238dca61dea6b77707927fa300b78e423313c32f871ffaa19c452d5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:27:29+00:00",
+  "finish": "stop",
+  "hash": "5c4a4475a235b87848633fdf7eb231e90cb63100e4ac8cecec7035592aa5d452",
+  "key": "PI1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:27:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 693,
+    "total_tokens": 728
+  }
+}

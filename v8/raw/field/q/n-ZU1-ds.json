@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":6,\n  \"b\":20,\n  \"c\":26,\n  \"w\":\"稿件通过多步计算和假设验证，合理区分了净申赎与其他因素对净资产的影响，逻辑清晰。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":4,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":3\n  }\n}",
+  "answer_sha": "36c84ec26b9284b9f4043a2c8d53189d87e45dbbf42ed017deb405813c9698ef",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:28:50+00:00",
+  "finish": "stop",
+  "hash": "11ccad67970be696af511d2a18c83d3748fa4dd9301c4acf9afff59d48272c6a",
+  "key": "n-ZU1-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:28:47+00:00",
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 1726,
+    "total_tokens": 1831
+  }
+}

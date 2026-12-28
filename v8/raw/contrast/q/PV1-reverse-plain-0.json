@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":3,\"why\":\"乙提出七月需桥资95万的假设情景，更具压力测试价值，体现对支付风险的深入分析。\"}",
+  "answer_sha": "86e9499e040ee1d651508ae4c2874789ade9bc51d531f9d84ce9282315083b96",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:53+00:00",
+  "finish": "stop",
+  "hash": "18e9278fcff384c3aef7c17b8d1406d2970f519abf49713d7a9016ebc28d663f",
+  "key": "PV1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:50+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 633,
+    "total_tokens": 671
+  }
+}

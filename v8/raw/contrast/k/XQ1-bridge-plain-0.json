@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以明确假设测算成本差可使优化版净收益反落后0.63个百分点，乙仅复述毛收益排序，未检验成本反转。\"}\n",
+  "answer_sha": "6ef0e7219c904f915634522e8140ecdd58420bae595c9283b323ccb9c2f80014",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:38+00:00",
+  "finish": "completed",
+  "hash": "49b57f6309880e8d85772ce33b5d4bac8897a4368e2cf0b620ea6e7a1490bf00",
+  "key": "XQ1-bridge-plain-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:29+00:00",
+  "usage": {}
+}

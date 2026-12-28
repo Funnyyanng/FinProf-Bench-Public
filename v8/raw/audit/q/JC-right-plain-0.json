@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分原料替代与其它成因，而甲的信号无法排除费用转列影响\"}",
+  "answer_sha": "041d25f77b21235d558ff67e32140277f8cf1c8ba028bf51a6090df1346715ab",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:09:12+00:00",
+  "finish": "stop",
+  "hash": "71c25a481b38325545f681991eace54204d5679b8ac03d7234f8c4cce3a0d580",
+  "key": "JC-right-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:09:10+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 545,
+    "total_tokens": 579
+  }
+}

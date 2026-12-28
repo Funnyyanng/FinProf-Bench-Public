@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":44,\"why\":\"甲〔44〕复算出混用会低估半年营业收入7.46亿元、约0.83%，直接检验委托所问；乙仅算累计差额。\"}\n",
+  "answer_sha": "d544530b2abcab982757bd0cc82b21951319fc5156ca1789536c6e21aa47543d",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:53:05+00:00",
+  "finish": "completed",
+  "hash": "fc35fa46cb9a59bf72f1469125b2fbc54d6d8baf289fda9d167b14a4108bfc46",
+  "key": "YC1-whole-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:52+00:00",
+  "usage": {}
+}

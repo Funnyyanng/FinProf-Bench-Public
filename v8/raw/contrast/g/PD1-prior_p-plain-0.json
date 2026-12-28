@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿通过反推验证了团队分析的合理性，更直接补足对备用金极限的判断。\"}\n```",
+  "answer_sha": "d78cac6b20d90837f599f545b1a1484d98982203bcd6c29ac70c0c58c2f79811",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:35+00:00",
+  "finish": "stop",
+  "hash": "ba40aa05c57f1a268d41f8c7400ae211e061b2403baae66479288efb68187f89",
+  "key": "PD1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:34+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 526,
+    "total_tokens": 565
+  }
+}

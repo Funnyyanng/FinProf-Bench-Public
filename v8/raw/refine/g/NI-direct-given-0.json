@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿提出实际权重可能低于80%，使分析更深入可信。\"}\n```",
+  "answer_sha": "3f99b48677b9f65fe111fc4da30e5668331477f0335205e95640108690681dc5",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:04:30+00:00",
+  "finish": "stop",
+  "hash": "7ac2eb219f631bb37c81c9e611701a2a1e1b5d91f2b817b53c39d78cb45267ce",
+  "key": "NI-direct-given-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:04:26+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 435,
+    "total_tokens": 467
+  }
+}

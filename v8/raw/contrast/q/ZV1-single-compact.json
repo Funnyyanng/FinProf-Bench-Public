@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"稿件通过分母变化区分了新发行与老股受让，但未明确说明为何老股受让不扩分母。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":1,\"决策\":1}}",
+  "answer_sha": "ff00d906d8ab8777fd51d76a9a85e8f23928620001685eb123eb6e77b08dc6aa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:59:47+00:00",
+  "finish": "stop",
+  "hash": "0d9f91a360034e713e8eb2998fbfe85af73db7581a5a317c98997fa42a52f023",
+  "key": "ZV1-single-compact",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:59:44+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 891,
+    "total_tokens": 970
+  }
+}

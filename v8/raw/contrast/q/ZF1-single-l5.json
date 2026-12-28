@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":4,\"b\":3,\"c\":2,\"w\":\"稿件通过具体数值对比和条件说明，清晰区分了可动用资金与实际兑付需求，支持结论\",\"f\":0,\"r\":{\"机制\":4,\"推理\":3,\"证据\":2,\"洞察\":3,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "a2fe97421f2579908625dac8c3ecc3242817cb74b95da87d50265377df55c340",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:38+00:00",
+  "finish": "stop",
+  "hash": "a1e42313a6e8836a888d522dc0993649851d8440442647d9ee2e90f3af517aab",
+  "key": "ZF1-single-l5",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:34+00:00",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 941,
+    "total_tokens": 1015
+  }
+}

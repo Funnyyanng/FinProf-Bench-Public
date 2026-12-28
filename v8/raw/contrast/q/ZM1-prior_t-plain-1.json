@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明价格变化与数量变化的因果关系，且给出具体数值验证，更符合委托专业核对点要求。\"}",
+  "answer_sha": "8422f79181e2bacb60279386f217e03c888c2be67f02e8f099b409cb26822158",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:00:06+00:00",
+  "finish": "stop",
+  "hash": "1bc734c0eb45e8e4c77c578b78971ac746a88c678caeefc4bed238b63d542bb7",
+  "key": "ZM1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:00:03+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 559,
+    "total_tokens": 598
+  }
+}

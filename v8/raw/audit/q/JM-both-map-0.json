@@ -1,0 +1,28 @@
+{
+  "answer": "{\"dead\":3,\"u\":\"100\",\"v\":\"110\",\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号仅在海外订单回升时出现，能区分剩余解释。\"}",
+  "answer_sha": "03d275c51da7297919538492d0c2ed40c01efd615cc7e308a8c4b1cd720eb500",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:12:31+00:00",
+  "finish": "stop",
+  "hash": "be6bfac99862228a2954a664625b48cbb241574ed9e745730278d1a3a10c6af4",
+  "key": "JM-both-map-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:12:29+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 563,
+    "total_tokens": 607
+  }
+}

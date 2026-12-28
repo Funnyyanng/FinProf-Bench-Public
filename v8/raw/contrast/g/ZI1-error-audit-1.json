@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲的8.64万吨计算更优，体现更深入分析\"}\n```",
+  "answer_sha": "1a09a7171ed7f192f5559a918008430d016807b6425974c35c4f39a0564c1a73",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:36+00:00",
+  "finish": "stop",
+  "hash": "ac7f042b7227795e87855c658ca850d6d258da67dbf8265dbbc734185dd1d798",
+  "key": "ZI1-error-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:35+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 680,
+    "total_tokens": 711
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确区分续约与新客，结合合同数据提出针对性复核方向，更贴合委托核心要求。\"}",
+  "answer_sha": "de9a9cbad515b959389220e38b3413aeee1e408a6d7ed581b800f2fc07c69825",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a362dfad5f5935b027e8398bf5cb89a3752f9b0248279262b969ed1d0c41a46b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:08:41+00:00",
+  "finish": "stop",
+  "hash": "05edc16b3830ae2e849c5f38d0d788c57b70e8577d91492c21a62cd3db3abfab",
+  "key": "ZC1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:08:39+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 562,
+    "total_tokens": 598
+  }
+}

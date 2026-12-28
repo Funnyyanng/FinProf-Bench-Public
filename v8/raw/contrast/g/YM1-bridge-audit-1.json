@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均指出缺少基期数据无法确定收支差额方向。\"}\n```",
+  "answer_sha": "484cb041e6b7a67f2083c81069e5b18a24089c2d4a8a6cb74b00241f4713a0d2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:32:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d18368a25800478906fea9e073b2875d979885d44e87416627c7c2fb7b21bab8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:45+00:00",
+  "finish": "stop",
+  "hash": "b0ffea8405d30e91f1ee87bf8a52f914dbd2d90cffc7c300086955362045cb8d",
+  "key": "YM1-bridge-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:32:43+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 642,
+    "total_tokens": 677
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲新增组内均量与低额组权重的结构归因检验；乙仅重复团队已有的10%增速及均量降10.03%压力检验。\"}\n",
+  "answer_sha": "cf58d06304161828255ca48a844186181f2981f4aa27df31da26cc5741957155",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:36+00:00",
+  "finish": "completed",
+  "hash": "b40c8ebc2781abfd4040fc64624a7e2aadebed5bb27fc42d9b092cdc39451341",
+  "key": "XF2-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:21+00:00",
+  "usage": {}
+}

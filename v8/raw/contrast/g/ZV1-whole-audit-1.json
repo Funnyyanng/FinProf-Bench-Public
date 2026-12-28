@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":32,\"why\":\"乙稿第31句提出总股本新增300万股，未区分定向增发对分母的影响，不如甲稿明确区分新老股发行对分母的影响。\"}\n```",
+  "answer_sha": "a7bb4f17e9d56009596c70246af3ab0879bfba969ce42c1aea06be93df1fafb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:57+00:00",
+  "finish": "stop",
+  "hash": "9028b64dc93689c518c0ca666b026ad9077616bd96f42d36c42ff203f3a23118",
+  "key": "ZV1-whole-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:56+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 2399,
+    "total_tokens": 2452
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出赎回不直接改变现金流，而换估值源和经营恶化均可能影响，能区分不同成因。\"}",
+  "answer_sha": "83082f823820939a652a6fbea9646d91e5f5b0fc97993661430130e9a77ac64a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:18+00:00",
+  "finish": "stop",
+  "hash": "48a78579bc2b38604b2e2d89d953ad27e9f191b3cf4b2e9ef43ecb3a4390459f",
+  "key": "WF-both-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:31:17+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 555,
+    "total_tokens": 592
+  }
+}

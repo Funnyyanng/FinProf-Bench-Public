@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出订阅维持上期水平时总收入可达1550万元，高于实际1380万元，揭示了订阅收入下降可能掩盖了授权收入增长的实质。\"}",
+  "answer_sha": "38cdf763f96a629a013d342e7b58f48d53d1a92d19123290bc3f678326362acd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:32+00:00",
+  "finish": "stop",
+  "hash": "09df023912055c67834b412150ccfcbadbefe54ef56ef0f98cb7693a476463fb",
+  "key": "ZC1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:20:30+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 737,
+    "total_tokens": 787
+  }
+}

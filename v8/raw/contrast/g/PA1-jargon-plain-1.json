@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":7,\"why\":\"甲提出动态跟踪框架，更深入且具操作性。\"}\n```",
+  "answer_sha": "2fde25b169f1af7e2f5db4d1c80d7fc2a20c5765de7144c20ee180f3078697ea",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:46+00:00",
+  "finish": "stop",
+  "hash": "10504fb034538d7974e163ca68fd392292d2bbcce3612c55558fe50966737ddb",
+  "key": "PA1-jargon-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:44+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 732,
+    "total_tokens": 761
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出动态调整纳入标准，乙仅说明条件变化后果\"}\n```",
+  "answer_sha": "f474be97dc7f0d441438a214688e37b69868112082863a7a7f5f1c84d7b7574a",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:13+00:00",
+  "finish": "stop",
+  "hash": "8c78e6fad23b5064193cb7498302f4622b2a8cddb7321efac4df2cd9a6856713",
+  "key": "PU1-prior_p-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:06:11+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 518,
+    "total_tokens": 548
+  }
+}

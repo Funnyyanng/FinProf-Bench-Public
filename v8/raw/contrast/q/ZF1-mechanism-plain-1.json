@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿完整覆盖甲稿内容，且补充了关键的按日对齐逻辑，更符合专业核对点要求。\"}",
+  "answer_sha": "b5944fa90a85c9c7cc90472563f897b736be87beff8c9c6331b87cdb79563e62",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:30+00:00",
+  "finish": "stop",
+  "hash": "1b43f82d1a41311ec644fa650d6a5392bce1d200442915a81cc3eb68148f9846",
+  "key": "ZF1-mechanism-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:28+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 684,
+    "total_tokens": 723
+  }
+}

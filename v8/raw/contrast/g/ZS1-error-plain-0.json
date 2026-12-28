@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿结论更符合0.50门槛要求\"}\n```",
+  "answer_sha": "95f702030b195b55b0c7afb21c8ba7fffd39c33977814f933be4f21fab114d1f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:31:35+00:00",
+  "finish": "stop",
+  "hash": "42c322b0357790bb14c6e3de76565cdded49b989f14bd14c7194edf353e4d9d0",
+  "key": "ZS1-error-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:31:34+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 668,
+    "total_tokens": 695
+  }
+}

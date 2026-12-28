@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了解封与提款时点差异，指出即使提前解封仍可能因提款延迟导致缺口，分析更深入且符合委托要求。\"}",
+  "answer_sha": "83aefe9dd18d9be44e1b5826719985331da805fa7230dbfffd1205ba643031e9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:21:26+00:00",
+  "finish": "stop",
+  "hash": "68852c41a034055d19ba32eefd97eadf395c6b6e5b3c9df5c029d8c3c5deaf79",
+  "key": "ZF1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:21:24+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 623,
+    "total_tokens": 667
+  }
+}

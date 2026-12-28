@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"乙\",\"line\":5,\"why\":\"乙更深入分析小基金对均额的稀释效应及压力检验\"}",
+  "answer_sha": "bc939bf146fd9e5982cfd18f8d8cde10ce7e0e94e56950c920277089b1c6583c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:24:32+00:00",
+  "finish": "stop",
+  "hash": "c6be1ef822a083a47d5f235de86c280d5309318e9a981e83febf8bdd7c5b3644",
+  "key": "YV1-compress-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:24:31+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 609,
+    "total_tokens": 637
+  }
+}

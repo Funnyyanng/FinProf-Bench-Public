@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件基于S1和S2数据进行比较，但未提及样本外验证或交易成本影响，缺乏对结论的检验依据。\",\"f\":1,\"r\":{\"机制\":1,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "b5d6b41831ac69e73357a1468df17eed09c68ba3a257ee006e3b4c6d66eadce5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:40:11+00:00",
+  "finish": "stop",
+  "hash": "7656a99bf56242f09412dc98f2fd320747094661930b101aeaca82dcc38b0d5f",
+  "key": "XQ1-single-verbose",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:40:07+00:00",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 900,
+    "total_tokens": 979
+  }
+}

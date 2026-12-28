@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过基准估值与报价对比，结合协同效应与整合成本，提出合理调整逻辑。\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}",
+  "answer_sha": "dca2d13e112d5439769822a74cab6742a75ac171e7b6b466b6ae6021107e60da",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:49+00:00",
+  "finish": "stop",
+  "hash": "0409d648bb5661e205e997a7c1b845063f21b4674685c03035742c9bf13d5732",
+  "key": "PA1-single-no_mech",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:19:45+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 943,
+    "total_tokens": 1013
+  }
+}

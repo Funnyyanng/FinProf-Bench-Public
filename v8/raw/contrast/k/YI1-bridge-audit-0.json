@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙在明示β=0.5且仅扣市场项的条件下复算得残差−0.855个百分点，显示相对优势可转为负残差，提供了归因压力检验。\"}\n",
+  "answer_sha": "6ff8185fcb6b2a061cde5e2438c9fb1ffe6cdb1e12275c23ced74f565ddce2b0",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:57:42+00:00",
+  "finish": "completed",
+  "hash": "0ae443eb33f2fbbbd68befd3f71660605a9c0fd310e9a0c98919763e65b78c3b",
+  "key": "YI1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:36+00:00",
+  "usage": {}
+}

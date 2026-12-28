@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":6,\"b\":27,\"c\":36,\"w\":\"稿件基于单日收益差计算并明确指出其不构成长期趋势证据，逻辑清晰，但未提供实际数据验证竞争性解释。\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":3}}",
+  "answer_sha": "034afc3fce721ca1baf675e768a3ced28acd2acda573d4685299361d91d77233",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:01+00:00",
+  "finish": "stop",
+  "hash": "2414f7d9581d2d59b62e3c99412f036f2ffeef323009bf989826b03d6b75cc50",
+  "key": "n-XS2-ds",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:23:57+00:00",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 2031,
+    "total_tokens": 2113
+  }
+}

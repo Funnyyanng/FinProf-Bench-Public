@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙明确区分开工与良率影响路径，提出外采决策依据，分析更严谨且符合委托要求。\"}",
+  "answer_sha": "2d11850cd22e82f2bb5050256fc158e78e31895acac7730093f28eeb2b31a821",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:19+00:00",
+  "finish": "stop",
+  "hash": "314d6226655c2382081ae56840ac3a52b7055f1e9f0e6983181a5904d0b2516f",
+  "key": "ZI1-compress-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:17+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 663,
+    "total_tokens": 699
+  }
+}

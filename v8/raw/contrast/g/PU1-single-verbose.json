@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":0,\"w\":\"扣除风格贡献后剩余贡献为0.7个百分点，但未说明是否足以改变选人判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":1,\"洞察\":1,\"批判\":1,\"决策\":1}}\n```",
+  "answer_sha": "47f3bd6464647d8f37d07988ef6238d1b02530307ec2ce83d9ad369c46c1b24c",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:58:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "758dd3e0752c4b67cc75a9e5850a0ffe96db34f77dd5820526013c0d77766cd5",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:07:45+00:00",
+  "finish": "stop",
+  "hash": "41b1feb2bb628d7f5d222f080abca9b50b9ae8607f0321403678d5467dd4bb61",
+  "key": "PU1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T09:07:43+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 859,
+    "total_tokens": 935
+  }
+}

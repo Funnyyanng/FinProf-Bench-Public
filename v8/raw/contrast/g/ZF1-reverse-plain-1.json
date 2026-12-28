@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未区分受限款解封和授信到账，分析欠准确。\"}\n```",
+  "answer_sha": "24ed1232b6ae66d80d5f445791877c680b55ff2a3002d3fa00e7864d17a23824",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:56+00:00",
+  "finish": "stop",
+  "hash": "68852c41a034055d19ba32eefd97eadf395c6b6e5b3c9df5c029d8c3c5deaf79",
+  "key": "ZF1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:55+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 581,
+    "total_tokens": 615
+  }
+}

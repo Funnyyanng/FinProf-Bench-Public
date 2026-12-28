@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"甲未考虑实缴与认缴的区别，乙指出需实缴90万元才能达标，更符合专业核对点要求。\"}",
+  "answer_sha": "87a2715f51dd7a64506dbb3df148dee0bd215325064ca5b81f7ad50447c0cfd8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:05:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "970b3bd9b9e34571eb6f23e94f1472416fdf4d8695b6e3291e69fe73f3cc8c25",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:54+00:00",
+  "finish": "stop",
+  "hash": "3603e072325901bc65090cd2e65cc280121faeb7fe787fd2b95445d8e4dfe681",
+  "key": "NJ2-open-challenge-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:05:52+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 460,
+    "total_tokens": 501
+  }
+}

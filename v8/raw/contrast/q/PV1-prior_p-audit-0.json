@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出设备款延期协商机制，补充了甲未涉及的风险应对策略，更符合委托要求的支付风险识别与处理。\"}",
+  "answer_sha": "1dd6d6a174a00cde5ae097c78fba8c0801c5555c3a43b992a2db9106048e7dce",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:13:16+00:00",
+  "finish": "stop",
+  "hash": "e1d8a24175a9df325bd8c66ec099cd564654d2228fcb1e3105a0986d73bb93f2",
+  "key": "PV1-prior_p-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:13:14+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 565,
+    "total_tokens": 605
+  }
+}

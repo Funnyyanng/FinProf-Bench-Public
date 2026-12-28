@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙以5个百分点考核线复算，显示相对沪深300达标、改用深证成指则差0.97个百分点，具体验证基准可反转达标结论；甲仅排列基准。\"}\n",
+  "answer_sha": "7c8752ae3f878ab198c25ac7e14457487851c90962b5e96e30b9632372c89a17",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:58:20+00:00",
+  "finish": "completed",
+  "hash": "8199fc42ca0cd85fc2fcca460f3850f3fca4e27d3a6b0015c392cc8cd8303c2a",
+  "key": "YS1-bridge-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:58:08+00:00",
+  "usage": {}
+}

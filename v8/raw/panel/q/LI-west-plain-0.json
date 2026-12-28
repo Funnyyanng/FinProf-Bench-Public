@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出南线投料与库存的直接关系，能改变结论，而甲未明确投料与库存的量化关联。\"}",
+  "answer_sha": "7a008a3d9e6415a394af808d73a4e7bd0eda963bb1e3d4b812988f5b539e3ba3",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:02:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e29218482a9a01583f1c866af60a6e543ee6c2eed22dc6ebc8a5a8ebd845499f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:59+00:00",
+  "finish": "stop",
+  "hash": "07ef8ed8827a79f5741e61126b67f93ea3e5c906cf10e4620bf0f96dadf2bc04",
+  "key": "LI-west-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T09:03:56+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 502,
+    "total_tokens": 543
+  }
+}

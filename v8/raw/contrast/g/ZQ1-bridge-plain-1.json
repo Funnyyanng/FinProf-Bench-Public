@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"乙未分析剔除最高值后的方向稳定性对门槛的影响。\"}\n```",
+  "answer_sha": "c3ed7b778c2e16488ed7ca53223d6fa64ee10eb88fbeb3e4679ee8504f77efc0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:22+00:00",
+  "finish": "stop",
+  "hash": "e7cd59be4e9d8f9fab4608a98e8ccef9f74f25225ae5fb159be5345eeeef720e",
+  "key": "ZQ1-bridge-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:21+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 720,
+    "total_tokens": 750
+  }
+}

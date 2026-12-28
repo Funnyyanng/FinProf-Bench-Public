@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲指出利率调整时序影响收入，乙未分析时序影响\"}\n```",
+  "answer_sha": "8c1e46a8200368299bba280b87d24984924595f0d319da8f272c5de468740ccc",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ef1251ea0f00d73aacfd959b975a68d1bf11b40c52e293347dee4e3b2cd64a67",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:30+00:00",
+  "finish": "stop",
+  "hash": "58615831edf2ff8700ab276a6c4447b1ed9c3e56fb6a28753f37e9fdf9dae7d1",
+  "key": "NB1-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:01:29+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 411,
+    "total_tokens": 443
+  }
+}

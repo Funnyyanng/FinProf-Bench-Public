@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"稿件通过对比投资收益与净值变化，指出净赎回的推导逻辑，但未明确说明计算依据是否符合专业核对点。\",\"f\":1,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "9545da3924c00f89524155fce9396749ee536311da7b974899d61a2242ad34fd",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:21+00:00",
+  "finish": "stop",
+  "hash": "f3a2ed2e9efea2410b39ea18fd7d2040750706c7653b996c57a925172e6078d0",
+  "key": "ZU1-single-l4",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:17+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 875,
+    "total_tokens": 955
+  }
+}

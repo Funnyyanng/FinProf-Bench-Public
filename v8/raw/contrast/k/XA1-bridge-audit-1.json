@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲〔4〕复算55%×85%=46.75%，条件性证明载体稀释可令穿透权益跌破过半；乙〔4〕仅比较两层比例，无判断增量。\"}\n",
+  "answer_sha": "a8b619ace6e2a1ab6a24016432d9dc8a929bd0d716d0d18fdbc213fb93fff538",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:54:54+00:00",
+  "finish": "completed",
+  "hash": "7dbf930173bdd4c6d34cf60c5233acea5fb7f35e244cf8106c9d325ba4fc44eb",
+  "key": "XA1-bridge-audit-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:43+00:00",
+  "usage": {}
+}

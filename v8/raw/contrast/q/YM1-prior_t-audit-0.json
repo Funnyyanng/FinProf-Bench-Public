@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙用具体数值和假设说明增速差与缺口关系，甲仅描述方法未提供数值依据\"}",
+  "answer_sha": "5bbcb5c323fa834fb96841d180225358002a01aa0daa59b31527747d7ac64114",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:35+00:00",
+  "finish": "stop",
+  "hash": "4e5fd708984876e869d2846cf604beeac3ed54dc59a420ddf26bbe4982b08412",
+  "key": "YM1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:34+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 544,
+    "total_tokens": 577
+  }
+}

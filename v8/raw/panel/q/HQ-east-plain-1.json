@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出冲击成本与成交倍数关系，更符合题设要求，能改变结论。\"}",
+  "answer_sha": "1f14ca8acc338c5689e09a7017837c636f24c185a1b2583592e70a39b43877d0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:36:55+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "f97459568610cf85d9eaddfccc8d6ac442fc91d9cc4b9842b71993d4c7685bf1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:39:18+00:00",
+  "finish": "stop",
+  "hash": "f91aac6e8a8f71497a4ff66b26d60f2316450516a14645dc8a4e85bffcb7701f",
+  "key": "HQ-east-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:39:16+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 480,
+    "total_tokens": 513
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接分析基准改变对达标的影响，乙仅讨论授权文件，未涉及核心分析\"}",
+  "answer_sha": "82268961bf2f73a495fa4655e2e656e0eb66cb2b012777df7957480e09ed8bcb",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:52+00:00",
+  "finish": "stop",
+  "hash": "d3febbed9137ed3556b5d1b9676ecf440d096610e238c0a239d232c646036073",
+  "key": "YS1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:56:51+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 487,
+    "total_tokens": 519
+  }
+}

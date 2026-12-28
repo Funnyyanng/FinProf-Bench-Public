@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出凭证上限及抵扣能力，直接解决委托核心问题，分析更具体且可信。\"}",
+  "answer_sha": "7d4f51764f240209a66a3997b7ad0d5c2ed470051ff288c25811ab78fde4cae9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:20:09+00:00",
+  "finish": "stop",
+  "hash": "df2b85c30a8008dc34f516fef5d56e2f325fedca6c287c0e76d78f08e944a5f6",
+  "key": "NG1-given-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:20:07+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 439,
+    "total_tokens": 473
+  }
+}

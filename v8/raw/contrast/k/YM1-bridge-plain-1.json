@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":4,\"why\":\"甲以明确基期假设算出本期余额7.71元，提供可复核情景；乙仅重复增速比较，无实质新增。\"}\n",
+  "answer_sha": "faf1b80c264f64087564146dc9119c2a458af269251d94ad2a189b6f426f0c5a",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T08:01:40+00:00",
+  "finish": "completed",
+  "hash": "66a827565a0beb77cc18e0cb1587a8de1e09c876dc664c784483a57f0cb9fafd",
+  "key": "YM1-bridge-plain-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:33+00:00",
+  "usage": {}
+}

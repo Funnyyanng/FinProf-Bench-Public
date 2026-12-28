@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":0,\"why\":\"乙未考虑凭证最多抵扣限制\"}",
+  "answer_sha": "688a7f16ed7f6b4df6dd6ad6829e05b84d7856ccbf5dc8cffdd34b454d8f4197",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:05:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "dddac66aff4f904f0a2ce2f320c155b2864a5ab791bf362fa5cb3b7eddeac24f",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:28+00:00",
+  "finish": "stop",
+  "hash": "e49181ac2f1c0763c6b0de19039a285286c0466a4b0767bf6bdbe0e5284fb743",
+  "key": "NG1-given-challenge-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:10:27+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 409,
+    "total_tokens": 430
+  }
+}

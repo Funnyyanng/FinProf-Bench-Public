@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出成交与持仓倍数不等于金额，更准确区分了周转与新增敞口，符合委托核心要求。\"}",
+  "answer_sha": "dc4a59793d0d87ac59ec2432ac969b952bdf16d010f3ceef7644423b55fcd192",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:17+00:00",
+  "finish": "stop",
+  "hash": "5f7e9de5226f2f9712d430d304c32f16b520ae3616363e80d8139caca1502376",
+  "key": "XD1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:04+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 612,
+    "total_tokens": 650
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":3,\"b\":4,\"c\":2,\"w\":\"稿件通过引用S3和S1说明了入池条件与成本关系，但未明确检验假设变化对结论的影响\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":1,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "4c6b7d9ae7778c9881e498c18467f8bf9df018f6d45e9f7f51b4a5421cc3652f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:55:53+00:00",
+  "finish": "stop",
+  "hash": "8cb162387a3795831406da70b249b1916eb93d02798acc4a59a4d610afa2ca6c",
+  "key": "PS1-single-foil",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T07:55:50+00:00",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 950,
+    "total_tokens": 1026
+  }
+}

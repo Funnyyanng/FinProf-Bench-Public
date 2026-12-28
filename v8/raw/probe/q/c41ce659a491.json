@@ -1,0 +1,28 @@
+{
+  "answer": "{\"lines\":[8,9],\"why\":\"S8明确写出前周两规格间价差为0.39元/斤，S9进一步说明价差由0.39元/斤降至0.33元/斤，符合问题要求的前周溢价差数值。\"}",
+  "answer_sha": "96bfd899fcbb4ebe1ee3618adbe22e8d962adf2cee632f3ababfc4a354a85123",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:08:48+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "47036d2a5f7974a03df1377a0f86fdfc50e56d031508252d47c5efdc5a44209c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:10:06+00:00",
+  "finish": "stop",
+  "hash": "a7c14ba59ca5d85eaea1802fe3aa667d113d77c1f730f5a229755ec8543fa5a8",
+  "key": "c41ce659a491",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "probe",
+  "start": "2026-12-28T08:10:03+00:00",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 940,
+    "total_tokens": 1003
+  }
+}

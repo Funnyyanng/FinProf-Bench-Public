@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙未说明非经常性损益对冲影响，甲指出了关键核对点\"}\n```",
+  "answer_sha": "80a21c47a9b4973fdbc064c56c9703dd538383b7993273fa23d1752424eaa4e2",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:15:34+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2a5012624a3cb4b7a207ef0b797d1d8e9b92e5dcb8b1689772328e426f7c4909",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:35+00:00",
+  "finish": "stop",
+  "hash": "704d0a8845be8149d90bde4bf863e3af0b5fcd7f3301e61f7e14705b7826ce61",
+  "key": "TC-given-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "transfer",
+  "start": "2026-12-28T08:15:34+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 469,
+    "total_tokens": 504
+  }
+}

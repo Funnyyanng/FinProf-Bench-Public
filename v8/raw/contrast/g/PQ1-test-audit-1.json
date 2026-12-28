@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":5,\"why\":\"乙未提出用样本外检验修正可交易时点\"}\n```",
+  "answer_sha": "0f0aa5145728e7dbecc7f20967628dde58037efebba36dda174336c4406e74f3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:57:52+00:00",
+  "finish": "stop",
+  "hash": "6d6dc351c04bbbcd2e271d4ce2779880dcca43ae0b314e6cd0cf388a45a66249",
+  "key": "PQ1-test-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:57:51+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 662,
+    "total_tokens": 691
+  }
+}

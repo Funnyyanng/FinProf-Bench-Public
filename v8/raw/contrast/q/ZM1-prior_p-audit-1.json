@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出数量变化与价格指数的反向关系，且给出具体数值检验，更符合委托要求的分析深度与可信度。\"}",
+  "answer_sha": "d35a4680617a2d52e03a734dd64500aa611781e5bfd349a9c0983e5f4f01b184",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:49+00:00",
+  "finish": "stop",
+  "hash": "64893eb31d1b0e4cf2dcc9becda9136eb26f39f783cb4ec983e6191bec78fe4f",
+  "key": "ZM1-prior_p-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:47+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 564,
+    "total_tokens": 605
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出交易成本影响，且给出具体假设检验，更具专业性和可信度。\"}",
+  "answer_sha": "6df8d857e5cf497a9bf1ccc1f8c1076772b56e8dac07a69f4dc1f02c66a50b77",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:56:44+00:00",
+  "finish": "stop",
+  "hash": "a5554fca4266bd81b269d6e95a95383492825e8ed307788f694e4871be787510",
+  "key": "XQ1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:56:43+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 613,
+    "total_tokens": 644
+  }
+}

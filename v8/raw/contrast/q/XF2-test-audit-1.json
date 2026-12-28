@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙稿新增按评级匹配的结构分析，提供更具体的归因机制，增强判断的可信度。\"}",
+  "answer_sha": "d9a60ac4804a02a90c687a88847cd1dea15a4b02488d2b523dbe006717f272bf",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:41+00:00",
+  "finish": "stop",
+  "hash": "a5756b385a960e65012747bf4c6ea6737af998f4370a00b487a1158f81e5deb8",
+  "key": "XF2-test-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:39+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 659,
+    "total_tokens": 694
+  }
+}

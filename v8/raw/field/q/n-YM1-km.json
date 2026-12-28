@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\": 1,\n  \"a\": 8,\n  \"b\": 17,\n  \"c\": 24,\n  \"w\": \"稿件通过设定基期金额并展示不同情景，说明增速差无法唯一确定金额差，支持结论A。\",\n  \"f\": 0,\n  \"r\": {\n    \"机制\": 3,\n    \"推理\": 3,\n    \"证据\": 2,\n    \"洞察\": 3,\n    \"批判\": 2,\n    \"决策\": 3\n  }\n}",
+  "answer_sha": "38686007e233c57078f937c8e43d3c45710f21703af59a552145add8c701b80f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:30:03+00:00",
+  "finish": "stop",
+  "hash": "9b214fac0a8b04451742fde32ae01c59c46f1952cd19d90de7a9667d6341751c",
+  "key": "n-YM1-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:58+00:00",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1740,
+    "total_tokens": 1857
+  }
+}

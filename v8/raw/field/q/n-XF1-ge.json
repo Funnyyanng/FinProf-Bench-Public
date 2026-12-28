@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":17,\"c\":24,\"w\":\"稿件通过复算链明确区分了当周与上周利率，且指出数据倒置或口径差异可能影响结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":3,\"洞察\":2,\"批判\":2,\"决策\":2}}",
+  "answer_sha": "3f53996a5073d5601f37373ce83721418702cbf1a626111220042d5f6ae133f8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:29:50+00:00",
+  "finish": "stop",
+  "hash": "fecdeb7986508af1ec8f3c8099258ebcf14078db9ef7a9e3c3e7d15607f1c6d5",
+  "key": "n-XF1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:29:48+00:00",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 1985,
+    "total_tokens": 2062
+  }
+}

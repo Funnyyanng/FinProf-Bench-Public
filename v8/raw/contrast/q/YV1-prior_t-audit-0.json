@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出具体检验方法，用支数比值验证平均实缴，更符合核实分母的核心要求。\"}",
+  "answer_sha": "3595a5f7172ad60e2b2600e3db298ff848b29cd4274398beeb08c64a909ce033",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:03+00:00",
+  "finish": "stop",
+  "hash": "a4421beba0d56feeababc8015fbeb02df65f088b57b80765d42b79f21e2bc79e",
+  "key": "YV1-prior_t-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:00+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 589,
+    "total_tokens": 625
+  }
+}

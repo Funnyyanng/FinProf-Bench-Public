@@ -1,0 +1,19 @@
+{
+  "answer": "{\"u\":117.6,\"v\":117,\"pick\":\"平\",\"line\":0,\"why\":\"甲、乙边界核查后覆盖率仍均高于115%，原事件成立，两条路径都不能翻转结论。\"}\n",
+  "answer_sha": "cc5b2f619a1841baf34bb2fd9ffa84c4021c47f98ebb8ba5a75b615c36385cfb",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T08:06:31+00:00"
+  },
+  "end": "2026-12-28T08:15:11+00:00",
+  "finish": "completed",
+  "hash": "20631646584431dca205ecf36176e4844f1f849bdd71953155e748d8c3e5f8d6",
+  "key": "LF-equal-compute-1",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "panel",
+  "start": "2026-12-28T08:14:55+00:00",
+  "usage": {}
+}

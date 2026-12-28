@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"甲乙均含相同分析，但乙未提及实物量与平减结果反向时的处理，信息量略逊。\"}",
+  "answer_sha": "261f228cbd0f8d2cdbe4c52d8c80bf70f76dec157b70ad8ba5623176fdbba229",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:53+00:00",
+  "finish": "stop",
+  "hash": "d154321bcc5ae41abc2b6b32b1e8ce063dd20bd6938e56efc3911370e1eb082d",
+  "key": "ZM1-test-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:51+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 675,
+    "total_tokens": 715
+  }
+}

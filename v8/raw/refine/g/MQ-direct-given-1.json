@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"乙稿未说明权重调整的依据，甲稿提出质疑，更深入可信。\"}\n```",
+  "answer_sha": "5cbed90b81657c69788a2efc702c049dcd1c38eaefa2a07fa73f4ecadd0514ac",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:30+00:00",
+  "finish": "stop",
+  "hash": "77f7a243ea3921b543552ba319ef7356d6f647632d8d2c404c2b6efc8681bd85",
+  "key": "MQ-direct-given-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:38:28+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 438,
+    "total_tokens": 473
+  }
+}

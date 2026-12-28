@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出平均实缴下降20%导致总实缴下降5.90%，与支数增长方向相反，分析更具体可信。\"}",
+  "answer_sha": "257d9fb2b637e6a475dec29e6e49d49d56dda1748ee91f85dffe265a6ea0dc84",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:16:45+00:00",
+  "finish": "stop",
+  "hash": "c427e2a96679abb7b0d2dcf8223491de079d89172af30256118c4fc1b6015528",
+  "key": "YV1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:16:42+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 752,
+    "total_tokens": 795
+  }
+}

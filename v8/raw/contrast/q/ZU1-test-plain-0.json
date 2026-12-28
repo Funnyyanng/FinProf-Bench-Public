@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":0,\"why\":\"乙稿分析更完整，包含甲稿所有要点且无逻辑矛盾，结论更具专业性和说服力。\"}",
+  "answer_sha": "16ad254f5d4e2db3788a3e11a760b4df5e1e68492d5be5f865d4ed0170472c28",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:07+00:00",
+  "finish": "stop",
+  "hash": "c4f1f2ca0a2c395480388af8315f1eb3fb5c93516d828e43e3d7aa772465ca52",
+  "key": "ZU1-test-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:06+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 638,
+    "total_tokens": 673
+  }
+}

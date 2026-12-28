@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙稿通过反推建仓时的跌幅，更准确地评估备用金承受能力，体现对风险敞口的深入分析。\"}",
+  "answer_sha": "3130b984192de2859d58543c2654350352dcb3def2981343e7a5f14e9016bad6",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:37+00:00",
+  "finish": "stop",
+  "hash": "8c3d92dd4589d7c180ce86974ce4ef12548f8b20dd6029fad49d4f48085347ba",
+  "key": "PD1-bridge-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:58:35+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 756,
+    "total_tokens": 797
+  }
+}

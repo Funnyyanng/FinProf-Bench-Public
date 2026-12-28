@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确考虑实际成本影响，提供具体操作条件，更符合委托对成本敏感度的判断需求。\"}",
+  "answer_sha": "fa749de4175767a5e9b84cd5d94a55e7fde4df84f39e545c0483c29507d7f0f4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:27+00:00",
+  "finish": "stop",
+  "hash": "2ed907988326fe907b8776d02568f0464d74ea4208f0d51bf4474a73a95db757",
+  "key": "ZS1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:25+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 558,
+    "total_tokens": 593
+  }
+}

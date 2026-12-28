@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出应按类别分别查到账，更符合委托要求，分析更严谨。\"}",
+  "answer_sha": "a6c4e7fc0fd29b9c668017b6a445ae07b87d4544ba05fd0b2f69fdd0f1ab8152",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:06+00:00",
+  "finish": "stop",
+  "hash": "666ef64eb0897c2fa5fcec6e3a84497e3e37d2dbabac9e34dc1a8c38c51a9c54",
+  "key": "TV-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:04:05+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 492,
+    "total_tokens": 522
+  }
+}

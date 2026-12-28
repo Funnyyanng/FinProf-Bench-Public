@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":0,\"b\":0,\"c\":0,\"w\":\"新线投产时间未考虑稼动率和良率对全年缺口的影响\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "d8ced48b1d7025b98abcf48e7cba42adaeecad5ce671214b42b4af71899b44ba",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:03:53+00:00",
+  "finish": "stop",
+  "hash": "7bbab37855a7c296d70b913fed688a0a86216e31f787bc5e509801893fb68a72",
+  "key": "PI1-single-l2",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:03:52+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 816,
+    "total_tokens": 886
+  }
+}

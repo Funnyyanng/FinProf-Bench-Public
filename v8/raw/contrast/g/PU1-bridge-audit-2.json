@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出修订风格贡献后残余贡献为负，更深入分析约束条件影响。\"}\n```",
+  "answer_sha": "0cac5383a86a828bb28f6cea6d781d861a8746b82e964b6b3bef5dc10fbe3a44",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:25:28+00:00",
+  "finish": "stop",
+  "hash": "8635fa1c4fb8ac2eb7cac3fe81da105407ef4e1274e7bf346f9ce0577c707127",
+  "key": "PU1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:25:23+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 658,
+    "total_tokens": 693
+  }
+}

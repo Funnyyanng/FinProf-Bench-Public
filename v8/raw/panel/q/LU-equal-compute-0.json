@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":6.0,\"v\":6.0,\"pick\":\"平\",\"line\":1,\"why\":\"甲乙路径均未改变现金占比是否达7%的结论，数值相等且未突破门槛。\"}",
+  "answer_sha": "541c3a2f539c63a7f9548b3b442d4c60af5103554c8258d5002de7e4a903057a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:06:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "426b16fc1a70335db8f3a8b965c1ce9bab90462a91ccde437cf708c0a6fe203a",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:02+00:00",
+  "finish": "stop",
+  "hash": "498d17869e977990bbf2d1d9381d0b5a1b9e72a1f967f6722e1cbd8121e0a1a3",
+  "key": "LU-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:08:00+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 475,
+    "total_tokens": 522
+  }
+}

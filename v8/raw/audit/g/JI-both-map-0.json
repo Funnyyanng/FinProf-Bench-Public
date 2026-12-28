@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"dead\":3,\"u\":\"001\",\"v\":\"100\",\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分解释1和解释2\"}\n```",
+  "answer_sha": "011524d6852b1dcc716ef8ae26ba0f369c76cf44af025160212bac2f09850b46",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:21:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a31dbbb99e724a0024dfaf0d7e924def0080b3970a1daefb9643b147e9c07e53",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:05+00:00",
+  "finish": "stop",
+  "hash": "73758886067f9ceab6112f8bb4bab42330279dd598a5964fe8d21e50378b06a9",
+  "key": "JI-both-map-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:30:04+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 537,
+    "total_tokens": 576
+  }
+}

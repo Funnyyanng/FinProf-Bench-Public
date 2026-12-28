@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分外需回升与提前报关，而甲的检验无法区分两种可能成因。\"}",
+  "answer_sha": "6a8ad4e08bef61e90e406175505d4b79bd8c15e32b2a55e245152223ca24bd62",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:21:29+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3f9c3eca65e4b5a21712c657967312004b1b9e052dfa12fd3e889f8cf006f41c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:22:58+00:00",
+  "finish": "stop",
+  "hash": "8183c35c94fd8914919724f72a12f41946cdeeaa86b18478d4e89afb46c837b8",
+  "key": "JM-left-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:22:57+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 551,
+    "total_tokens": 587
+  }
+}

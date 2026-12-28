@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需补取相同时点折算率，揭示了汇率变动对收益判断的关键影响，甲未涉及此核心核对点。\"}",
+  "answer_sha": "93a5110fa2feb3661e244b6493c7265db953e773f9022dfcaaeef3da2851f7b8",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:58:57+00:00",
+  "finish": "stop",
+  "hash": "b7b739d04a7be60e5f1626c10acb1c4b7a4ef8aa9a238fbfac0fff0d4e0e0cf8",
+  "key": "TS-given-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:58:56+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 511,
+    "total_tokens": 554
+  }
+}

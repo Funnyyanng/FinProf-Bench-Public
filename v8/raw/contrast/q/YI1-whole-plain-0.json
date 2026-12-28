@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":47,\"why\":\"乙稿引入市场系数假设并进行风险调整归因，更深入分析了相对收益的来源，避免了风险敞口混淆问题。\"}",
+  "answer_sha": "344386f789fa694fce6bd06f01c876b3af56be720e3a6564157659083ec24e56",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:08:09+00:00",
+  "finish": "stop",
+  "hash": "ac3c6b2983be519009daddb2a692b733f4038e20c20f2b9eddc75a9731560927",
+  "key": "YI1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:08:07+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 3100,
+    "total_tokens": 3143
+  }
+}

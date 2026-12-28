@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲的检验能区分需求回升（同店笔数增）与补库（库存天数升）\"}\n```",
+  "answer_sha": "5b6aff1834825ee41f2e4a14de7a7f2d71024510c38736a8d461d0b591611b5f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:21+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "97c3fc5b0ce9ecf6ae9af03e028ca6c2dbab812c471e6d6d1009204c4070ea4c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:06+00:00",
+  "finish": "stop",
+  "hash": "f5a4e3f07902a35974f5cab668662e9c3fb39c1d561b8699fbb1d66807b13d0a",
+  "key": "WI-left-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "audit",
+  "start": "2026-12-28T08:14:05+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 515,
+    "total_tokens": 554
+  }
+}

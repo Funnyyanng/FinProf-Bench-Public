@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿内容实质相同，均未提供新增分析或明确的材料依据以支持对降低换手能否解决准入问题的深入判断。\"}",
+  "answer_sha": "b922d5b61d53c4615fd24155cd45eb94643077c57e45ce6a82e457fce57a0fe0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:03:42+00:00",
+  "finish": "stop",
+  "hash": "ad4d359911ee2fd4f80d676383bdc8c9d3998cd2e370583886a6b84200b4c3f0",
+  "key": "PS1-jargon-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:03:40+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 787,
+    "total_tokens": 829
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接给出成本降低后的净超额结果，更直接回答委托问题。\"}\n```",
+  "answer_sha": "46c1de64428689dfc55dcc775cdb1bf64111c1c91413bf686c586c1d9ae25fb0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:45:46+00:00",
+  "finish": "stop",
+  "hash": "2ed907988326fe907b8776d02568f0464d74ea4208f0d51bf4474a73a95db757",
+  "key": "ZS1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:45:45+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 512,
+    "total_tokens": 545
+  }
+}

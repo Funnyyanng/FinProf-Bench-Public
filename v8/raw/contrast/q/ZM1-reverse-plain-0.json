@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲直接指出价格高估掩盖数量下降，乙则转向宏观框架，偏离委托核心分析\"}",
+  "answer_sha": "ae4d3ff1451194af312964121a0a393fbfc82d437e5b8459c8ae004f3599061d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:11:52+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3b9a182796bb2e073b78330cb001eafad4a5418a06a691f9c897a511a1fea956",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:14:24+00:00",
+  "finish": "stop",
+  "hash": "3878208a5d9c98c9335f8069c2ba39833a5220e067c2f45a67ef81c663af8efb",
+  "key": "ZM1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:14:22+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 613,
+    "total_tokens": 645
+  }
+}

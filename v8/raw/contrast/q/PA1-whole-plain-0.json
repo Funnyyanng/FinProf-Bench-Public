@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析逻辑、结论及方法边界高度一致，仅在具体假设情景中表述略有差异，实质相同，难以取舍。\"}",
+  "answer_sha": "8f4920240876fad0aed0282b1a32422d0a517696d0f7767db6256355dba6dc94",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:57:32+00:00",
+  "finish": "stop",
+  "hash": "c98a0a83ec564739d2d99d6c3fa367b43866503654bba8ed6c7d8c22dc92decb",
+  "key": "PA1-whole-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:57:30+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2641,
+    "total_tokens": 2682
+  }
+}

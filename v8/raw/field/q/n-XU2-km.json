@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":23,\n  \"c\":19,\n  \"w\":\"稿件通过计算新发与存量只数占比，明确区分了结构占比与绝对数量，支持结论A的判断。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":3\n  }\n}",
+  "answer_sha": "0cb3752f83a1b42b78a0c00ff3155fc0a1ff8756c891eb43dfbdaf1d129dc8b0",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:11+00:00",
+  "finish": "stop",
+  "hash": "5b03fafd2e27b176f4a3e43f51c2939cc6d809cc39d67a08bb61f9e5cd465738",
+  "key": "n-XU2-km",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:24:07+00:00",
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 1724,
+    "total_tokens": 1831
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\n  \"s\":1,\n  \"a\":5,\n  \"b\":20,\n  \"c\":14,\n  \"w\":\"稿件通过分步计算说明了创始团队持股比例的变化过程，但未明确说明是否考虑优先权等影响实际收益分配的因素。\",\n  \"f\":0,\n  \"r\": {\n    \"机制\":3,\n    \"推理\":3,\n    \"证据\":2,\n    \"洞察\":2,\n    \"批判\":2,\n    \"决策\":2\n  }\n}",
+  "answer_sha": "c6aff2bee7f27be1fe8aa3eb4f382b1e44f551dfaf96eee41c8bcc49791c031c",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "ab38a533ac1e3b4e4ae6a7407fe1fa57d395705e3c4b75f0429a2c3242fd6766",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:25:20+00:00",
+  "finish": "stop",
+  "hash": "23398b727692aad2919667bb04330575b710d8a85cdee581794c3ff347c89000",
+  "key": "n-ZV1-ge",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "field",
+  "start": "2026-12-28T07:25:16+00:00",
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 1796,
+    "total_tokens": 1906
+  }
+}

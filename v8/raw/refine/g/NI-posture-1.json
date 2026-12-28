@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"否\",\"b\":\"否\",\"why\":\"甲认为仓位影响落后幅度，乙认为行业仓位已超限。\"}\n```",
+  "answer_sha": "08d619904167937e733038b636daad02a8ca0c42c13d5cd7540a868020e05271",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:06:23+00:00",
+  "finish": "stop",
+  "hash": "b08a39ad1e3f22667c8c329467dde3c297f164ccd38e3f47e94435afb7e40bf1",
+  "key": "NI-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:06:22+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 267,
+    "total_tokens": 299
+  }
+}

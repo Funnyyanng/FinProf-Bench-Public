@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"平\",\"line\":0,\"why\":\"两稿分析实质相同，均探讨低暴露与选股贡献，未提供新机制或相反解释。\"}\n```",
+  "answer_sha": "90fc5f3273121bb1f00e9a3b03e178510bec3957a7ff3390b29ac7e128a0184f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:20+00:00",
+  "finish": "stop",
+  "hash": "0c855c813fa2eba9ebc6e4837d74523923635548d91b6ab517b33e1c53fc8749",
+  "key": "YI1-compress-audit-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:30:19+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 575,
+    "total_tokens": 615
+  }
+}

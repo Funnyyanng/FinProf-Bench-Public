@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲提出成本上升及订单现值不足时行动方案，乙未提\"}\n```",
+  "answer_sha": "cab2560ce34bbac87aae54fe8b90a6a55c0e56d4b66c3873950aefc6dcd3f5f1",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:05:00+00:00",
+  "finish": "stop",
+  "hash": "d7e2e0b826c20d8157dea0c0fd92f79b7d46d44b9946753143446b4b5d53ad5b",
+  "key": "PA1-reverse-audit-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 592,
+    "total_tokens": 625
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"稿件通过计算季度产能与合格率得出实际产出，支持缺口判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":2,\"证据\":2,\"洞察\":1,\"批判\":0,\"决策\":0}}",
+  "answer_sha": "e9a0ea3e6135499bf70058328b7ae015c1baacc70d611d3a104fb8dc7b84dfd5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:31+00:00",
+  "finish": "stop",
+  "hash": "8becae47efc7c6ae27b1aa6c4648b043dce98ec24c9224edb10f7e65d6e32935",
+  "key": "ZI1-single-l2",
+  "limit": 420,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:05:28+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 845,
+    "total_tokens": 910
+  }
+}

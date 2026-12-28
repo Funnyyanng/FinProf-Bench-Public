@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙指出合同额度需依赖实际提款日，揭示了资金权利与实际到账的差异，分析更深入。\"}",
+  "answer_sha": "9cff477a99cf22bf876e6bcdd4496446b1641c57dec9ff5f44941c2ecf98c0a9",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:54:22+00:00",
+  "finish": "stop",
+  "hash": "cf0f1275d68c9fe95f7cda2ebcadf4cf86a0d6c1f4362e3ac6aaa225d6fba173",
+  "key": "ZF1-mechanism-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:54:20+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 687,
+    "total_tokens": 723
+  }
+}

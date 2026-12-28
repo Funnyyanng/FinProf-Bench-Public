@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":4,\"why\":\"甲提出价格指数变化可反转数量判断，乙未提供此机制\"}\n```",
+  "answer_sha": "ae6e969f8959cf0cc17455ddaca27cb146cf4032b331813674499328354fff98",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:17:20+00:00",
+  "finish": "stop",
+  "hash": "1d943798fd24529ff3eede873f8b2cb7889cb48901e4907a75bd10b10f97ec8c",
+  "key": "ZM1-bridge-audit-2",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:17:19+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 637,
+    "total_tokens": 669
+  }
+}

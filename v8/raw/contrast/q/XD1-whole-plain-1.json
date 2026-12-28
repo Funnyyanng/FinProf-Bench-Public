@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":47,\"why\":\"甲明确指出成交倍数不能直接代表新敞口，乙未对此进行深入分析，削弱了对委托核心问题的判断力。\"}",
+  "answer_sha": "e60325f5e37dafa03d9325e87b359a251c1affd1e5ae457c84c2b937ff5c95cb",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:01:17+00:00",
+  "finish": "stop",
+  "hash": "a639383369dd95fe5447cdae47a0966787f3e47a8e0f2687197b2a19625d1e04",
+  "key": "XD1-whole-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T09:01:14+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 3372,
+    "total_tokens": 3415
+  }
+}

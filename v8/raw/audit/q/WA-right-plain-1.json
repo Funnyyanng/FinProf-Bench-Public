@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的信号能区分回购、处置与协同，而甲的信号无法排除其他解释\"}",
+  "answer_sha": "3df16722c649169d916c6a9f1b4022cbc7ba86002a3c07f75aca1018619efd3e",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:31:36+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "339fd9400d8a044445601d7550d94689078a654a2e9e67d04d6e9a59f42fc0d8",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:32:59+00:00",
+  "finish": "stop",
+  "hash": "b9779b1ac4cc09a1aaaa7d57c7a907012dae54d5d84826b1f2ee4c3f40e972d4",
+  "key": "WA-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T08:32:57+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 545,
+    "total_tokens": 576
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙提出基于时间验证的纳入条件，更符合委托对稳定性与可靠性的要求。\"}",
+  "answer_sha": "c58b5d00d55cc8875917f9f94c48ecea94ccb73659ff6aa122cee40914d648fa",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "5b69ee5183b01b4e654728771b6d09631650783307d743c656e6bc108c3aad4b",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:01:04+00:00",
+  "finish": "stop",
+  "hash": "cbe456eec69268d562ea90f5918893971848e6cd26ff82126f834dda4260e1a7",
+  "key": "PU1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:01:03+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 559,
+    "total_tokens": 590
+  }
+}

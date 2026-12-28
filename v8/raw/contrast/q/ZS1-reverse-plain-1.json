@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确指出成本扣除后收益低于门槛，甲未清晰说明成本影响与达标关系。\"}",
+  "answer_sha": "bb9f9e4a3b00933cd55db9ab62e9abc1d48f78b2eaa72c7b86f920970727ff75",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:32:06+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "278a772204e9bd40f8e8e0ba474ad0da3fa677dd7f01ca1c7d97d3579d4ffd1c",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:38:16+00:00",
+  "finish": "stop",
+  "hash": "7c29d153b2c3f51fbdc090a1969c78e2a00a0d838d95a366413892232601e86d",
+  "key": "ZS1-reverse-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:38:14+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 626,
+    "total_tokens": 658
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确说明成本与换手对收益和回撤的影响，提供具体压力测试结果，更具分析深度与可信度。\"}",
+  "answer_sha": "8f7224f96debbccd2be1aef14423f340d7e0df383da5ba55764d2294bb984986",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:13+00:00",
+  "finish": "stop",
+  "hash": "28b7c546be71e41d4c4a1b4ab956909f51af489ffe08a6f6bbb073eebafdcee1",
+  "key": "PS1-prior_t-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:11+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 578,
+    "total_tokens": 617
+  }
+}

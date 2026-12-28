@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"a\":\"缺\",\"b\":\"是\",\"why\":\"甲：未明确认定条件成立与否。乙：明确认定条件成立。\"}\n```",
+  "answer_sha": "90c5f25cbc8cc5b03a8642ff02f113a70fd2e05f3bf1e122e4383e9381ae02a3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "196eb00cb7650525f6c588737d3d0d3be0234137d5eb6a886919558c7b165adb",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:00+00:00",
+  "finish": "stop",
+  "hash": "7d8d34044021df65a8c2daa6122c2105a52e4f3db52c8b864c8c440c64030844",
+  "key": "TV-posture-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:35:59+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 284,
+    "total_tokens": 317
+  }
+}

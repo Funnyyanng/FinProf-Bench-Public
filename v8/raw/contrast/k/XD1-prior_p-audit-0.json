@@ -1,0 +1,19 @@
+{
+  "answer": "{\"pick\":\"甲\",\"line\":1,\"why\":\"甲以净增仓和日内平仓构成可推翻新增仓位解释的检验，乙仅重复团队已掌握的周转比率。\"}\n",
+  "answer_sha": "4cb2c54ee82d31f8187321e0bf336470a7fea1cd89c898da0b468be096ecf6db",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:51:32+00:00"
+  },
+  "end": "2026-12-28T07:52:17+00:00",
+  "finish": "completed",
+  "hash": "71916d44a61d9990b372d659c47efb8abf98f84e37112c76548576c7ea8e33bb",
+  "key": "XD1-prior_p-audit-0",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "contrast",
+  "start": "2026-12-28T07:52:10+00:00",
+  "usage": {}
+}

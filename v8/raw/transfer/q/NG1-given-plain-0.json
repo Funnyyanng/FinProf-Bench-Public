@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出仅凭审定不等于可注销，更准确反映履约期可用性的不确定性。\"}",
+  "answer_sha": "80c457b7ec2f23b70006340c98a6d635648dd05cc92423f4fabd3af126be87ea",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:25:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "55f0a8d8692012428440b30023f279eff9e595096b1e41e08c3955e14c26f853",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:30:43+00:00",
+  "finish": "stop",
+  "hash": "da03a107a1034bff015eb70e7a3c00da0be0d121318fa8051690f469a9ca1631",
+  "key": "NG1-given-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:30:41+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 439,
+    "total_tokens": 471
+  }
+}

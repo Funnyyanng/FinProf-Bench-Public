@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"answer\":\"疑\",\"why\":\"行业权重未归档，无法计算模拟账户与行业指数的差距。\"}\n```",
+  "answer_sha": "dd2a00253d55bc8b891a74b04a64982503bbc232a1d5e49418af5a8247d802df",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T09:00:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "3e03f20a196efd84d80f0eefff5b56be7f6fa3aaae88940be7d75ea49bd09d75",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:05:55+00:00",
+  "finish": "stop",
+  "hash": "8c20ea41883c9a75c1372c26c64701ba94afae27491f47f732044a47dc034312",
+  "key": "NI-facts-open",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T09:05:54+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 307,
+    "total_tokens": 336
+  }
+}

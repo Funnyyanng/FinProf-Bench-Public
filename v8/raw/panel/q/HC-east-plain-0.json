@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分释放款用途，更符合现金实际可用性判断，直接关系结论成立与否。\"}",
+  "answer_sha": "aee970d873fee80f6031d54ae64f449f1b093d77461b23ceee46c7a0f8817c10",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:26:47+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "89372077b80199512fb150bca53ca6532b0d310284b5b9ab0304578b0c0cfd9d",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:36:31+00:00",
+  "finish": "stop",
+  "hash": "faa7b0ffca1926e08a0a942ebe110e7c68e0c1e2df2095eeb79100618aa1dbfc",
+  "key": "HC-east-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:36:29+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 480,
+    "total_tokens": 513
+  }
+}

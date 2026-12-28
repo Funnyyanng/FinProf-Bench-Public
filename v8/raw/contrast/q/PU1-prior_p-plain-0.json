@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出风格贡献调整后残余为负，直接否定纳入条件，分析更严谨且紧扣委托要求。\"}",
+  "answer_sha": "9cf4423ab3143cc8ca995c5ef323b77d43106c584088f51bc44b30ee78b0b09a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:06:15+00:00",
+  "finish": "stop",
+  "hash": "a4f4d2a07d7e000f8e2c29b328555652eed2692136eedf79b29c4d5ed7ef041b",
+  "key": "PU1-prior_p-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:06:13+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 559,
+    "total_tokens": 596
+  }
+}

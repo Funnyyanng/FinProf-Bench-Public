@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出成本升至50基点后净超额仍为0.5%，而甲为1.5%，更符合材料中关于成本变化对净超额影响的描述。\"}",
+  "answer_sha": "7c8c4a88c179000c788698e2d162fb468fee51b1c954e88379d38d85d3c5cc42",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:09:17+00:00",
+  "finish": "stop",
+  "hash": "42437e3df09edbbcf50017a3bc8a30840270a8ca64bb5cf7215325889504852e",
+  "key": "PS1-error-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:09:14+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 731,
+    "total_tokens": 782
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":0,\"why\":\"甲更全面，乙仅聚焦换手影响，忽略回撤等关键约束。\"}\n```",
+  "answer_sha": "da161dd89c32210536bba5e1329388815a3ab26c8a652c461ea4fc3132d1969e",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:35+00:00",
+  "finish": "stop",
+  "hash": "8fe34845b1f8f7f87eb958f0ef68e1f225427b15e03196e26c2bcdfbb5b0d33a",
+  "key": "PS1-reverse-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:26:34+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 582,
+    "total_tokens": 617
+  }
+}

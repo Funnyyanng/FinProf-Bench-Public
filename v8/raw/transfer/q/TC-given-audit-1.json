@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出需分季核对，避免表面提升，更符合专业核对点要求。\"}",
+  "answer_sha": "44550727abc773271d6238c650f1dc777812ba1c666843a423bda026e6e4508b",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T07:55:26+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "942f0a0a8925508daed35ba43f48d6b8d28bc680c04fae27c59e9730ad6158f2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:56:01+00:00",
+  "finish": "stop",
+  "hash": "bfa11dc8076bfce2894b508216eee49962418a1c05a9c035bd02246c322c6abb",
+  "key": "TC-given-audit-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T07:55:59+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 516,
+    "total_tokens": 548
+  }
+}

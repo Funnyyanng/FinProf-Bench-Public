@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":5,\"b\":8,\"c\":25,\"w\":\"复算及B分类正确，并以权重结构等替代解释、零轴阈值和分级核查扩展结论；但成分股、收益口径与资金流数据尚未实际核验。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "fb23940998b5e0bcd8e194661d51a7a4f229672a26b4311689525443cb00e4fd",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:42:28+00:00",
+  "finish": "completed",
+  "hash": "70e25d327c3312fd7bfa9b29832692db8e66fe4b3bcfc847f61b4f2c36da6b97",
+  "key": "n-YI1-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:41:19+00:00",
+  "usage": {}
+}

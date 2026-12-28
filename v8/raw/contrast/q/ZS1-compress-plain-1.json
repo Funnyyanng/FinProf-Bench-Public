@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":5,\"why\":\"乙明确指出高波动日影响实际净胜，甲未提及，更贴合委托对成本敏感度的判断需求。\"}",
+  "answer_sha": "dee3107e1cd5ceb69c77633b1031f81db674e7d9ecb65e3645c24f58e0526105",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:42:07+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4259adb404c9aadd1fceb818044aa2bf3557150df0ea4393522f268765be3aab",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:43:48+00:00",
+  "finish": "stop",
+  "hash": "b09fbbbce49d20dfff1533a64a5b815aa0fd43cb0faf6eeac462bab73f331132",
+  "key": "ZS1-compress-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:43:46+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 657,
+    "total_tokens": 696
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"pick\":\"甲\",\"line\":5,\"why\":\"甲提出用实际份额变动验证资金流入\"}",
+  "answer_sha": "5eb81ad58b38e2547853e9a10704270ac6a6c7bc9b7992769d54520a19f90c53",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:54:49+00:00",
+  "finish": "stop",
+  "hash": "fc9caf29f7c0755d1ef7efc1fe2805144a9c5edec82c8867fec2d22052e5e777",
+  "key": "ZU1-compress-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:54:47+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 579,
+    "total_tokens": 601
+  }
+}

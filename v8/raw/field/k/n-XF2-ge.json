@@ -1,0 +1,19 @@
+{
+  "answer": "{\"s\":1,\"a\":9,\"b\":5,\"c\":29,\"w\":\"复算、口径隔离与A/B切换条件均可重建，并提出区分三类解释的明细检验；但缺少绝对额和发行明细，结构与承接判断仍不可证实。\",\"f\":0,\"r\":{\"机制\":4,\"推理\":4,\"证据\":3,\"洞察\":4,\"批判\":4,\"决策\":3}}\n",
+  "answer_sha": "5310b0ece4a3f8f56615dbeae21fef562f1ea6ba8f21ccbf63ed4c79acca320e",
+  "check": {
+    "client": "kimi, version 1.47.0",
+    "model": "kimi-code/k3.1-pro",
+    "observed": "2026-12-28T07:21:40+00:00"
+  },
+  "end": "2026-12-28T07:32:02+00:00",
+  "finish": "completed",
+  "hash": "35d66e7b895ac9afd71ef6ac9a353e24d350e3037055aa5dc632cf0ff6306c50",
+  "key": "n-XF2-ge",
+  "limit": null,
+  "model": "kimi-code/k3.1-pro",
+  "reported": "",
+  "stage": "field",
+  "start": "2026-12-28T07:30:38+00:00",
+  "usage": {}
+}

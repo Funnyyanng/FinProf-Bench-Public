@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙的检验能区分剩余解释，而甲的检验无法排除折算影响\"}",
+  "answer_sha": "39944a076b2bf41d1b7988b214edd07fb2f6039f333c4a8e2a43649f365bc78f",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T09:07:20+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "a4072813c87716c8db0fccebebcfad89c3fafbeaa092dcee3ce230f29fe0cddc",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T09:15:59+00:00",
+  "finish": "stop",
+  "hash": "0751b5e0f6baf3f93e7335c7c4a9fec3fa39417006121797c60bcaba2b97f5e8",
+  "key": "JM-right-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "audit",
+  "start": "2026-12-28T09:15:58+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 551,
+    "total_tokens": 580
+  }
+}

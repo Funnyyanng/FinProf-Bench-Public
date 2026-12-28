@@ -1,0 +1,28 @@
+{
+  "answer": "{\"a\":\"否\",\"b\":\"疑\",\"why\":\"甲认为需考虑权重影响，但未明确全年权重结构；乙认为4.5%足够，但未提供完整计算依据。\"}",
+  "answer_sha": "534e1fb4c620909f5e6930bb14bfe5d3c658e6627b958b3598427a686f8b9bb4",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:35:03+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "4555ec7fcc3fd91f2dab74ff4fc40fb7487c448f44266bc4355e0cf17b880fa7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:41:56+00:00",
+  "finish": "stop",
+  "hash": "37ab33a9ba8d8c445b1237584d3e24a4b00358a010b9ccabd06df600a19784bc",
+  "key": "TM-posture-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "refine",
+  "start": "2026-12-28T08:41:54+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 308,
+    "total_tokens": 349
+  }
+}

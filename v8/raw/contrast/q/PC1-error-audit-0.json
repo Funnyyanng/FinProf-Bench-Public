@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":4,\"why\":\"乙指出上年动销108万件，与甲的102万件存在差异，影响终端方向判断，更具分析深度。\"}",
+  "answer_sha": "a655b469981f5a15bd45ddcc94222f1e9af7674ffa03aa63b1716ccbbc88a98d",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "62c3708baedb887a6da3fba1e56c4d60d53c9415b9de4ff181ef6f00c35321c1",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:04:03+00:00",
+  "finish": "stop",
+  "hash": "78948335a9c9fbf5e08eedddda1aeb1f191ae6bd105f5fc10c3d5f6c1092e7f0",
+  "key": "PC1-error-audit-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:04:01+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 777,
+    "total_tokens": 820
+  }
+}

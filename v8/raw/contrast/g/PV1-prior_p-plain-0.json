@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲更直接回应了推迟一个月融资对现金需求的影响\"}\n```",
+  "answer_sha": "a0e170d5593d052de03e2f6dfc513b33d63caa77236e234360733f7f11e2eb9b",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:01:42+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "c3d5b80a8862073237d6f0303e44dcc8ecfd6d694c97e7c064ba3a7b8f54fb0e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:02:56+00:00",
+  "finish": "stop",
+  "hash": "853a88f4da1c20a211bc0027cdde3bfa13e07cad2facf120e9ec7dcd2e62e442",
+  "key": "PV1-prior_p-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:02:55+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 517,
+    "total_tokens": 546
+  }
+}

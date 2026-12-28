@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙明确区分了暴露系数与残差，提供了归因分析的关键假设与计算依据。\"}",
+  "answer_sha": "8231cb5b1358a91b96351ae9f45f8cd8941c60f15256854e811a60189b605d30",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:57:43+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "53a3b5045e3b0c2e18446f00360a226c7fb42abb1ac5188a78cf4078c5333b21",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:59:34+00:00",
+  "finish": "stop",
+  "hash": "06617bef15addb3e89f0235cde733a2ede1276059ea64121c2a0dd14567f3c7a",
+  "key": "YI1-reverse-plain-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:59:32+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 580,
+    "total_tokens": 612
+  }
+}

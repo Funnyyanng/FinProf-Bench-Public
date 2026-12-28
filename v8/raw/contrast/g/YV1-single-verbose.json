@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":0,\"c\":0,\"w\":\"通过计算发现，根据图示数据计算的环比增长率与正文描述存在差异，可能影响对募资额增长的判断\",\"f\":0,\"r\":{\"机制\":0,\"推理\":1,\"证据\":1,\"洞察\":0,\"批判\":0,\"决策\":0}}\n```",
+  "answer_sha": "2625d11d24735bb9e5e3b59feb100e08c3610b395344c4d489d3ec1023ccbc49",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:11:56+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "611643ab9aadefd6ba13a489598c4c82a0cb43711c7b052f987a0f4d39ac7e42",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:15:18+00:00",
+  "finish": "stop",
+  "hash": "3e0f4e75bbee1c92eb67cfe65f6727178d38780835133145b61e4b2f651163b1",
+  "key": "YV1-single-verbose",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:15:16+00:00",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 849,
+    "total_tokens": 929
+  }
+}

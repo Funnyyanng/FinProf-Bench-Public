@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":14,\"c\":42,\"w\":\"计算依据S1和S2，但未考虑合同负债或递延收入，可能低估未来订阅收入\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "a5482feb3bed58c0919a5f01cb3bdd0875ee6f50c2e5590f966ce91c19c691b9",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:21:51+00:00",
+  "finish": "stop",
+  "hash": "cbfe7b07d1b744c3f0dffa4fbf523467aada713cdbc7351e6ec20eac3211e3c3",
+  "key": "n-ZC1-ds",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:21:49+00:00",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 2109,
+    "total_tokens": 2187
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":1,\"why\":\"乙明确指出支数增长与实缴下降的反向关系，符合专业核对点要求。\"}",
+  "answer_sha": "a7b4d62f92f56da30442b8dcb82c42d8d989c676b4eb79e117ae140aeba725d5",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:22:02+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2585c73b04cf26db1a757fc307338586bd6d6bc079a48426e38146621729de11",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:23:05+00:00",
+  "finish": "stop",
+  "hash": "70038887fb1598ce55580c8992d5d43c95cd5f30f0926117324c4992c19ef298",
+  "key": "YV1-prior_p-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "contrast",
+  "start": "2026-12-28T08:23:03+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 583,
+    "total_tokens": 617
+  }
+}

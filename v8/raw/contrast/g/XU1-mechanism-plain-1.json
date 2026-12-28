@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":3,\"why\":\"甲更明确指出宽基ETF被重复计算的问题，分析更全面。\"}\n```",
+  "answer_sha": "8283112c6cd670ea831bf976ca1e33b584434547ba6b55c774bd1871f1bdada0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:51:33+00:00",
+  "finish": "stop",
+  "hash": "aa49730114ed7b501a232d4a1dff660e9a74d1edd879d5606cc70caf081f7a86",
+  "key": "XU1-mechanism-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T07:51:32+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 604,
+    "total_tokens": 637
+  }
+}

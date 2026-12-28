@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":8,\"b\":17,\"c\":27,\"w\":\"倒推法依赖于假设条件，实际期末净资产低于内生净资产增量，支持净赎回结论\",\"f\":0,\"r\":{\"机制\":3,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":3}}\n```",
+  "answer_sha": "040204ab45fb6a7a43ca084847377547051935a6c152f0b76eff4e34672b8b98",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:24:53+00:00",
+  "finish": "stop",
+  "hash": "6a691a7549b7e621d076f9d9211b2b8cc51dbf8aca18d0cd62240c32e3f42985",
+  "key": "n-ZU1-ge",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:24:50+00:00",
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1870,
+    "total_tokens": 1945
+  }
+}

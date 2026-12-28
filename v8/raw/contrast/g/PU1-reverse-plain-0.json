@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":2,\"why\":\"甲更直接分析误差对选人判断的影响，乙侧重未来跟踪框架。\"}\n```",
+  "answer_sha": "011a456d4bab5e352cbbb03dd8c12150ade031dd472a6bf844a54ceace071dd0",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:42:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "fd9750a8f056926e6a546aec6f324d6282ef4b7b9203f606f909555d3676bc32",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:44:59+00:00",
+  "finish": "stop",
+  "hash": "f3acf5e28072cc4868e1ca58e197d6d716a9e46a42d8ba45bbf06195fc5e10ea",
+  "key": "PU1-reverse-plain-0",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:44:58+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 572,
+    "total_tokens": 606
+  }
+}

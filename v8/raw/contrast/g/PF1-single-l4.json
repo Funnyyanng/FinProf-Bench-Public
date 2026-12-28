@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":2,\"b\":3,\"c\":4,\"w\":\"可用资金55亿元减去各项支出后期末仍缺18亿元，说明即使续贷到位也难以覆盖60天还本需求，支持了期末兑付困难的判断\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":1,\"决策\":2}}\n```",
+  "answer_sha": "7b8303ce0bb4e23f8927fe9196b9c0b8a88cbc40eb3bdf6ea4224b6288756358",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:51:32+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "e13afd83a3cfa2562a147fb4278500a256f997546fd9f703de831d01f91d9631",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:00:52+00:00",
+  "finish": "stop",
+  "hash": "f75388e91955cb021973df4df3b29aa47593738c18e01060a709659efa17ba73",
+  "key": "PF1-single-l4",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:00:50+00:00",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 880,
+    "total_tokens": 971
+  }
+}

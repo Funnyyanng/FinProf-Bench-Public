@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"乙\",\"line\":1,\"why\":\"乙稿压力检验更贴合委托要求，直接评估报价合理性。\"}\n```",
+  "answer_sha": "5d2908b3bc980b650f5100efecbb6dcda6f62b9bc307caddbcc242dbf243cdd3",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:22:10+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "83b6219614419c5927d0070c36a68e477d3419b579f7e184d5e018d6be6b83e2",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:28:22+00:00",
+  "finish": "stop",
+  "hash": "d4f2bfe0e608b7a85547bdc0e839a65adbc80277a20bda5d32a8116ba6b97f14",
+  "key": "PA1-prior_p-plain-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "contrast",
+  "start": "2026-12-28T08:28:21+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 532,
+    "total_tokens": 563
+  }
+}

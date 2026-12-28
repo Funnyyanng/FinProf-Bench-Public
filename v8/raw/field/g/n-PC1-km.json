@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"s\":1,\"a\":5,\"b\":19,\"c\":31,\"w\":\"结论基于年末无书面验收单，但未考虑次年验收及替代解释\",\"f\":0,\"r\":{\"机制\":2,\"推理\":3,\"证据\":2,\"洞察\":2,\"批判\":3,\"决策\":2}}\n```",
+  "answer_sha": "3b0cf30ae8cfc3f5279e6188939353baafe4fddadac5ff184ab76b98be25445f",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T07:21:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "2ab8a9f21d9285b0a02a3487327edb14b2aea965f039df760dfed8bf2d9ada31",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T07:22:43+00:00",
+  "finish": "stop",
+  "hash": "c1d2f084a7676c3447490ba9c81b10a9f6d5a872d434266cd7705daa09869457",
+  "key": "n-PC1-km",
+  "limit": 420,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "field",
+  "start": "2026-12-28T07:22:41+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1633,
+    "total_tokens": 1704
+  }
+}

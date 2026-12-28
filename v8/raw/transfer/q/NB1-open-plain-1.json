@@ -1,0 +1,28 @@
+{
+  "answer": "{\"pick\":\"乙\",\"line\":2,\"why\":\"乙指出利率调整时机对收入影响，更符合专业核对点，分析更严谨。\"}",
+  "answer_sha": "8009890ea6cc19796cfeb199f31047477608474c0cd2c25af86b4757f75aa5ba",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:15:39+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "7b977c820e99893473f61b529b15573e77e352eab37ea8036edcbf593790e8d7",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:19:51+00:00",
+  "finish": "stop",
+  "hash": "854478234d65907b0a10ac0eec11653a0e1243ef035a261798fb858b52f034b3",
+  "key": "NB1-open-plain-1",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "transfer",
+  "start": "2026-12-28T08:19:49+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 439,
+    "total_tokens": 471
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer": "\n{\"u\":5.4,\"v\":5.2,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径能使事件成立，乙路径不能\"}",
+  "answer_sha": "912809fc01ffdce33d7f592f672106fa37f4b6b362acd86c4ba7c0c14d7bb162",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:26:44+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "985f11cd960c79f068f441ef7e1d762e22776f5f6ae5e19249f054f48580b672",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:34:08+00:00",
+  "finish": "stop",
+  "hash": "3acb1abb67ecb73e91671f2ef5565d0e6695a1b6e8ad18fdd662d379225df7f9",
+  "key": "HM-west-compute-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "panel",
+  "start": "2026-12-28T08:34:07+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 452,
+    "total_tokens": 486
+  }
+}

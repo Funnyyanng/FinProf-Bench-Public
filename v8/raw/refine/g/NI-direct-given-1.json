@@ -1,0 +1,28 @@
+{
+  "answer": "\n```json\n{\"pick\":\"甲\",\"line\":1,\"why\":\"甲提出实际权重可能低于目标，使落后幅度变小，乙未考虑此可能性\"}\n```",
+  "answer_sha": "2e8083caa729476b197e51652fc591557dd3a31e7f80b7846a803d3bdfe2af17",
+  "check": {
+    "model": "THUDM/GLM-4-9B-0414",
+    "observed": "2026-12-28T08:45:04+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "6174698d851836706aff129fe44fc965fc403905ca6a2a2924fe9d4b6bc6699e",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:58:52+00:00",
+  "finish": "stop",
+  "hash": "35b0086a2b82bf18386f13ff9098111715cb4bbb341405e747964b063b1282e8",
+  "key": "NI-direct-given-1",
+  "limit": 240,
+  "model": "THUDM/GLM-4-9B-0414",
+  "reported": "THUDM/GLM-4-9B-0414",
+  "stage": "refine",
+  "start": "2026-12-28T08:58:50+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 435,
+    "total_tokens": 470
+  }
+}

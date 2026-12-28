@@ -1,0 +1,28 @@
+{
+  "answer": "{\"u\":30,\"v\":15,\"pick\":\"甲\",\"line\":1,\"why\":\"甲路径使现金余额达0，乙路径仍为负，故选甲。\"}",
+  "answer_sha": "656b075db491c8c964e48ebd467cf32c8245b54024d2ebdd759f26e4c93bfa6a",
+  "check": {
+    "model": "Qwen/Qwen3-8B",
+    "observed": "2026-12-28T08:16:40+00:00",
+    "rates": {
+      "completion": "0",
+      "prompt": "0"
+    },
+    "source_sha": "d910e76e3559a6c459d0d2c4fe43df33caa67cbc47a91a8b23fbe0a75e6b8857",
+    "url": "https://www.siliconflow.cn/pricing"
+  },
+  "end": "2026-12-28T08:26:22+00:00",
+  "finish": "stop",
+  "hash": "37654f702b5f473f4176f902bbd38ab3bb7550e0b28820ee5560feb7bcc59230",
+  "key": "HV-equal-compute-0",
+  "limit": 240,
+  "model": "Qwen/Qwen3-8B",
+  "reported": "Qwen/Qwen3-8B",
+  "stage": "panel",
+  "start": "2026-12-28T08:26:21+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 453,
+    "total_tokens": 493
+  }
+}
