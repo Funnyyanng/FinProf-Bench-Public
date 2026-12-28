@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|营业利润未达标，建议重审预算更直接，B查退货非关键。\n\n2|A|有效观测达标，建议复查去重键与边界更贴合准入验证。\n\n3|A|持股比例未达标，核对协议与名册更基础，B重谈为后续。\n\n4|B|期末规模未达标，核查赎回跨期入账可发现数据错误。\n\n5|B|占比超限，查分类与重复记账能纠正计算基础。",
+  "end": "2026-12-27T15:15:46+00:00",
+  "finish": "stop",
+  "key": "ds/h250",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "2c3d9bf4bbec4f90",
+  "sha": "85a6098ab857edfdf28f17b340fc6615eeb6cf7c6a0deda622c68ea96ee2b146",
+  "start": "2026-12-27T15:15:42+00:00",
+  "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 726
+  }
+}

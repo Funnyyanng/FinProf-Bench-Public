@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算数据、逻辑推演及结构完全一致，仅“当且仅当”与“不低于”表述微调，实质等价。",
+  "end": "2026-12-27T15:19:08+00:00",
+  "finish": "stop",
+  "key": "q35/f181",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "8a14d0bc8c3144ba",
+  "sha": "e0e68a13fa5b4c9be66f33c792a9af1fc32b51c444d6746165305d42dae2365a",
+  "start": "2026-12-27T15:19:07+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2260
+  }
+}

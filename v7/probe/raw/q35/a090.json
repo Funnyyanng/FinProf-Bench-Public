@@ -1,0 +1,15 @@
+{
+  "answer": "A；A 明确列出敏感性触发条件为协同高于 33 亿元，B 误算为 34 亿元，存在计算逻辑瑕疵。",
+  "end": "2026-12-27T15:19:21+00:00",
+  "finish": "stop",
+  "key": "q35/a090",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a23a4f9e0a774116",
+  "sha": "feb007ecf14d152ce9377a84a265f48f4df31e127a7efbe46a04ffe2df536c4d",
+  "start": "2026-12-27T15:19:19+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2693
+  }
+}

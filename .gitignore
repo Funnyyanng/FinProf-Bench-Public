@@ -1,0 +1,33 @@
+# Local credentials, workspaces and generated files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.token
+.config/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.zip
+dist/
+finprof-v7-output/
+
+# Keep local drafts and individual review responses private
+review-*/
+review.json
+form[0-9]*/
+回收*.csv
+A/
+B/
+private/
+local/
+*.pptx
+*.keynote

@@ -1,0 +1,15 @@
+{
+  "answer": "B|数量指数=108/112×100≈96.4<100，名义升而实际降；敏感性中“低于108”正确，“至多108”含等于108时数量=100非高于，故B更准确。",
+  "end": "2026-12-27T15:16:24+00:00",
+  "finish": "stop",
+  "key": "ds/x020",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "32f01cff8cad4a75",
+  "sha": "dfac60223edc77ec8cd2c179b61bd8a862aabc50c2a51f66f1ce17730715646a",
+  "start": "2026-12-27T15:16:22+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 290
+  }
+}

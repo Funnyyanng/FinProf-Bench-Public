@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲在假设情景中明确“低于1250支”的临界条件，比乙的“至多1250支”表述更严谨，逻辑边界更清晰。",
+  "end": "2026-12-27T15:19:11+00:00",
+  "finish": "stop",
+  "key": "q35/d190",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2a0a0ca554ce47f5",
+  "sha": "8b5cf1ff139d4be6a65b6b80dd8a9c6a3de617b6c9b40bfa8ae5d32f4a9278b9",
+  "start": "2026-12-27T15:19:10+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2890
+  }
+}

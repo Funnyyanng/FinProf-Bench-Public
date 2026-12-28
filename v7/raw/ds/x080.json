@@ -1,0 +1,15 @@
+{
+  "answer": "A|六样本外均值0.005未达0.01门槛，七个月需追加0.04才达标，敏感性正确。",
+  "end": "2026-12-27T15:14:17+00:00",
+  "finish": "stop",
+  "key": "ds/x080",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "54a61e633a484921",
+  "sha": "21afd5c14f0852db0f116410e084845ae1ee26a74cfd787cce3f1e238aa5ed0e",
+  "start": "2026-12-27T15:14:15+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 326
+  }
+}

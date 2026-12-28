@@ -1,0 +1,12 @@
+{
+  "answer": "A|深成指基准使超额由6.21降至4.03个百分点；超6个百分点阈值应为2.58%，B有误。",
+  "end": "2026-12-27T15:23:09+00:00",
+  "finish": "completed",
+  "key": "km/x171",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "d8e7ea482bff47cf",
+  "sha": "84498670ba2ccd3240f231bd6da63e5aadb6bcaaf779df018d9bd2952563f1fa",
+  "start": "2026-12-27T15:22:59+00:00",
+  "usage": {}
+}

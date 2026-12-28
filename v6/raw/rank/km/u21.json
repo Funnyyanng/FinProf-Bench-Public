@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:11:38+00:00",
+  "end": "2026-12-27T13:12:17+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/rank/u21",
+  "prompt_sha": "4159919fae1a94891a29a5429b571dda20663557f0009cbb273f095b073f199a",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|CBEAD|C给出延展门槛 B设计分组检验 E仅纠偏\n2|DECAB|D量化稼动门槛 E定位约束 C仅算缺口\n3|EBDCA|E量化92手 B核查基差持仓 D仅算账\n4|ADBCE|A给出480万判据 D分解续约 B仅作解释\n5|BADCE|B给出解限方案 A追查成因 D仅算缺口"
+}

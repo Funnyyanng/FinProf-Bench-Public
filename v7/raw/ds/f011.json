@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿结论与复算一致，但第二稿敏感性阈值误写7.3万吨，第一稿7.2万吨准确，故第一稿更优。",
+  "end": "2026-12-27T15:17:24+00:00",
+  "finish": "stop",
+  "key": "ds/f011",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "6162b2a2aad54ddc",
+  "sha": "ed51d207d89f950ea71b92d7b582e4eb244d53cc5d9dddcc7c301638bbb536cb",
+  "start": "2026-12-27T15:17:19+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2005
+  }
+}

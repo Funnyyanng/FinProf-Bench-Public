@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算与结论一致，仅敏感性阈值2.58%与2.68%存在微小差异，实质等价。",
+  "end": "2026-12-27T15:17:37+00:00",
+  "finish": "stop",
+  "key": "ds/f171",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "f4602b27a0324ec6",
+  "sha": "63988322d2525d4d86a30632fae700d091d887cb98777cb342c9dc4a3c1dd794",
+  "start": "2026-12-27T15:17:35+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 1744
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "B|主体内容等价，但B正确表述盈亏平衡库存“至多875吨”，A误用严格小于，排除恰好覆盖情形。",
+  "end": "2026-12-27T15:17:23+00:00",
+  "finish": "completed",
+  "key": "km/f070",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "e43e826c08014488",
+  "sha": "585ec3d33a79e27a865f457b821ad23d3a35f3202b5fb6867d8cfd5750ac864d",
+  "start": "2026-12-27T15:17:14+00:00",
+  "usage": {}
+}

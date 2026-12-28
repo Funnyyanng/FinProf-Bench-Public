@@ -1,0 +1,12 @@
+{
+  "answer": "A|其余内容等价，但增速差超过2个百分点要求收入增速低于1.1%；A正确，B误写为1.0%。",
+  "end": "2026-12-27T15:13:23+00:00",
+  "finish": "completed",
+  "key": "km/f151",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "2d17d45b4e234ee0",
+  "sha": "0baa8965fcf59c913165e0200f4bda45ee5b9c1042d5909e43fc21c1f81366b1",
+  "start": "2026-12-27T15:13:14+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|B 的敏感性计算逻辑正确（0.37% 降幅对应 2.50% 上季占比），A 存在计算错误（误算为 0.27%）。",
+  "end": "2026-12-27T15:13:11+00:00",
+  "finish": "stop",
+  "key": "q35/f140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "6287db3813cc45b9",
+  "sha": "225d1dd79aef195d7ab013396bdee44500fd2ace417c17a01360b0293e869305",
+  "start": "2026-12-27T15:13:10+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2010
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "B|期货盈利28万元，覆盖条件为库存≤875吨；A错误排除了恰好875吨的临界情形。",
+  "end": "2026-12-27T15:20:29+00:00",
+  "finish": "completed",
+  "key": "km/x070",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "ea12aebfbbb44edc",
+  "sha": "4b12746eaafc3d707fa1bc5b077c5bc95be12d8db8c20c802718f5ce5092b30c",
+  "start": "2026-12-27T15:20:22+00:00",
+  "usage": {}
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "B|净超额0.30%，未达门槛；0.60%目标允许换手倍数等于2，A漏掉边界。",
+  "end": "2026-12-27T15:23:13+00:00",
+  "finish": "completed",
+  "key": "km/x041",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "63e2d5c429c144c5",
+  "sha": "9ca5aa67c119ce86d5db2b73bfd697c57dcdd1b4e3c731682e37b7b63232f42e",
+  "start": "2026-12-27T15:23:04+00:00",
+  "usage": {}
+}

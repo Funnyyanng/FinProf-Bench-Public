@@ -1,0 +1,12 @@
+{
+  "answer": "A|A的敏感性条件“高于2.97%”正确；B的“至少”误含两者增速相等的情形。",
+  "end": "2026-12-27T15:15:35+00:00",
+  "finish": "completed",
+  "key": "km/f110",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "b60db51235514681",
+  "sha": "d3646c71d6174a01e60edb0bcc58c535210b467625d9f1f03a4684c6d4ad9576",
+  "start": "2026-12-27T15:15:30+00:00",
+  "usage": {}
+}

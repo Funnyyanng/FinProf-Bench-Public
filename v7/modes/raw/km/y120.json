@@ -1,0 +1,13 @@
+{
+  "answer": "A|B敏感性计算错误：2.35－0.30＝2.05亿元，并非2.15亿元。",
+  "bound": null,
+  "end": "2026-12-27T15:29:26+00:00",
+  "finish": "completed",
+  "key": "km/y120",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "cab6fd7a721a43ba",
+  "sha": "deacff2af9ee1404c733aaf897cdb46e540a63dae11c4de519219679cde95714",
+  "start": "2026-12-27T15:29:19+00:00",
+  "thinking": true,
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|直接给出处置操作建议，B仅建议等待，A更贴合委托。  \n2|B|核重叠金额是处置前提，A建议移出池为后续操作。  \n3|A|追查保证金抵扣更直接支撑开仓决策，B为下单后措施。  \n4|A|核算最高报价并撤回报价，直接服务报价决策。  \n5|A|暂缓扩招至复核完毕，直接指导业务处置。",
+  "end": "2026-12-27T15:14:47+00:00",
+  "finish": "stop",
+  "key": "ds/h271",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "8b4b69bbfc8946a1",
+  "sha": "80397c1c2f76a358bacc1440c8aad859256b7fe3c31ff31aa6b8c790347e081a",
+  "start": "2026-12-27T15:14:42+00:00",
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 722
+  }
+}

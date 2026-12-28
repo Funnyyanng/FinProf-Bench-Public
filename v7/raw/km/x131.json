@@ -1,0 +1,12 @@
+{
+  "answer": "B|绝对收益为负、超额1.03个百分点；超过1%要求跌幅严格高于3.74%。",
+  "end": "2026-12-27T15:24:45+00:00",
+  "finish": "completed",
+  "key": "km/x131",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "d26b2b8a16b54be6",
+  "sha": "90b47971c9221770adb8d8c73a6dd4edd043b2a6272dccc83c4109e2cd3e40b6",
+  "start": "2026-12-27T15:24:37+00:00",
+  "usage": {}
+}

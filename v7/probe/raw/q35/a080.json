@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 明确计算均值 0.50% 未达 1% 门槛，B 在敏感性分析中追加系数阈值计算错误（应为 0.04 而非 0.03）。",
+  "end": "2026-12-27T15:18:44+00:00",
+  "finish": "stop",
+  "key": "q35/a080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "86b1cbf428b0464b",
+  "sha": "ae86cd15c57ffc79d0941d0cddf906f403deb48b15a54a48034d99e985fc2027",
+  "start": "2026-12-27T15:18:43+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 2219
+  }
+}

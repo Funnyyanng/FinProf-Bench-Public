@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心判断、复算链与结论一致，仅敏感性阈值表述不同，实质等价。",
+  "end": "2026-12-27T15:17:18+00:00",
+  "finish": "stop",
+  "key": "ds/f121",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "9815769ea15446bd",
+  "sha": "b8bc78f0a778ad68e65c92732ae837948569c0037bc6283e61842f736c55ac53",
+  "start": "2026-12-27T15:17:15+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 2077
+  }
+}

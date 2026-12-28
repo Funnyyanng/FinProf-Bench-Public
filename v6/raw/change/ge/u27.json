@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:10:22+00:00",
+  "end": "2026-12-27T13:10:45+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/change/u27",
+  "prompt_sha": "a59592499dc05c6533f2a3e0808be4a7c3c70b06c3f7a72a9cb0a0d063f0bb4b",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 13696,
+    "output_tokens": 2565,
+    "total_tokens": 16261
+  },
+  "answer": "1|C|新增权益140+协同30-成本14-现金150=6亿元。\n2|C|按S4有效修订，六月均值0.09/6=1.50%，非0.50%。\n3|C|净申赎=90-80-9+2=+3亿元，非-3亿元。\n4|U|S2与S4价格指数冲突且未核实，无法唯一确定增速。\n5|C|按S4有效修订，现货亏32万加期货盈35万得+3万元。"
+}

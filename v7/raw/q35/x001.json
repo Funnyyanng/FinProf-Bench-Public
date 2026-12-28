@@ -1,0 +1,15 @@
+{
+  "answer": "A|S2订阅收入1380-550=830万大于S1的900万，故订阅收入下降，A项描述错误，B项正确。",
+  "end": "2026-12-27T15:13:17+00:00",
+  "finish": "stop",
+  "key": "q35/x001",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c11bacea2bdd4a93",
+  "sha": "247d885125ce9fa859731c2937a51840869b713b4d7b938dd63cdd6605a41d68",
+  "start": "2026-12-27T15:13:16+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 335
+  }
+}

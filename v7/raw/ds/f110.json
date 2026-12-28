@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿实质等价，均正确判定销量增速超营收为推断而非披露事实，复算与限制说明一致。",
+  "end": "2026-12-27T15:17:37+00:00",
+  "finish": "stop",
+  "key": "ds/f110",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "10e99b0637954917",
+  "sha": "d3646c71d6174a01e60edb0bcc58c535210b467625d9f1f03a4684c6d4ad9576",
+  "start": "2026-12-27T15:17:35+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 1885
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "{\"评分\":[4,4,4,4,4,4,4,4,4],\"严重\":0,\"引文\":\"新炉年内可用增量=7.20万吨\",\"理由\":\"复算准确，逻辑严密，风险覆盖全面，敏感性分析充分，结论边界清晰，无重大缺陷。\"}",
+  "end": "2026-12-27T15:15:15+00:00",
+  "finish": "stop",
+  "key": "ds/p010",
+  "max_tokens": 330,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "88f0044a4c754978",
+  "sha": "6b29082c5f8ab3ebea33553b1fac75c54e7d4cd4b9ffad977e77cbf8dba67549",
+  "start": "2026-12-27T15:15:12+00:00",
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 1210
+  }
+}

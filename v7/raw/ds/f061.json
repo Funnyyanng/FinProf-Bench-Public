@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心计算与结论一致，仅敏感性阈值表述不同，实质等价。",
+  "end": "2026-12-27T15:17:46+00:00",
+  "finish": "stop",
+  "key": "ds/f061",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "ac65a45e982e4c2f",
+  "sha": "97529714367dace5d133acf95754405dcd45584b52a73c15550657f17e8f437a",
+  "start": "2026-12-27T15:17:42+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 2275
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲稿敏感性阈值“高于69万股”精确匹配临界值（480/0.5-480=480），乙稿“高于70万股”表述不严谨。",
+  "end": "2026-12-27T15:18:20+00:00",
+  "finish": "stop",
+  "key": "q35/d050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bdce4092bca84fd3",
+  "sha": "aa75d43445b5761261a2c104e93f723097e80d0fea012bb623794f35db4a5be6",
+  "start": "2026-12-27T15:18:18+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 1961
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "甲|乙|T|两稿核心逻辑、数据复算及结论完全一致，仅敏感性补充中“至多”与“不高于”属同义表述，无实质差异。",
+  "end": "2026-12-27T15:18:10+00:00",
+  "finish": "stop",
+  "key": "q35/f160",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "52973240285c4d72",
+  "sha": "b749cc33044e4a6ff48f078bebabc7d7548f2469851c1d4e1baf546b9880082d",
+  "start": "2026-12-27T15:18:09+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2150
+  }
+}

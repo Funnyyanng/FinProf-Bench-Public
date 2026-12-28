@@ -1,0 +1,15 @@
+{
+  "answer": "B|归母与扣非差0.30亿时，扣非=2.35-0.30=2.05亿，A正确；B的2.15亿与给定数据矛盾，故选A。",
+  "end": "2026-12-27T15:15:30+00:00",
+  "finish": "stop",
+  "key": "ds/x120",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "3c27464ad6074152",
+  "sha": "891e2c926e70c9f13f42798a5f263e271be223015469555432853d3e7f7aebd0",
+  "start": "2026-12-27T15:15:27+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 303
+  }
+}

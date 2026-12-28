@@ -1,0 +1,12 @@
+{
+  "answer": "1|B|B核查前视偏差，A无谓等待新窗口\n2|A|A可交叉核验重叠，B复查对象含混\n3|A|A直接试算并可缩减手数，B抵扣无依据\n4|B|B将门槛化为签约前报价与撤回控制\n5|A|A核验履约与跨期证据，B无故暂缓扩招",
+  "end": "2026-12-27T15:15:21+00:00",
+  "finish": "completed",
+  "key": "km/h270",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "3055cc51dcb84c9b",
+  "sha": "d1ffd19230cb44a859998e1c49f5894fde7d45b0ba13962785bd071a04d4466e",
+  "start": "2026-12-27T15:14:35+00:00",
+  "usage": {}
+}

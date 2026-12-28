@@ -1,0 +1,15 @@
+{
+  "answer": "B|净申赎=期末净资产-期初净资产-净收益+分红=84-80-9+2=-3亿元，为净赎回；敏感性临界值87亿元正确，A的88亿元错误。",
+  "end": "2026-12-27T15:14:23+00:00",
+  "finish": "stop",
+  "key": "ds/x060",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "06bb325d1dfa4f55",
+  "sha": "6c77189960128343ebad23fb0714fb2ac8ca4be502476f5b94cab3cf20519ee6",
+  "start": "2026-12-27T15:14:21+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 281
+  }
+}

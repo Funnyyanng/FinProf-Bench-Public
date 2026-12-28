@@ -1,0 +1,15 @@
+{
+  "answer": "{\"评分\":[4,4,4,4,4,4,4,4,4],\"严重\":0,\"引文\":\"创始团队最终持股比例=43.64%\",\"理由\":\"复算链完整，敏感性、假设情景及触发条件量化准确，风险覆盖全面，结论边界清晰，无缺陷。\"}",
+  "end": "2026-12-27T15:14:17+00:00",
+  "finish": "stop",
+  "key": "ds/p051",
+  "max_tokens": 330,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "995a74eafc894d1f",
+  "sha": "0016329b21ecb38e684b0c5b127c9a814191aa3ab07acfb1cd83d3b79accf62d",
+  "start": "2026-12-27T15:14:15+00:00",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 1088
+  }
+}

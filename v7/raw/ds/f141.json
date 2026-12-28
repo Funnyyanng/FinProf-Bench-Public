@@ -1,0 +1,15 @@
+{
+  "answer": "B|复算链完整，判断正确，敏感性阈值修正为0.37，证据充分且稳健性分析更严谨。",
+  "end": "2026-12-27T15:17:26+00:00",
+  "finish": "stop",
+  "key": "ds/f141",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "088d82b4a9d240b6",
+  "sha": "4c9f0a2ff20bfeca6cea115cbce226bad9822e8da54a4db7da8fec723aba06f2",
+  "start": "2026-12-27T15:17:23+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 1972
+  }
+}

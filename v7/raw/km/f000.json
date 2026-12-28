@@ -1,0 +1,12 @@
+{
+  "answer": "A|两稿复算与论证相同，唯B敏感性条件“至多480万元”边界错误（等于480时订阅仅持平未增），A“低于480”严谨正确。",
+  "end": "2026-12-27T15:14:29+00:00",
+  "finish": "completed",
+  "key": "km/f000",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4549d6a47f8d4c8e",
+  "sha": "eb42cfad75a79ff147b1c45b708f4d5c94f4864dd0045219ea7a05ab86fe7169",
+  "start": "2026-12-27T15:14:06+00:00",
+  "usage": {}
+}

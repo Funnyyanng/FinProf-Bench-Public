@@ -1,0 +1,15 @@
+{
+  "answer": "A|扣非归母2.07亿，归母2.35亿，差0.28亿；若差达0.30亿，扣非需≤2.05亿，B逻辑正确。",
+  "end": "2026-12-27T15:12:54+00:00",
+  "finish": "stop",
+  "key": "q35/x121",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e6b2d21e10284401",
+  "sha": "9668c75bb1bbcc36f7b9c62c4ccd0d1fd14efaa18c72dfd1b2feedabf183849b",
+  "start": "2026-12-27T15:12:53+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 320
+  }
+}

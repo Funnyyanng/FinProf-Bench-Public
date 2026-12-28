@@ -1,0 +1,15 @@
+{
+  "answer": "{\"评分\":[3,3,3,3,3,3,3,3,3],\"严重\":0,\"引文\":\"归母净利润减扣非归母净利润=0.28亿元\",\"理由\":\"复算准确，方向判断正确，机制解释充分，风险覆盖全面，结论边界清晰，无重大缺陷。\"}",
+  "end": "2026-12-27T15:12:51+00:00",
+  "finish": "stop",
+  "key": "ds/p120",
+  "max_tokens": 330,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "87aafb7030e34d6b",
+  "sha": "e2b3bc0270abfdb895e82b66b76024a23143eecf0abd2b913a640a674aee3f76",
+  "start": "2026-12-27T15:12:49+00:00",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1234
+  }
+}

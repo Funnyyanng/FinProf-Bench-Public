@@ -1,0 +1,15 @@
+{
+  "answer": "B|B 敏感性计算更严谨（0.37 个百分点推导正确），A 存在 0.1 个百分点计算误差。",
+  "end": "2026-12-27T15:18:28+00:00",
+  "finish": "stop",
+  "key": "q35/a141",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "1a1cb146bb7f4ada",
+  "sha": "4c9f0a2ff20bfeca6cea115cbce226bad9822e8da54a4db7da8fec723aba06f2",
+  "start": "2026-12-27T15:18:27+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2010
+  }
+}

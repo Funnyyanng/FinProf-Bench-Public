@@ -1,0 +1,15 @@
+{
+  "answer": "A|S3明确增量逻辑，计算协同30亿减成本14亿得16亿，现金160亿买70%对应价值140亿，净现值16亿为正，阈值33亿推导正确。",
+  "end": "2026-12-27T15:14:07+00:00",
+  "finish": "stop",
+  "key": "q35/x090",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "3adce78affe04d8c",
+  "sha": "c376a5f6c395797fa21247e5f99569358d4c4fadefaad3a02fd4c8d99ea1ddd4",
+  "start": "2026-12-27T15:14:06+00:00",
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 337
+  }
+}

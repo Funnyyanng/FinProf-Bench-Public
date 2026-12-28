@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心数据、复算逻辑、结论及分析框架完全一致，仅“敏感性补充”中临界值表述存在“至多108\"与“低于108\"的微小措辞差异，实质等价。",
+  "end": "2026-12-27T15:19:19+00:00",
+  "finish": "stop",
+  "key": "q35/c021",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9bed820d3de14031",
+  "sha": "33e4f5ee76fcfcde505bca3522c21cd57af286fe71b957b5ffe37d937f5e6870",
+  "start": "2026-12-27T15:19:18+00:00",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 1971
+  }
+}

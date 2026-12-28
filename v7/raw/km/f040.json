@@ -1,0 +1,12 @@
+{
+  "answer": "A|净超额=1.20−0.30x，达0.60需x≤2；A含等号正确，B误排除2倍，其余等价。",
+  "end": "2026-12-27T15:14:01+00:00",
+  "finish": "completed",
+  "key": "km/f040",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "c6e77a855d024167",
+  "sha": "a8ed5503cdd3fc87d373f94f079ebd16924f1a8ccf6dd85177b9579e94ee139a",
+  "start": "2026-12-27T15:13:53+00:00",
+  "usage": {}
+}

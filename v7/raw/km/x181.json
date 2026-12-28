@@ -1,0 +1,12 @@
+{
+  "answer": "B|主判断应为指数上涨伴成交额下降；A方向错误，B虽误排除等号情形但核心正确。",
+  "end": "2026-12-27T15:13:35+00:00",
+  "finish": "completed",
+  "key": "km/x181",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "6a40a3fc60734660",
+  "sha": "2b3d09c0619240fbc514a1182216b1a9b3d8d313812dff48157391a7eb088d19",
+  "start": "2026-12-27T15:13:17+00:00",
+  "usage": {}
+}

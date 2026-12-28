@@ -1,0 +1,15 @@
+{
+  "answer": "A|样本外月均秩相关系数0.50%，低于1.00%门槛，未达保留标准。",
+  "end": "2026-12-27T15:17:47+00:00",
+  "finish": "stop",
+  "key": "ds/f080",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "4a9c25b379d344b1",
+  "sha": "ae86cd15c57ffc79d0941d0cddf906f403deb48b15a54a48034d99e985fc2027",
+  "start": "2026-12-27T15:17:45+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 2058
+  }
+}

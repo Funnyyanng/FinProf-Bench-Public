@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2阈值错写为7.3万吨（应为7.2万吨），虽结论同B但计算严谨性不及A。",
+  "end": "2026-12-27T15:18:11+00:00",
+  "finish": "stop",
+  "key": "q35/c011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "ab672afd658a437f",
+  "sha": "56f0d5f931e8d16e2858ea6d36ed09dcb8b048c852ea85991d49d75fb744ffce",
+  "start": "2026-12-27T15:18:10+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2130
+  }
+}

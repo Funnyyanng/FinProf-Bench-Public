@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 逻辑严密且敏感性分析正确（需 0.03），B 敏感性计算错误（误算为 0.04），证据链更完整。",
+  "end": "2026-12-27T15:19:21+00:00",
+  "finish": "stop",
+  "key": "q35/a081",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bd78df59693745ec",
+  "sha": "e15fad163877bdf2606eb46de6dd8433c0cdfb97d997cc1fbdc7ccd3ca8f4fe6",
+  "start": "2026-12-27T15:19:20+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2219
+  }
+}

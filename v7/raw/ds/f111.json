@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算、判断与结论实质等价，仅敏感性表述措辞微差，不影响研究价值。",
+  "end": "2026-12-27T15:17:48+00:00",
+  "finish": "stop",
+  "key": "ds/f111",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "8b9bd7194523462d",
+  "sha": "8dd095a899b2c2238b52ed4c3f5f0ef4c67414ccacaa6ff5db03291dc2573121",
+  "start": "2026-12-27T15:17:45+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 1885
+  }
+}

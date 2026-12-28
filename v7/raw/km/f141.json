@@ -1,0 +1,12 @@
+{
+  "answer": "B|两者复算一致，但B的敏感性阈值0.37个百分点正确，A误写为0.27。",
+  "end": "2026-12-27T15:13:55+00:00",
+  "finish": "completed",
+  "key": "km/f141",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "27f391ca9ab64389",
+  "sha": "4c9f0a2ff20bfeca6cea115cbce226bad9822e8da54a4db7da8fec723aba06f2",
+  "start": "2026-12-27T15:13:49+00:00",
+  "usage": {}
+}

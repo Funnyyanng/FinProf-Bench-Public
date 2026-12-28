@@ -1,0 +1,12 @@
+{
+  "answer": "A|原样本外均值0.5%未达1%，且七月均值达标需追加至少0.04，B的0.03有误",
+  "end": "2026-12-27T15:18:24+00:00",
+  "finish": "completed",
+  "key": "km/x080",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "6a0ac7817e4f41de",
+  "sha": "21afd5c14f0852db0f116410e084845ae1ee26a74cfd787cce3f1e238aa5ed0e",
+  "start": "2026-12-27T15:18:17+00:00",
+  "usage": {}
+}

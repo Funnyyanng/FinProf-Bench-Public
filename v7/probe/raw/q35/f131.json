@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心数据、复算逻辑、阈值推导及结论完全一致，仅“大于”与“高于”等个别措辞存在非实质性差异。",
+  "end": "2026-12-27T15:19:26+00:00",
+  "finish": "stop",
+  "key": "q35/f131",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "405e9bdf4b2847c9",
+  "sha": "a4781e9d5b290d7f8c127f86961099ee70e6abde90d2b03be51b06e667f7c328",
+  "start": "2026-12-27T15:19:25+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2216
+  }
+}

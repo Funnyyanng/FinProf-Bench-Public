@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、结论及核查建议完全一致，仅敏感性补充中老股受让阈值存在微小数值差异（70万 vs 69万），实质等价。",
+  "end": "2026-12-27T15:12:59+00:00",
+  "finish": "stop",
+  "key": "q35/f051",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9e59ee064d54414a",
+  "sha": "8b309cf4082231b79c7bea1a3f5f2c904749c2a7519664d569da86fd7933d020",
+  "start": "2026-12-27T15:12:58+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 1935
+  }
+}

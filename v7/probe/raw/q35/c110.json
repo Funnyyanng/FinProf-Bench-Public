@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算逻辑、情景假设及核查路径完全一致，仅存在无关紧要的措辞微调，实质等价。",
+  "end": "2026-12-27T15:18:17+00:00",
+  "finish": "stop",
+  "key": "q35/c110",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c130c5ac1b8d48e3",
+  "sha": "1e9f9d2f1280f8da0ee1698ebe276135393454096fe7ad1db391cd84685b8658",
+  "start": "2026-12-27T15:18:16+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 1985
+  }
+}

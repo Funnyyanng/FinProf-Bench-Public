@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、数据及结论完全一致，均证伪“完全抵消”且净损4万元，实质等价。",
+  "end": "2026-12-27T15:18:45+00:00",
+  "finish": "stop",
+  "key": "q35/c071",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "0ff027ac39784953",
+  "sha": "fbdc0abb20dee6a8face93c45226e0bfe031489795d0b55b6b78788bf2b355ca",
+  "start": "2026-12-27T15:18:44+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2365
+  }
+}

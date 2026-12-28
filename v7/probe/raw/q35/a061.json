@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 的敏感性补充逻辑自洽（阈值 87 亿），B 存在计算错误（阈值误写为 88 亿），证据链更严谨。",
+  "end": "2026-12-27T15:18:15+00:00",
+  "finish": "stop",
+  "key": "q35/a061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "97e86997939245c2",
+  "sha": "97529714367dace5d133acf95754405dcd45584b52a73c15550657f17e8f437a",
+  "start": "2026-12-27T15:18:14+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 2410
+  }
+}

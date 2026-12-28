@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1/S2数据逻辑自洽，A项“低于”与B项“至多”在临界值384.54处不等价，A项数学表述更严谨。",
+  "end": "2026-12-27T15:13:57+00:00",
+  "finish": "stop",
+  "key": "q35/x100",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "aa5474be01b04485",
+  "sha": "48487446ed8f6672a72c9d931bdcef054338f4958ea425b614c2d6b31b8d32fb",
+  "start": "2026-12-27T15:13:56+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 322
+  }
+}

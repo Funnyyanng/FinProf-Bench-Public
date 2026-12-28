@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心判断、复算逻辑、数据引用及结论完全一致，仅敏感性补充部分存在“不高于”与“至多”的措辞差异，实质等价。",
+  "end": "2026-12-27T15:18:34+00:00",
+  "finish": "stop",
+  "key": "q35/f161",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "35e15fd7a134432d",
+  "sha": "ef97e50b330429faa9dbf4f353ee5a6c6bd39fbe84fdeb7803e02f6e1b7a861d",
+  "start": "2026-12-27T15:18:33+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 2150
+  }
+}

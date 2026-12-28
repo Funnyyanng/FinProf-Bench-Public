@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 敏感性分析中“净申赎为正需期末净资产>88 亿”逻辑正确，B 的 87 亿阈值计算错误。",
+  "end": "2026-12-27T15:13:51+00:00",
+  "finish": "stop",
+  "key": "q35/f060",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bbfd5dc3e9304f6e",
+  "sha": "d167a18ae040307394eb94a6b44dde49d4f365fac889abca2efb952dd324383a",
+  "start": "2026-12-27T15:13:49+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2410
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心计算、逻辑推导、情景假设及核查优先级完全一致，无实质性差异。",
+  "end": "2026-12-27T15:18:30+00:00",
+  "finish": "stop",
+  "key": "q35/f061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "7bbf3bcc5a0b483d",
+  "sha": "a6a4b5c9c1fa0b93108418d0afa80639227f8af9f5847d8724f892f671fde358",
+  "start": "2026-12-27T15:18:29+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2436
+  }
+}

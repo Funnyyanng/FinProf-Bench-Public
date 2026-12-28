@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲的敏感性阈值（1.1%）经复算更准确，乙的1.0%存在计算偏差，甲逻辑更严谨。",
+  "end": "2026-12-27T15:18:46+00:00",
+  "finish": "stop",
+  "key": "q35/d151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fe850cc2404845b2",
+  "sha": "e62110f6d0b3624734769e0e0cae742508e1d0f12477e57e1af2be40a86bbe57",
+  "start": "2026-12-27T15:18:45+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 1913
+  }
+}

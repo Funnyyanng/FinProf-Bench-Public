@@ -1,0 +1,13 @@
+{
+  "answer": "A|1250支时环比恰为18%；A“低于1250支”正确，B“至多1250支”误含边界。",
+  "bound": null,
+  "end": "2026-12-27T15:29:20+00:00",
+  "finish": "completed",
+  "key": "km/y191",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "e02ad658b6004b2b",
+  "sha": "61781a42f0f8065dea6ec746541de7eb11b2a62107d7f3c57e531688c5c03b68",
+  "start": "2026-12-27T15:29:12+00:00",
+  "thinking": true,
+  "usage": {}
+}

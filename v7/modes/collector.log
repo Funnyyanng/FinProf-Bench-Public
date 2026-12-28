@@ -1,0 +1,26 @@
+2026-12-27T15:27:57+00:00 80 per endpoint
+q35/n000 stop 36
+Traceback (most recent call last):
+  File "mode7.py", line 324, in <module>
+    run(a.live, a.endpoint)
+  File "mode7.py", line 205, in run
+    list(pool.map(execute, cfg["order"][m]))
+  File "_base.py", line 608, in result_iterator
+    yield fs.pop().result()
+  File "_base.py", line 445, in result
+    return self.__get_result()
+  File "_base.py", line 390, in __get_result
+    raise self._exception
+  File "thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "mode7.py", line 175, in execute
+    result = local(q) if m == "km" else paid(root, key, ref, q)
+  File "mode7.py", line 93, in paid
+    live.charge(
+  File "collect7.py", line 111, in charge
+    ledger_count(entries + [event])
+  File "collect7.py", line 91, in ledger_count
+    require(
+  File "base7.py", line 33, in require
+    raise ValueError(why)
+ValueError: ledger

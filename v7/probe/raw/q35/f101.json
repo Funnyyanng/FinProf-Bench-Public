@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心计算、逻辑推导、敏感性分析及核查安排完全一致，仅“当且仅当”与“不高于”表述微异，实质结论无差别。",
+  "end": "2026-12-27T15:18:04+00:00",
+  "finish": "stop",
+  "key": "q35/f101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a560ca68394d4025",
+  "sha": "bf176bd3dbe5c0e05bf8c2998c21c7d3efb6bfed6124e9670bebf602595743e1",
+  "start": "2026-12-27T15:18:03+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2133
+  }
+}

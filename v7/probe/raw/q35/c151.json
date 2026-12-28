@@ -1,0 +1,15 @@
+{
+  "answer": "A|B稿敏感性条件错算（1.0%应为1.1%），A稿逻辑严密且复算准确。",
+  "end": "2026-12-27T15:19:09+00:00",
+  "finish": "stop",
+  "key": "q35/c151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "153b553692e242d9",
+  "sha": "b710918f6d5facbe458c3514a23cd337e6936bd3c9c0e46ed9218c7bedc575ad",
+  "start": "2026-12-27T15:19:08+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 1913
+  }
+}

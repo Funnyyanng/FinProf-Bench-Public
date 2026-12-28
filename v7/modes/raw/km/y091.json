@@ -1,0 +1,13 @@
+{
+  "answer": "A|NPV=协同现值－34亿元，故须高于34亿元才转正；B误写33亿元，其余内容一致。",
+  "bound": null,
+  "end": "2026-12-27T15:29:37+00:00",
+  "finish": "completed",
+  "key": "km/y091",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "e14fe08afb6d4f3b",
+  "sha": "b9db7f7787124622515e1e5a7c9add3cd61f04c09ab218600ded2933e73c246b",
+  "start": "2026-12-27T15:29:26+00:00",
+  "thinking": true,
+  "usage": {}
+}

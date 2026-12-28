@@ -1,0 +1,15 @@
+{
+  "answer": "B|敏感性计算错误：扣非净利至多2.05亿元时差为0.30亿，B稿误算为2.15亿元，逻辑不严谨。",
+  "end": "2026-12-27T15:19:25+00:00",
+  "finish": "stop",
+  "key": "q35/c120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e2666ad2ca614abc",
+  "sha": "43991e2fb82ab81030029ad10a6680bfd6fe619b8368fcb8de2313c3f2d71c6a",
+  "start": "2026-12-27T15:19:24+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 2146
+  }
+}

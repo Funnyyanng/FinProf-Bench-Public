@@ -1,0 +1,13 @@
+{
+  "answer": "A|超额要超过1个百分点，基准跌幅须严格大于3.74%；A准确，B“至少”误含等号。",
+  "bound": null,
+  "end": "2026-12-27T15:28:12+00:00",
+  "finish": "completed",
+  "key": "km/y130",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "ca2398ad30c94304",
+  "sha": "9da1767604d6a9fe7f58190b70de9abddc3c699f7ffe941cc9b903312ec01957",
+  "start": "2026-12-27T15:28:06+00:00",
+  "thinking": true,
+  "usage": {}
+}

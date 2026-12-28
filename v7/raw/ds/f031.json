@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿复算与结论一致，仅敏感性阈值不同（4亿vs3亿），后者与缺口-3亿更吻合，证据链更严谨。",
+  "end": "2026-12-27T15:17:12+00:00",
+  "finish": "stop",
+  "key": "ds/f031",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "0a6cda4b0cb64d76",
+  "sha": "eaf1ed8e00c2502124e8d241ad72d345211ebd1670d49e023525b4075aac944d",
+  "start": "2026-12-27T15:17:08+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2156
+  }
+}

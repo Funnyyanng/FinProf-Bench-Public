@@ -1,0 +1,12 @@
+{
+  "answer": "1|A|总占用228万元，A计算准确\n2|B|切换费高于208万元才不满足条件\n3|B|随机分组且有对照，更利于识别因果\n4|B|基期修订应依据统计月报核实\n5|A|不同重叠情景及去重重算均正确",
+  "end": "2026-12-27T15:15:30+00:00",
+  "finish": "completed",
+  "key": "km/h000",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "dd7dc7977c384b8c",
+  "sha": "baeb7f90e5fd6c208923c5262fd1160dfbaff8a19d581c005dc0091e3770cdd3",
+  "start": "2026-12-27T15:15:21+00:00",
+  "usage": {}
+}

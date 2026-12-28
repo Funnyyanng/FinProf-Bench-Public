@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、成本扣除及结论完全一致，无实质性差异。",
+  "end": "2026-12-27T15:18:48+00:00",
+  "finish": "stop",
+  "key": "q35/c040",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "1f2a381b9f454649",
+  "sha": "86d5f80d2626030b4c7f13b9ca58289778a9adab70623778741764b88bf0db5f",
+  "start": "2026-12-27T15:18:47+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 2051
+  }
+}

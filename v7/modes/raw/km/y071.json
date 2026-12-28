@@ -1,0 +1,13 @@
+{
+  "answer": "A|875吨时恰为盈亏平衡，B误写为“低于875吨”，A的“至多875吨”准确，其余实质相同。",
+  "bound": null,
+  "end": "2026-12-27T15:28:29+00:00",
+  "finish": "completed",
+  "key": "km/y071",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4e1bc85e74a0484f",
+  "sha": "bb5596dd35345722d212310f3cea2369eed72decfbdb8e6aead1ae0eec0714a7",
+  "start": "2026-12-27T15:28:20+00:00",
+  "thinking": true,
+  "usage": {}
+}

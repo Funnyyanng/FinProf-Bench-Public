@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心判断、复算逻辑、敏感性分析及核查建议完全一致，无实质差异。",
+  "end": "2026-12-27T15:17:55+00:00",
+  "finish": "stop",
+  "key": "q35/e120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "def654f728224c20",
+  "sha": "392b186e2967cdbb4d449d09889cbbef9838ab9c2795368a032a7a88eddf723c",
+  "start": "2026-12-27T15:17:54+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 2120
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "甲；甲的敏感性分析逻辑自洽（0.37%降幅对应2.50%目标），乙存在计算错误（应为0.37%而非0.27%）。",
+  "end": "2026-12-27T15:19:06+00:00",
+  "finish": "stop",
+  "key": "q35/b140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b42e14d026d64197",
+  "sha": "a9152bd74e7f5d17f2ba64b526b26aa178245e07095350dac60ae0d7f863d194",
+  "start": "2026-12-27T15:19:05+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2010
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1 显示成长指数周涨 8.58%，相对沪深 300 超额 6.21%；若基准换为深证成指（4.55%），超额将扩大至 4.03%，故改用深证成指将提高所算超额，A 项判断正确。",
+  "end": "2026-12-27T15:13:27+00:00",
+  "finish": "stop",
+  "key": "q35/x171",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "50e296f36c3a47e6",
+  "sha": "84498670ba2ccd3240f231bd6da63e5aadb6bcaaf779df018d9bd2952563f1fa",
+  "start": "2026-12-27T15:13:25+00:00",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 328
+  }
+}

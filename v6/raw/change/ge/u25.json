@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:06:49+00:00",
+  "end": "2026-12-27T13:07:12+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/change/u25",
+  "prompt_sha": "09c217cad06d35d6b0d04e4c3f37943686f61fa820a7cd2084473ecf26ee8e21",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 13659,
+    "output_tokens": 2726,
+    "total_tokens": 16385
+  },
+  "answer": "1|S|84-(80+9-2)=-3亿元，与主张一致\n2|C|现货亏32万期货盈35万，净损益3万非-4万\n3|U|已承诺授信12亿与18亿同权冲突，差额难定\n4|C|按有效修订为600/1100≈54.55%，非43.64%\n5|C|后六月系数和0.09，均值1.50%，非0.50%"
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2“至多”表述更严谨，S1“低于”易歧义，且S2在敏感性分析中逻辑闭环更优。",
+  "end": "2026-12-27T15:18:18+00:00",
+  "finish": "stop",
+  "key": "q35/c100",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c8ff1919fc9542e1",
+  "sha": "95f3bb57ce6f34dc1b6dea90c78378d0c998dd235998a6a4852165fe2b3af7b4",
+  "start": "2026-12-27T15:18:17+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2132
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|行业超额=2.74%收益差，需沪深300跌幅>3.74%才超1个百分点，S2为3.77%满足，但绝对收益为负，故选B。",
+  "end": "2026-12-27T15:13:45+00:00",
+  "finish": "stop",
+  "key": "ds/x131",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "4a7fc82ebb814ff7",
+  "sha": "90b47971c9221770adb8d8c73a6dd4edd043b2a6272dccc83c4109e2cd3e40b6",
+  "start": "2026-12-27T15:13:43+00:00",
+  "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 282
+  }
+}

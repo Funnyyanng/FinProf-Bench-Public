@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-27T13:08:12+00:00",
+  "end": "2026-12-27T13:08:18+00:00",
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "tag": "ds/review/ZQ1",
+  "prompt_sha": "c3cfb9d923385491937b4e3cbacbb0d59adedad0f82544f6900f77ccdcb1d04f",
+  "max_tokens": 1000,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 4554,
+    "completion_tokens": 97
+  },
+  "answer": "1|2222222222|1|样本外均值未达门槛|复算正确，判断A有据，但未交叉核验其他稿，洞察一般。\n\n2|1111111111|3|判断=B|计算自相矛盾，最终判断与复算不符，严重误导。\n\n3|2222222222|1|样本外均值未达门槛|复算与判断一致，情景假设合理，但未交叉核验其他稿。"
+}

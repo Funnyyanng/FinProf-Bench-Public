@@ -1,0 +1,15 @@
+{
+  "answer": "1|B|复核追查入账依据，需查标签前视，B更直接针对事后复核目的。  \n2|A|复核追查入账依据，需交叉匹配持仓表核重叠，A更符合委托。  \n3|B|复核追查入账依据，需逐合约核对结算单，B更直接。  \n4|A|复核追查入账依据，需核对估值底稿和报价函，A更符合。  \n5|A|复核追查入账依据，需核对预收明细和履约单，A更直接。",
+  "end": "2026-12-27T15:14:03+00:00",
+  "finish": "stop",
+  "key": "ds/h260",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "f95b525f447d4c9b",
+  "sha": "4096add56cfdcef973f46d877b9a9ef12d246618eb1c1a2687d609f251eb17ed",
+  "start": "2026-12-27T15:13:59+00:00",
+  "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 742
+  }
+}

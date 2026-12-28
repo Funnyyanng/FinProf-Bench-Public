@@ -1,0 +1,15 @@
+{
+  "answer": "B|敏感性补充中“当且仅当”与“至多”不等价，且S1-S3仅支持上半年营收小于营业总收入，证据不足。",
+  "end": "2026-12-27T15:13:54+00:00",
+  "finish": "stop",
+  "key": "ds/x100",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "0a1f632c1f9b4d18",
+  "sha": "48487446ed8f6672a72c9d931bdcef054338f4958ea425b614c2d6b31b8d32fb",
+  "start": "2026-12-27T15:13:51+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 283
+  }
+}

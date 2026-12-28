@@ -1,0 +1,12 @@
+{
+  "answer": "B|超额超过6个百分点要求沪深300涨幅低于8.58%-6%=2.58%，B准确，A阈值有误。",
+  "end": "2026-12-27T15:16:55+00:00",
+  "finish": "completed",
+  "key": "km/x170",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "91152f6229cf43ab",
+  "sha": "a7c1874f66290f7b814b54ada0b2f1f3eb719052b7e9611b5d0aba01ca2ec838",
+  "start": "2026-12-27T15:16:38+00:00",
+  "usage": {}
+}

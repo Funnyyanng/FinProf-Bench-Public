@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:07:17+00:00",
+  "end": "2026-12-27T13:07:49+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/pair/u16",
+  "prompt_sha": "8e138ee0186ab2618245ef55385db894d54a2db6e4ba0164f16d3f97fa48a95b",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 14023,
+    "output_tokens": 3473,
+    "total_tokens": 17496
+  },
+  "answer": "1|B|核心计算一致，B明确依据数据与口径，比A空洞套话更严谨。\n2|B|净超额核算一致，B交代数据与口径依据，比A套话更客观。\n3|A|对冲损益核算一致，A明示数据与口径依据，比B套话更务实。\n4|B|净赎回拆解一致，B清晰界定数据与口径，比A空话更规范。\n5|B|并购增值测算一致，B紧扣数据与口径依据，比A套话更严谨。"
+}

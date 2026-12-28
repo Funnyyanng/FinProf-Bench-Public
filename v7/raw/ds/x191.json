@@ -1,0 +1,15 @@
+{
+  "answer": "A|按1254→1475复算环比为17.6%，取整18%与正文一致，故选A。",
+  "end": "2026-12-27T15:16:46+00:00",
+  "finish": "stop",
+  "key": "ds/x191",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "3c1b7fc1cf5f4c25",
+  "sha": "8db2f6866900f16932baca79fa170481ef44b17ec88e6956b3dcf5cdbf8f2770",
+  "start": "2026-12-27T15:16:44+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 325
+  }
+}

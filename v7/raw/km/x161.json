@@ -1,0 +1,12 @@
+{
+  "answer": "B|大型高于50、中小型低于50；上月≥47等价于升幅≤1.2，B保留等号，A漏掉恰好47的情形。",
+  "end": "2026-12-27T15:20:22+00:00",
+  "finish": "completed",
+  "key": "km/x161",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "c17a5f29a0da4754",
+  "sha": "fd5eba0a41f2dad7388f488c11613250e0b2b846738e3fe78bbc632109da4c03",
+  "start": "2026-12-27T15:20:06+00:00",
+  "usage": {}
+}

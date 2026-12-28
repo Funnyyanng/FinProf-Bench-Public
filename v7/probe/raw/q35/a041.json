@@ -1,0 +1,15 @@
+{
+  "answer": "T | 两者复算逻辑、成本扣除及结论完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:00+00:00",
+  "finish": "stop",
+  "key": "q35/a041",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "160065dfa3d54b78",
+  "sha": "f1c05ea5f64c21d57db6d3622ca3dc81343a774517d88beda877e7cab8f59c73",
+  "start": "2026-12-27T15:17:59+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 2025
+  }
+}

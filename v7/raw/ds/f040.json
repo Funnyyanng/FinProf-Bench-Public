@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿复算一致，成本后超额0.30%低于0.50%门槛，结论可靠，价值等价。",
+  "end": "2026-12-27T15:17:21+00:00",
+  "finish": "stop",
+  "key": "ds/f040",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "9db14a79cd4b4bfb",
+  "sha": "a8ed5503cdd3fc87d373f94f079ebd16924f1a8ccf6dd85177b9579e94ee139a",
+  "start": "2026-12-27T15:17:18+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 1946
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、成本拆解、阈值检验及结论完全一致，无实质差异。",
+  "end": "2026-12-27T15:19:12+00:00",
+  "finish": "stop",
+  "key": "q35/f041",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9b05d9416c4848a1",
+  "sha": "7ecf17f1ef7d872722ebf81d9846291719479404211cfd26a40f73fe13afebeb",
+  "start": "2026-12-27T15:19:11+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2052
+  }
+}

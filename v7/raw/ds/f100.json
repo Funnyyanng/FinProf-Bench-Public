@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算链、结论与限制说明实质一致，仅敏感性表述措辞微差，研究价值等价。",
+  "end": "2026-12-27T15:17:40+00:00",
+  "finish": "stop",
+  "key": "ds/f100",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "c1a20282c79e4f43",
+  "sha": "03e273e05dc833af7225dc95353bd5a42e8b1f357830eb6c3c61381c6a67e7ec",
+  "start": "2026-12-27T15:17:37+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 1909
+  }
+}

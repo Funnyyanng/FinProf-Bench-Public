@@ -1,0 +1,15 @@
+{
+  "answer": "B|净申赎=84-80-9+2=-3，为净赎回；敏感性阈值87亿正确，88亿错误，故选B。",
+  "end": "2026-12-27T15:16:33+00:00",
+  "finish": "stop",
+  "key": "ds/x061",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "0cfb303f6d494df6",
+  "sha": "d991c5e379d49b5d627d2d9f053ed0dc2af4ecca6a04caf330812a55e6d3639b",
+  "start": "2026-12-27T15:16:30+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 281
+  }
+}

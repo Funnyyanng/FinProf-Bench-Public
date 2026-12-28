@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿实质等价，仅阈值表述存在0.01%数值精度差异（69万vs70万），均正确推导出43.64%结论。",
+  "end": "2026-12-27T15:19:01+00:00",
+  "finish": "stop",
+  "key": "q35/c050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e646fa16e7654459",
+  "sha": "f75a9e568caabd841039743d83712d6d1f3e1a81ecff4a02f22f143c8b043b62",
+  "start": "2026-12-27T15:19:00+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 1961
+  }
+}

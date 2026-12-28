@@ -1,0 +1,15 @@
+{
+  "answer": "甲；甲的敏感性条件（收入增速<1.1%）逻辑自洽，乙（<1.0%）计算错误，甲证据更严谨。",
+  "end": "2026-12-27T15:19:14+00:00",
+  "finish": "stop",
+  "key": "q35/b151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "3ea8a9352e69420c",
+  "sha": "36ee7cc61e3cd5228b16cde2807f52f2d688d060b7568f5b6a86d2f3cb0bfdac",
+  "start": "2026-12-27T15:19:13+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 1887
+  }
+}

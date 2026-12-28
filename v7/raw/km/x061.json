@@ -1,0 +1,12 @@
+{
+  "answer": "A|净申赎=84-80-9+2=-3亿元，规模扩张伴随净赎回；转正阈值应为87亿元，B错误。",
+  "end": "2026-12-27T15:19:29+00:00",
+  "finish": "completed",
+  "key": "km/x061",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "db72ebf7da5f47d8",
+  "sha": "d991c5e379d49b5d627d2d9f053ed0dc2af4ecca6a04caf330812a55e6d3639b",
+  "start": "2026-12-27T15:19:19+00:00",
+  "usage": {}
+}

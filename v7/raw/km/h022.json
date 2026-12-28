@@ -1,0 +1,12 @@
+{
+  "answer": "1|B|228万元正确，随机分组加同期对照才可识别因果\n2|A|308万元正确，赔偿上限应据实施合同核实\n3|A|变动情景测算56吨正确，B未变输入无增量\n4|T|仅语序不同，数据与结论实质等价\n5|A|38加46减12为72万元，B去重计算错误",
+  "end": "2026-12-27T15:16:46+00:00",
+  "finish": "completed",
+  "key": "km/h022",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "a1f6f0ff5717473c",
+  "sha": "35398b0cd50d5ff84dbe6af237e63ab6dcdfd3c6af3d44cfbb1dcafe379f611a",
+  "start": "2026-12-27T15:16:32+00:00",
+  "usage": {}
+}

@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-27T13:15:29+00:00",
+  "end": "2026-12-27T13:15:33+00:00",
+  "model": "Qwen/Qwen3-8B",
+  "tag": "qw/pair/u00",
+  "prompt_sha": "8f042eca7a3e9395368f3fe0e4b5bfe41409e3fdb39aae6d84ff07184f16f1b5",
+  "max_tokens": 820,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1028,
+    "completion_tokens": 99
+  },
+  "answer": "任务1|A|标准占比6.05%，上季实际2.48%。  \n任务2|B|剔除授权后订阅从900万降至830万。  \n任务3|B|总股数增至1100万股，创始团队未增持。  \n任务4|A|当周超额为1.03个百分点。  \n任务5|B|超额从6.21降至4.03个百分点。"
+}

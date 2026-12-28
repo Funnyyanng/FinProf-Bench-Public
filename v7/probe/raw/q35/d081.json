@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲敏感性计算正确（需+0.03），乙错误（误算为+0.04），甲逻辑更严谨。",
+  "end": "2026-12-27T15:19:08+00:00",
+  "finish": "stop",
+  "key": "q35/d081",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fda33467f7744386",
+  "sha": "a06f1b505a055033d0001ed7bbdfe3efcea14d4d6571d8bc3869f1ff4f64ada4",
+  "start": "2026-12-27T15:19:07+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 2245
+  }
+}

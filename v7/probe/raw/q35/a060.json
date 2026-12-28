@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 敏感性分析更严谨，正确指出净资产需超 88 亿才反转，B 误算为 87 亿。",
+  "end": "2026-12-27T15:19:00+00:00",
+  "finish": "stop",
+  "key": "q35/a060",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "d64d41ef02db4234",
+  "sha": "d167a18ae040307394eb94a6b44dde49d4f365fac889abca2efb952dd324383a",
+  "start": "2026-12-27T15:18:57+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2410
+  }
+}

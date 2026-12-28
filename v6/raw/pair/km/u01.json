@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:13:26+00:00",
+  "end": "2026-12-27T13:14:06+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/pair/u01",
+  "prompt_sha": "0897eb38c2a274062d05ef369f9ed0d960d90f06f7efedd068039446909eeba3",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|A|A补出数量转正阈值并提出核价步骤\n2|A|A同算净超额并给出单位成本门槛\n3|B|B复算准确并增加版本核验与引用约束\n4|B|B差额正确并提示口径勾稽与比较风险\n5|A|A补充成交结构核查，避免误判参与度"
+}

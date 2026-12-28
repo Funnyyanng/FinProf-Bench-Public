@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 提供了关键的敏感性分析与触发条件，逻辑更完整；B 为 A 的重复，无增量价值。",
+  "end": "2026-12-27T15:18:40+00:00",
+  "finish": "stop",
+  "key": "q35/a070",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fdc0c9e3a3334cc8",
+  "sha": "585ec3d33a79e27a865f457b821ad23d3a35f3202b5fb6867d8cfd5750ac864d",
+  "start": "2026-12-27T15:18:39+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2339
+  }
+}

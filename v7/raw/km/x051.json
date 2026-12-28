@@ -1,0 +1,12 @@
+{
+  "answer": "A|总股本1100万股，创始团队须持股超550万股，故受让老股须超70万股。",
+  "end": "2026-12-27T15:17:31+00:00",
+  "finish": "completed",
+  "key": "km/x051",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "3fc0a84f97fa4dce",
+  "sha": "9afbf8f0b938a04813525bc92c205cb4d5af5f67ebeeed1c1d6ebc427a935bdf",
+  "start": "2026-12-27T15:17:23+00:00",
+  "usage": {}
+}

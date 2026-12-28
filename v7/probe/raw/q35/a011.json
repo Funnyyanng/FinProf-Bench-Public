@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心结论、复算逻辑及推导过程完全一致，仅敏感性分析中缺口阈值存在0.1万吨无关紧要的笔误差异。",
+  "end": "2026-12-27T15:18:39+00:00",
+  "finish": "stop",
+  "key": "q35/a011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b9d51f5ef6fc4a5d",
+  "sha": "ed51d207d89f950ea71b92d7b582e4eb244d53cc5d9dddcc7c301638bbb536cb",
+  "start": "2026-12-27T15:18:38+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2104
+  }
+}

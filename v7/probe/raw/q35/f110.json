@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心逻辑、复算数据、情景假设及核查路径完全一致，仅“当且仅当”与“大于”表述微异，实质等价。",
+  "end": "2026-12-27T15:18:12+00:00",
+  "finish": "stop",
+  "key": "q35/f110",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "3c4ff2e282b448a6",
+  "sha": "b00acab413b993684d92ab01f6922df044ad4897f15de7b3e28bc42d2848bbfa",
+  "start": "2026-12-27T15:18:11+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 1985
+  }
+}

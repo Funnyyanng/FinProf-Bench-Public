@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|复核追查依据需逐项勾稽清单，B仅锁定预算，A更符合委托目的。  \n2|A|复核需还原实际冲击成本，B用月末值决定，A更贴合事后追查。  \n3|B|复核需查国库月报与调账，B直接对应入账依据，A仅更新快报。  \n4|B|复核需勾稽签收单查退货，B验证入账真实性，A仅调整班次。  \n5|B|复核需核对统计口径，B直接查基期与统计期，A仅复算触发。",
+  "end": "2026-12-27T15:15:42+00:00",
+  "finish": "stop",
+  "key": "ds/h300",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "d7a5a2a6594e48ea",
+  "sha": "e3a2f800e840c77ab31f0031fc4d0773ec1783cb67f7f51fc864fea7bdf9dd0b",
+  "start": "2026-12-27T15:15:37+00:00",
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 767
+  }
+}

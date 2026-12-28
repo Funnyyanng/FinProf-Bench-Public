@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算结果、逻辑推导、敏感性分析及核查安排完全一致，无实质差异。",
+  "end": "2026-12-27T15:19:24+00:00",
+  "finish": "stop",
+  "key": "q35/f080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "416c6824531742bb",
+  "sha": "081fb1a4cd9f401b4dbfd86ecb1b552e985c84744a780251093672490020d7a6",
+  "start": "2026-12-27T15:19:23+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2245
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算逻辑、情景假设及核查路径完全一致，仅“利润增速要高于”与“至少”存在措辞微调，实质等价。",
+  "end": "2026-12-27T15:19:20+00:00",
+  "finish": "stop",
+  "key": "q35/c111",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c16eeb403f0f4f4a",
+  "sha": "2e5a2bb891bc951623c5b7338870b23bde753adcba3b1be59ea70473141a8630",
+  "start": "2026-12-27T15:19:19+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 1985
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "甲；甲的敏感性条件（收入增速<1.0%）逻辑自洽，乙的阈值（1.1%）与给定数据（0.5%）存在计算偏差。",
+  "end": "2026-12-27T15:18:22+00:00",
+  "finish": "stop",
+  "key": "q35/b150",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "ee2c57d9906f4636",
+  "sha": "bf88bed4c854c3c1646e7c62f0c496c9f8c3a20214f6c76c8d8ea2666ec30372",
+  "start": "2026-12-27T15:18:21+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1887
+  }
+}

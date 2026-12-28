@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 逻辑自洽且计算无误；B 在敏感性补充中“当且仅当”表述错误，将“至多”误写为“低于”，存在逻辑漏洞。",
+  "end": "2026-12-27T15:18:18+00:00",
+  "finish": "stop",
+  "key": "q35/a160",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "666c8702b69744b3",
+  "sha": "d115b796c857fb0647eb74dd9141c236e3b64f87469131b13a68ee0d317967e1",
+  "start": "2026-12-27T15:18:16+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2123
+  }
+}

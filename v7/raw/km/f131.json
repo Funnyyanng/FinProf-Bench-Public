@@ -1,0 +1,12 @@
+{
+  "answer": "B|B将“超额超过1个百分点”严格表述为基准跌幅高于3.74%，A的“至少”误含等号。",
+  "end": "2026-12-27T15:17:28+00:00",
+  "finish": "completed",
+  "key": "km/f131",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4278da1c3ac149b0",
+  "sha": "f49f4674d14cde4af5f2eed310acad0015268f4ae8b920b3b69f972e8ec9b9a5",
+  "start": "2026-12-27T15:17:22+00:00",
+  "usage": {}
+}

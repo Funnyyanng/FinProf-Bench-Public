@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿核心复算逻辑与结论完全一致，仅假设情景中基数阈值表述存在微小差异（1250支 vs 1250支），实质等价。",
+  "end": "2026-12-27T15:18:52+00:00",
+  "finish": "stop",
+  "key": "q35/c191",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c49ead3d17c244ea",
+  "sha": "a815a5dfb286ac664114e6967eab9d295da7fba29d8232e31ab1532746340055",
+  "start": "2026-12-27T15:18:51+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 2890
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|S2均值0.50%未达1%门槛，但S2敏感性分析称追加0.03即达标，S1称需0.04，S2计算逻辑错误致结论存疑。",
+  "end": "2026-12-27T15:18:06+00:00",
+  "finish": "stop",
+  "key": "q35/c080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "728d6fe971b845fc",
+  "sha": "c19869ed13e36b2f5910ddce75cac234ff2d100adcdcac6b7e62cc9e69d9fef1",
+  "start": "2026-12-27T15:18:05+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 2245
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1明确成交下降，S2/S3显示指数上涨，故B项描述准确；A项逻辑错误。",
+  "end": "2026-12-27T15:14:15+00:00",
+  "finish": "stop",
+  "key": "q35/x180",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c10595595955447c",
+  "sha": "9c13d223bce118e5eca6d70511a955e87c5866d43858a0b16f96eea91fd514e6",
+  "start": "2026-12-27T15:14:14+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 354
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "answer": "B|两者其余内容相同，但NPV=协同现值−34，转正阈值为高于34亿元，B准确。",
+  "bound": null,
+  "end": "2026-12-27T15:28:26+00:00",
+  "finish": "completed",
+  "key": "km/y090",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "052c19a6dbb64f01",
+  "sha": "feb007ecf14d152ce9377a84a265f48f4df31e127a7efbe46a04ffe2df536c4d",
+  "start": "2026-12-27T15:28:21+00:00",
+  "thinking": true,
+  "usage": {}
+}

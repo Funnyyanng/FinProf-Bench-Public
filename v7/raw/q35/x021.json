@@ -1,0 +1,15 @@
+{
+  "answer": "A|S2公式错误致结论颠倒，B修正阈值逻辑，A中“至多108\"含108时数量指数为100而非高于基期。",
+  "end": "2026-12-27T15:14:25+00:00",
+  "finish": "stop",
+  "key": "q35/x021",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "6ff0773850474f5c",
+  "sha": "5965767541156176d4f2b81387e783c20c916273cbf072b0ee1d8f8142ba4b84",
+  "start": "2026-12-27T15:14:24+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 315
+  }
+}

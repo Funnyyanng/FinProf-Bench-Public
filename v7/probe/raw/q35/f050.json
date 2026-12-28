@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿计算逻辑、数据推演、结论判定及核查建议完全一致，无实质性差异。",
+  "end": "2026-12-27T15:18:12+00:00",
+  "finish": "stop",
+  "key": "q35/f050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b658579d79d64d29",
+  "sha": "19c9a8158c60a4389b39438793467eb4046c5ce4482f9cd60a9a96fe2c607696",
+  "start": "2026-12-27T15:18:12+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 1961
+  }
+}

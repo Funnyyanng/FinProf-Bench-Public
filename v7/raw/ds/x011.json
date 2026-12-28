@@ -1,0 +1,15 @@
+{
+  "answer": "B|年内可用合格增量=48/4×75%×80%=7.2万吨，缺口8万吨，故不足；敏感性阈值7.2万吨，B正确。",
+  "end": "2026-12-27T15:12:57+00:00",
+  "finish": "stop",
+  "key": "ds/x011",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "91caf81be5324684",
+  "sha": "40d6dced04715431870d149e6718c6a70c4b60f8d5f6667526861b3f9058ecc3",
+  "start": "2026-12-27T15:12:55+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 305
+  }
+}

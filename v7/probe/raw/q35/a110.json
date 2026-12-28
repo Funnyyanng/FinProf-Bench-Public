@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心判断、复算逻辑、情景假设及核查路径完全一致，实质等价。",
+  "end": "2026-12-27T15:18:03+00:00",
+  "finish": "stop",
+  "key": "q35/a110",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "03c54b4952204161",
+  "sha": "d3646c71d6174a01e60edb0bcc58c535210b467625d9f1f03a4684c6d4ad9576",
+  "start": "2026-12-27T15:18:01+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 1959
+  }
+}

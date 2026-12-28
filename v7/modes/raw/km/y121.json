@@ -1,0 +1,13 @@
+{
+  "answer": "B|其余内容相同，B敏感性复算正确：2.35−2.05=0.30，A的2.15仅对应差额0.20。",
+  "bound": null,
+  "end": "2026-12-27T15:28:35+00:00",
+  "finish": "completed",
+  "key": "km/y121",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "c902496fe4e64026",
+  "sha": "b8bc78f0a778ad68e65c92732ae837948569c0037bc6283e61842f736c55ac53",
+  "start": "2026-12-27T15:28:29+00:00",
+  "thinking": true,
+  "usage": {}
+}

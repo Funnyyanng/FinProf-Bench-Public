@@ -1,0 +1,13 @@
+{
+  "answer": "A|两者复算相同，A的净申购临界值87亿元正确，B误写为88亿元。",
+  "bound": null,
+  "end": "2026-12-27T15:28:09+00:00",
+  "finish": "completed",
+  "key": "km/y061",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "e37c25552711487e",
+  "sha": "97529714367dace5d133acf95754405dcd45584b52a73c15550657f17e8f437a",
+  "start": "2026-12-27T15:28:01+00:00",
+  "thinking": true,
+  "usage": {}
+}

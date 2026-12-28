@@ -1,0 +1,600 @@
+{
+  "sources": {
+    "v6/control.py": "8573c4e1928985ff8b8c3ed9d0eac88a75f0bbdd99871b2e4ab202769ee9f836",
+    "v6/control.md": "62c591afea1345c6e4f7d8ecdb718c8a082df45d364a80f94810750fc6a95827",
+    "v6/levels.psv": "bb1396a5df76bfd78ef1b33510eb002443bd23ae4c1ba771368023ae6ca62c4e",
+    "v6/transfer.psv": "5c4a8993577381aca4ddc54a08726361a8574d4b54ef1821b3b206281ee7b89e",
+    "v6/fresh.psv": "d3276f4d356c00910ac1b7c44162017d851f5048ac5f4d0cc1d39a9142310af6",
+    "v6/source.psv": "cd3e76c8d88efdf155b85a6f510e20903a21062247b58e985f50210edd74fda2",
+    "v6/protocol.md": "570aecc2263d37d12787fefe6b21bc3a440f864c36635116ed7ef4995307e5ec",
+    "v6/common.py": "581368a4648a42afa297ee44106524c1ccb60f3de815d3aff4810d953e746ee9",
+    "v5/agent.yaml": "32e64a06d4b7aff03395a96bd24e12e6fa7f737930be4d764eb781a8b2dc5d46",
+    "v5/system.md": "d8178ea33737a58a0a679084ed61d35eeb8fcebd16c0801c3f5376f8dd0f2964",
+    "v5/common5.py": "c50e4b1fe911f7607214437a8c3a388c7e55764794fce657baa51a6f6c8ad830",
+    "v5/collect.py": "5cc2c8d4784809c4b9ca87a637d1a7dee78d577f61209f772a9468bb286e9a4a"
+  },
+  "work": {
+    "ds": [
+      {
+        "tag": "ds/pair/u19",
+        "sha": "99a99d6732f281bc6a7981a22ca246e1e80496bc4f0e78781a0a76b829893a3f",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u00",
+        "sha": "8f042eca7a3e9395368f3fe0e4b5bfe41409e3fdb39aae6d84ff07184f16f1b5",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u08",
+        "sha": "a28062171c666161090f8a051ea94390c11ef18e12c36991a3a0a13ccc7476bc",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/rank/u21",
+        "sha": "4159919fae1a94891a29a5429b571dda20663557f0009cbb273f095b073f199a",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u06",
+        "sha": "8cd42e543bac6d5543e39dac312ac1bfdac55c4ecf661ada8aab28e5652284d8",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u27",
+        "sha": "a59592499dc05c6533f2a3e0808be4a7c3c70b06c3f7a72a9cb0a0d063f0bb4b",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u01",
+        "sha": "0897eb38c2a274062d05ef369f9ed0d960d90f06f7efedd068039446909eeba3",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u25",
+        "sha": "09c217cad06d35d6b0d04e4c3f37943686f61fa820a7cd2084473ecf26ee8e21",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u05",
+        "sha": "94e912a9028d0c5a1d2aa4291cba9e2dfb7190f0f0230e28707fa96ff215b636",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u16",
+        "sha": "8e138ee0186ab2618245ef55385db894d54a2db6e4ba0164f16d3f97fa48a95b",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u31",
+        "sha": "be7381ffbc8c766e29cbb1640f73175933f5ea099d7d23f3d6180944e8ea2b06",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u28",
+        "sha": "2b11ff86825ba4a2839b85c39bf6472162ad208ddbfea3e0bfb454cc362ab39e",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u10",
+        "sha": "ddb18db65482f2fe7bf3c8afe07b165411ebe6dc1174e28ef9877a1700714a1d",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u24",
+        "sha": "93c6b692b01091dc6d8d37a4d7758f275e909b9b0d4b3378ba7ef7cd0369c07c",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/rank/u20",
+        "sha": "59ca9540265e2cb239143c0426ea9a60ab5481842750f24c575acda3eead290c",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u07",
+        "sha": "0fc04f35624983afc66533ad3a81551620088047c3175a645593848784cfcd79",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u12",
+        "sha": "2d83d49bc703b1ea83803ef33ac4a7b7e3b995f7d8dbb6de746c7ef49c76d28b",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u11",
+        "sha": "45ea9bdd812d80d28eacf860276448e21b8546d3c340ca12f436c4c65b2c56d9",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/rank/u22",
+        "sha": "d4188cab8700ee123df18f05894a9e5b4ba40bb7501b2bcfef1ca0460024e086",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u02",
+        "sha": "30f2cb4cdb127ddede5cbc217aaee009a8fc2020b3eedc2c67ee278c1b441ede",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u14",
+        "sha": "a64a5ef9f44e2271c3244e8c1318b26f776a21f561d6bacaa534491c7659126e",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u15",
+        "sha": "af3538e5b3babc11323c7925fd2e60fff19f877b33936e37329d3050395dca3d",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u30",
+        "sha": "4ca52bc909a79bb8e162165a74b3b2d82454a1bc734bd6c7245ed6018ffe9905",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u04",
+        "sha": "712a8f5ea407a789205e1e0e3eff4c80a14b853aae8347be2f968812fe3ef296",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u26",
+        "sha": "db45b1450cdc5797342dae18b2f92f90ed964a8b1a7d19f3d296d0359220c071",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u18",
+        "sha": "3058161d4802738d81ee35652f2d384e0933a40db73f032097cd4c1b04a7f1ff",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/change/u29",
+        "sha": "c1a4e72cef5bfa70fc1510f3fa7d9d492e421084f63d849af2ddcee7b826b04a",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u17",
+        "sha": "6b0400e4ab27039e2abfd9b42eedad388e2c7916fb486b196feee230ebc92086",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u03",
+        "sha": "8813e298d44b12f4414e66c64108994f760e662e6aee0ad12ef7465470327a32",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u13",
+        "sha": "6fd7548230dd0dd67556e4f4def99547ed04d9a51c576d70922b0c3ba3c253bb",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/rank/u23",
+        "sha": "96d6b07345c13b3d98968ac98469eab8a47ee91cde4c593b00d1f5138c171f99",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/pair/u09",
+        "sha": "94c3105c6912a8e06ab43622e372577df5c2dd30e08c7f5205b1eeef415c9b97",
+        "limit": 820,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      }
+    ],
+    "ge": [
+      {
+        "tag": "ge/change/u25",
+        "sha": "09c217cad06d35d6b0d04e4c3f37943686f61fa820a7cd2084473ecf26ee8e21",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u10",
+        "sha": "ddb18db65482f2fe7bf3c8afe07b165411ebe6dc1174e28ef9877a1700714a1d",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u03",
+        "sha": "8813e298d44b12f4414e66c64108994f760e662e6aee0ad12ef7465470327a32",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u16",
+        "sha": "8e138ee0186ab2618245ef55385db894d54a2db6e4ba0164f16d3f97fa48a95b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u19",
+        "sha": "99a99d6732f281bc6a7981a22ca246e1e80496bc4f0e78781a0a76b829893a3f",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/rank/u22",
+        "sha": "d4188cab8700ee123df18f05894a9e5b4ba40bb7501b2bcfef1ca0460024e086",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u24",
+        "sha": "93c6b692b01091dc6d8d37a4d7758f275e909b9b0d4b3378ba7ef7cd0369c07c",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u14",
+        "sha": "a64a5ef9f44e2271c3244e8c1318b26f776a21f561d6bacaa534491c7659126e",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u30",
+        "sha": "4ca52bc909a79bb8e162165a74b3b2d82454a1bc734bd6c7245ed6018ffe9905",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/rank/u20",
+        "sha": "59ca9540265e2cb239143c0426ea9a60ab5481842750f24c575acda3eead290c",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u31",
+        "sha": "be7381ffbc8c766e29cbb1640f73175933f5ea099d7d23f3d6180944e8ea2b06",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u09",
+        "sha": "94c3105c6912a8e06ab43622e372577df5c2dd30e08c7f5205b1eeef415c9b97",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u28",
+        "sha": "2b11ff86825ba4a2839b85c39bf6472162ad208ddbfea3e0bfb454cc362ab39e",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u26",
+        "sha": "db45b1450cdc5797342dae18b2f92f90ed964a8b1a7d19f3d296d0359220c071",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u15",
+        "sha": "af3538e5b3babc11323c7925fd2e60fff19f877b33936e37329d3050395dca3d",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u27",
+        "sha": "a59592499dc05c6533f2a3e0808be4a7c3c70b06c3f7a72a9cb0a0d063f0bb4b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u12",
+        "sha": "2d83d49bc703b1ea83803ef33ac4a7b7e3b995f7d8dbb6de746c7ef49c76d28b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u11",
+        "sha": "45ea9bdd812d80d28eacf860276448e21b8546d3c340ca12f436c4c65b2c56d9",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u17",
+        "sha": "6b0400e4ab27039e2abfd9b42eedad388e2c7916fb486b196feee230ebc92086",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u18",
+        "sha": "3058161d4802738d81ee35652f2d384e0933a40db73f032097cd4c1b04a7f1ff",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u08",
+        "sha": "a28062171c666161090f8a051ea94390c11ef18e12c36991a3a0a13ccc7476bc",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u00",
+        "sha": "8f042eca7a3e9395368f3fe0e4b5bfe41409e3fdb39aae6d84ff07184f16f1b5",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u05",
+        "sha": "94e912a9028d0c5a1d2aa4291cba9e2dfb7190f0f0230e28707fa96ff215b636",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u01",
+        "sha": "0897eb38c2a274062d05ef369f9ed0d960d90f06f7efedd068039446909eeba3",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u02",
+        "sha": "30f2cb4cdb127ddede5cbc217aaee009a8fc2020b3eedc2c67ee278c1b441ede",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u06",
+        "sha": "8cd42e543bac6d5543e39dac312ac1bfdac55c4ecf661ada8aab28e5652284d8",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u07",
+        "sha": "0fc04f35624983afc66533ad3a81551620088047c3175a645593848784cfcd79",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u04",
+        "sha": "712a8f5ea407a789205e1e0e3eff4c80a14b853aae8347be2f968812fe3ef296",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/pair/u13",
+        "sha": "6fd7548230dd0dd67556e4f4def99547ed04d9a51c576d70922b0c3ba3c253bb",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/rank/u23",
+        "sha": "96d6b07345c13b3d98968ac98469eab8a47ee91cde4c593b00d1f5138c171f99",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/rank/u21",
+        "sha": "4159919fae1a94891a29a5429b571dda20663557f0009cbb273f095b073f199a",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/change/u29",
+        "sha": "c1a4e72cef5bfa70fc1510f3fa7d9d492e421084f63d849af2ddcee7b826b04a",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      }
+    ],
+    "km": [
+      {
+        "tag": "km/rank/u23",
+        "sha": "96d6b07345c13b3d98968ac98469eab8a47ee91cde4c593b00d1f5138c171f99",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u11",
+        "sha": "45ea9bdd812d80d28eacf860276448e21b8546d3c340ca12f436c4c65b2c56d9",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u14",
+        "sha": "a64a5ef9f44e2271c3244e8c1318b26f776a21f561d6bacaa534491c7659126e",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u06",
+        "sha": "8cd42e543bac6d5543e39dac312ac1bfdac55c4ecf661ada8aab28e5652284d8",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u17",
+        "sha": "6b0400e4ab27039e2abfd9b42eedad388e2c7916fb486b196feee230ebc92086",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u04",
+        "sha": "712a8f5ea407a789205e1e0e3eff4c80a14b853aae8347be2f968812fe3ef296",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u00",
+        "sha": "8f042eca7a3e9395368f3fe0e4b5bfe41409e3fdb39aae6d84ff07184f16f1b5",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u31",
+        "sha": "be7381ffbc8c766e29cbb1640f73175933f5ea099d7d23f3d6180944e8ea2b06",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u12",
+        "sha": "2d83d49bc703b1ea83803ef33ac4a7b7e3b995f7d8dbb6de746c7ef49c76d28b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u02",
+        "sha": "30f2cb4cdb127ddede5cbc217aaee009a8fc2020b3eedc2c67ee278c1b441ede",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u24",
+        "sha": "93c6b692b01091dc6d8d37a4d7758f275e909b9b0d4b3378ba7ef7cd0369c07c",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u03",
+        "sha": "8813e298d44b12f4414e66c64108994f760e662e6aee0ad12ef7465470327a32",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/rank/u22",
+        "sha": "d4188cab8700ee123df18f05894a9e5b4ba40bb7501b2bcfef1ca0460024e086",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u15",
+        "sha": "af3538e5b3babc11323c7925fd2e60fff19f877b33936e37329d3050395dca3d",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u19",
+        "sha": "99a99d6732f281bc6a7981a22ca246e1e80496bc4f0e78781a0a76b829893a3f",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u09",
+        "sha": "94c3105c6912a8e06ab43622e372577df5c2dd30e08c7f5205b1eeef415c9b97",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u13",
+        "sha": "6fd7548230dd0dd67556e4f4def99547ed04d9a51c576d70922b0c3ba3c253bb",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u30",
+        "sha": "4ca52bc909a79bb8e162165a74b3b2d82454a1bc734bd6c7245ed6018ffe9905",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/rank/u21",
+        "sha": "4159919fae1a94891a29a5429b571dda20663557f0009cbb273f095b073f199a",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u26",
+        "sha": "db45b1450cdc5797342dae18b2f92f90ed964a8b1a7d19f3d296d0359220c071",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/rank/u20",
+        "sha": "59ca9540265e2cb239143c0426ea9a60ab5481842750f24c575acda3eead290c",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u16",
+        "sha": "8e138ee0186ab2618245ef55385db894d54a2db6e4ba0164f16d3f97fa48a95b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u27",
+        "sha": "a59592499dc05c6533f2a3e0808be4a7c3c70b06c3f7a72a9cb0a0d063f0bb4b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u28",
+        "sha": "2b11ff86825ba4a2839b85c39bf6472162ad208ddbfea3e0bfb454cc362ab39e",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u29",
+        "sha": "c1a4e72cef5bfa70fc1510f3fa7d9d492e421084f63d849af2ddcee7b826b04a",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u08",
+        "sha": "a28062171c666161090f8a051ea94390c11ef18e12c36991a3a0a13ccc7476bc",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u07",
+        "sha": "0fc04f35624983afc66533ad3a81551620088047c3175a645593848784cfcd79",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u01",
+        "sha": "0897eb38c2a274062d05ef369f9ed0d960d90f06f7efedd068039446909eeba3",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u10",
+        "sha": "ddb18db65482f2fe7bf3c8afe07b165411ebe6dc1174e28ef9877a1700714a1d",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u18",
+        "sha": "3058161d4802738d81ee35652f2d384e0933a40db73f032097cd4c1b04a7f1ff",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/pair/u05",
+        "sha": "94e912a9028d0c5a1d2aa4291cba9e2dfb7190f0f0230e28707fa96ff215b636",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/change/u25",
+        "sha": "09c217cad06d35d6b0d04e4c3f37943686f61fa820a7cd2084473ecf26ee8e21",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      }
+    ]
+  }
+}

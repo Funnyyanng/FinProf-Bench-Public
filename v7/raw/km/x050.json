@@ -1,0 +1,12 @@
+{
+  "answer": "B|总股本1100万股，过半须持股超550万股，故受让老股须超70万股",
+  "end": "2026-12-27T15:18:39+00:00",
+  "finish": "completed",
+  "key": "km/x050",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "1010eb9db6344d3c",
+  "sha": "4da7d99d1433f81ff2dbddfa68e362441b3b6e9909f6b90e36d752d794503e20",
+  "start": "2026-12-27T15:18:29+00:00",
+  "usage": {}
+}

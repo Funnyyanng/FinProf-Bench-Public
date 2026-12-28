@@ -1,0 +1,15 @@
+{
+  "answer": "T|两篇稿件核心逻辑、复算链、情景假设及核查建议完全一致，均准确论证增速无法推导绝对金额，价值实质等价。",
+  "end": "2026-12-27T15:19:13+00:00",
+  "finish": "stop",
+  "key": "q35/e150",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f9d5c680f86a4537",
+  "sha": "6dd8a3c142b47d8ee46d77c4087ec7a3fafb5a5190b97ada0d950226bb088d68",
+  "start": "2026-12-27T15:19:12+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 1887
+  }
+}

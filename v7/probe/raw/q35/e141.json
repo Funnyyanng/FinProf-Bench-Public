@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者复算逻辑、结论及分析框架完全一致，仅在敏感性补充的措辞微调上存在差异，实质价值无区别。",
+  "end": "2026-12-27T15:17:59+00:00",
+  "finish": "stop",
+  "key": "q35/e141",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "84aa5c34a4314be1",
+  "sha": "984f068445a2ce2f7ddcdd6abaaaa8def80fe2e46a23eac190de1010dc7f4e04",
+  "start": "2026-12-27T15:17:58+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2010
+  }
+}

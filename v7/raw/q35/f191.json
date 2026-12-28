@@ -1,0 +1,15 @@
+{
+  "answer": "B|A文复算逻辑正确但结论误判，B文复算与结论一致且严谨。",
+  "end": "2026-12-27T15:13:59+00:00",
+  "finish": "stop",
+  "key": "q35/f191",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "38a811ecc4454a3d",
+  "sha": "61781a42f0f8065dea6ec746541de7eb11b2a62107d7f3c57e531688c5c03b68",
+  "start": "2026-12-27T15:13:58+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 2864
+  }
+}

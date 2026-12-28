@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲的敏感性分析（追加0.04）计算准确，乙（追加0.03）存在算术错误，甲证据更严谨。",
+  "end": "2026-12-27T15:17:56+00:00",
+  "finish": "stop",
+  "key": "q35/b080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fdca05b1dcab4eaf",
+  "sha": "9cd3fa1d9af4ad38687300611cf89a55e834b346d36e2f76ded5619acc478502",
+  "start": "2026-12-27T15:17:55+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2219
+  }
+}

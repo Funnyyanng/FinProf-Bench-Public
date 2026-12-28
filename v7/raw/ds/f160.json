@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心判断、复算与结论一致，仅敏感性表述“至多/低于”等价，实质无差异。",
+  "end": "2026-12-27T15:17:19+00:00",
+  "finish": "stop",
+  "key": "ds/f160",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "6f8b2c62c02f4ab2",
+  "sha": "d115b796c857fb0647eb74dd9141c236e3b64f87469131b13a68ee0d317967e1",
+  "start": "2026-12-27T15:17:17+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 2031
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "甲；甲在假设情景中关于“超过18%需基数至多1250支”的临界值推导更严谨，乙表述“低于1250支”存在逻辑歧义。",
+  "end": "2026-12-27T15:19:23+00:00",
+  "finish": "stop",
+  "key": "q35/b190",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f206d06b163545b7",
+  "sha": "f57dbe0645be33d7c0369680c4aff6237186d9bdea1366a5929d3a498e1d699b",
+  "start": "2026-12-27T15:19:22+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2864
+  }
+}

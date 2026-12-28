@@ -1,0 +1,15 @@
+{
+  "answer": "B|半年营收=1284.54-390.64=893.90亿元，小于900亿；达到900亿需三季营收≤384.54亿，故“低于”更准确。",
+  "end": "2026-12-27T15:15:54+00:00",
+  "finish": "stop",
+  "key": "ds/x101",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "bc9344c96917439a",
+  "sha": "22e200a9a64bd8ee5599786129b5127af6f05cc75a79f344df5371b4ef0ad454",
+  "start": "2026-12-27T15:15:52+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 283
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|敏感性补充中扣非净利阈值计算有误，其余分析准确且证据充分，两版实质等价。",
+  "end": "2026-12-27T15:17:26+00:00",
+  "finish": "stop",
+  "key": "ds/f120",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "570556c1f5aa4c9d",
+  "sha": "deacff2af9ee1404c733aaf897cdb46e540a63dae11c4de519219679cde95714",
+  "start": "2026-12-27T15:17:24+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2077
+  }
+}

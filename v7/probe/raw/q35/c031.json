@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2敏感性阈值错算为3亿（应为4亿），逻辑推导存在数值硬伤。",
+  "end": "2026-12-27T15:19:12+00:00",
+  "finish": "stop",
+  "key": "q35/c031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "512e4ef1167e450e",
+  "sha": "085bc4cccd02975d472a17f7566e26b0303419d24717966f4d05d283fc0ba793",
+  "start": "2026-12-27T15:19:11+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 2249
+  }
+}

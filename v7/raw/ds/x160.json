@@ -1,0 +1,15 @@
+{
+  "answer": "B|小企业环比升1.6点，上月为46.6，未达47；故“至多1.2”不成立，“低于1.2”成立，B更准确。",
+  "end": "2026-12-27T15:16:22+00:00",
+  "finish": "stop",
+  "key": "ds/x160",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "15565e778aa34cf0",
+  "sha": "e4948f1d65352386880ce67032dbc482661ed9ccd7fb516a8b7fefea90620b6f",
+  "start": "2026-12-27T15:16:19+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 301
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "answer": "B|其余内容相同，但净申赎=期末−87亿元，转正阈值应为高于87亿元；A误写为88亿元。",
+  "bound": null,
+  "end": "2026-12-27T15:28:10+00:00",
+  "finish": "completed",
+  "key": "km/y060",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "6187120a451a490f",
+  "sha": "d167a18ae040307394eb94a6b44dde49d4f365fac889abca2efb952dd324383a",
+  "start": "2026-12-27T15:28:04+00:00",
+  "thinking": true,
+  "usage": {}
+}

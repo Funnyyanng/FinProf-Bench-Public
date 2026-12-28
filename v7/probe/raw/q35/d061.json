@@ -1,0 +1,15 @@
+{
+  "answer": "乙|乙稿敏感性阈值计算错误（应为87亿而非88亿），甲稿逻辑与复算更精准。",
+  "end": "2026-12-27T15:19:22+00:00",
+  "finish": "stop",
+  "key": "q35/d061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bea81bb40a8c434b",
+  "sha": "8fc094785b196c9fc9b9580ddc95d1ca5e7d47bb33389b241f63510cfaa6338f",
+  "start": "2026-12-27T15:19:21+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2436
+  }
+}

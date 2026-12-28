@@ -1,0 +1,13 @@
+{
+  "answer": "B|其余内容等价；七个月均值达0.01需总系数0.07，追加月须≥0.04，B正确、A错误。",
+  "bound": null,
+  "end": "2026-12-27T15:28:51+00:00",
+  "finish": "completed",
+  "key": "km/y081",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4064922a15294b69",
+  "sha": "e15fad163877bdf2606eb46de6dd8433c0cdfb97d997cc1fbdc7ccd3ca8f4fe6",
+  "start": "2026-12-27T15:28:41+00:00",
+  "thinking": true,
+  "usage": {}
+}

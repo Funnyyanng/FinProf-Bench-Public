@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算、结论与核查安排实质一致，仅敏感性表述微差，研究价值等价。",
+  "end": "2026-12-27T15:17:29+00:00",
+  "finish": "stop",
+  "key": "ds/f071",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "9a5424a4138c4f94",
+  "sha": "bb5596dd35345722d212310f3cea2369eed72decfbdb8e6aead1ae0eec0714a7",
+  "start": "2026-12-27T15:17:26+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 2100
+  }
+}

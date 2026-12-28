@@ -1,0 +1,13 @@
+{
+  "answer": "B|可动用65亿元、应付68亿元，缺口3亿元；B的敏感性与触发条件一致，A误写为4亿元。",
+  "bound": null,
+  "end": "2026-12-27T15:29:26+00:00",
+  "finish": "completed",
+  "key": "km/y031",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "dfa2d1ab44684fa7",
+  "sha": "eaf1ed8e00c2502124e8d241ad72d345211ebd1670d49e023525b4075aac944d",
+  "start": "2026-12-27T15:29:20+00:00",
+  "thinking": true,
+  "usage": {}
+}

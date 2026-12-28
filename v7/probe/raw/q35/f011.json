@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、阈值推导及结论完全一致，仅“不高于”与“至多”措辞微调，实质等价。",
+  "end": "2026-12-27T15:18:16+00:00",
+  "finish": "stop",
+  "key": "q35/f011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "326ac4b4fa16428a",
+  "sha": "d73e445a358ee47923c71660e037cecb51c86fa45e0a4466c073a9f54417a75e",
+  "start": "2026-12-27T15:18:15+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2130
+  }
+}

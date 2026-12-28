@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心判断、复算逻辑、限制分析及假设情景完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:33+00:00",
+  "finish": "stop",
+  "key": "q35/b180",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a06485a989bd4f1e",
+  "sha": "46275e2ea8061bdb86e528096d1f696b792a70315686cf253d413650e72570d4",
+  "start": "2026-12-27T15:18:32+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 2234
+  }
+}

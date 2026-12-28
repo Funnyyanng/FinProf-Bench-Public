@@ -1,0 +1,15 @@
+{
+  "answer": "T|两份稿件在复算逻辑、结论判断、方法论述及核查建议上完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:54+00:00",
+  "finish": "stop",
+  "key": "q35/e030",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "952241192a7548a1",
+  "sha": "494f755225a1eeba8f64f9b568b2b281d34dfee748d3d59be7d60295ff5c23e6",
+  "start": "2026-12-27T15:18:53+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 2223
+  }
+}

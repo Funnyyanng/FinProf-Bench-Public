@@ -1,0 +1,15 @@
+{
+  "answer": "A | 两者计算逻辑与结论完全一致，但A在敏感性分析中“受让老股”阈值表述更精确（69万股），B存在70万股的数值误差。",
+  "end": "2026-12-27T15:19:03+00:00",
+  "finish": "stop",
+  "key": "q35/a050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "939283fb54114512",
+  "sha": "8d38ac277b1c29383319f3098e98448bab5ac28af1f9a6424bd89fb6313dad88",
+  "start": "2026-12-27T15:19:02+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 1935
+  }
+}

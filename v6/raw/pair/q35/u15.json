@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-27T13:16:29+00:00",
+  "end": "2026-12-27T13:16:31+00:00",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "tag": "q35/pair/u15",
+  "prompt_sha": "af3538e5b3babc11323c7925fd2e60fff19f877b33936e37329d3050395dca3d",
+  "max_tokens": 820,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1196,
+    "completion_tokens": 83
+  },
+  "answer": "1|A|成本扣除逻辑完整，B段存在严重重复冗余。\n2|A|结论清晰无赘述，B段后半部分重复无效。\n3|A|论证简洁有力，B段重复陈述降低效率。\n4|A|逻辑推导完整，B段后半部分重复冗余。\n5|A|计算结论明确，B段重复内容无信息增量。"
+}

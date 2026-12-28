@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿核心复算逻辑与结论完全一致，仅假设情景二基数阈值表述存在细微差异，实质等价。",
+  "end": "2026-12-27T15:17:57+00:00",
+  "finish": "stop",
+  "key": "q35/c190",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "aac8ef4c6a294d6f",
+  "sha": "753c70e024bad359159087d1b66340ceb24500c19e8e9ebfef8fcb2ed7831c3a",
+  "start": "2026-12-27T15:17:56+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2890
+  }
+}

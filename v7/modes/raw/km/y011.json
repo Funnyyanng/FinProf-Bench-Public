@@ -1,0 +1,13 @@
+{
+  "answer": "A|两者复算一致，但A的补缺阈值7.2万吨准确，B误写为7.3万吨。",
+  "bound": null,
+  "end": "2026-12-27T15:29:18+00:00",
+  "finish": "completed",
+  "key": "km/y011",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "da9e4899fe5241c0",
+  "sha": "ed51d207d89f950ea71b92d7b582e4eb244d53cc5d9dddcc7c301638bbb536cb",
+  "start": "2026-12-27T15:29:11+00:00",
+  "thinking": true,
+  "usage": {}
+}

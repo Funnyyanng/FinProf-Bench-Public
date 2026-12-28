@@ -1,0 +1,15 @@
+{
+  "answer": "A|S3显示扣非降3.22%而S2显示归母增8.03%，方向相反，A正确；B中2.05亿扣非致差0.30亿，逻辑成立。",
+  "end": "2026-12-27T15:13:39+00:00",
+  "finish": "stop",
+  "key": "q35/x120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f5e7c931833e45b5",
+  "sha": "891e2c926e70c9f13f42798a5f263e271be223015469555432853d3e7f7aebd0",
+  "start": "2026-12-27T15:13:37+00:00",
+  "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 320
+  }
+}

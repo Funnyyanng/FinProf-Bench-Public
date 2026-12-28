@@ -1,0 +1,15 @@
+{
+  "answer": "甲|两者核心逻辑与复算完全一致，仅甲在敏感性阈值表述中“至多”比乙“低于”更严谨地涵盖临界值480万元。",
+  "end": "2026-12-27T15:18:38+00:00",
+  "finish": "stop",
+  "key": "q35/d001",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "de03368909d347c6",
+  "sha": "3bc084916f00dce4d504d2d3e30c1f23cd94c8059f2aee91404b00f5198ef5ec",
+  "start": "2026-12-27T15:18:37+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2217
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿核心结论与复算一致，但B稿敏感性阈值“高于69万股”表述不严谨（应为70万股），A稿更精准。",
+  "end": "2026-12-27T15:18:51+00:00",
+  "finish": "stop",
+  "key": "q35/c051",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e7354b9aa4b3452f",
+  "sha": "e0b82e707eaab4a1658dbc5f5832e1162b914aa43da50d1403f2bd3a0bf4493a",
+  "start": "2026-12-27T15:18:50+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 1961
+  }
+}

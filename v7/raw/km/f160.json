@@ -1,0 +1,12 @@
+{
+  "answer": "A|敏感性条件应为环比升幅≤1.2点，B遗漏等号，边界情形判断错误。",
+  "end": "2026-12-27T15:23:04+00:00",
+  "finish": "completed",
+  "key": "km/f160",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "0b5a23c01de94796",
+  "sha": "d115b796c857fb0647eb74dd9141c236e3b64f87469131b13a68ee0d317967e1",
+  "start": "2026-12-27T15:22:57+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 敏感性计算阈值（2.58%）准确，B 误算为 2.68%，A 证据更严谨。",
+  "end": "2026-12-27T15:12:50+00:00",
+  "finish": "stop",
+  "key": "q35/f171",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "748984abe0774fee",
+  "sha": "63988322d2525d4d86a30632fae700d091d887cb98777cb342c9dc4a3c1dd794",
+  "start": "2026-12-27T15:12:49+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 1874
+  }
+}

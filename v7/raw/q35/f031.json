@@ -1,0 +1,15 @@
+{
+  "answer": "B|复算逻辑一致但敏感性分析中“新增解限金额”阈值（3亿）与缺口（3亿）匹配更精准，A处阈值（4亿）存在计算冗余。",
+  "end": "2026-12-27T15:12:38+00:00",
+  "finish": "stop",
+  "key": "q35/f031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2e196a219e624e65",
+  "sha": "eaf1ed8e00c2502124e8d241ad72d345211ebd1670d49e023525b4075aac944d",
+  "start": "2026-12-27T15:12:37+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2223
+  }
+}

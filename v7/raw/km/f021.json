@@ -1,0 +1,12 @@
+{
+  "answer": "B|仅B正确设定边界：价格指数须低于108，等于108时数量仅持平而非增长。",
+  "end": "2026-12-27T15:17:23+00:00",
+  "finish": "completed",
+  "key": "km/f021",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "5d5847a183cc4625",
+  "sha": "e7da6e2158bc8bdba148d04965e70e671e0db7a95ff54e256896a4f1256b5a52",
+  "start": "2026-12-27T15:17:17+00:00",
+  "usage": {}
+}

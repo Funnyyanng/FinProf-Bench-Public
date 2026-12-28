@@ -1,0 +1,12 @@
+{
+  "answer": "A|28万元÷320元/吨=875吨，恰好覆盖损失，故应为至多875吨，B误排除等号。",
+  "end": "2026-12-27T15:13:31+00:00",
+  "finish": "completed",
+  "key": "km/x071",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "1603c2675fe14a7e",
+  "sha": "67edabd0b7a25f9885ef6f7e6f1971f76f9ce5fce0ea227c512356b2ffd9bfe2",
+  "start": "2026-12-27T15:13:23+00:00",
+  "usage": {}
+}

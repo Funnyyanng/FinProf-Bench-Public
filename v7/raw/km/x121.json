@@ -1,0 +1,12 @@
+{
+  "answer": "B|归母2.35亿元固定，差额达0.30亿元须扣非≤2.05亿元，B测算正确。",
+  "end": "2026-12-27T15:16:54+00:00",
+  "finish": "completed",
+  "key": "km/x121",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "3512d0f02e054458",
+  "sha": "9668c75bb1bbcc36f7b9c62c4ccd0d1fd14efaa18c72dfd1b2feedabf183849b",
+  "start": "2026-12-27T15:16:42+00:00",
+  "usage": {}
+}

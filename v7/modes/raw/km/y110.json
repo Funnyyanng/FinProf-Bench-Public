@@ -1,0 +1,13 @@
+{
+  "answer": "A|其余内容相同；A以“高于2.97%”表述严格正确，B的“至少”误含利润与营收增速相等情形。",
+  "bound": null,
+  "end": "2026-12-27T15:28:41+00:00",
+  "finish": "completed",
+  "key": "km/y110",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "12002ed190764e8a",
+  "sha": "d3646c71d6174a01e60edb0bcc58c535210b467625d9f1f03a4684c6d4ad9576",
+  "start": "2026-12-27T15:28:34+00:00",
+  "thinking": true,
+  "usage": {}
+}

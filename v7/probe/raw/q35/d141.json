@@ -1,0 +1,15 @@
+{
+  "answer": "乙|甲敏感性计算错误（0.35-0.02≠0.27），乙修正为0.37，逻辑更严谨。",
+  "end": "2026-12-27T15:18:47+00:00",
+  "finish": "stop",
+  "key": "q35/d141",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "62822289835a47ef",
+  "sha": "26a4bd9a912f2e67293195429b6d495efd5000e3b51bbce94a6cbdba33a10057",
+  "start": "2026-12-27T15:18:46+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2036
+  }
+}

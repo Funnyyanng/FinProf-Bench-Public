@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:08:23+00:00",
+  "end": "2026-12-27T13:09:13+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/pair/u00",
+  "prompt_sha": "8f042eca7a3e9395368f3fe0e4b5bfe41409e3fdb39aae6d84ff07184f16f1b5",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|B|两者数值一致，B推导更严谨且紧扣数据\n2|A|拆解正确，并给出授权阈值与核查路径\n3|A|稀释测算正确，并明确过半增持门槛\n4|A|超额测算正确，并提示低贝塔归因风险\n5|A|同周分基准计算清楚，B误作时序下降"
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A\nA 复算逻辑更严谨，明确区分了“取整后”与“精确值”的判定边界，且对假设情景的触发条件描述更精准。",
+  "end": "2026-12-27T15:13:28+00:00",
+  "finish": "stop",
+  "key": "q35/f190",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c63659f66c3c4741",
+  "sha": "8fbf81f1f51a065eacbe62f531364574bc59840751e9809cc1315f06642ebde8",
+  "start": "2026-12-27T15:13:27+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2864
+  }
+}

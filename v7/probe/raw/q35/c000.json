@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算逻辑、阈值推导及情景分析完全一致，仅“至多”与“低于”表述微异，实质等价。",
+  "end": "2026-12-27T15:18:02+00:00",
+  "finish": "stop",
+  "key": "q35/c000",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "1f89d9a72ca64bd5",
+  "sha": "e8f21d50de3cbec4d6e9a5e51cf54b67ea4b1f464213612696409a44986b6c90",
+  "start": "2026-12-27T15:18:01+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2217
+  }
+}

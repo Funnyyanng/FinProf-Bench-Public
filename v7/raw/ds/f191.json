@@ -1,0 +1,15 @@
+{
+  "answer": "B|按图示1254→1475支复算环比为17.62%，取整18%，与正文16%不符。",
+  "end": "2026-12-27T15:17:35+00:00",
+  "finish": "stop",
+  "key": "ds/f191",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "bc99c029c54240cb",
+  "sha": "61781a42f0f8065dea6ec746541de7eb11b2a62107d7f3c57e531688c5c03b68",
+  "start": "2026-12-27T15:17:28+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 2587
+  }
+}

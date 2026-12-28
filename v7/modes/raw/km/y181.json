@@ -1,0 +1,13 @@
+{
+  "answer": "A|敏感性条件应为“至少18031.2亿元”，等号亦可达到22000亿元，B错误排除边界。",
+  "bound": null,
+  "end": "2026-12-27T15:28:32+00:00",
+  "finish": "completed",
+  "key": "km/y181",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4ac9a8bf4adb4513",
+  "sha": "58181e7a7e97ee4630ddc254d05f550fea3947aace929a5c111eef3afd6104c7",
+  "start": "2026-12-27T15:28:26+00:00",
+  "thinking": true,
+  "usage": {}
+}

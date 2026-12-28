@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|平仓价398元时每吨亏22元，净利4200元，情景量化正确。  \n2|T|两摘录事实与数值相同，仅语序不同，实质等价。  \n3|A|625-510=125亿元，计算正确。  \n4|B|合并命中率56%，未达标条件为次窗命中数低于56次。  \n5|B|包装改版随机分组有对照，更符合因果识别条件。",
+  "end": "2026-12-27T15:13:43+00:00",
+  "finish": "stop",
+  "key": "ds/h221",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "2a0f0163877e4182",
+  "sha": "55459ff66078c4aaf09d9ca41d3530a88bc8d3ebd32f1cc34ca8af2acbe908dc",
+  "start": "2026-12-27T15:13:38+00:00",
+  "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 563
+  }
+}

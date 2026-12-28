@@ -1,0 +1,15 @@
+{
+  "answer": "A|增量NPV=30-14-(160-200×70%)=16-20=-4亿元，为负；敏感性阈值应为33亿元，A正确。",
+  "end": "2026-12-27T15:13:38+00:00",
+  "finish": "stop",
+  "key": "ds/x090",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "d27f1c48347d40dd",
+  "sha": "c376a5f6c395797fa21247e5f99569358d4c4fadefaad3a02fd4c8d99ea1ddd4",
+  "start": "2026-12-27T15:13:36+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 301
+  }
+}

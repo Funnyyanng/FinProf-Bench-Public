@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿逐字比对完全一致，复算逻辑、阈值推导及结论均实质等价。",
+  "end": "2026-12-27T15:18:00+00:00",
+  "finish": "stop",
+  "key": "q35/f130",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2423349b7cec4a99",
+  "sha": "384d52c7f121b1708d893c9bbe155aa015c27a001071f25be46874dab91bd38b",
+  "start": "2026-12-27T15:18:00+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2216
+  }
+}

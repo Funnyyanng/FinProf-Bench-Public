@@ -1,0 +1,13 @@
+{
+  "answer": "B|复算均正确，B严格将数量高于基期的条件写为价格指数低于108，避免A的等号错误。",
+  "bound": null,
+  "end": "2026-12-27T15:29:15+00:00",
+  "finish": "completed",
+  "key": "km/y021",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "5112f646d32e4707",
+  "sha": "e7da6e2158bc8bdba148d04965e70e671e0db7a95ff54e256896a4f1256b5a52",
+  "start": "2026-12-27T15:29:08+00:00",
+  "thinking": true,
+  "usage": {}
+}

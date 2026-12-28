@@ -1,0 +1,15 @@
+{
+  "answer": "B|两者计算逻辑与结论完全一致，均证明净超额0.30%未达0.50%门槛，无实质差异。",
+  "end": "2026-12-27T15:12:42+00:00",
+  "finish": "stop",
+  "key": "q35/f040",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "309aaa1d5e2b42a2",
+  "sha": "a8ed5503cdd3fc87d373f94f079ebd16924f1a8ccf6dd85177b9579e94ee139a",
+  "start": "2026-12-27T15:12:41+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2025
+  }
+}

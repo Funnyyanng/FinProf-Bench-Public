@@ -1,0 +1,15 @@
+{
+  "answer": "A|复算准确，证据充分，结论一致，价值等价。",
+  "end": "2026-12-27T15:17:11+00:00",
+  "finish": "stop",
+  "key": "ds/f001",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "da42517c372f4f72",
+  "sha": "c1c90072b2bb62284ec33e9b9343cd3a84e0724563f81bba1105b9dba86c3944",
+  "start": "2026-12-27T15:17:08+00:00",
+  "usage": {
+    "completion_tokens": 15,
+    "prompt_tokens": 2010
+  }
+}

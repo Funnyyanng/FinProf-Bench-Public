@@ -1,0 +1,13 @@
+{
+  "answer": "B|净超额达0.60需换手率≤200%，B含等号正确，A误作严格小于。",
+  "bound": null,
+  "end": "2026-12-27T15:28:26+00:00",
+  "finish": "completed",
+  "key": "km/y041",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "5ea4a3685ffb4ebd",
+  "sha": "f1c05ea5f64c21d57db6d3622ca3dc81343a774517d88beda877e7cab8f59c73",
+  "start": "2026-12-27T15:28:20+00:00",
+  "thinking": true,
+  "usage": {}
+}

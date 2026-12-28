@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1-S2推导净申赎为-3亿（规模升但赎回），A逻辑自洽；B阈值88亿导致净申赎恒负，与“当且仅当”矛盾。",
+  "end": "2026-12-27T15:13:21+00:00",
+  "finish": "stop",
+  "key": "q35/x061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "6a4728f387c04230",
+  "sha": "d991c5e379d49b5d627d2d9f053ed0dc2af4ecca6a04caf330812a55e6d3639b",
+  "start": "2026-12-27T15:13:20+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 302
+  }
+}

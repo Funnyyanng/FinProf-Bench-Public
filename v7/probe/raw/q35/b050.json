@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者计算逻辑、结论及分析框架完全一致，仅敏感性补充中阈值表述存在微小数值差异（69 万 vs70 万），实质价值等价。",
+  "end": "2026-12-27T15:18:58+00:00",
+  "finish": "stop",
+  "key": "q35/b050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "0b8da35da3e84ef6",
+  "sha": "8238512b4eb00bccd51175e591a2f07a91bff422aa687d569ad2f4a13ef1696d",
+  "start": "2026-12-27T15:18:55+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 1935
+  }
+}

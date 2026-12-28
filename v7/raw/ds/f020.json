@@ -1,0 +1,15 @@
+{
+  "answer": "A|名义增8%但价格涨12%，数量指数96.43，实际降3.57%，证据充分，判断准确。",
+  "end": "2026-12-27T15:17:42+00:00",
+  "finish": "stop",
+  "key": "ds/f020",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "8dce9437e8934cd2",
+  "sha": "ea3aead7f9fe3d7e59ad4a852387b3a972a7e91e39ce0cf67e9530d9e150b052",
+  "start": "2026-12-27T15:17:40+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 1794
+  }
+}

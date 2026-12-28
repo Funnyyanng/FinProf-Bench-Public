@@ -1,0 +1,13 @@
+{
+  "answer": "B|其余全同，仅敏感性阈值有别：8.58−6=2.58，超额超6点须沪深300涨幅低于2.58%，B正确、A的2.68%算错。",
+  "bound": null,
+  "end": "2026-12-27T15:29:02+00:00",
+  "finish": "completed",
+  "key": "km/y170",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "24f556e695db4ff1",
+  "sha": "09612656ee00c11e9ffb4e09e200602af2076aa6620422d66dad519ff87db1a4",
+  "start": "2026-12-27T15:28:50+00:00",
+  "thinking": true,
+  "usage": {}
+}

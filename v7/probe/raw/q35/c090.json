@@ -1,0 +1,15 @@
+{
+  "answer": "B|B稿敏感性阈值计算错误（协同需>34亿应为>33亿），A稿逻辑与复算更精准。",
+  "end": "2026-12-27T15:18:43+00:00",
+  "finish": "stop",
+  "key": "q35/c090",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "3b7392da929e48c5",
+  "sha": "7fb3ce326cf19953014c3bb7d57966cb0b9f765b5ceaf35a9e72b94d52ef408d",
+  "start": "2026-12-27T15:18:42+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2719
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "乙|乙敏感性计算正确（扣非≤2.05亿），甲错误（应为2.05亿而非2.15亿），乙逻辑更严谨。",
+  "end": "2026-12-27T15:18:49+00:00",
+  "finish": "stop",
+  "key": "q35/d121",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a8cde61b5da046e2",
+  "sha": "d619538591d1322d0b7c70589a27350df91e1701ac153d11a0777ea6325fd6d2",
+  "start": "2026-12-27T15:18:48+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2146
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "乙|S2敏感性补充中“新增解限金额至少4亿元”计算错误，应为3亿元，逻辑自洽性弱于甲。",
+  "end": "2026-12-27T15:18:18+00:00",
+  "finish": "stop",
+  "key": "q35/b030",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2c6eeac813e14bb8",
+  "sha": "9733eee3569be72710ad42004bcdb09a649904cf6f4d1c5866d08a6341e77bbe",
+  "start": "2026-12-27T15:18:17+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 2223
+  }
+}

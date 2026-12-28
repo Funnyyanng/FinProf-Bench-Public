@@ -1,0 +1,13 @@
+{
+  "answer": "A|两者复算一致，但B误含永久授权480万元的边界，此时订阅收入仅持平；A的“低于480万元”才严格保证增长。",
+  "bound": null,
+  "end": "2026-12-27T15:29:12+00:00",
+  "finish": "completed",
+  "key": "km/y000",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "3e31b05c3b4a4172",
+  "sha": "eb42cfad75a79ff147b1c45b708f4d5c94f4864dd0045219ea7a05ab86fe7169",
+  "start": "2026-12-27T15:29:05+00:00",
+  "thinking": true,
+  "usage": {}
+}

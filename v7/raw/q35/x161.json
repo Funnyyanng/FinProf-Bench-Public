@@ -1,0 +1,15 @@
+{
+  "answer": "B|A项“低于”与题干“当且仅当”逻辑矛盾，B项“至多”准确涵盖临界值，逻辑严密。",
+  "end": "2026-12-27T15:12:36+00:00",
+  "finish": "stop",
+  "key": "q35/x161",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "aa43f1c82242451c",
+  "sha": "fd5eba0a41f2dad7388f488c11613250e0b2b846738e3fe78bbc632109da4c03",
+  "start": "2026-12-27T15:12:35+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 323
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "B|增量NPV=140−160+30−14=−4亿元；NPV为正当且仅当协同折现值高于34亿元。",
+  "end": "2026-12-27T15:16:01+00:00",
+  "finish": "completed",
+  "key": "km/x090",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "db3bcd2014cb47c7",
+  "sha": "c376a5f6c395797fa21247e5f99569358d4c4fadefaad3a02fd4c8d99ea1ddd4",
+  "start": "2026-12-27T15:15:56+00:00",
+  "usage": {}
+}

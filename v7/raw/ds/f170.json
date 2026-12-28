@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算与结论一致，仅敏感性阈值微差，实质等价。",
+  "end": "2026-12-27T15:17:14+00:00",
+  "finish": "stop",
+  "key": "ds/f170",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "f74bdcef9a334ae1",
+  "sha": "09612656ee00c11e9ffb4e09e200602af2076aa6620422d66dad519ff87db1a4",
+  "start": "2026-12-27T15:17:11+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 1744
+  }
+}

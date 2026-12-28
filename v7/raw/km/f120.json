@@ -1,0 +1,12 @@
+{
+  "answer": "A|其余内容相同，A的敏感性阈值2.05亿元计算正确，B误写为2.15亿元。",
+  "end": "2026-12-27T15:21:12+00:00",
+  "finish": "completed",
+  "key": "km/f120",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "b83d12550a6649d0",
+  "sha": "deacff2af9ee1404c733aaf897cdb46e540a63dae11c4de519219679cde95714",
+  "start": "2026-12-27T15:21:07+00:00",
+  "usage": {}
+}

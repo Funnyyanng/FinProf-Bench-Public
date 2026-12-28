@@ -1,0 +1,12 @@
+{
+  "answer": "B|指数上涨而成交额下降；倒推达22000亿元须本周至少18031.2亿元，边界含等号。",
+  "end": "2026-12-27T15:19:49+00:00",
+  "finish": "completed",
+  "key": "km/x180",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "32a7e3fd7ddb4fcd",
+  "sha": "9c13d223bce118e5eca6d70511a955e87c5866d43858a0b16f96eea91fd514e6",
+  "start": "2026-12-27T15:19:32+00:00",
+  "usage": {}
+}

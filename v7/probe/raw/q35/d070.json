@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心复算、逻辑拆解、情景假设及核查建议完全一致，无实质性差异。",
+  "end": "2026-12-27T15:18:10+00:00",
+  "finish": "stop",
+  "key": "q35/d070",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "49796d4ddc164a6a",
+  "sha": "1e7e93c876c17d56f8c0f26bef85e3a92f767a137496ce6a40ad68d926f6b78f",
+  "start": "2026-12-27T15:18:05+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 2365
+  }
+}

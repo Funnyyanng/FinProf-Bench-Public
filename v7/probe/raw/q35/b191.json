@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲在假设情景中明确“低于1250支”触发条件，逻辑更严谨；乙表述“至多1250支”存在边界歧义。",
+  "end": "2026-12-27T15:19:04+00:00",
+  "finish": "stop",
+  "key": "q35/b191",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "98c1d9f079a843e2",
+  "sha": "ab3e11ade430498a8a7131690f986e6c94a5d3e853825125a02ffb72edd65f52",
+  "start": "2026-12-27T15:19:03+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 2864
+  }
+}

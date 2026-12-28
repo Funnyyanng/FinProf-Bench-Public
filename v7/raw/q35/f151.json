@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 逻辑严密且假设情景数值自洽；B 敏感性条件中“低于 1.0%\"计算有误，应为 1.1%。",
+  "end": "2026-12-27T15:14:12+00:00",
+  "finish": "stop",
+  "key": "q35/f151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "450ae3298f0f435c",
+  "sha": "0baa8965fcf59c913165e0200f4bda45ee5b9c1042d5909e43fc21c1f81366b1",
+  "start": "2026-12-27T15:14:11+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 1887
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|甲乙内容完全一致，复算逻辑、限制分析、情景推演及核查建议均无差异，研究价值实质等价。",
+  "end": "2026-12-27T15:18:23+00:00",
+  "finish": "stop",
+  "key": "q35/e140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "cc581f6e08d645e0",
+  "sha": "c63cb96ff499db70367950a3ca5dd65801120fa3d704e1952f35722bbb68b90f",
+  "start": "2026-12-27T15:18:22+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2010
+  }
+}

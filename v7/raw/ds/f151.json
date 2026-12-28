@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿结论与论证一致，仅敏感性阈值0.1%差异，不影响核心判断，实质等价。",
+  "end": "2026-12-27T15:17:37+00:00",
+  "finish": "stop",
+  "key": "ds/f151",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "0e6c52907f6f4d31",
+  "sha": "0baa8965fcf59c913165e0200f4bda45ee5b9c1042d5909e43fc21c1f81366b1",
+  "start": "2026-12-27T15:17:35+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 1798
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心计算、逻辑推导、阈值判定及结论完全一致，仅“低于”与“至多”表述微调，实质等价。",
+  "end": "2026-12-27T15:19:17+00:00",
+  "finish": "stop",
+  "key": "q35/d020",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "19cb076863da4c17",
+  "sha": "c85131b3eb5087e5f1436f9a060dcf22cc4ffd5738dd4aad99be9c25211641de",
+  "start": "2026-12-27T15:19:16+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 1971
+  }
+}

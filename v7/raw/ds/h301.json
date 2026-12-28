@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|复核追查应锁定预算上限，B仅查重未控风险，A更直接。  \n2|B|复核追查需还原实际冲击成本，B方法更精确。  \n3|A|复核追查应查跨期调账，B仅更新快报不够。  \n4|A|复核追查需勾稽签收单查退货，B仅调整班次。  \n5|A|复核追查需核对口径，B仅复算触发，A更严谨。",
+  "end": "2026-12-27T15:13:13+00:00",
+  "finish": "stop",
+  "key": "ds/h301",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "fcd7e4bba81e431d",
+  "sha": "31b275abd10cb7ebc672a7e76e1f123125f1667e5f1e9257c9e500978240e512",
+  "start": "2026-12-27T15:13:09+00:00",
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 767
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|样本外均值0.50%低于1.00%门槛，证据充分，结论明确。",
+  "end": "2026-12-27T15:17:35+00:00",
+  "finish": "stop",
+  "key": "ds/f081",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "9d759aeca3b642e4",
+  "sha": "e15fad163877bdf2606eb46de6dd8433c0cdfb97d997cc1fbdc7ccd3ca8f4fe6",
+  "start": "2026-12-27T15:17:33+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2058
+  }
+}

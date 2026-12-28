@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:07:12+00:00",
+  "end": "2026-12-27T13:07:58+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/pair/u03",
+  "prompt_sha": "8813e298d44b12f4414e66c64108994f760e662e6aee0ad12ef7465470327a32",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 13814,
+    "output_tokens": 5631,
+    "total_tokens": 19445
+  },
+  "answer": "1|A|A给出34亿协同阈值及核查议价路径，决策价值显著高于B。\n2|B|B算准92手保本量并提核基差与保证金评估，决策价值更高。\n3|A|A给出3亿解限阈值、核回函及补签授信步骤，决策价值更高。\n4|B|B给出量价核查与证伪价格承压的条件，较A更具研究增量。\n5|B|B提出核查非经常明细并按扣非重算增长，A仅复述反向变动。"
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1-S2推导净申赎为-3亿（规模升但赎回），A选项结论正确且逻辑自洽；B选项阈值计算错误。",
+  "end": "2026-12-27T15:14:21+00:00",
+  "finish": "stop",
+  "key": "q35/x060",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c14531758e914483",
+  "sha": "6c77189960128343ebad23fb0714fb2ac8ca4be502476f5b94cab3cf20519ee6",
+  "start": "2026-12-27T15:14:20+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 302
+  }
+}

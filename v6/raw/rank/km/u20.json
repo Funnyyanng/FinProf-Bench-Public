@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:12:13+00:00",
+  "end": "2026-12-27T13:12:51+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/rank/u20",
+  "prompt_sha": "59ca9540265e2cb239143c0426ea9a60ab5481842750f24c575acda3eead290c",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|EDBCA|净超额0.3%，成本临界值23.33基点\n2|BDCAE|稀释至43.64%，过半须再受让逾70万股\n3|AEBDC|收益分红贡献7亿，倒推净赎回3亿\n4|AEBCD|数量指数96.43，实际下降约3.57%\n5|BEACD|新增权益140亿加净协同16亿，NPV负4亿"
+}

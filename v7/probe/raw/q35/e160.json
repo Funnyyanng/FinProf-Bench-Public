@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心判断、复算逻辑、限制分析及情景推演完全一致，仅敏感性补充中“至多”与“不高于”表述等价，无实质差异。",
+  "end": "2026-12-27T15:18:40+00:00",
+  "finish": "stop",
+  "key": "q35/e160",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "6b00159c870a41d2",
+  "sha": "5d95de85e56fdddbd5f76e9e38cc02c9a5713367e7a31fc393eafb123d7b9076",
+  "start": "2026-12-27T15:18:39+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 2124
+  }
+}

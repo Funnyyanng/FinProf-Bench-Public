@@ -1,0 +1,15 @@
+{
+  "answer": "A|S2明确数量指数=108/112*100<100，证实金额升而数量降，B项逻辑错误。",
+  "end": "2026-12-27T15:13:37+00:00",
+  "finish": "stop",
+  "key": "q35/x020",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "400e1412d06a401a",
+  "sha": "dfac60223edc77ec8cd2c179b61bd8a862aabc50c2a51f66f1ce17730715646a",
+  "start": "2026-12-27T15:13:36+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 315
+  }
+}

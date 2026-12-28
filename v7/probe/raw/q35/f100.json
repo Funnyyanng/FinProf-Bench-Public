@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算逻辑、敏感性分析及核查安排完全一致，仅“当且仅当”与“至多”表述微调，实质等价。",
+  "end": "2026-12-27T15:18:53+00:00",
+  "finish": "stop",
+  "key": "q35/f100",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a4a3ba83a2f54cda",
+  "sha": "af4a1829815d744412726675643ca1ca9c44a33196b5c31f57f58ab244b93dc5",
+  "start": "2026-12-27T15:18:52+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2133
+  }
+}

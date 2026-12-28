@@ -1,0 +1,12 @@
+{
+  "answer": "B|非受限现金53亿加已承诺授信12亿仅65亿，较68亿本息缺3亿，意向授信不计。",
+  "end": "2026-12-27T15:24:01+00:00",
+  "finish": "completed",
+  "key": "km/x031",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "27c995d185d947bf",
+  "sha": "9014b80946e59b06b7ffa92ed82c8761996f051671c4b68fc1c732f98055c71d",
+  "start": "2026-12-27T15:23:55+00:00",
+  "usage": {}
+}

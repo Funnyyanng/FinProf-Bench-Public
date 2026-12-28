@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心数据、逻辑推演、阈值计算及结论完全一致，仅“当且仅当”与“小于”存在非实质性措辞差异。",
+  "end": "2026-12-27T15:19:27+00:00",
+  "finish": "stop",
+  "key": "q35/f000",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a57d7c7cf2514dac",
+  "sha": "9a5f2eff751018fd0380d87c0a506d6e664a6027fe16985e18a521c3bb7395d2",
+  "start": "2026-12-27T15:19:26+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2216
+  }
+}

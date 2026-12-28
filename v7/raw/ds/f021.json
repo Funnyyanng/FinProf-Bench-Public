@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿复算一致且结论正确，仅敏感性表述方向相反，实质等价。",
+  "end": "2026-12-27T15:17:13+00:00",
+  "finish": "stop",
+  "key": "ds/f021",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "bacc4b5c0de34dd6",
+  "sha": "e7da6e2158bc8bdba148d04965e70e671e0db7a95ff54e256896a4f1256b5a52",
+  "start": "2026-12-27T15:17:11+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 1794
+  }
+}

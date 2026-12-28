@@ -1,0 +1,12 @@
+{
+  "answer": "B|支数复算环比17.62%、取整18%，与正文16%不符；B主判断正确，A误判。",
+  "end": "2026-12-27T15:14:59+00:00",
+  "finish": "completed",
+  "key": "km/x191",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "39b7731455154abe",
+  "sha": "8db2f6866900f16932baca79fa170481ef44b17ec88e6956b3dcf5cdbf8f2770",
+  "start": "2026-12-27T15:14:40+00:00",
+  "usage": {}
+}

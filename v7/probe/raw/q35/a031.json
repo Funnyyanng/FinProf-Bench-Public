@@ -1,0 +1,15 @@
+{
+  "answer": "B|A 敏感性分析中“新增解限金额至少 4 亿元”计算错误，应为 3 亿元，逻辑自洽性弱于 B。",
+  "end": "2026-12-27T15:19:07+00:00",
+  "finish": "stop",
+  "key": "q35/a031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bbdccee49c544360",
+  "sha": "eaf1ed8e00c2502124e8d241ad72d345211ebd1670d49e023525b4075aac944d",
+  "start": "2026-12-27T15:19:07+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2223
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|确定来源75-22+12=65亿元，低于68亿元本息，缺口3亿元，故A正确。",
+  "end": "2026-12-27T15:15:51+00:00",
+  "finish": "stop",
+  "key": "ds/x030",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "a65969a2223542af",
+  "sha": "f6d49ffd520192b68d13a8117aa4ca91ca64dd576bdac8ba57d6daf6470fe202",
+  "start": "2026-12-27T15:15:49+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 324
+  }
+}

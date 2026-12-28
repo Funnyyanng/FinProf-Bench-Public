@@ -1,0 +1,15 @@
+{
+  "answer": "B|S3敏感性计算错误，上季占比达2.50%需降幅0.27%而非0.37%，A逻辑更严密。",
+  "end": "2026-12-27T15:18:54+00:00",
+  "finish": "stop",
+  "key": "q35/c141",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2a0bddd04bab4e37",
+  "sha": "bc71abc8821b4aa70f16697e39a9ef1568f4effa3201073369d3df72ca11cc40",
+  "start": "2026-12-27T15:18:54+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2036
+  }
+}

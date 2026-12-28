@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、阈值检验及结论完全一致，无实质性差异。",
+  "end": "2026-12-27T15:19:10+00:00",
+  "finish": "stop",
+  "key": "q35/f031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "96fc74b081d74128",
+  "sha": "b4d355694f407f75b3033af4dcfc4b5d0e0b4e2d8b4a39930c17faa8360c7706",
+  "start": "2026-12-27T15:19:09+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 2249
+  }
+}

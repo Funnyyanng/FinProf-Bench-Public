@@ -1,0 +1,13 @@
+{
+  "answer": "B|达到900亿元应含等号，B的“至多384.54亿元”准确，A遗漏临界值，其余内容等价。",
+  "bound": null,
+  "end": "2026-12-27T15:28:51+00:00",
+  "finish": "completed",
+  "key": "km/y100",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "edd4de370aee4220",
+  "sha": "03e273e05dc833af7225dc95353bd5a42e8b1f357830eb6c3c61381c6a67e7ec",
+  "start": "2026-12-27T15:28:42+00:00",
+  "thinking": true,
+  "usage": {}
+}

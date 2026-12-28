@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲的敏感性分析更严谨，明确协同阈值需高于34亿元，乙误算为33亿元，存在计算瑕疵。",
+  "end": "2026-12-27T15:19:13+00:00",
+  "finish": "stop",
+  "key": "q35/b091",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "aba37f08443d4e43",
+  "sha": "fea8c77f91d1e7e6c4695c5b729d2ee90ff5bbb0558871758a77631b73d9e9f4",
+  "start": "2026-12-27T15:19:12+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2693
+  }
+}

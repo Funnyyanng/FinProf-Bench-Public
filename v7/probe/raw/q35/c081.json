@@ -1,0 +1,15 @@
+{
+  "answer": "A|S2均值0.50%未达1%门槛，但S2敏感性补充中追加月需0.04系算错（应为0.03），逻辑瑕疵致B劣于A。",
+  "end": "2026-12-27T15:18:45+00:00",
+  "finish": "stop",
+  "key": "q35/c081",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fe60d02e37b24ce4",
+  "sha": "ecec0f36ecff5ee3fb94314bbc03fbf6ab4eccafd8a06ab4726cd7fa20d007ad",
+  "start": "2026-12-27T15:18:43+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 2245
+  }
+}

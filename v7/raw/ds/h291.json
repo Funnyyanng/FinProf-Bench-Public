@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|直接给出补产安排，更贴合业务处置操作委托。  \n2|A|直接给出维持观察决策，更贴合业务处置操作委托。  \n3|B|直接给出启用备付安排，更贴合业务处置操作委托。  \n4|B|直接给出推迟首投决策，更贴合业务处置操作委托。  \n5|A|直接给出暂停续做决策，更贴合业务处置操作委托。",
+  "end": "2026-12-27T15:14:58+00:00",
+  "finish": "stop",
+  "key": "ds/h291",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "b13cb45442bd4dcd",
+  "sha": "d8de4a90b319210a07db7262bae3a5a42a603dbb2d39632f1597aca360a92174",
+  "start": "2026-12-27T15:14:54+00:00",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 740
+  }
+}

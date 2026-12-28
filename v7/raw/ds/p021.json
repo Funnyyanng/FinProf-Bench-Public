@@ -1,0 +1,15 @@
+{
+  "answer": "{\"评分\":[4,4,4,4,4,4,4,4,4],\"严重\":0,\"引文\":\"本期名义出口反弹由价格上涨驱动，并未伴随实际数量恢复\",\"理由\":\"复算正确，逻辑严谨，风险覆盖全面，结论边界清晰，无重大缺陷。\"}",
+  "end": "2026-12-27T15:14:09+00:00",
+  "finish": "stop",
+  "key": "ds/p021",
+  "max_tokens": 330,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "3ce87dc7aa934ec5",
+  "sha": "4ea5e32948b90ad9992edad44f0de15462fa7c3d82f6caa9185276adaa14367a",
+  "start": "2026-12-27T15:14:06+00:00",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 1100
+  }
+}

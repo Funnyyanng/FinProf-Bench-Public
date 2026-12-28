@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿结论与论证实质等价，仅敏感性阈值0.1%差异不影响核心判断，故选T。",
+  "end": "2026-12-27T15:17:17+00:00",
+  "finish": "stop",
+  "key": "ds/f150",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "f3bba1922a0642bf",
+  "sha": "e11f741e898192b666e7a88078131f3503dd1501e7f8a9beb3f517fbbf63e0c1",
+  "start": "2026-12-27T15:17:14+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 1798
+  }
+}

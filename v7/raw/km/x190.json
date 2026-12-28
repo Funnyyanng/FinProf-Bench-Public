@@ -1,0 +1,12 @@
+{
+  "answer": "B|221/1254=17.62%，取整18%而非16%；超18%须第二季低于1250支，B两项均对。",
+  "end": "2026-12-27T15:14:51+00:00",
+  "finish": "completed",
+  "key": "km/x190",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "0d8f983ff74448de",
+  "sha": "d4ddbb10ff79a2367855b6770d2d883aaa077a88c5588ddd006028fff8deb9dd",
+  "start": "2026-12-27T15:14:38+00:00",
+  "usage": {}
+}

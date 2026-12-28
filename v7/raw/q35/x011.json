@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1-S3逻辑闭环，S2中75%×80%=60%有效系数推导7.2万吨结论准确，B的7.3万吨计算错误。",
+  "end": "2026-12-27T15:13:01+00:00",
+  "finish": "stop",
+  "key": "q35/x011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f9a299eaddc24300",
+  "sha": "40d6dced04715431870d149e6718c6a70c4b60f8d5f6667526861b3f9058ecc3",
+  "start": "2026-12-27T15:13:00+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 326
+  }
+}

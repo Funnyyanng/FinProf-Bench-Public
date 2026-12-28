@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者复算逻辑、成本拆解、敏感性分析及核查建议完全一致，实质等价。",
+  "end": "2026-12-27T15:18:37+00:00",
+  "finish": "stop",
+  "key": "q35/e040",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "cbd747e647b8489c",
+  "sha": "752b7d4a564dd6e1edcde2927133b2ee22ddc88cd7de0c61e375c7757109a0eb",
+  "start": "2026-12-27T15:18:34+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 2026
+  }
+}

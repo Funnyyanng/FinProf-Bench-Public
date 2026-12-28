@@ -1,0 +1,12 @@
+{
+  "answer": "B|其余内容相同；B的敏感性阈值1.1%正确，A误写为1.0%。",
+  "end": "2026-12-27T15:19:19+00:00",
+  "finish": "completed",
+  "key": "km/f150",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "1106bb541e2d4669",
+  "sha": "e11f741e898192b666e7a88078131f3503dd1501e7f8a9beb3f517fbbf63e0c1",
+  "start": "2026-12-27T15:19:02+00:00",
+  "usage": {}
+}

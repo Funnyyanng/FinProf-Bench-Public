@@ -1,0 +1,15 @@
+{
+  "answer": "B|降幅18.04%下，本周17973亿对应前周约21929亿，未达22000亿；且“至少”与“高于”边界不同，B更准确。",
+  "end": "2026-12-27T15:12:45+00:00",
+  "finish": "stop",
+  "key": "ds/x181",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "53f3425430de4603",
+  "sha": "2b3d09c0619240fbc514a1182216b1a9b3d8d313812dff48157391a7eb088d19",
+  "start": "2026-12-27T15:12:43+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 314
+  }
+}

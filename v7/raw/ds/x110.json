@@ -1,0 +1,15 @@
+{
+  "answer": "B|利润增速高于营收增速需归母利润同比增速>2.97%，非“高于”即严格大于，故B正确。",
+  "end": "2026-12-27T15:15:35+00:00",
+  "finish": "stop",
+  "key": "ds/x110",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "1a20464a0b9b4cd7",
+  "sha": "548560b59d6a13b10df412671ff376dd1ef7f9fe27cfc01de06ec165b9ec5a82",
+  "start": "2026-12-27T15:15:33+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 281
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|两稿结论一致但B稿敏感性阈值（1.1%）与增速差（2.6%）逻辑自洽性优于A稿（1.0%），且B稿复算链更严谨。",
+  "end": "2026-12-27T15:18:15+00:00",
+  "finish": "stop",
+  "key": "q35/c150",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "5cb9091d45eb4f02",
+  "sha": "1a6f0a7d548afa9d8d210c6c8cdaa718186bce7d2a1084ecae2672c85ad67e6a",
+  "start": "2026-12-27T15:18:14+00:00",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 1913
+  }
+}

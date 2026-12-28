@@ -1,0 +1,15 @@
+{
+  "answer": "A|期货盈利28万，现货损失32万，未完全抵消；且875吨时恰好相等，低于875吨才覆盖，故A准确。",
+  "end": "2026-12-27T15:14:29+00:00",
+  "finish": "stop",
+  "key": "ds/x070",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "96ff05f5650d4ca4",
+  "sha": "4b12746eaafc3d707fa1bc5b077c5bc95be12d8db8c20c802718f5ce5092b30c",
+  "start": "2026-12-27T15:14:26+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 306
+  }
+}

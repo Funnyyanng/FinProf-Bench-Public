@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|结算清单含逐笔手续费，策略简报仅汇总，A证据更充分。  \n2|A|A量化不同输入情景改变结果，B未改变输入，A更符合委托。  \n3|A|A先列输入再算缺口，逻辑顺序清晰，B顺序颠倒。  \n4|A|合并命中率(64+48)/200=56%，A计算正确。  \n5|B|营业利润131万未达标，条件为毛利率低于33%时未满足，B更精确。",
+  "end": "2026-12-27T15:13:23+00:00",
+  "finish": "stop",
+  "key": "ds/h211",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "9544898765ff4584",
+  "sha": "72d528cf7439a25ed7be79c1aeaa06b02e4f1c2e2dce11af744eae69ebc7ffb9",
+  "start": "2026-12-27T15:13:19+00:00",
+  "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 524
+  }
+}

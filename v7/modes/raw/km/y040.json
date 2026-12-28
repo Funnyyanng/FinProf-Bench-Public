@@ -1,0 +1,13 @@
+{
+  "answer": "A|换手恰为2倍时净超额为0.60个百分点，仍达门槛，仅A的“至多2倍”正确处理边界。",
+  "bound": null,
+  "end": "2026-12-27T15:28:58+00:00",
+  "finish": "completed",
+  "key": "km/y040",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "1855fe426aed448f",
+  "sha": "a8ed5503cdd3fc87d373f94f079ebd16924f1a8ccf6dd85177b9579e94ee139a",
+  "start": "2026-12-27T15:28:51+00:00",
+  "thinking": true,
+  "usage": {}
+}

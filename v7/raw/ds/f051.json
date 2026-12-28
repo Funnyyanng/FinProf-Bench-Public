@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿结论、复算链与核查安排实质一致，仅敏感性阈值表述微差，研究价值等价。",
+  "end": "2026-12-27T15:17:40+00:00",
+  "finish": "stop",
+  "key": "ds/f051",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "4f6a4ee086d24afb",
+  "sha": "8b309cf4082231b79c7bea1a3f5f2c904749c2a7519664d569da86fd7933d020",
+  "start": "2026-12-27T15:17:38+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 1762
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心数据、复算逻辑、结论判定及分析框架完全一致，仅“至少”与“高于”存在非实质性措辞差异。",
+  "end": "2026-12-27T15:18:34+00:00",
+  "finish": "stop",
+  "key": "q35/c130",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fc95615e65e548b6",
+  "sha": "462ae880fc4aa28465a7ad428896b92789a58e5a03def2c238c3b064d1f23219",
+  "start": "2026-12-27T15:18:33+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2216
+  }
+}

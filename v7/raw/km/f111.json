@@ -1,0 +1,12 @@
+{
+  "answer": "B|两者近乎相同，但B正确要求利润增速严格高于2.97%；A“至少”含相等情形，敏感性结论错误",
+  "end": "2026-12-27T15:15:51+00:00",
+  "finish": "completed",
+  "key": "km/f111",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "9c9bd3712e254002",
+  "sha": "8dd095a899b2c2238b52ed4c3f5f0ef4c67414ccacaa6ff5db03291dc2573121",
+  "start": "2026-12-27T15:15:45+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2敏感性结论“低于”表述不严谨，应为“至多”，存在逻辑漏洞，A更精准。",
+  "end": "2026-12-27T15:13:32+00:00",
+  "finish": "stop",
+  "key": "q35/f101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "41195c2425534fda",
+  "sha": "b4bfb0b7c60ccff489ff9fbcf7a390f6b58dc7f327e734c0528436a8416001cc",
+  "start": "2026-12-27T15:13:31+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2106
+  }
+}

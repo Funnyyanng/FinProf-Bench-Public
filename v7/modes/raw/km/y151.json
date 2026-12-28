@@ -1,0 +1,13 @@
+{
+  "answer": "A|两者核心复核等价，但A的敏感性阈值1.1%正确，B误写为1.0%。",
+  "bound": null,
+  "end": "2026-12-27T15:29:21+00:00",
+  "finish": "completed",
+  "key": "km/y151",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4d3eaef1a07243d6",
+  "sha": "0baa8965fcf59c913165e0200f4bda45ee5b9c1042d5909e43fc21c1f81366b1",
+  "start": "2026-12-27T15:29:15+00:00",
+  "thinking": true,
+  "usage": {}
+}

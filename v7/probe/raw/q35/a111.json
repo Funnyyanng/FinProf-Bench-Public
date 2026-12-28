@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心结论、复算逻辑、情景假设及核查路径完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:51+00:00",
+  "finish": "stop",
+  "key": "q35/a111",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "7f00ff567d454564",
+  "sha": "8dd095a899b2c2238b52ed4c3f5f0ef4c67414ccacaa6ff5db03291dc2573121",
+  "start": "2026-12-27T15:18:50+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 1959
+  }
+}

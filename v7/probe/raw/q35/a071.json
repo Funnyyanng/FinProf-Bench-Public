@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 提供敏感性分析与盈亏平衡触发条件，逻辑更完整；B 内容完全复制 A，无增量价值。",
+  "end": "2026-12-27T15:19:22+00:00",
+  "finish": "stop",
+  "key": "q35/a071",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "13b87d7a71554afb",
+  "sha": "bb5596dd35345722d212310f3cea2369eed72decfbdb8e6aead1ae0eec0714a7",
+  "start": "2026-12-27T15:19:21+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2339
+  }
+}

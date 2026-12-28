@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 明确给出“判断=B\"结论，B 在敏感性分析中错误设定缺口阈值为 7.2 万吨，逻辑自相矛盾。",
+  "end": "2026-12-27T15:18:30+00:00",
+  "finish": "stop",
+  "key": "q35/a010",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9813a5b3e69b4909",
+  "sha": "59d2e3a87af9166f1d801a0d5765d2f7b8d44c12563e42eedee2d4e55565aae2",
+  "start": "2026-12-27T15:18:29+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2104
+  }
+}

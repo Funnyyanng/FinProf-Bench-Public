@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿逻辑、复算、情景及结论完全一致，均正确论证增速无法唯一确定金额差。",
+  "end": "2026-12-27T15:18:16+00:00",
+  "finish": "stop",
+  "key": "q35/f151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "d61ac5fdd21e4913",
+  "sha": "4f190e76ef961194eb374ac0ab5bb38b7bf4409ad672e7bbaa46da031efcfd54",
+  "start": "2026-12-27T15:18:15+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 1913
+  }
+}

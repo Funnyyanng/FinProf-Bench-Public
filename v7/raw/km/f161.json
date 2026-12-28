@@ -1,0 +1,12 @@
+{
+  "answer": "B|上月达47点允许环比恰升1.2点，B“至多1.2点”准确，A“低于”漏掉等号。",
+  "end": "2026-12-27T15:15:55+00:00",
+  "finish": "completed",
+  "key": "km/f161",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "71b227f97a224e47",
+  "sha": "ae9be9b1be43ee9ae071647865013b86d4d65ed9807dac3acc3652067ac0e3aa",
+  "start": "2026-12-27T15:15:47+00:00",
+  "usage": {}
+}

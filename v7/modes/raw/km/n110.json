@@ -1,0 +1,15 @@
+{
+  "answer": "",
+  "bound": null,
+  "code": null,
+  "end": "2026-12-27T15:28:36+00:00",
+  "error": "RuntimeError",
+  "finish": "error",
+  "key": "km/n110",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f395928705d94163",
+  "sha": "d3646c71d6174a01e60edb0bcc58c535210b467625d9f1f03a4684c6d4ad9576",
+  "start": "2026-12-27T15:28:35+00:00",
+  "thinking": false,
+  "usage": {}
+}

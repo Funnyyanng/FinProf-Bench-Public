@@ -1,0 +1,15 @@
+{
+  "answer": "B|B 的敏感性计算（0.27 个百分点）逻辑正确，A 的 0.37 个百分点计算错误。",
+  "end": "2026-12-27T15:18:31+00:00",
+  "finish": "stop",
+  "key": "q35/a140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "39f36805dff6498a",
+  "sha": "225d1dd79aef195d7ab013396bdee44500fd2ace417c17a01360b0293e869305",
+  "start": "2026-12-27T15:18:29+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 2010
+  }
+}

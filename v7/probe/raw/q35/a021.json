@@ -1,0 +1,15 @@
+{
+  "answer": "T|两段内容核心判断、复算逻辑、敏感性分析及核查建议完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:14+00:00",
+  "finish": "stop",
+  "key": "q35/a021",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "44cc71ee2a4445ef",
+  "sha": "e7da6e2158bc8bdba148d04965e70e671e0db7a95ff54e256896a4f1256b5a52",
+  "start": "2026-12-27T15:18:13+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 1945
+  }
+}

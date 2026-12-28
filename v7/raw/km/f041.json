@@ -1,0 +1,12 @@
+{
+  "answer": "B|达0.60个百分点时换手倍数可为2倍，B“至多”准确，A“低于”误排除等号。",
+  "end": "2026-12-27T15:19:01+00:00",
+  "finish": "completed",
+  "key": "km/f041",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "10ead05d078848c6",
+  "sha": "f1c05ea5f64c21d57db6d3622ca3dc81343a774517d88beda877e7cab8f59c73",
+  "start": "2026-12-27T15:18:53+00:00",
+  "usage": {}
+}

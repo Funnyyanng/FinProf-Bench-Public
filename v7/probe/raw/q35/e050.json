@@ -1,0 +1,15 @@
+{
+  "answer": "T|两份稿件计算逻辑、结论及分析结构完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:12+00:00",
+  "finish": "stop",
+  "key": "q35/e050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b2df0c12a99e4ae9",
+  "sha": "397b0c8e85c09536d9a40a65fd7bc589f187dfd6ddf6cd24de3266df4b550ed3",
+  "start": "2026-12-27T15:18:11+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 1935
+  }
+}

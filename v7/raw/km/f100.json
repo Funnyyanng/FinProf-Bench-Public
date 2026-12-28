@@ -1,0 +1,12 @@
+{
+  "answer": "B|敏感性条件应为第三季度营收≤384.54亿元，A漏掉等号，B准确。",
+  "end": "2026-12-27T15:21:10+00:00",
+  "finish": "completed",
+  "key": "km/f100",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "fd161b8071ac450a",
+  "sha": "03e273e05dc833af7225dc95353bd5a42e8b1f357830eb6c3c61381c6a67e7ec",
+  "start": "2026-12-27T15:21:04+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿结论与复算一致，但第二稿敏感性阈值修正为7.2万吨，更准确，证据链更严谨。",
+  "end": "2026-12-27T15:17:28+00:00",
+  "finish": "stop",
+  "key": "ds/f010",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "8eb168b8f50d4a7f",
+  "sha": "59d2e3a87af9166f1d801a0d5765d2f7b8d44c12563e42eedee2d4e55565aae2",
+  "start": "2026-12-27T15:17:26+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2005
+  }
+}

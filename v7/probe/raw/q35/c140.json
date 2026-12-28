@@ -1,0 +1,15 @@
+{
+  "answer": "B|S3敏感性计算错误，上季达2.50%需降幅0.37%而非0.27%，A逻辑更严谨。",
+  "end": "2026-12-27T15:19:27+00:00",
+  "finish": "stop",
+  "key": "q35/c140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "27221f53853f419a",
+  "sha": "f8fca4fcddacc5f888622f05f7087b5b77685407d26861c0f21fd871beafc7e3",
+  "start": "2026-12-27T15:19:26+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2036
+  }
+}

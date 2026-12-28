@@ -1,0 +1,3 @@
+# The sealed corpus has byte-level hashes, including original line endings.
+* -text
+*.pdf binary

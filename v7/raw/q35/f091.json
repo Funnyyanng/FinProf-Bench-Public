@@ -1,0 +1,15 @@
+{
+  "answer": "B|B 在敏感性分析中设定协同阈值高于 33 亿元，与复算逻辑（需高于 34 亿元）存在数值矛盾，严谨性略逊于 A。",
+  "end": "2026-12-27T15:13:25+00:00",
+  "finish": "stop",
+  "key": "q35/f091",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "319e6043651648b1",
+  "sha": "b9db7f7787124622515e1e5a7c9add3cd61f04c09ab218600ded2933e73c246b",
+  "start": "2026-12-27T15:13:24+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 2693
+  }
+}

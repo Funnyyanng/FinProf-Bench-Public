@@ -1,0 +1,15 @@
+{
+  "answer": "A|B 敏感性计算阈值错误（2.68% 应为 2.58%），逻辑严谨性不足。",
+  "end": "2026-12-27T15:18:13+00:00",
+  "finish": "stop",
+  "key": "q35/a171",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b672f1df20da42e7",
+  "sha": "63988322d2525d4d86a30632fae700d091d887cb98777cb342c9dc4a3c1dd794",
+  "start": "2026-12-27T15:18:12+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 1874
+  }
+}

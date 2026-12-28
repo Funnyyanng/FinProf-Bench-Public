@@ -1,0 +1,12 @@
+{
+  "answer": "1|B|总占用228万元，随机对照更能识别因果\n2|A|合计308万元，赔偿上限以合同为据\n3|A|A正确重算不同合格率下的积压变化\n4|T|两者仅陈述顺序不同，内容等价\n5|A|去重为38+46-12=72万元",
+  "end": "2026-12-27T15:22:05+00:00",
+  "finish": "completed",
+  "key": "km/h020",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f680c2c315ab4d7d",
+  "sha": "35398b0cd50d5ff84dbe6af237e63ab6dcdfd3c6af3d44cfbb1dcafe379f611a",
+  "start": "2026-12-27T15:21:52+00:00",
+  "usage": {}
+}

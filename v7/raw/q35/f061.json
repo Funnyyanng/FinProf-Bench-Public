@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 逻辑严密且结论正确，B 在敏感性补充中计算阈值错误（应为 87 亿而非 88 亿）。",
+  "end": "2026-12-27T15:13:15+00:00",
+  "finish": "stop",
+  "key": "q35/f061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "d76d73c8a7614cc4",
+  "sha": "97529714367dace5d133acf95754405dcd45584b52a73c15550657f17e8f437a",
+  "start": "2026-12-27T15:13:15+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 2410
+  }
+}

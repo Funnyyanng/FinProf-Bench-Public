@@ -1,0 +1,13 @@
+{
+  "answer": "B|A将缺口覆盖阈值误写为7.3万吨，正确值为7.2万吨；B复算准确且证据充分",
+  "bound": null,
+  "end": "2026-12-27T15:29:08+00:00",
+  "finish": "completed",
+  "key": "km/y010",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f2f4526e79d54a2b",
+  "sha": "59d2e3a87af9166f1d801a0d5765d2f7b8d44c12563e42eedee2d4e55565aae2",
+  "start": "2026-12-27T15:29:02+00:00",
+  "thinking": true,
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|“至少”含等于，与“高于”边界不同；按四舍五入数据，18031.2对应降幅18.04%倒推恰为22000，故“高于”更准确。",
+  "end": "2026-12-27T15:16:46+00:00",
+  "finish": "stop",
+  "key": "ds/x180",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "d6f124d8713549ef",
+  "sha": "9c13d223bce118e5eca6d70511a955e87c5866d43858a0b16f96eea91fd514e6",
+  "start": "2026-12-27T15:16:43+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 314
+  }
+}

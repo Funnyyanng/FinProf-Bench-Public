@@ -1,0 +1,15 @@
+{
+  "answer": "A；A 的敏感性条件（<1.0%）逻辑自洽，B 的（<1.1%）推导存疑且两文实质等价。",
+  "end": "2026-12-27T15:14:28+00:00",
+  "finish": "stop",
+  "key": "q35/f150",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "98b3dc86fd8b4a43",
+  "sha": "e11f741e898192b666e7a88078131f3503dd1501e7f8a9beb3f517fbbf63e0c1",
+  "start": "2026-12-27T15:14:27+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 1887
+  }
+}

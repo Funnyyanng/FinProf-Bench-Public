@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者内容、逻辑、复算及情景假设完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:43+00:00",
+  "finish": "stop",
+  "key": "q35/b111",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f82e97e0539b4568",
+  "sha": "1ec1e2405ac51fa193757d815878815a4794de1dcd7c36a09ba7b1596dae62a7",
+  "start": "2026-12-27T15:18:43+00:00",
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 1959
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|甲乙内容实质等价，核心计算、逻辑推演、限制分析及核查安排完全一致，无优劣之分。",
+  "end": "2026-12-27T15:19:16+00:00",
+  "finish": "stop",
+  "key": "q35/b101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "80b948d318434049",
+  "sha": "7f1d5e2dac43d63cbdc8fa4eaffcd621c57ea69706ac28257446a759685875ff",
+  "start": "2026-12-27T15:19:14+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2106
+  }
+}

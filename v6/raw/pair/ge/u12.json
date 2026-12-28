@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:10:30+00:00",
+  "end": "2026-12-27T13:10:55+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/pair/u12",
+  "prompt_sha": "2d83d49bc703b1ea83803ef33ac4a7b7e3b995f7d8dbb6de746c7ef49c76d28b",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 14012,
+    "output_tokens": 2364,
+    "total_tokens": 16376
+  },
+  "answer": "1|A|结论与推理均准确，A表述精炼，B机械重复原句无增量。\n2|A|净赎回3亿元测算准确，A简明清晰，B原句重复无增量。\n3|B|新增权益与净协同计算准确，B简洁到位，A机械重复无增量。\n4|B|套保缺口与净亏4万元准确，B精炼清晰，A原句重复冗余。\n5|A|7.2万吨供给与缺口准确，A简明清晰，B原句重复无增量。"
+}

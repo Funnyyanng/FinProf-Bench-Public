@@ -1,0 +1,15 @@
+{
+  "answer": "1|A|平仓价404元/吨，净利润3000元，未超3400元，A表述完整。  \n2|B|860-140=720万元，未超700万元，B正确。  \n3|B|缺口115亿元，条件为收入≤525亿元，B更精确。  \n4|A|合并命中率56%，人工过滤试点有同期对照，更符合因果识别。  \n5|B|营业利润131万元，返利冲减收入需季度附注核实，B正确。",
+  "end": "2026-12-27T15:13:28+00:00",
+  "finish": "stop",
+  "key": "ds/h230",
+  "max_tokens": 460,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "3d0fa4c5a705421b",
+  "sha": "26a6c82ffcb97b1a26cc5df56bf2444dae38d7d247489e4d2bb3dd04f0b5b2d4",
+  "start": "2026-12-27T15:13:24+00:00",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 556
+  }
+}

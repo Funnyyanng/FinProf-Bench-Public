@@ -1,0 +1,15 @@
+{
+  "answer": "B|利润增速高于营收增速需严格大于2.97%，等于时不成立，故B更准确。",
+  "end": "2026-12-27T15:14:12+00:00",
+  "finish": "stop",
+  "key": "ds/x111",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "05076e9709bd4473",
+  "sha": "7aaca2d664c38a909a6c246d476d6fc2e2c8905e6bfd990584c2d2babf8c1d94",
+  "start": "2026-12-27T15:14:08+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 281
+  }
+}

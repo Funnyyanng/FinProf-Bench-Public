@@ -1,0 +1,15 @@
+{
+  "answer": "B|复算准确、证据充分，且敏感性表述更严谨，研究价值略高。",
+  "end": "2026-12-27T15:17:33+00:00",
+  "finish": "stop",
+  "key": "ds/f181",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "4adc050f87434d25",
+  "sha": "58181e7a7e97ee4630ddc254d05f550fea3947aace929a5c111eef3afd6104c7",
+  "start": "2026-12-27T15:17:29+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 2086
+  }
+}

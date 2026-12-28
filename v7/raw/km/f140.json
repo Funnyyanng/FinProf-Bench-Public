@@ -1,0 +1,12 @@
+{
+  "answer": "A|两者复算与结论相同，仅敏感性补充有别：上季达2.50%需降幅≥0.37个百分点，A正确；B称0.27，仅得2.40%，存在硬错误。",
+  "end": "2026-12-27T15:16:18+00:00",
+  "finish": "completed",
+  "key": "km/f140",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f55db0ffab7e422a",
+  "sha": "225d1dd79aef195d7ab013396bdee44500fd2ace417c17a01360b0293e869305",
+  "start": "2026-12-27T15:16:00+00:00",
+  "usage": {}
+}

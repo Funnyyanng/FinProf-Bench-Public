@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 的敏感性分析（追加0.03）计算正确，B 的对应数值（0.04）存在算术错误。",
+  "end": "2026-12-27T15:14:02+00:00",
+  "finish": "stop",
+  "key": "q35/f081",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "3c27e75f09944938",
+  "sha": "e15fad163877bdf2606eb46de6dd8433c0cdfb97d997cc1fbdc7ccd3ca8f4fe6",
+  "start": "2026-12-27T15:14:01+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2219
+  }
+}

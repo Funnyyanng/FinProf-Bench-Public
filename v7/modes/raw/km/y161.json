@@ -1,0 +1,13 @@
+{
+  "answer": "B|上月小企业指数达47点要求环比升幅≤1.2点，B边界正确，A漏掉等号。",
+  "bound": null,
+  "end": "2026-12-27T15:28:58+00:00",
+  "finish": "completed",
+  "key": "km/y161",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "b6d35a3f90184678",
+  "sha": "ae9be9b1be43ee9ae071647865013b86d4d65ed9807dac3acc3652067ac0e3aa",
+  "start": "2026-12-27T15:28:48+00:00",
+  "thinking": true,
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|计算准确、证据充分，两稿实质等价，仅敏感性表述微差，研究价值相同。",
+  "end": "2026-12-27T15:17:32+00:00",
+  "finish": "stop",
+  "key": "ds/f131",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "87bcc6e25e3f4c8e",
+  "sha": "f49f4674d14cde4af5f2eed310acad0015268f4ae8b920b3b69f972e8ec9b9a5",
+  "start": "2026-12-27T15:17:28+00:00",
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 2058
+  }
+}

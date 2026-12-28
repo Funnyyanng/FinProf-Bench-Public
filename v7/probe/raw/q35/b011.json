@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心结论、复算逻辑、敏感性分析及核查建议完全一致，仅乙文敏感性阈值描述存在微小笔误（7.3万吨），实质价值等价。",
+  "end": "2026-12-27T15:19:05+00:00",
+  "finish": "stop",
+  "key": "q35/b011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "7a24fbfb7a474aa3",
+  "sha": "5fac953b1a072f18312e84d4dedf4f6b38a97151dd15f095d9a2c32f4cfa60c7",
+  "start": "2026-12-27T15:19:04+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2104
+  }
+}

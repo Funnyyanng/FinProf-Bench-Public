@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:08:41+00:00",
+  "end": "2026-12-27T13:09:07+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/change/u30",
+  "prompt_sha": "4ca52bc909a79bb8e162165a74b3b2d82454a1bc734bd6c7245ed6018ffe9905",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 13645,
+    "output_tokens": 2365,
+    "total_tokens": 16010
+  },
+  "answer": "1|U|期末净资产84与90亿元冲突未解，净申赎无法唯一确定。\n2|S|单季名义12万吨乘75%和80%得7.2万吨，支持主张。\n3|U|本期永久授权550与400万元冲突未解，变动额无法确定。\n4|S|现货亏32万元，期货盈28万元，合计净损益-4万元。\n5|S|后六个月系数和0.03，均值为0.005即0.50%。"
+}

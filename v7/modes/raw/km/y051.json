@@ -1,0 +1,13 @@
+{
+  "answer": "A|唯一实质差异是敏感性阈值：受让老股须超过70万股，A正确，B的69万股门槛会误判。",
+  "bound": null,
+  "end": "2026-12-27T15:29:06+00:00",
+  "finish": "completed",
+  "key": "km/y051",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f5fb1587752c4fc0",
+  "sha": "8b309cf4082231b79c7bea1a3f5f2c904749c2a7519664d569da86fd7933d020",
+  "start": "2026-12-27T15:28:58+00:00",
+  "thinking": true,
+  "usage": {}
+}

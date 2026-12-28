@@ -1,0 +1,12 @@
+{
+  "answer": "B|84=80+9-2+净申赎，故净赎回3亿元；净申购为正的期末净资产阈值应为87亿元。",
+  "end": "2026-12-27T15:18:58+00:00",
+  "finish": "completed",
+  "key": "km/x060",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "7175431eea154412",
+  "sha": "6c77189960128343ebad23fb0714fb2ac8ca4be502476f5b94cab3cf20519ee6",
+  "start": "2026-12-27T15:18:51+00:00",
+  "usage": {}
+}

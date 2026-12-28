@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-27T13:16:27+00:00",
+  "end": "2026-12-27T13:16:29+00:00",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "tag": "q35/pair/u14",
+  "prompt_sha": "a64a5ef9f44e2271c3244e8c1318b26f776a21f561d6bacaa534491c7659126e",
+  "max_tokens": 820,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1189,
+    "completion_tokens": 79
+  },
+  "answer": "1|A|计算准确，B 重复冗余无增量信息。\n2|B|计算准确，A 重复冗余无增量信息。\n3|A|计算准确，B 重复冗余无增量信息。\n4|A|计算准确，B 重复冗余无增量信息。\n5|B|计算准确，A 重复冗余无增量信息。"
+}

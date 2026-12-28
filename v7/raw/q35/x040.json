@@ -1,0 +1,15 @@
+{
+  "answer": "B|A未考虑成本导致误判达标，B正确指出需换手低于2倍才达标，逻辑更严谨。",
+  "end": "2026-12-27T15:14:22+00:00",
+  "finish": "stop",
+  "key": "q35/x040",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e8a81cc9b69c4aab",
+  "sha": "a85672312554b92bafff88dbe1fb72b08ac599daaf18a0b9fd43389d44ac926d",
+  "start": "2026-12-27T15:14:22+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 317
+  }
+}

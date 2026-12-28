@@ -1,0 +1,15 @@
+{
+  "answer": "A|确定来源75-22+12=65亿元，低于68亿元本息，缺口3亿元，故需新增解限至少3亿元，S2正确。",
+  "end": "2026-12-27T15:13:59+00:00",
+  "finish": "stop",
+  "key": "ds/x031",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "3db1891d6e0b4556",
+  "sha": "9014b80946e59b06b7ffa92ed82c8761996f051671c4b68fc1c732f98055c71d",
+  "start": "2026-12-27T15:13:49+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 324
+  }
+}

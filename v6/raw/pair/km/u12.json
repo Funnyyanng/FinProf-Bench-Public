@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:09:05+00:00",
+  "end": "2026-12-27T13:09:13+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/pair/u12",
+  "prompt_sha": "2d83d49bc703b1ea83803ef33ac4a7b7e3b995f7d8dbb6de746c7ef49c76d28b",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|A|内容相同，A无重复且数量计算正确\n2|A|内容相同，A无重复且净赎回判断正确\n3|B|内容相同，B无重复且增值测算正确\n4|B|内容相同，B无重复且套保损益正确\n5|A|内容相同，A无重复且缺口测算正确"
+}

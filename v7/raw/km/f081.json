@@ -1,0 +1,12 @@
+{
+  "answer": "B|七个月均值达标须新增0.04，A误写0.03；B复算正确，其余内容实质相同",
+  "end": "2026-12-27T15:21:29+00:00",
+  "finish": "completed",
+  "key": "km/f081",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "71ee400e09e94717",
+  "sha": "e15fad163877bdf2606eb46de6dd8433c0cdfb97d997cc1fbdc7ccd3ca8f4fe6",
+  "start": "2026-12-27T15:21:20+00:00",
+  "usage": {}
+}

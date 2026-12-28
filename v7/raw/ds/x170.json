@@ -1,0 +1,15 @@
+{
+  "answer": "A|深证成指涨幅4.55%高于沪深300的2.37%，改用其作基准会降低超额，且2.68%阈值计算正确。",
+  "end": "2026-12-27T15:15:33+00:00",
+  "finish": "stop",
+  "key": "ds/x170",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "fee330abf5e0443e",
+  "sha": "a7c1874f66290f7b814b54ada0b2f1f3eb719052b7e9611b5d0aba01ca2ec838",
+  "start": "2026-12-27T15:15:31+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 290
+  }
+}

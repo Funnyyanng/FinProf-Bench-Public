@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、数据及结论完全一致，无实质性差异。",
+  "end": "2026-12-27T15:18:26+00:00",
+  "finish": "stop",
+  "key": "q35/f030",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f1d271282ff44ea2",
+  "sha": "89ad421f5f4fe5cfc6ff91a64e7a41c871770ec699e931aa3d2fe3d7185e7988",
+  "start": "2026-12-27T15:18:25+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 2249
+  }
+}

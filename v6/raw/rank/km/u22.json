@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:09:52+00:00",
+  "end": "2026-12-27T13:10:47+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/rank/u22",
+  "prompt_sha": "d4188cab8700ee123df18f05894a9e5b4ba40bb7501b2bcfef1ca0460024e086",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|EDACB|数量降3.57%，核验与敏感性分析更有价值\n2|DCAEB|样本外月均0.5%，B错将合计当均值\n3|DABCE|总成本1.1个百分点，净超额0.3未达标\n4|DCBEA|总股本1100万，创始团队仅持43.64%\n5|DABCE|现货亏32万期货赚28万，组合亏4万"
+}

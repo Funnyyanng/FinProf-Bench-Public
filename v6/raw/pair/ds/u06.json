@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-27T13:06:54+00:00",
+  "end": "2026-12-27T13:07:00+00:00",
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "tag": "ds/pair/u06",
+  "prompt_sha": "8cd42e543bac6d5543e39dac312ac1bfdac55c4ecf661ada8aab28e5652284d8",
+  "max_tokens": 820,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 101
+  },
+  "answer": "1|A|剔除授权后订阅实际下降，授权增量解释总额增长，推理更严谨。  \n2|B|直接量化现货期货损益，明确覆盖缺口，事实计算清晰。  \n3|A|超额计算准确，同时指出绝对损失，信息更完整。  \n4|A|样本外均值仅0.5%，未达门槛，筛选期表现不能替代。  \n5|B|直接指出归母与扣非方向背离，突出可持续性风险。"
+}

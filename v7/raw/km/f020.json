@@ -1,0 +1,12 @@
+{
+  "answer": "A|B将价格条件误作“至多108”，等于108时数量仅持平；A“低于108”准确，其余相同。",
+  "end": "2026-12-27T15:13:17+00:00",
+  "finish": "completed",
+  "key": "km/f020",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "1db36e02d282484a",
+  "sha": "ea3aead7f9fe3d7e59ad4a852387b3a972a7e91e39ce0cf67e9530d9e150b052",
+  "start": "2026-12-27T15:13:09+00:00",
+  "usage": {}
+}

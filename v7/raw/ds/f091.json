@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿复算与结论一致，仅敏感性阈值33/34亿元存在微小差异，不影响核心判断，研究价值实质等价。",
+  "end": "2026-12-27T15:17:43+00:00",
+  "finish": "stop",
+  "key": "ds/f091",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "5f7469c1ce994345",
+  "sha": "b9db7f7787124622515e1e5a7c9add3cd61f04c09ab218600ded2933e73c246b",
+  "start": "2026-12-27T15:17:40+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2351
+  }
+}

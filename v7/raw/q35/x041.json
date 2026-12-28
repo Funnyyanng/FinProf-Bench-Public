@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1毛超额1.4%，S2成本1.1%，净超额0.3%未达0.5%；B中0.6%门槛需换手≤2倍，逻辑成立。",
+  "end": "2026-12-27T15:12:53+00:00",
+  "finish": "stop",
+  "key": "q35/x041",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "f20b4259a3384e50",
+  "sha": "9ca5aa67c119ce86d5db2b73bfd697c57dcdd1b4e3c731682e37b7b63232f42e",
+  "start": "2026-12-27T15:12:52+00:00",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 317
+  }
+}

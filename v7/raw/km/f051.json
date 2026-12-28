@@ -1,0 +1,12 @@
+{
+  "answer": "A|核心复算一致且正确；A的老股受让阈值“高于70万股”准确，B误写为69万股。",
+  "end": "2026-12-27T15:24:37+00:00",
+  "finish": "completed",
+  "key": "km/f051",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "fa753a2ae85b4bc2",
+  "sha": "8b309cf4082231b79c7bea1a3f5f2c904749c2a7519664d569da86fd7933d020",
+  "start": "2026-12-27T15:24:30+00:00",
+  "usage": {}
+}

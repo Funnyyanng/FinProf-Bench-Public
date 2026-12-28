@@ -1,0 +1,12 @@
+{
+  "answer": "B|两文仅协同阈值不同：NPV=协同−34，高于34亿元才转正，B正确、A的33亿元错误，其余等价",
+  "end": "2026-12-27T15:24:15+00:00",
+  "finish": "completed",
+  "key": "km/f090",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "9bdaaadb6b824d49",
+  "sha": "feb007ecf14d152ce9377a84a265f48f4df31e127a7efbe46a04ffe2df536c4d",
+  "start": "2026-12-27T15:24:01+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿复算链与结论一致，但S2敏感性阈值误写为4亿元，与缺口3亿元不符，S1计算正确，故选B。",
+  "end": "2026-12-27T15:17:45+00:00",
+  "finish": "stop",
+  "key": "ds/f030",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "d88dec0c66114a0c",
+  "sha": "1953027c0ad29ae8f5348c08f1b05693f27796124c1fc4339c90e76cfe98943c",
+  "start": "2026-12-27T15:17:43+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2156
+  }
+}

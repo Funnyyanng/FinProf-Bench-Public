@@ -1,0 +1,12 @@
+{
+  "answer": "A|两者复算及判断均正确，但A的敏感性阈值87亿元准确，B误写为88亿元。",
+  "end": "2026-12-27T15:14:05+00:00",
+  "finish": "completed",
+  "key": "km/f061",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "ba1fa340374d4852",
+  "sha": "97529714367dace5d133acf95754405dcd45584b52a73c15550657f17e8f437a",
+  "start": "2026-12-27T15:14:01+00:00",
+  "usage": {}
+}

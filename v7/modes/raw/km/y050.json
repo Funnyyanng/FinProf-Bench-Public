@@ -1,0 +1,13 @@
+{
+  "answer": "B|老股受让须严格超过70万股才过半，A的69万股门槛错误，其余内容实质相同。",
+  "bound": null,
+  "end": "2026-12-27T15:28:18+00:00",
+  "finish": "completed",
+  "key": "km/y050",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "a0998f0a3bcf474a",
+  "sha": "8d38ac277b1c29383319f3098e98448bab5ac28af1f9a6424bd89fb6313dad88",
+  "start": "2026-12-27T15:28:10+00:00",
+  "thinking": true,
+  "usage": {}
+}

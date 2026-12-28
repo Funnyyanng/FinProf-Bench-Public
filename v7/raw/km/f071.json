@@ -1,0 +1,12 @@
+{
+  "answer": "A|库存875吨时期货收益恰好覆盖现货损失，A的“至多”准确，B误为“低于”。",
+  "end": "2026-12-27T15:21:34+00:00",
+  "finish": "completed",
+  "key": "km/f071",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "87fe4b4dfee74a2a",
+  "sha": "bb5596dd35345722d212310f3cea2369eed72decfbdb8e6aead1ae0eec0714a7",
+  "start": "2026-12-27T15:21:22+00:00",
+  "usage": {}
+}

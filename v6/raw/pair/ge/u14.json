@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:08:31+00:00",
+  "end": "2026-12-27T13:08:56+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/pair/u14",
+  "prompt_sha": "a64a5ef9f44e2271c3244e8c1318b26f776a21f561d6bacaa534491c7659126e",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 14070,
+    "output_tokens": 2442,
+    "total_tokens": 16512
+  },
+  "answer": "1|A|两段计算均准确，A简明清晰，B原句重复冗余无增量。\n2|B|两段测算均准确，B简明扼要，A原句重复无增量。\n3|A|两段拆解均准确，A表述精炼，B机械重复原句无增量。\n4|A|两段估值均准确，A简洁直观，B原句重复徒增篇幅。\n5|B|两段推导均准确，B表达精炼，A原句重复冗余无增量。"
+}

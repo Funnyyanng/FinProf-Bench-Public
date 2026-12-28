@@ -1,0 +1,13 @@
+{
+  "answer": "A|复算一致，但敏感性阈值应为2.50%-2.13%=0.37个百分点，A正确，B误写为0.27。",
+  "bound": null,
+  "end": "2026-12-27T15:29:35+00:00",
+  "finish": "completed",
+  "key": "km/y140",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "a991ab99acd747bf",
+  "sha": "225d1dd79aef195d7ab013396bdee44500fd2ace417c17a01360b0293e869305",
+  "start": "2026-12-27T15:29:26+00:00",
+  "thinking": true,
+  "usage": {}
+}

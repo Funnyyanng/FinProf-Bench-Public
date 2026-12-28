@@ -1,0 +1,15 @@
+{
+  "answer": "B | 结论正确但“当且仅当”表述逻辑过强，未涵盖四舍五入导致的临界值边界情况。",
+  "end": "2026-12-27T15:19:07+00:00",
+  "finish": "stop",
+  "key": "q35/a101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "5e099744e43b49c0",
+  "sha": "b4bfb0b7c60ccff489ff9fbcf7a390f6b58dc7f327e734c0528436a8416001cc",
+  "start": "2026-12-27T15:19:06+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2106
+  }
+}

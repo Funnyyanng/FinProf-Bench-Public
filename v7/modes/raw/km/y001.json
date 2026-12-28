@@ -1,0 +1,13 @@
+{
+  "answer": "B|订阅收入增加要求授权＜480万元；A误将480万元纳入，B阈值正确",
+  "bound": null,
+  "end": "2026-12-27T15:28:20+00:00",
+  "finish": "completed",
+  "key": "km/y001",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "6ca8bb762dc04bc3",
+  "sha": "c1c90072b2bb62284ec33e9b9343cd3a84e0724563f81bba1105b9dba86c3944",
+  "start": "2026-12-27T15:28:10+00:00",
+  "thinking": true,
+  "usage": {}
+}

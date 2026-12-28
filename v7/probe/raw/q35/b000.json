@@ -1,0 +1,15 @@
+{
+  "answer": "T|甲乙内容完全一致，复算逻辑、数据推导、情景假设及核查建议均无差异。",
+  "end": "2026-12-27T15:18:33+00:00",
+  "finish": "stop",
+  "key": "q35/b000",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "efda219ed2644153",
+  "sha": "c07ad1c539d764d6db590eef19a19d6e06343ccccd21d6477659be65a8e2ff32",
+  "start": "2026-12-27T15:18:32+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 2191
+  }
+}

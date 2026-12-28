@@ -1,0 +1,13 @@
+{
+  "answer": "A|A复算及3亿元补足缺口正确；B敏感性误写4亿元，且与后文3亿元矛盾。",
+  "bound": null,
+  "end": "2026-12-27T15:28:48+00:00",
+  "finish": "completed",
+  "key": "km/y030",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "f57803c24f784551",
+  "sha": "1953027c0ad29ae8f5348c08f1b05693f27796124c1fc4339c90e76cfe98943c",
+  "start": "2026-12-27T15:28:42+00:00",
+  "thinking": true,
+  "usage": {}
+}

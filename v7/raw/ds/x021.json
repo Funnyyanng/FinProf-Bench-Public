@@ -1,0 +1,15 @@
+{
+  "answer": "B|数量指数=108/112×100≈96.4，低于基期100，故名义升而实际降；敏感性中“至多108”正确，但结论仍为数量减少。",
+  "end": "2026-12-27T15:15:55+00:00",
+  "finish": "stop",
+  "key": "ds/x021",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "7377e04cd6a44e00",
+  "sha": "5965767541156176d4f2b81387e783c20c916273cbf072b0ee1d8f8142ba4b84",
+  "start": "2026-12-27T15:15:52+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 290
+  }
+}

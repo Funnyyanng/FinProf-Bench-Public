@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:08:56+00:00",
+  "end": "2026-12-27T13:09:30+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/rank/u20",
+  "prompt_sha": "59ca9540265e2cb239143c0426ea9a60ab5481842750f24c575acda3eead290c",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 14376,
+    "output_tokens": 4256,
+    "total_tokens": 18632
+  },
+  "answer": "1|EBDCA|E有达标阈值与决策路径，B有归因核查，D算准，C复述，A错\n2|BCDAE|B量化过半缺口与核查，C辨析控制权，D算准，A复述，E错\n3|ABEDC|A量化转正阈值与核查，B拆解客群归因，E算准，D复述，C错\n4|ABECD|A量化转正阈值与复核，B拆解涨价归因，E算准，C复述，D错\n5|BAECD|B量化协同阈值与决策，A拆解偏差归因，E算准，C复述，D错"
+}

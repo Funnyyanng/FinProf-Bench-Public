@@ -1,0 +1,15 @@
+{
+  "answer": "B|敏感性阈值方向错误：上期订阅900万，本期订阅=1380-永久授权，需>900即永久授权<480万，故“低于”正确，“至多”含480万边界不符。",
+  "end": "2026-12-27T15:14:43+00:00",
+  "finish": "stop",
+  "key": "ds/x000",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "975dfd33f70b4125",
+  "sha": "8f0e88646809e1fa63c76db55412dba5af8310696216df36f1353707e45c5ec8",
+  "start": "2026-12-27T15:14:40+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 306
+  }
+}

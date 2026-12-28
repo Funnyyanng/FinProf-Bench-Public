@@ -1,0 +1,15 @@
+{
+  "answer": "乙|甲乙内容实质等价，但乙敏感性计算阈值（2.58%）正确，甲（2.68%）存在算术错误。",
+  "end": "2026-12-27T15:19:22+00:00",
+  "finish": "stop",
+  "key": "q35/b170",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2d552999ca584282",
+  "sha": "90bf1c9ac1d6f0f1f452c98ff476664cb55ee144c1d98c19ac431bf39e009df1",
+  "start": "2026-12-27T15:19:21+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 1874
+  }
+}

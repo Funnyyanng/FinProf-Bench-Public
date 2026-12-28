@@ -1,0 +1,13 @@
+{
+  "answer": "B|支出增速3.1%领先超2个百分点要求收入增速<1.1%；A写1.0%错误，其余实质相同。",
+  "bound": null,
+  "end": "2026-12-27T15:28:59+00:00",
+  "finish": "completed",
+  "key": "km/y150",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "aac13f8b36ca4405",
+  "sha": "e11f741e898192b666e7a88078131f3503dd1501e7f8a9beb3f517fbbf63e0c1",
+  "start": "2026-12-27T15:28:51+00:00",
+  "thinking": true,
+  "usage": {}
+}

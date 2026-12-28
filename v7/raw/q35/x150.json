@@ -1,0 +1,15 @@
+{
+  "answer": "A|仅凭增速无法反推绝对金额，且B项阈值1.1%无依据，A项逻辑更严谨。",
+  "end": "2026-12-27T15:14:23+00:00",
+  "finish": "stop",
+  "key": "q35/x150",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "89738ed2883b4a46",
+  "sha": "5c1a7438a679d3ddc6a7699b7720fa83c80add346b204d165287f0cd76ff37ef",
+  "start": "2026-12-27T15:14:22+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 307
+  }
+}

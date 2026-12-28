@@ -1,0 +1,13 @@
+{
+  "answer": "A|敏感性边界正确：升幅至多1.2点时上月可达47点，B误排除等号情形。",
+  "bound": null,
+  "end": "2026-12-27T15:29:09+00:00",
+  "finish": "completed",
+  "key": "km/y160",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "ed2e41fbf0834bb9",
+  "sha": "d115b796c857fb0647eb74dd9141c236e3b64f87469131b13a68ee0d317967e1",
+  "start": "2026-12-27T15:29:00+00:00",
+  "thinking": true,
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|行业跑赢基准但绝对收益为负，敏感性阈值“高于”与“至少”实质等价，研究价值相当。",
+  "end": "2026-12-27T15:16:06+00:00",
+  "finish": "stop",
+  "key": "ds/x130",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "7680c5c07c534818",
+  "sha": "437205601eefc2ec97eb7b5ddf231d856d04dd21f6918891a8201f6814763411",
+  "start": "2026-12-27T15:16:04+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 282
+  }
+}

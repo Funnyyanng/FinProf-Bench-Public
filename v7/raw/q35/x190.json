@@ -1,0 +1,15 @@
+{
+  "answer": "A|1250支时环比约18.0%，未超18%；需低于1250支方可超18%，故B条件成立。",
+  "end": "2026-12-27T15:13:02+00:00",
+  "finish": "stop",
+  "key": "q35/x190",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "0f2fd2c5f4f34962",
+  "sha": "d4ddbb10ff79a2367855b6770d2d883aaa077a88c5588ddd006028fff8deb9dd",
+  "start": "2026-12-27T15:13:01+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 362
+  }
+}

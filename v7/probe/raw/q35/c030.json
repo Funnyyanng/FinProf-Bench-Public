@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2敏感性补充中“新增解限金额至少4亿元”复算错误，应为3亿元，与S1/S2/S3数据逻辑不符。",
+  "end": "2026-12-27T15:18:40+00:00",
+  "finish": "stop",
+  "key": "q35/c030",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bcbba92f52324cdf",
+  "sha": "7994970ea1ae4be02b2665777b002e278b9caee458eaa681035db847e588cbb1",
+  "start": "2026-12-27T15:18:39+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2249
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|复算链完整，判断正确，敏感性计算准确，证据充分。",
+  "end": "2026-12-27T15:17:48+00:00",
+  "finish": "stop",
+  "key": "ds/f140",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "cfad35feaee4471d",
+  "sha": "225d1dd79aef195d7ab013396bdee44500fd2ace417c17a01360b0293e869305",
+  "start": "2026-12-27T15:17:46+00:00",
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 1972
+  }
+}

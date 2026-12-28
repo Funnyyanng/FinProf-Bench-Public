@@ -1,0 +1,15 @@
+{
+  "answer": "甲；甲敏感性阈值计算准确（2.58%），乙存在算术错误（2.68%），证据严谨性甲更优。",
+  "end": "2026-12-27T15:19:24+00:00",
+  "finish": "stop",
+  "key": "q35/b171",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "aaafa86ac93f4215",
+  "sha": "679ec31601720f32cd72201ef8e0dd72693ab36250e6f2b19be383479a299c29",
+  "start": "2026-12-27T15:19:23+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 1874
+  }
+}

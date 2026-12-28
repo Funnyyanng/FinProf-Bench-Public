@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心结论、复算逻辑、阈值推导及情景假设完全一致，仅敏感性补充中“至多”与“低于”表述存在非实质性差异。",
+  "end": "2026-12-27T15:18:17+00:00",
+  "finish": "stop",
+  "key": "q35/d021",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "539f1f79ac7144ae",
+  "sha": "bb9427d4657561cff5ea2dd7d45c89f0fdb9a00f8ab51c0b93d43971bdd79094",
+  "start": "2026-12-27T15:18:16+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 1971
+  }
+}

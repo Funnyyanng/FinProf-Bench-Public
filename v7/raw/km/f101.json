@@ -1,0 +1,12 @@
+{
+  "answer": "A|唯一差异在敏感性边界：达到900亿含等号，Q3收入应至多384.54亿，A正确，B漏等号。",
+  "end": "2026-12-27T15:13:05+00:00",
+  "finish": "completed",
+  "key": "km/f101",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "0b1b5a6ce90d4479",
+  "sha": "b4bfb0b7c60ccff489ff9fbcf7a390f6b58dc7f327e734c0528436a8416001cc",
+  "start": "2026-12-27T15:12:51+00:00",
+  "usage": {}
+}

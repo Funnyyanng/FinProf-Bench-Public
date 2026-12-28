@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心数据、复算逻辑、判断结论及分析框架完全一致，仅“至少”与“高于”措辞微调，实质等价。",
+  "end": "2026-12-27T15:18:12+00:00",
+  "finish": "stop",
+  "key": "q35/d180",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9c5a10fa6c174a87",
+  "sha": "5635fe6f15aa4d0ee8fe9995f02719e0b39c39e675325253ab45772ca654925b",
+  "start": "2026-12-27T15:18:10+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2260
+  }
+}

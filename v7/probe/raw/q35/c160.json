@@ -1,0 +1,15 @@
+{
+  "answer": "B|S1敏感性补充中“至多1.2点”逻辑错误，应为“低于1.2点”以匹配47点阈值，A稿存在推导漏洞。",
+  "end": "2026-12-27T15:18:27+00:00",
+  "finish": "stop",
+  "key": "q35/c160",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "095401ff95724c06",
+  "sha": "91cb2481bd0c3c2d71e5aa1ed19c56836a525164943c8042de1563ba8d83a2f5",
+  "start": "2026-12-27T15:18:24+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 2149
+  }
+}

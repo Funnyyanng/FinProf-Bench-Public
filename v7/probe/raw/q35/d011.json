@@ -1,0 +1,15 @@
+{
+  "answer": "乙；敏感性阈值将缺口误设为7.3万吨，与复算缺口8万吨及增量7.2万吨逻辑不符，存在数据错误。",
+  "end": "2026-12-27T15:18:09+00:00",
+  "finish": "stop",
+  "key": "q35/d011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "274bcefcc6494bfb",
+  "sha": "1b9b5c07f614c3fda29b7f6be4dbe2b765464914efea2a222d1efc39d87e6f40",
+  "start": "2026-12-27T15:18:07+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2130
+  }
+}

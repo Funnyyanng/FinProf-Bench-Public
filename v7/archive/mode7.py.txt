@@ -1,0 +1,324 @@
+"""Post-hoc paired option experiment. Preserve the client-visible content only."""
+
+from pathlib import Path
+import argparse
+import concurrent.futures as cf
+import json
+import re
+import subprocess
+import tempfile
+import urllib.request as url
+import uuid
+from base7 import HERE, ROOT, SYSTEM, MODELS, digest, require, pack, load, unpack
+import collect7 as live
+from design7 import F, bit, long_prompt, shuffle
+from judging import decision
+from stat7 import contrast, ratio, wilson
+from trials7 import category, relative
+from evidence7 import stamp
+
+ARMS = ("km", "q35")
+BOUND = 820
+BUDGET = 200000
+
+
+def matrix():
+    return {
+        f"{'y' if enabled else 'n'}{n:02d}{t}": dict(
+            id=i, turn=t, thinking=enabled, text=long_prompt(i, "whole", t)
+        )
+        for enabled in (False, True)
+        for n, i in enumerate(F)
+        for t in (0, 1)
+    }
+
+
+def frozen():
+    cases = matrix()
+    return dict(
+        files={
+            p: digest((HERE / p).read_bytes())
+            for p in [
+                "design.lock.json",
+                "mode.md",
+                "mode7.py",
+                "probe.lock.json",
+                "cost.ndjson",
+                "probe/cost.ndjson",
+            ]
+        },
+        digest={k: digest(SYSTEM + "\n" + d["text"]) for k, d in cases.items()},
+        order={m: shuffle(cases, "options-" + m) for m in ARMS},
+    )
+
+
+def validate():
+    lock = load(HERE / "mode.lock.json")
+    require(frozen() == lock["plan"], "mode lock drift")
+    return lock
+
+
+def paid(root, key, ref, q):
+    token = (
+        (Path.home() / ".config/finprof/siliconflow.key")
+        .read_text(encoding="utf-8-sig")
+        .strip()
+    )
+    require(re.fullmatch(r"[-A-Za-z0-9_.=]{20,150}", token), "key syntax")
+    body = dict(
+        model=MODELS["q35"],
+        messages=[
+            dict(role="system", content=SYSTEM),
+            dict(role="user", content=q["text"]),
+        ],
+        max_tokens=BOUND,
+        enable_thinking=q["thinking"],
+        temperature=0,
+        stream=False,
+    )
+    size = len((SYSTEM + q["text"]).encode()) + 512
+    require(size < 128000, "context size")
+    request = url.Request(
+        "https://api.siliconflow.cn/v1/chat/completions",
+        data=pack(body),
+        headers={
+            "Authorization": "Bearer " + token,
+            "Content-Type": "application/json",
+        },
+    )
+    live.charge(root, "reserve", ref, key, live.micro("q35", size, BOUND))
+    with url.build_opener(live.RefuseRedirect()).open(request, timeout=210) as f:
+        result = json.load(f)
+    u = {k: int(result["usage"][k]) for k in ["prompt_tokens", "completion_tokens"]}
+    live.charge(
+        root,
+        "settled",
+        ref,
+        key,
+        live.micro("q35", u["prompt_tokens"], u["completion_tokens"]),
+    )
+    choice = result["choices"][0]
+    final = choice["message"]["content"] or ""
+    require(token not in final and "<think>" not in final, "unexpected response format")
+    return dict(answer=final.strip(), finish=choice["finish_reason"], usage=u)
+
+
+def local(q):
+    with tempfile.TemporaryDirectory() as folder:
+        d = Path(folder)
+        for f in ["agent.yaml", "system.md"]:
+            (d / f).write_bytes((ROOT / "v5" / f).read_bytes())
+        (d / "skills").mkdir()
+        p = subprocess.run(
+            [
+                "kimi",
+                "--quiet",
+                "--thinking" if q["thinking"] else "--no-thinking",
+                "--agent-file",
+                "agent.yaml",
+                "--skills-dir",
+                "skills",
+                "-m",
+                MODELS["km"],
+                "--max-steps-per-turn",
+                "1",
+                "--max-retries-per-step",
+                "1",
+                "-p",
+                q["text"],
+            ],
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            cwd=d,
+            timeout=360,
+        )
+        if p.returncode or p.stdout.startswith(b"Error code:"):
+            raise RuntimeError("CLI refused")
+        s = p.stdout.decode().strip()
+        require("<think>" not in s, "unexpected response format")
+        return dict(answer=s, finish="completed", usage={})
+
+
+def run(root, m):
+    import fcntl
+
+    cfg = validate()["plan"]
+    previous = sum(
+        sum(
+            z["micro"]
+            for z in live.ledger_count(
+                [unpack(line) for line in (f / "cost.ndjson").read_text().splitlines()]
+            ).values()
+        )
+        for f in [HERE, HERE / "probe"]
+    )
+    require(previous + BUDGET <= 1380000, "prior reservations")
+    live.LIMIT = BUDGET
+    root = root.resolve()
+    require(root != ROOT and ROOT not in root.parents, "separate output")
+    (root / "raw" / m).mkdir(exist_ok=True, parents=True)
+    cases = matrix()
+
+    def execute(k):
+        q = cases[k]
+        path = root / "raw" / m / (k + ".json")
+        key = m + "/" + k
+        ref = uuid.uuid4().hex[:16]
+        with (root / ("." + m + k)).open("a") as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if path.exists():
+                require(load(path)["sha"] == cfg["digest"][k], "stale")
+                return
+            t = live.now()
+            try:
+                result = local(q) if m == "km" else paid(root, key, ref, q)
+            except ValueError:
+                raise
+            except Exception as exc:
+                result = dict(
+                    answer="",
+                    finish="error",
+                    usage={},
+                    error=type(exc).__name__,
+                    code=getattr(exc, "code", None),
+                )
+            with path.open("xb") as f:
+                f.write(
+                    pack(
+                        dict(
+                            key=key,
+                            model=MODELS[m],
+                            start=t,
+                            end=live.now(),
+                            sha=cfg["digest"][k],
+                            ref=ref,
+                            thinking=q["thinking"],
+                            bound=None if m == "km" else BOUND,
+                            **result,
+                        )
+                    )
+                )
+            print(key, result["finish"], len(result["answer"]), flush=True)
+
+    with cf.ThreadPoolExecutor(4 if m == "km" else 2) as pool:
+        list(pool.map(execute, cfg["order"][m]))
+
+
+def analyse(root):
+    cfg = validate()
+    base = root / "modes"
+    events = [unpack(s) for s in (base / "cost.ndjson").read_text().splitlines()]
+    cost = live.ledger_count(events)
+    total = sum(a["micro"] for a in cost.values())
+    require(total <= BUDGET, "mode cost")
+    cases = matrix()
+    v = {}
+    rows = []
+    used = {}
+    for m in ARMS:
+        for k, q in cases.items():
+            a = load(base / "raw" / m / (k + ".json"))
+            require(
+                a["model"] == MODELS[m]
+                and a["sha"] == cfg["plan"]["digest"][k]
+                and a["key"] == m + "/" + k
+                and a["thinking"] is q["thinking"]
+                and a["bound"] == (None if m == "km" else BOUND),
+                "option input",
+            )
+            require(stamp(cfg["time"]) <= stamp(a["start"]) <= stamp(a["end"]), "time")
+            if m == "q35":
+                require(a["ref"] not in used and a["ref"] in cost, "cost linkage")
+                used[a["ref"]] = a
+            symbol, why = decision(a["answer"])
+            i, t, b = q["id"], q["turn"], int(q["thinking"])
+            p = bit(i, "full-order", F) ^ t
+            v[m, b, i, t] = relative(symbol, p)
+            rows.append(
+                dict(
+                    model=m,
+                    thinking=b,
+                    id=i,
+                    turn=t,
+                    key=k,
+                    ref=a["ref"],
+                    finish=a["finish"],
+                    vote=symbol,
+                    expected="AB"[p],
+                    result=v[m, b, i, t],
+                    why=why,
+                    elapsed=int((stamp(a["end"]) - stamp(a["start"])).total_seconds()),
+                    completion=a["usage"].get("completion_tokens"),
+                    input_tokens=a["usage"].get("prompt_tokens"),
+                )
+            )
+    require(len(used) == len(cost), "surplus charges")
+    for e in events:
+        a = used[e["ref"]]
+        require(
+            e["key"] == a["key"]
+            and stamp(a["start"]) <= stamp(e["at"]) <= stamp(a["end"]),
+            "ledger access",
+        )
+        size = len((SYSTEM + cases[a["key"].split("/")[1]]["text"]).encode()) + 512
+        amt = (
+            live.micro("q35", size, BOUND)
+            if e["kind"] == "reserve"
+            else live.micro(
+                "q35", a["usage"]["prompt_tokens"], a["usage"]["completion_tokens"]
+            )
+        )
+        require(
+            amt == e["micro"]
+            and (cost[a["ref"]]["kind"] == "settled" or a["finish"] == "error"),
+            "usage",
+        )
+    summary = dict(
+        micro=total,
+        n=len(rows),
+        time=cfg["time"],
+        last=max(a["end"] for a in used.values()),
+    )
+    for m in ARMS:
+        r = {}
+        good = []
+        for b in [0, 1]:
+            arr = [z for z in rows if z["model"] == m and z["thinking"] == b]
+            result = [category(v[m, b, i, 0], v[m, b, i, 1]) for i in F]
+            good.append([int(x == "hit") for x in result])
+            tab = {
+                x: result.count(x) for x in ("hit", "wrong", "tie", "switch", "invalid")
+            }
+            tab.update(
+                capped=sum(x["finish"] == "length" for x in arr),
+                errors=sum(x["finish"] == "error" for x in arr),
+                returned=sum(x["vote"] != "X" for x in arr),
+                usable=ratio(tab["hit"], 20 - tab["invalid"]),
+                mean_seconds=ratio(sum(x["elapsed"] for x in arr), len(arr)),
+                wilson=wilson(tab["hit"], 20),
+                input_tokens=sum(x["input_tokens"] or 0 for x in arr)
+                if m == "q35"
+                else None,
+                output_tokens=sum(x["completion"] or 0 for x in arr)
+                if m == "q35"
+                else None,
+            )
+            r["on" if b else "off"] = tab
+        r["change"] = contrast(good[1], good[0], 1)
+        summary[m] = r
+    return summary, rows
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--freeze", action="store_true")
+    p.add_argument("--live", type=Path)
+    p.add_argument("--endpoint", choices=ARMS)
+    a = p.parse_args()
+    if a.freeze:
+        with (HERE / "mode.lock.json").open("xb") as f:
+            f.write(pack(dict(time=live.now(), plan=frozen())))
+    print(validate()["time"], len(matrix()), "per endpoint")
+    if a.live and a.endpoint:
+        run(a.live, a.endpoint)

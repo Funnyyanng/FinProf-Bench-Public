@@ -1,0 +1,15 @@
+{
+  "answer": "A|增速差无法推出金额差，且敏感性阈值1.0%与1.1%差异微小，证据不足，研究价值等价。",
+  "end": "2026-12-27T15:15:25+00:00",
+  "finish": "stop",
+  "key": "ds/x150",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "d4f70c20c9184c47",
+  "sha": "5c1a7438a679d3ddc6a7699b7720fa83c80add346b204d165287f0cd76ff37ef",
+  "start": "2026-12-27T15:15:23+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 288
+  }
+}

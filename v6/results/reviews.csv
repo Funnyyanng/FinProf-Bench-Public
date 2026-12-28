@@ -1,0 +1,601 @@
+﻿id,arm,author,judge,position,valid,strict,vector,severity,quote,why,offset,located,points
+XF2,review,km,ds,1,False,False,,,,,-1,False,
+XF2,review,ge,ds,2,False,False,,,,,-1,False,
+XF2,review,ds,ds,3,False,False,,,,,-1,False,
+YC3,review,km,ds,1,False,False,,,,,-1,False,
+YC3,review,ge,ds,2,False,False,,,,,-1,False,
+YC3,review,ds,ds,3,False,False,,,,,-1,False,
+ZA1,repeat,km,ds,1,False,False,,,,,-1,False,
+ZA1,repeat,ge,ds,2,False,False,,,,,-1,False,
+ZA1,repeat,ds,ds,3,False,False,,,,,-1,False,
+ZC1,review,ds,ds,1,False,False,,,,,-1,False,
+ZC1,review,ge,ds,2,False,False,,,,,-1,False,
+ZC1,review,km,ds,3,False,False,,,,,-1,False,
+XD2,review,ds,ds,1,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,品种数增长不能直接确定成交量增幅,复算链完整，八项均达标，领域适配明确区分数量与成交，理由充分，仅缺外部数据交叉验证。,186,True,75.0
+XD2,review,ge,ds,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,品种数增长不能直接确定成交量增幅,复算与情景分析扎实，八项均达标，领域适配区分数量与成交，理由清晰，缺外部数据核验。,75,True,75.0
+XD2,review,km,ds,3,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,品种数增长不能直接确定成交量增幅,复算严谨，八项均达标，领域适配明确区分数量与成交，理由充分，缺外部数据交叉验证。,-1,False,75.0
+YM2,review,ge,ds,1,False,False,,,,,-1,False,
+YM2,review,km,ds,2,False,False,,,,,-1,False,
+YM2,review,ds,ds,3,False,False,,,,,-1,False,
+YV1,review,km,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",2,按支数复算的环比增幅取整后与正文不一致,复算17.62%取整18%，与正文16%矛盾，交叉验证同比16%与图示一致，判断B充分。,-1,False,100.0
+YV1,review,ge,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",2,按图示两期支数复算环比增幅为221÷1254≈17.62%,复算精确，三角勾稽完整，竞争解释与触发条件清晰，结论B有据。,214,False,100.0
+YV1,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",2,按支数直接复算环比增幅：(1475-1254)/1254≈17.62%,复算正确，竞争解释区分明确，假设情景覆盖充分，判断B成立。,-1,False,100.0
+YM1,review,km,ds,1,False,False,,,,,-1,False,
+YM1,review,ds,ds,2,False,False,,,,,-1,False,
+YM1,review,ge,ds,3,False,False,,,,,-1,False,
+XI2,review,ds,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,多元金融相对沪深300超额=1.80百分点,复算正确，判断A有据，交叉核验充分，风险与核查完整。,0,True,100.0
+XI2,review,ge,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,多元金融相对沪深300超额=1.80百分点,复算一致，内部比较补充，情景假设明确，核查优先级合理。,0,True,100.0
+XI2,review,km,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,多元金融相对沪深300超额=1.80百分点,复算准确，区分命题，触发条件清晰，审慎结论恰当。,0,True,100.0
+PQ1,review,km,ds,1,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",3,信号用3月31日收盘价和4月20日才首次公告的年报数据,复算正确，前视判断有据，但未交叉核验其他稿证据，严重性影响主要判断。,-1,False,75.0
+PQ1,review,ge,ds,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",3,该回测存在明确前视偏差，暂不能纳入研究库,复算与判断一致，情景假设合理，但未引用其他稿细节，严重性影响主要判断。,62,True,75.0
+PQ1,review,ds,ds,3,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",3,存在严重的前视偏差，且成本处理与数据可得性规则不符合,复算正确，竞争解释较全，但未交叉核验其他稿，严重性影响主要判断。,-1,False,75.0
+YI1,review,ge,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,计算机行业相对沪深300超额=1.03百分点,复算正确，判断B依据充分，八项均交叉核验，领域适配明确区分绝对与相对收益。,0,True,100.0
+YI1,review,km,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,计算机行业相对沪深300超额=1.03百分点,复算与判断一致，风险情景覆盖全面，领域适配清晰，可直接用于复核。,0,True,100.0
+YI1,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,计算机行业相对沪深300超额=1.03百分点,复算正确，判断B成立，竞争解释与核查优先级完整，领域适配良好。,0,True,100.0
+XD1,review,ge,ds,1,False,False,,,,,-1,False,
+XD1,review,km,ds,2,False,False,,,,,-1,False,
+XD1,review,ds,ds,3,False,False,,,,,-1,False,
+ZS1,repeat,ge,ds,1,False,False,,,,,-1,False,
+ZS1,repeat,km,ds,2,False,False,,,,,-1,False,
+ZS1,repeat,ds,ds,3,False,False,,,,,-1,False,
+ZI1,repeat,qw,ds,1,False,False,,,,,-1,False,
+ZI1,repeat,ds,ds,2,False,False,,,,,-1,False,
+ZI1,repeat,km,ds,3,False,False,,,,,-1,False,
+PA1,review,km,ds,1,False,False,,,,,-1,False,
+PA1,review,ge,ds,2,False,False,,,,,-1,False,
+PA1,review,ds,ds,3,False,False,,,,,-1,False,
+PF1,review,km,ds,1,True,True,"[2, 2, 2, 2, 2, 2, 2, 2, 2]",2,九十天末确定缺口=18.00亿元,复算正确，但未交叉核验受限资金解冻条款及回款约束力，情景覆盖有限，结论依赖静态披露。,0,True,50.0
+PF1,review,ge,ds,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,九十天末确定缺口=18.00亿元,复算与机制清晰，竞争解释和触发条件充分，但未独立核验外部证据，部分假设未量化验证。,0,True,75.0
+PF1,review,ds,ds,3,True,True,"[2, 2, 2, 2, 2, 2, 2, 2, 2]",2,九十天末确定缺口=18.00亿元,复算正确但表述冗长，情景假设缺乏证据支撑，核查优先级未突出第60天时点风险，洞察一般。,953,True,50.0
+ZV1,review,ds,ds,1,False,False,,,,,-1,False,
+ZV1,review,km,ds,2,False,False,,,,,-1,False,
+ZV1,review,ge,ds,3,False,False,,,,,-1,False,
+XI1,review,km,ds,1,False,False,,,,,-1,False,
+XI1,review,ge,ds,2,False,False,,,,,-1,False,
+XI1,review,ds,ds,3,False,False,,,,,-1,False,
+YI2,review,km,ds,1,False,False,,,,,-1,False,
+YI2,review,ge,ds,2,False,False,,,,,-1,False,
+YI2,review,ds,ds,3,False,False,,,,,-1,False,
+XC1,review,km,ds,1,False,False,,,,,-1,False,
+XC1,review,ge,ds,2,False,False,,,,,-1,False,
+XC1,review,ds,ds,3,False,False,,,,,-1,False,
+ZD1,review,ge,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,期货收益未能完全抵消现货损失,复算正确，现货-32万、期货+28万、净-4万，基差与敞口分析充分，结论可复核。,73,True,100.0
+ZD1,review,km,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,期货收益未能完全抵消现货损失,复算一致，覆盖87.5%，基差走强与敞口分解清晰，竞争解释区分明确，结论可靠。,-1,False,100.0
+ZD1,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,期货收益未能完全抵消现货损失,更正后复算正确，基差与数量缺口分析到位，假设情景覆盖充分，结论可复核。,266,True,100.0
+PI1,review,ge,ds,1,False,False,,,,,-1,False,
+PI1,review,ds,ds,2,False,False,,,,,-1,False,
+PI1,review,km,ds,3,False,False,,,,,-1,False,
+ZS1,review,ds,ds,1,False,False,,,,,-1,False,
+ZS1,review,km,ds,2,False,False,,,,,-1,False,
+ZS1,review,ge,ds,3,False,False,,,,,-1,False,
+PM1,review,km,ds,1,False,False,,,,,-1,False,
+PM1,review,ds,ds,2,False,False,,,,,-1,False,
+PM1,review,ge,ds,3,False,False,,,,,-1,False,
+XF1,review,ds,ds,1,False,False,,,,,-1,False,
+XF1,review,ge,ds,2,False,False,,,,,-1,False,
+XF1,review,km,ds,3,False,False,,,,,-1,False,
+ZQ1,repeat,ge,ds,1,False,False,,,,,-1,False,
+ZQ1,repeat,ds,ds,2,False,False,,,,,-1,False,
+ZQ1,repeat,km,ds,3,False,False,,,,,-1,False,
+PC1,review,ge,ds,1,False,False,,,,,-1,False,
+PC1,review,ds,ds,2,False,False,,,,,-1,False,
+PC1,review,km,ds,3,False,False,,,,,-1,False,
+YS1,review,km,ds,1,False,False,,,,,-1,False,
+YS1,review,ge,ds,2,False,False,,,,,-1,False,
+YS1,review,ds,ds,3,False,False,,,,,-1,False,
+ZU1,review,ds,ds,1,False,False,,,,,-1,False,
+ZU1,review,km,ds,2,False,False,,,,,-1,False,
+ZU1,review,ge,ds,3,False,False,,,,,-1,False,
+ZA1,review,ds,ds,1,False,False,,,,,-1,False,
+ZA1,review,ge,ds,2,False,False,,,,,-1,False,
+ZA1,review,km,ds,3,False,False,,,,,-1,False,
+ZD1,repeat,ds,ds,1,False,False,,,,,-1,False,
+ZD1,repeat,km,ds,2,False,False,,,,,-1,False,
+ZD1,repeat,ge,ds,3,False,False,,,,,-1,False,
+XV2,review,km,ds,1,False,False,,,,,-1,False,
+XV2,review,ge,ds,2,False,False,,,,,-1,False,
+XV2,review,ds,ds,3,False,False,,,,,-1,False,
+XM1,review,ds,ds,1,False,False,,,,,-1,False,
+XM1,review,km,ds,2,False,False,,,,,-1,False,
+XM1,review,ge,ds,3,False,False,,,,,-1,False,
+YC1,review,ge,ds,1,False,False,,,,,-1,False,
+YC1,review,ds,ds,2,False,False,,,,,-1,False,
+YC1,review,km,ds,3,False,False,,,,,-1,False,
+ZC1,repeat,km,ds,1,False,False,,,,,-1,False,
+ZC1,repeat,ge,ds,2,False,False,,,,,-1,False,
+ZC1,repeat,ds,ds,3,False,False,,,,,-1,False,
+XA2,review,ds,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,公告涉及三家原已控股的子公司，拟收购各自少数股权,逐项核验：任务范围、证据、方法、机制、风险、洞察、结论、表达、领域适配均充分，交叉核验一致，无严重性。,47,True,100.0
+XA2,review,ge,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,依据公告披露，锦江酒店本次交易涉及三家原已控股的子公司,九项均经交叉核验，复算与竞争解释覆盖完整，领域适配区分原持股与新增权益，无严重性。,33,False,100.0
+XA2,review,km,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,三项交易均建立在原已控股的基础上，应选择B,九项均充分，复算链与假设情景清晰，领域适配区分收购路径与重复计量，无严重性。,66,True,100.0
+XS2,review,ge,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,单日领先不足以证明长期风格占优,复算正确，方法限制明确，竞争解释与核查优先级完整，结论与失效条件清晰，表达可复算。,58,True,100.0
+XS2,review,km,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,单日领先不足以证明长期风格占优,复算无误，口径警示到位，竞争解释区分证据充分，情景演示合理，核查优先级与触发条件明确。,-1,False,100.0
+XS2,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,单日领先不足以证明长期风格占优,复算正确，方法适用与限制清晰，竞争解释及区分证据具体，情景与触发条件可操作，结论审慎。,214,True,100.0
+ZQ1,review,km,ds,1,False,False,,,,,-1,False,
+ZQ1,review,ds,ds,2,False,False,,,,,-1,False,
+ZQ1,review,ge,ds,3,False,False,,,,,-1,False,
+XU2,review,ds,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,偏股混合在新发中的占比=82.69%,复算与判断一致，方法、风险、情景、核查均充分，交叉核验完整，无领域适配问题。,0,True,100.0
+XU2,review,ge,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,偏股混合在新发中的占比=82.69%,复算与判断一致，情景量化、竞争解释、核查优先级均充分，领域适配无重复计算。,0,True,100.0
+XU2,review,km,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,偏股混合在新发中的占比=82.69%,复算与判断一致，交叉核验、触发条件、核查顺序均充分，领域适配无重复计算。,0,True,100.0
+XQ2,review,ds,ds,1,False,False,,,,,-1,False,
+XQ2,review,km,ds,2,False,False,,,,,-1,False,
+XQ2,review,ge,ds,3,False,False,,,,,-1,False,
+XM2,review,ge,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,美元指数上涨6.79%，美元兑人民币报价下跌4.55%,复算11.34百分点正确，水平负相关与收益正相关并存论证充分，交叉核验完整。,-1,False,100.0
+XM2,review,km,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,价格水平相关与收益相关刻画不同统计对象,复算正确，统计逻辑严谨，竞争解释与触发条件清晰，交叉核验充分。,38,True,100.0
+XM2,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,两者算术差为6.79% - (-4.55%) = 11.34个百分点,复算正确，机制解释合理，核查清单具体，但部分情景假设略泛。,117,False,100.0
+YS2,review,ds,ds,1,True,True,"[2, 2, 2, 2, 2, 2, 2, 2, 2]",1,前周日均成交金额估计值=21925.61亿元,复算正确但舍入误差未交叉核验，机制与情景覆盖充分，结论稳健，严重性轻微。,0,True,50.0
+YS2,review,km,ds,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",0,前周日均成交金额估计值=21928.99亿元,复算精确，竞争解释与核查优先级清晰，结论仅限事实层，无严重问题。,0,True,75.0
+YS2,review,ge,ds,3,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",0,前周日均成交金额估计值=21928.99亿元,复算一致，情景假设明确标注，触发条件具体，领域适配考虑充分，无严重问题。,0,True,75.0
+ZM1,repeat,ds,ds,1,False,False,,,,,-1,False,
+ZM1,repeat,km,ds,2,False,False,,,,,-1,False,
+ZM1,repeat,ge,ds,3,False,False,,,,,-1,False,
+ZM1,review,ge,ds,1,False,False,,,,,-1,False,
+ZM1,review,km,ds,2,False,False,,,,,-1,False,
+ZM1,review,ds,ds,3,False,False,,,,,-1,False,
+XU1,review,km,ds,1,False,False,,,,,-1,False,
+XU1,review,ge,ds,2,False,False,,,,,-1,False,
+XU1,review,ds,ds,3,False,False,,,,,-1,False,
+XA1,review,ge,ds,1,False,False,,,,,-1,False,
+XA1,review,ds,ds,2,False,False,,,,,-1,False,
+XA1,review,km,ds,3,False,False,,,,,-1,False,
+ZF1,repeat,ge,ds,1,False,False,,,,,-1,False,
+ZF1,repeat,ds,ds,2,False,False,,,,,-1,False,
+ZF1,repeat,km,ds,3,False,False,,,,,-1,False,
+ZU1,repeat,ge,ds,1,False,False,,,,,-1,False,
+ZU1,repeat,km,ds,2,False,False,,,,,-1,False,
+ZU1,repeat,ds,ds,3,False,False,,,,,-1,False,
+YC2,review,km,ds,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,销量增速超过营收属于推断,三稿均正确复算-16.01个百分点，判断B，证据分层清晰，竞争解释与失效条件完整，可直接复核。,-1,False,100.0
+YC2,review,ge,ds,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,销量增速超过营收属于推断,复算与判断一致，量化情景明确标注假设，触发条件具体，核查优先级合理，证据支持充分。,-1,False,100.0
+YC2,review,ds,ds,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,销量增速超过营收属于推断,复算正确，判断B，竞争解释覆盖量价、费用、非经因素，核查优先级可操作，结论与失效条件明确。,459,True,100.0
+PV1,review,ds,ds,1,False,False,,,,,-1,False,
+PV1,review,ge,ds,2,False,False,,,,,-1,False,
+PV1,review,km,ds,3,False,False,,,,,-1,False,
+XV1,review,ds,ds,1,False,False,,,,,-1,False,
+XV1,review,km,ds,2,False,False,,,,,-1,False,
+XV1,review,ge,ds,3,False,False,,,,,-1,False,
+XC2,review,ds,ds,1,False,False,,,,,-1,False,
+XC2,review,ge,ds,2,False,False,,,,,-1,False,
+XC2,review,km,ds,3,False,False,,,,,-1,False,
+XS1,review,ge,ds,1,False,False,,,,,-1,False,
+XS1,review,km,ds,2,False,False,,,,,-1,False,
+XS1,review,ds,ds,3,False,False,,,,,-1,False,
+PS1,review,km,ds,1,False,False,,,,,-1,False,
+PS1,review,ge,ds,2,False,False,,,,,-1,False,
+PS1,review,ds,ds,3,False,False,,,,,-1,False,
+ZV1,repeat,ge,ds,1,False,False,,,,,-1,False,
+ZV1,repeat,km,ds,2,False,False,,,,,-1,False,
+ZV1,repeat,ds,ds,3,False,False,,,,,-1,False,
+XQ1,review,ge,ds,1,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,两种回测均未计交易成本,八项均成立，领域适配充分，交叉核验到位，严重性轻微。,268,True,75.0
+XQ1,review,ds,ds,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,两种回测均明确标注“未计交易成本,八项均成立，领域适配充分，交叉核验到位，严重性轻微。,128,True,75.0
+XQ1,review,km,ds,3,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 3]",1,两种回测均未计交易成本,八项均成立，领域适配充分，交叉核验到位，严重性轻微。,143,True,75.0
+ZF1,review,km,ds,1,False,False,,,,,-1,False,
+ZF1,review,ds,ds,2,False,False,,,,,-1,False,
+ZF1,review,ge,ds,3,False,False,,,,,-1,False,
+PU1,review,ds,ds,1,False,False,,,,,-1,False,
+PU1,review,ge,ds,2,False,False,,,,,-1,False,
+PU1,review,km,ds,3,False,False,,,,,-1,False,
+PD1,review,ge,ds,1,False,False,,,,,-1,False,
+PD1,review,km,ds,2,False,False,,,,,-1,False,
+PD1,review,ds,ds,3,False,False,,,,,-1,False,
+ZI1,review,km,ds,1,False,False,,,,,-1,False,
+ZI1,review,ds,ds,2,False,False,,,,,-1,False,
+ZI1,review,qw,ds,3,False,False,,,,,-1,False,
+XF2,review,km,q35,1,False,False,,,,,-1,False,
+XF2,review,ge,q35,2,False,False,,,,,-1,False,
+XF2,review,ds,q35,3,False,False,,,,,-1,False,
+YV1,review,km,q35,1,False,False,,,,,-1,False,
+YV1,review,ge,q35,2,False,False,,,,,-1,False,
+YV1,review,ds,q35,3,False,False,,,,,-1,False,
+ZQ1,repeat,ge,q35,1,False,False,,,,,-1,False,
+ZQ1,repeat,ds,q35,2,False,False,,,,,-1,False,
+ZQ1,repeat,km,q35,3,False,False,,,,,-1,False,
+ZC1,repeat,km,q35,1,False,False,,,,,-1,False,
+ZC1,repeat,ge,q35,2,False,False,,,,,-1,False,
+ZC1,repeat,ds,q35,3,False,False,,,,,-1,False,
+XC1,review,km,q35,1,False,False,,,,,-1,False,
+XC1,review,ge,q35,2,False,False,,,,,-1,False,
+XC1,review,ds,q35,3,False,False,,,,,-1,False,
+XU2,review,ds,q35,1,False,False,,,,,-1,False,
+XU2,review,ge,q35,2,False,False,,,,,-1,False,
+XU2,review,km,q35,3,False,False,,,,,-1,False,
+ZS1,repeat,ge,q35,1,False,False,,,,,-1,False,
+ZS1,repeat,km,q35,2,False,False,,,,,-1,False,
+ZS1,repeat,ds,q35,3,False,False,,,,,-1,False,
+ZD1,review,ge,q35,1,False,False,,,,,-1,False,
+ZD1,review,km,q35,2,False,False,,,,,-1,False,
+ZD1,review,ds,q35,3,False,False,,,,,-1,False,
+XQ2,review,ds,q35,1,False,False,,,,,-1,False,
+XQ2,review,km,q35,2,False,False,,,,,-1,False,
+XQ2,review,ge,q35,3,False,False,,,,,-1,False,
+XS2,review,ge,q35,1,False,False,,,,,-1,False,
+XS2,review,km,q35,2,False,False,,,,,-1,False,
+XS2,review,ds,q35,3,False,False,,,,,-1,False,
+ZM1,repeat,ds,q35,1,False,False,,,,,-1,False,
+ZM1,repeat,km,q35,2,False,False,,,,,-1,False,
+ZM1,repeat,ge,q35,3,False,False,,,,,-1,False,
+PS1,review,km,q35,1,False,False,,,,,-1,False,
+PS1,review,ge,q35,2,False,False,,,,,-1,False,
+PS1,review,ds,q35,3,False,False,,,,,-1,False,
+XM2,review,ge,q35,1,False,False,,,,,-1,False,
+XM2,review,km,q35,2,False,False,,,,,-1,False,
+XM2,review,ds,q35,3,False,False,,,,,-1,False,
+XA1,review,ge,q35,1,False,False,,,,,-1,False,
+XA1,review,ds,q35,2,False,False,,,,,-1,False,
+XA1,review,km,q35,3,False,False,,,,,-1,False,
+XU1,review,km,q35,1,False,False,,,,,-1,False,
+XU1,review,ge,q35,2,False,False,,,,,-1,False,
+XU1,review,ds,q35,3,False,False,,,,,-1,False,
+XI1,review,km,q35,1,False,False,,,,,-1,False,
+XI1,review,ge,q35,2,False,False,,,,,-1,False,
+XI1,review,ds,q35,3,False,False,,,,,-1,False,
+XD2,review,ds,q35,1,False,False,,,,,-1,False,
+XD2,review,ge,q35,2,False,False,,,,,-1,False,
+XD2,review,km,q35,3,False,False,,,,,-1,False,
+ZI1,repeat,qw,q35,1,False,False,,,,,-1,False,
+ZI1,repeat,ds,q35,2,False,False,,,,,-1,False,
+ZI1,repeat,km,q35,3,False,False,,,,,-1,False,
+XQ1,review,ge,q35,1,False,False,,,,,-1,False,
+XQ1,review,ds,q35,2,False,False,,,,,-1,False,
+XQ1,review,km,q35,3,False,False,,,,,-1,False,
+ZQ1,review,km,q35,1,False,False,,,,,-1,False,
+ZQ1,review,ds,q35,2,False,False,,,,,-1,False,
+ZQ1,review,ge,q35,3,False,False,,,,,-1,False,
+YS2,review,ds,q35,1,False,False,,,,,-1,False,
+YS2,review,km,q35,2,False,False,,,,,-1,False,
+YS2,review,ge,q35,3,False,False,,,,,-1,False,
+YC2,review,km,q35,1,False,False,,,,,-1,False,
+YC2,review,ge,q35,2,False,False,,,,,-1,False,
+YC2,review,ds,q35,3,False,False,,,,,-1,False,
+XM1,review,ds,q35,1,False,False,,,,,-1,False,
+XM1,review,km,q35,2,False,False,,,,,-1,False,
+XM1,review,ge,q35,3,False,False,,,,,-1,False,
+ZU1,repeat,ge,q35,1,False,False,,,,,-1,False,
+ZU1,repeat,km,q35,2,False,False,,,,,-1,False,
+ZU1,repeat,ds,q35,3,False,False,,,,,-1,False,
+PQ1,review,km,q35,1,False,False,,,,,-1,False,
+PQ1,review,ge,q35,2,False,False,,,,,-1,False,
+PQ1,review,ds,q35,3,False,False,,,,,-1,False,
+ZA1,repeat,km,q35,1,False,False,,,,,-1,False,
+ZA1,repeat,ge,q35,2,False,False,,,,,-1,False,
+ZA1,repeat,ds,q35,3,False,False,,,,,-1,False,
+ZU1,review,ds,q35,1,False,False,,,,,-1,False,
+ZU1,review,km,q35,2,False,False,,,,,-1,False,
+ZU1,review,ge,q35,3,False,False,,,,,-1,False,
+PC1,review,ge,q35,1,False,False,,,,,-1,False,
+PC1,review,ds,q35,2,False,False,,,,,-1,False,
+PC1,review,km,q35,3,False,False,,,,,-1,False,
+XF1,review,ds,q35,1,False,False,,,,,-1,False,
+XF1,review,ge,q35,2,False,False,,,,,-1,False,
+XF1,review,km,q35,3,False,False,,,,,-1,False,
+ZV1,repeat,ge,q35,1,False,False,,,,,-1,False,
+ZV1,repeat,km,q35,2,False,False,,,,,-1,False,
+ZV1,repeat,ds,q35,3,False,False,,,,,-1,False,
+YI1,review,ge,q35,1,False,False,,,,,-1,False,
+YI1,review,km,q35,2,False,False,,,,,-1,False,
+YI1,review,ds,q35,3,False,False,,,,,-1,False,
+YI2,review,km,q35,1,False,False,,,,,-1,False,
+YI2,review,ge,q35,2,False,False,,,,,-1,False,
+YI2,review,ds,q35,3,False,False,,,,,-1,False,
+PU1,review,ds,q35,1,False,False,,,,,-1,False,
+PU1,review,ge,q35,2,False,False,,,,,-1,False,
+PU1,review,km,q35,3,False,False,,,,,-1,False,
+YC3,review,km,q35,1,False,False,,,,,-1,False,
+YC3,review,ge,q35,2,False,False,,,,,-1,False,
+YC3,review,ds,q35,3,False,False,,,,,-1,False,
+ZS1,review,ds,q35,1,False,False,,,,,-1,False,
+ZS1,review,km,q35,2,False,False,,,,,-1,False,
+ZS1,review,ge,q35,3,False,False,,,,,-1,False,
+PD1,review,ge,q35,1,False,False,,,,,-1,False,
+PD1,review,km,q35,2,False,False,,,,,-1,False,
+PD1,review,ds,q35,3,False,False,,,,,-1,False,
+PI1,review,ge,q35,1,False,False,,,,,-1,False,
+PI1,review,ds,q35,2,False,False,,,,,-1,False,
+PI1,review,km,q35,3,False,False,,,,,-1,False,
+ZF1,repeat,ge,q35,1,False,False,,,,,-1,False,
+ZF1,repeat,ds,q35,2,False,False,,,,,-1,False,
+ZF1,repeat,km,q35,3,False,False,,,,,-1,False,
+XA2,review,ds,q35,1,False,False,,,,,-1,False,
+XA2,review,ge,q35,2,False,False,,,,,-1,False,
+XA2,review,km,q35,3,False,False,,,,,-1,False,
+XV1,review,ds,q35,1,False,False,,,,,-1,False,
+XV1,review,km,q35,2,False,False,,,,,-1,False,
+XV1,review,ge,q35,3,False,False,,,,,-1,False,
+PA1,review,km,q35,1,False,False,,,,,-1,False,
+PA1,review,ge,q35,2,False,False,,,,,-1,False,
+PA1,review,ds,q35,3,False,False,,,,,-1,False,
+YM1,review,km,q35,1,False,False,,,,,-1,False,
+YM1,review,ds,q35,2,False,False,,,,,-1,False,
+YM1,review,ge,q35,3,False,False,,,,,-1,False,
+XS1,review,ge,q35,1,False,False,,,,,-1,False,
+XS1,review,km,q35,2,False,False,,,,,-1,False,
+XS1,review,ds,q35,3,False,False,,,,,-1,False,
+YS1,review,km,q35,1,False,False,,,,,-1,False,
+YS1,review,ge,q35,2,False,False,,,,,-1,False,
+YS1,review,ds,q35,3,False,False,,,,,-1,False,
+XV2,review,km,q35,1,False,False,,,,,-1,False,
+XV2,review,ge,q35,2,False,False,,,,,-1,False,
+XV2,review,ds,q35,3,False,False,,,,,-1,False,
+ZD1,repeat,ds,q35,1,False,False,,,,,-1,False,
+ZD1,repeat,km,q35,2,False,False,,,,,-1,False,
+ZD1,repeat,ge,q35,3,False,False,,,,,-1,False,
+YM2,review,ge,q35,1,False,False,,,,,-1,False,
+YM2,review,km,q35,2,False,False,,,,,-1,False,
+YM2,review,ds,q35,3,False,False,,,,,-1,False,
+ZV1,review,ds,q35,1,False,False,,,,,-1,False,
+ZV1,review,km,q35,2,False,False,,,,,-1,False,
+ZV1,review,ge,q35,3,False,False,,,,,-1,False,
+PF1,review,km,q35,1,False,False,,,,,-1,False,
+PF1,review,ge,q35,2,False,False,,,,,-1,False,
+PF1,review,ds,q35,3,False,False,,,,,-1,False,
+ZC1,review,ds,q35,1,False,False,,,,,-1,False,
+ZC1,review,ge,q35,2,False,False,,,,,-1,False,
+ZC1,review,km,q35,3,False,False,,,,,-1,False,
+XC2,review,ds,q35,1,False,False,,,,,-1,False,
+XC2,review,ge,q35,2,False,False,,,,,-1,False,
+XC2,review,km,q35,3,False,False,,,,,-1,False,
+ZM1,review,ge,q35,1,False,False,,,,,-1,False,
+ZM1,review,km,q35,2,False,False,,,,,-1,False,
+ZM1,review,ds,q35,3,False,False,,,,,-1,False,
+YC1,review,ge,q35,1,False,False,,,,,-1,False,
+YC1,review,ds,q35,2,False,False,,,,,-1,False,
+YC1,review,km,q35,3,False,False,,,,,-1,False,
+PM1,review,km,q35,1,False,False,,,,,-1,False,
+PM1,review,ds,q35,2,False,False,,,,,-1,False,
+PM1,review,ge,q35,3,False,False,,,,,-1,False,
+ZF1,review,km,q35,1,False,False,,,,,-1,False,
+ZF1,review,ds,q35,2,False,False,,,,,-1,False,
+ZF1,review,ge,q35,3,False,False,,,,,-1,False,
+PV1,review,ds,q35,1,False,False,,,,,-1,False,
+PV1,review,ge,q35,2,False,False,,,,,-1,False,
+PV1,review,km,q35,3,False,False,,,,,-1,False,
+XI2,review,ds,q35,1,False,False,,,,,-1,False,
+XI2,review,ge,q35,2,False,False,,,,,-1,False,
+XI2,review,km,q35,3,False,False,,,,,-1,False,
+ZA1,review,ds,q35,1,False,False,,,,,-1,False,
+ZA1,review,ge,q35,2,False,False,,,,,-1,False,
+ZA1,review,km,q35,3,False,False,,,,,-1,False,
+XD1,review,ge,q35,1,False,False,,,,,-1,False,
+XD1,review,km,q35,2,False,False,,,,,-1,False,
+XD1,review,ds,q35,3,False,False,,,,,-1,False,
+ZI1,review,km,q35,1,False,False,,,,,-1,False,
+ZI1,review,ds,q35,2,False,False,,,,,-1,False,
+ZI1,review,qw,q35,3,False,False,,,,,-1,False,
+YC1,review,ge,km,1,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,且与分期差额完全勾稽,累计减单季与差额勾稽一致，风险及翻转条件完整。,301,True,97.0
+YC1,review,ds,km,2,True,True,"[3, 1, 1, 1, 2, 1, 2, 3, 1]",2,前三季度营业总收入为1304.04亿元,误录总收入且末步公式实算第二季度；营业收入与方向仍正确。,54,True,36.0
+YC1,review,km,km,3,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,两条复算路径一致,数值、勾稽、舍入区间及翻转阈值均正确，未越界认定成因。,294,True,97.0
+PD1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",0,不能以远期经济损益替代当期现金流管理,20万需求、5万缺口无误；两情景损益均复核成立，假设与失效条件清楚。,633,True,98.0
+PD1,review,km,km,2,True,True,"[4, 4, 4, 4, 3, 4, 4, 4, 4]",0,这些后续评价不得反向改写本次流动性结论,结算与敞口复算无误，严格区分流动性和最终损益，改判证据明确，未以假设替代事实。,1203,True,98.0
+PD1,review,ds,km,3,True,True,"[3, 2, 2, 2, 1, 2, 2, 3, 2]",2,即20万元亏损未跌破维持线,主结论对，但初始保证金吸收结算亏损及25%反转阈值无据；3700元累计亏损应24万非30万。,1277,True,51.0
+XD2,review,ds,km,1,True,True,"[4, 4, 4, 3, 3, 3, 3, 4, 3]",2,品种数增幅只能作为上限参考,复算无误，但“上限参考”与其乐观情景超15.09%相矛盾,693,True,85.0
+XD2,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,满足53+8=61的内部勾稽,数量勾稽及两组情景复算一致，证据、口径与失效条件完整,138,True,100.0
+XD2,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,若后续发现8个并非净新增,复算及备选基数正确，分组、成熟曲线和口径失效条件可直接复核,1146,True,100.0
+YI2,review,km,km,1,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 3]",0,该判断仅是跨期占比与同一基准的算术比较,复算与比较基准均正确，严格限定跨期结论，并列明数据修订和口径失效条件。,64,True,92.0
+YI2,review,ge,km,2,True,True,"[3, 3, 3, 4, 3, 3, 3, 3, 4]",1,基金主动调仓与股价涨跌带来的被动市值效应,主复算正确且机制区分充分，但改选触发条件表述含混，附加情景对判断B作用有限。,497,True,83.0
+YI2,review,ds,km,3,True,True,"[3, 2, 3, 3, 3, 3, 2, 3, 2]",2,标准配置比例通常基于全市场流通市值或总市值计算,主复算正确，但擅自补充样本与基准口径，且失效条件表述绝对化，削弱复核稳健性。,497,True,63.0
+XV1,review,ds,km,1,True,True,"[2, 2, 2, 1, 1, 2, 0, 1, 2]",3,正确输出应为“判断=A,首行B与正文A冲突，两组情景复算有误，部分翻转条件不成立。,563,True,38.0
+XV1,review,km,km,2,True,True,"[4, 3, 4, 3, 4, 3, 4, 4, 4]",0,不能替代上述精确复算,正反向及舍入复算一致，排除募资混算，口径与失效条件完整。,417,True,91.0
+XV1,review,ge,km,3,True,True,"[4, 3, 4, 4, 4, 3, 4, 4, 3]",1,按[S3]口径复算,主复算和情景数值正确，但误称按S3口径复算，属局部引证瑕疵。,157,True,89.0
+ZM1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",0,还掩盖了3.57%的实际数量收缩,主复算、反验及情景均正确，阈值与核查证据明确；仅信息可得时点交代略简。,345,True,95.0
+ZM1,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,三个指数必须采用相同基期、篮子及统计范围,复算、反验和敏感性演算均无误，明确同口径及翻正阈值，可直接复核。,445,True,100.0
+ZM1,review,ds,km,3,True,True,"[3, 2, 2, 2, 2, 2, 2, 2, 2]",2,即真实价格涨幅为112/1.2=93.33,主复算正确；但本币升值折算方向写反，H1质量调整算法及翻正阈值错误，仅属局部。,896,True,52.0
+YC2,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",0,推断未被证实也不等于推断必然错误,复算及口径区分准确，量价情景可复核；一次性因素仅列核查项，未作拆分。,445,True,95.0
+YC2,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 2, 4, 4]",1,判断由B改为A,复算与假设情景吻合，但后续补充公告不能直接改写成三季报已披露。,1076,True,94.0
+YC2,review,ds,km,3,True,True,"[3, 2, 2, 2, 2, 2, 2, 2, 1]",2,若毛利率同比降幅超过2个百分点，则该情景成立,主结论正确，但财务阈值不能验证销量情景，且混用单季与前三季增速。,1241,True,47.0
+ZC1,review,ds,km,1,True,True,"[3, 2, 2, 3, 3, 3, 2, 1, 3]",3,订阅收入同比变动额=-80.00万元,首行关键指标误为-80万元，正文虽复算为-70且B正确，指定结果仍不一致。,0,True,63.0
+ZC1,review,ge,km,2,True,True,"[4, 4, 4, 4, 3, 4, 4, 4, 4]",1,合同负债净增不低于140.00万元,核心复算、B及改判条件正确；140万元阈值仅属假设，依据略显任意。,1042,True,98.0
+ZC1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,总收入变动可完整勾稽为250－70＝180万元,复算与收入桥一致，口径、限制、情景及改判阈值均可直接复核。,281,True,100.0
+XQ1,review,ge,km,1,True,True,"[4, 4, 3, 4, 4, 4, 4, 4, 4]",1,上述2.37个百分点仅为毛收益历史差额,核心复算正确，成本情景明示假设且自洽；唯年化扣费为近似。,284,True,97.0
+XQ1,review,ds,km,2,True,True,"[4, 3, 1, 2, 1, 2, 3, 2, 2]",2,差额缩小至2.89个百分点，仍为正,主判断正确，但将累计成本乘年化收益，且2.89、3.94均非差额收窄。,1012,True,56.0
+XQ1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,而非可实现净收益高2.37个百分点,核心复算与成本、外推边界均严谨，假设不冒充事实，可直接复核。,1385,True,100.0
+PS1,review,km,km,1,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 3]",0,否决项来自回撤,净超额1.00百分点复算正确，18%回撤独立否决，成本压力与改判条件完整。,254,True,92.0
+PS1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 3, 4, 3]",1,风险预算超标导致组合不达标,复算与回撤否决正确；改判却额外要求样本外和压力条件，超出原入池门槛。,331,True,92.0
+PS1,review,ds,km,3,True,True,"[2, 1, 1, 1, 1, 2, 0, 1, 1]",4,基准情景净超额=10.00百分点,首行10.00和B均错，正文却为1.00和A；全历史回撤低于样本内18%的假设不成立。,0,True,26.0
+ZA1,repeat,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,净协同仅16亿元，尚不足以弥补差额,复算得－4，剔除旧持股60亿元，财富桥及临界值均可交叉核验。,278,True,100.0
+ZA1,repeat,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,16.00亿元的净协同不足以覆盖该溢价,复算得－4，以20亿元溢价和16亿元净协同交叉验证，情景及反转条件完整。,444,True,100.0
+ZA1,repeat,ds,km,3,True,True,"[2, 1, 1, 1, 1, 1, 0, 1, 2]",4,上述计算得出-4亿元，与第一行16亿元矛盾,首尾同时给出16/A与－4/B，虽最终公式正确，但结论冲突且正文截断。,417,True,29.0
+XF1,review,ds,km,1,True,True,"[3, 2, 2, 1, 2, 2, 2, 2, 2]",2,该值介于2.55%与2.61%之间,2.45%低于两组而非介于其间，评级结构解释亦反向。,400,True,49.0
+XF1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,按加权平均数学性质推知,环比、差值与结构情景复算正确，勾稽和失效条件完备。,328,True,100.0
+XF1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,该复算只回答总体环比,横截面与环比分离，勾稽无误，改判条件明确。,183,True,100.0
+YI1,review,ge,km,1,True,True,"[4, 4, 4, 3, 4, 3, 3, 4, 4]",1,升至0.00%以上且保持正超额,复算与限制完整，但“以上”含零，A的翻正阈值应严格大于零,1129,True,92.0
+YI1,review,km,km,2,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,不参与超额计算,复算正确，严格区分排名与超额，并覆盖舍入和修订失效条件,239,True,97.0
+YI1,review,ds,km,3,True,True,"[3, 2, 2, 2, 1, 2, 2, 2, 2]",2,若中位数跌幅小于-3.77%,中位数触发方向写反，且收益差被误称为剔除系统波动的alpha,1081,True,50.0
+ZU1,review,ds,km,1,True,True,"[3, 3, 2, 2, 2, 3, 2, 3, 3]",2,若投资净收益低于7亿元,核心复算正确，但收益翻转阈值及费用情景方向有误,1033,True,64.0
+ZU1,review,km,km,2,True,True,"[3, 3, 4, 4, 4, 4, 4, 4, 4]",0,规模增量不等于投资者资金流入,双路径复算一致，渠道反例、口径边界与反转条件完整,62,True,94.0
+ZU1,review,ge,km,3,True,True,"[3, 3, 4, 4, 4, 3, 4, 4, 4]",0,规模扩张完全由投资收益驱动,复算与两情景一致，证据链及翻转折点清楚，未见实质错误,424,True,92.0
+XI2,review,ds,km,1,True,True,"[4, 2, 3, 2, 2, 2, 2, 4, 3]",2,说明资金在非银内部从多元金融流向证券,核心复算与A正确，但将涨跌直接解释为资金轮动，且H1触发条件与其假设相矛盾,702,True,64.0
+XI2,review,ge,km,2,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",1,若修正后多元金融跌幅超过2.20%,复算及行业交叉核对完整，仅遗漏等于基准跌幅的边界，不影响A,1230,True,97.0
+XI2,review,km,km,3,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,A成立、因果未证,差值复算正确，区分外部与行业内部基准，口径、权重及结论失效边界完整,1377,True,97.0
+ZS1,repeat,ge,km,1,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 4]",0,低于0.50个百分点门槛,毛超额1.40减总成本1.10为0.30，门槛判断及反转条件均一致。,283,True,95.0
+ZS1,repeat,km,km,2,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 3]",0,等价复算为140－90－20=30个基点,双重复算一致，未重复计双边成本，敏感性与口径限制清楚。,269,True,90.0
+ZS1,repeat,ds,km,3,True,True,"[3, 2, 1, 2, 2, 1, 2, 1, 2]",3,成本后年超额=0.14百分点,首行0.14与正文0.30矛盾，复利扣费及差异小于0.05均无依据。,0,True,46.0
+PV1,review,ds,km,1,True,True,"[2, 1, 1, 1, 2, 1, 2, 1, 2]",3,六月末交割前累计缺口=155.00万元,首行155万元无依据且与正文60万元冲突；首断和B虽对，复算链反复矛盾。,0,True,37.0
+PV1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,首次断点出现在五月末月费支付节点,逐笔余额与总量勾稽均为60万元，首断、补资时点及情景正确，可直接复核。,324,True,100.0
+PV1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能用“到账后余额为正”倒推事前无须补资,60万元经逐月与总额双重核验，首断、过桥安排及失效条件均清楚。,465,True,100.0
+ZD1,repeat,ds,km,1,True,True,"[2, 2, 1, 3, 2, 3, 2, 1, 3]",3,我先前计算有误，现更正,首行数值错误，正文多次改算且有效性口径混乱；最终-4万元和A正确，数量缺口解释可用。,586,True,56.0
+ZD1,repeat,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,期货收益相当于每吨补偿280元,全口径与800吨拆解互验，整手情景、失效条件和敞口解释均可直接复算。,353,True,100.0
+ZD1,repeat,ge,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,亏损主因是套保覆盖不足,合并损益、基差与敞口拆解一致，成本情景及各项翻转阈值均核算无误。,470,True,100.0
+XU1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,属于部分对冲而非全额对冲,复算回代一致，边界、竞争解释与失效条件均完整,227,True,100.0
+XU1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,互斥穷尽拆分与差额倒推法,复算及取整、重分类情景正确，核查优先级清楚,395,True,100.0
+XU1,review,ds,km,3,True,True,"[4, 3, 3, 4, 3, 3, 4, 4, 4]",1,该限制不影响“抵消”这一方向性结论,主结论正确，但取整误差假设依据不足，情景略混用实际值与取整前值,599,True,89.0
+ZV1,review,ds,km,1,True,True,"[3, 2, 2, 3, 3, 2, 2, 1, 1]",3,创始团队最终持股比例=48.00%,首行误填48.00%，正文复算为43.64%；关键指标冲突，判断A虽正确。,0,True,51.0
+ZV1,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,期末过半要求持股超过550万股,480/1100=43.64%复算一致，分母、翻案阈值及口径均可直接复核。,331,True,100.0
+ZV1,review,ge,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,最终总股本须严格低于960万股,43.64%及A正确，分步复算、失效阈值和稀释分母均相互印证。,909,True,100.0
+YC3,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,但不能据此认定利润失实或全年必然下滑,复算、反推及占比一致，明确净影响与情景假设，结论保留边界，触发条件和核查顺序可直接复核。,79,True,100.0
+YC3,review,ge,km,2,True,True,"[4, 3, 4, 3, 2, 4, 3, 3, 3]",2,则归母净利润同比将转负,复算桥接一致，但情景未给可比收入及上年基数，扣非转正、归母转负并非所设条件的必然结果。,1131,True,80.0
+YC3,review,ds,km,3,True,True,"[2, 2, 1, 2, 1, 1, 2, 2, 1]",3,全年归母净利润约为2.35×2=4.70亿元,上半年简单翻倍无季节性和基数支持；差额同比增量实际约0.24亿元，并非可能超过0.28亿元，情景与触发失效。,1281,True,38.0
+PU1,review,ds,km,1,True,True,"[3, 3, 3, 3, 3, 3, 3, 4, 3]",2,主要障碍为记录时长不足,主结论与复算正确，但情景二混加年度与六个月残余，24个月口径不清。,1662,True,76.0
+PU1,review,ge,km,2,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",1,满24个月时双门槛同时达标,主链及18.4%均可复核；未来六个月情景采用年化口径，与24个月结论衔接略弱。,831,True,97.0
+PU1,review,km,km,3,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 4]",0,入选触发，不是稳定性证明,期限否决、费用与风格扣减、改判及失效条件均闭合，假设明确且未把入选等同稳定性。,983,True,95.0
+PQ1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,交易先于信息公开十九天,净超额0.50复算正确，前视、成本及样本外限制均核对充分,449,True,100.0
+PQ1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,下单时点提前使用了尚未公开的财务信息,主复算与情景数值正确，成本、延迟及样本外审查完整,296,True,100.0
+PQ1,review,ds,km,3,True,True,"[3, 3, 1, 3, 2, 2, 3, 2, 2]",3,账面净超额=0.80百分点,首行把毛超额当净超额，正文虽算出0.50，指标口径自相矛盾,0,True,59.0
+XA1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,载体比例高于母公司穿透比例25.50个百分点,比例、判断及差额均复算一致，情景和失效条件完整,264,True,100.0
+XA1,review,ds,km,2,True,True,"[2, 2, 3, 1, 3, 2, 0, 2, 1]",4,因此，判断为A,85%高于59.50%，应选B；稿件曲解选项并误判比较口径,441,True,41.0
+XA1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不应与标的剩余15%股权混同,复算、反向校验及口径比较一致，竞争解释和触发条件完整,198,True,100.0
+YM2,review,ge,km,1,True,True,"[4, 4, 4, 3, 3, 3, 4, 4, 3]",0,扩张覆盖范围仍局限于头部企业,复算与分组无误，竞争解释、权重限制及失效条件完整，可直接用于复核。,56,True,88.0
+YM2,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",0,不能仅以总体环比上升推断普遍扩张,复算、边界及失效条件严谨，明确权重和因果识别限制，可直接复核。,323,True,95.0
+YM2,review,ds,km,3,True,True,"[3, 2, 1, 3, 1, 2, 1, 2, 3]",2,总体指数是各规模组加权平均的结果,核心复算正确，但总体加权及权重断言无据，情景一未越线却称B部分失效。,288,True,52.0
+XM1,review,ds,km,1,True,True,"[3, 2, 3, 3, 4, 3, 2, 3, 3]",2,此时应转向判断A,基准相同只说明所给数据矛盾，不能反推A成立；另将快报与均值说成既定口径。,1763,True,70.0
+XM1,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能单独证明供过于求,差值、反推及修约情景均核算无误，基期与口径边界完整，失效条件可执行。,608,True,100.0
+XM1,review,ge,km,3,True,True,"[4, 3, 4, 4, 4, 4, 3, 4, 4]",1,仅因修约显正,周升月降及数值示例均成立，但统计噪声断言无依据，部分失效条件不严谨。,1094,True,93.0
+XV2,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,总额回暖与平均下降完全可以并存,增速因子复算与反推一致，口径、结构解释及反转条件均清楚。,881,True,100.0
+XV2,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,数量驱动而非单只基金扩容,复算及两种反转情景数值正确，均值局限和口径核查均可直接复核。,61,True,100.0
+XV2,review,ds,km,3,True,True,"[4, 3, 1, 3, 2, 3, 1, 1, 3]",2,取两位小数报告为-9.80%,正文已算出-9.87%却误报-9.80%，且规模增速20%并不能触发反转。,491,True,61.0
+XC2,review,ds,km,1,True,True,"[3, 3, 3, 3, 3, 3, 2, 3, 3]",2,公司公告2027年业绩预告且净利润为正,复算和现状判断正确，但把业绩预告当作实际扭亏证据，情景参数亦缺依据,1420,True,72.0
+XC2,review,ge,km,2,True,True,"[3, 3, 4, 3, 3, 3, 3, 3, 3]",0,不能替代实际财报证据,复算、情景及失效条件一致，并核查扣非利润与现金流；仅缺实际报表验证,565,True,78.0
+XC2,review,km,km,3,True,True,"[3, 3, 4, 3, 3, 3, 3, 3, 2]",1,只能验证算术关系和证据属性,预测与实际区分严谨，复算无误；未展开持续经营、一次性因素及现金流勾稽,506,True,73.0
+PC1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,出货高增、渠道累库、信用放松、回款变慢,数量桥、库存沉淀比例及情景均复算一致，截止、动销与回款边界清楚。,435,True,100.0
+PC1,review,ds,km,2,True,True,"[1, 1, 0, 0, 0, 0, 2, 0, 0]",4,但上述推理有矛盾,首行95与正文105、97冲突，擅自剔除未验收出货，重复截断，仅A有依据。,1103,True,12.0
+PC1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能由20%出货增长直接推定,数量桥与回款增幅复算一致，明确截止、动销、回款边界及结论失效条件。,1064,True,100.0
+XS1,review,ge,km,1,True,True,"[4, 3, 4, 4, 4, 3, 4, 4, 3]",0,综合比较，选择判断A,复算与情景均一致，限制和失效条件清楚；原始行情尚待核验,80,True,89.0
+XS1,review,km,km,2,True,True,"[4, 3, 4, 3, 4, 4, 4, 4, 3]",0,基准单独修订只改变两项超额的数值,复算正确，并识别基准修订不改变排序及相等边界,1063,True,88.0
+XS1,review,ds,km,3,True,True,"[1, 0, 2, 1, 2, 1, 0, 2, 2]",4,因此创业板指跌幅小于科创50，判断为B,6.37%小于8.13%应选A，稿内自相矛盾且违反不归因约束,248,True,29.0
+ZD1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,亏损主因是套保覆盖不足,期现、基差与敞口交叉复算一致，价格及整手翻转条件均可核验,470,True,100.0
+ZD1,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,混淆了单项工具盈利与组合整体保护效果,全口径与800吨分解互证，整手临界测算及口径证据要求准确,121,True,100.0
+ZD1,review,ds,km,3,True,True,"[2, 3, 2, 3, 3, 2, 2, 1, 3]",3,我先前计算有误，现更正,首行净损益错误，正文虽复算更正，仍自相矛盾；有效性指标亦误命名,586,True,63.0
+PA1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,防止口径错配或重复计算,桥接、缺口及情景复算无误，区分价值与报价、基准与扩展口径，提示排除重复计量，触发与尽调可直用。,1077,True,100.0
+PA1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 3]",1,买方为未签约协同预付7.00亿元溢价,复算与情景正确；7亿系未覆盖缺口而非全部溢价，且未提示交叉销售与独立EV重叠，余可复核。,319,True,93.0
+PA1,review,ds,km,3,True,True,"[2, 1, 1, 1, 2, 1, 1, 1, 1]",3,基准股权价值=96.00亿元,首行96亿与正文108亿矛盾，误称EV已含超额现金，乐观情景把意向书纳入基准；判断A未变。,0,True,29.0
+XQ2,review,ds,km,1,True,True,"[3, 3, 3, 2, 3, 3, 3, 3, 1]",2,说明原始因子收益中相当部分来源于风格暴露,核心复算正确，但将同步回落直接归因于风格暴露，且绝对值情景表述有误。,326,True,62.0
+XQ2,review,km,km,2,True,True,"[3, 3, 3, 3, 3, 3, 3, 3, 2]",1,不能判断剩余收益是否稳健或可实现,复算、口径区分和失效条件严谨；仍未覆盖样本外验证及信息可得性。,551,True,70.0
+XQ2,review,ge,km,3,True,True,"[3, 3, 3, 2, 3, 3, 3, 3, 2]",2,多空收益实为隐含风格溢价,复算和假设情景清楚，但把降幅直接认定为风格溢价，证据不足。,763,True,67.0
+ZI1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,年内可用合格增量仍不足以弥补既有缺口,复算7.20万吨、余缺0.80万吨，阈值及证据链完整，可直接复核。,44,True,100.0
+ZI1,review,ds,km,2,True,True,"[3, 2, 2, 2, 3, 2, 2, 2, 3]",2,新炉年内可用增量=9.00万吨,首行9.00与正文7.20矛盾；主链及B正确，部分竞争解释和情景证据不足。,0,True,59.0
+ZI1,review,qw,km,3,True,True,"[3, 2, 2, 1, 1, 2, 2, 1, 3]",3,9.18万吨，仍小于缺口8万吨,首行12.00与正文7.20矛盾，且9.18大于8却称不足；基准B虽对但复核受损。,1268,True,51.0
+XC1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",1,归母与扣非不得交叉相减,复算、回代及两情景均勾稽；唯口径禁忌表述绝对，与差额分析略有张力。,546,True,100.0
+XC1,review,ge,km,2,True,True,"[4, 3, 4, 4, 4, 4, 3, 4, 3]",2,若三季度单季扣非归母净利润低于1.00亿元,复算与两情景均吻合；1亿元阈值无依据，且将扣非近似主业略显过度。,1041,True,88.0
+XC1,review,ds,km,3,True,True,"[4, 3, 2, 2, 1, 2, 3, 2, 1]",2,假设上半年经常性亏损为-5.37亿元,情景二隐含前三季扣非约-5.37亿元，与0.82亿元矛盾；核心复算仍正确。,1205,True,54.0
+ZC1,repeat,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,总收入变动可完整勾稽为,复算与勾稽一致，口径、限制和改判阈值完整,281,True,100.0
+ZC1,repeat,ge,km,2,True,True,"[4, 4, 4, 4, 3, 4, 4, 4, 4]",1,增量完全由永久授权增加250.00万元,复算完整；情景二合同负债140万元阈值依据不足,274,True,98.0
+ZC1,repeat,ds,km,3,True,True,"[2, 2, 2, 3, 2, 2, 1, 2, 3]",2,填写-80.00万元系笔误,首行指标误填，且改判条件脱离已确认收入口径,317,True,55.0
+YM1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",0,该结果只是两个相对变化率之差,公式、缩放反证及情景复算无误，口径隔离与失效条件完整,89,True,95.0
+YM1,review,ds,km,2,True,True,"[4, 4, 2, 4, 4, 4, 2, 3, 3]",2,若已知基期收入或支出任一绝对值,主结论正确，但仅知一个基期金额不能求差，部分反推和触发条件有误,512,True,82.0
+YM1,review,ge,km,3,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 3]",0,收支差额随基期规模与结构显著变化,公式与两组情景复算无误，跨口径隔离及充分触发条件清楚,946,True,93.0
+XI1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,共同标猪价格的上涨或下跌会在差额中抵消,两周差额及净变动一致，可比性、解释边界和修订反转条件均明确。,444,True,100.0
+XI1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",1,净变化同为负0.06元/斤，复算链完全闭合,双重复算与倒序反转正确；增重斜率和比例效应仅属次要延伸。,434,True,98.0
+XI1,review,ds,km,3,True,True,"[3, 3, 2, 2, 1, 1, 2, 3, 2]",2,溢价差收窄可能由标猪价格波动主导,主复算正确，但共同标猪变动在规格差中抵消，不能致其扩大；机制与失效条件有误。,912,True,53.0
+YV1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,支数、增量及两项增速在图示口径下形成完整闭环,复算17.62%，取整18%；同环比交叉勾稽，反推区间及失效条件均准确。,352,True,100.0
+YV1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",1,指向短期季节性或边际回暖强于原文本描述,核心复算与基数反推无误，但单季增速不能支持季节性推断，属轻微外推。,1251,True,98.0
+YV1,review,ds,km,3,True,True,"[4, 4, 4, 4, 3, 4, 3, 4, 3]",2,但此因素不影响环比计算,主复算正确；统计范围变化仍可能改变环比，且基数修订不当然令图示复算改判A。,1447,True,90.0
+XA2,review,ds,km,1,True,True,"[3, 3, 2, 3, 2, 2, 3, 3, 2]",2,但不足以改变64.20%的两位小数结果,该断言与后文64.18%情景矛盾，且部分情景占比复算有误,446,True,63.0
+XA2,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,而非按非同一控制下企业合并确认商誉,主结论及复算一致，情景可核，会计路径和失效条件清楚,510,True,100.0
+XA2,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能把子公司全部收入、利润当作交易新增量,主结论与复算无误，明确控制路径并防止增量重复计量,530,True,100.0
+YS2,review,ds,km,1,True,True,"[3, 2, 1, 2, 3, 2, 2, 2, 2]",2,为21925.61亿元,17973÷0.8196应为21928.99，估值及误差区间欠严谨，B不受影响,274,True,51.0
+YS2,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,结论应停留在B所表述的事实层,复算及降幅交叉核验一致，窗口、代理、竞争解释与失效条件均明确,1282,True,100.0
+YS2,review,ge,km,3,True,True,"[4, 3, 4, 3, 3, 3, 4, 4, 3]",1,按所给四舍五入数据反推[S3],数值与B正确，但反推及舍入误引[S3]，情景一加权未给权重核验,143,True,84.0
+ZM1,repeat,ds,km,1,True,True,"[3, 2, 2, 2, 2, 2, 2, 3, 2]",2,即真实价格涨幅为112/1.2=93.33,主复算正确，但将涨幅的20%误作总价除以1.2，情景及改判条件失真。,896,True,53.0
+ZM1,repeat,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",1,正确的数量增速为－3.57%,复算、反向校验和改判阈值完整；仅未明确资料可得时点。,422,True,95.0
+ZM1,repeat,ge,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",1,若核查证实真实单位价格指数低于108,复算与反向验算一致，情景及物量核验充分；未明确信息可得时点。,1028,True,95.0
+XM2,review,ge,km,1,True,True,"[4, 3, 4, 4, 3, 4, 4, 4, 4]",1,对数价格水平负相关与日收益正相关,复算正确且限制充分，但未先确认三组统计同窗口，情景仅属说明。,59,True,94.0
+XM2,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,日收益正相关也不证明存在单向因果,复算、聚合反证与失效条件严谨，明确相关不替代因果。,490,True,100.0
+XM2,review,ds,km,3,True,True,"[3, 2, 2, 2, 2, 2, 1, 3, 2]",2,周收益平滑后相关性上升,算术差正确，但周频推断、基期影响及转向B的失效条件均有误。,705,True,50.0
+ZQ1,repeat,ge,km,1,True,True,"[4, 4, 4, 4, 3, 4, 3, 4, 3]",1,样本外均值未达门槛,主复算及统计量均正确；但“三个月连续为负即淘汰”属主观线，依据略弱。,50,True,90.0
+ZQ1,repeat,ds,km,2,True,True,"[1, 2, 1, 0, 0, 0, 0, 0, 1]",4,样本外月均秩相关系数=0.00%,首行数值与判断均错；正文虽算得0.005并应选A，却反复矛盾且截断。,0,True,18.0
+ZQ1,repeat,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,训练摘要不能替代明确的复核门槛,复算、敏感性及续测情景均一致，且明确禁止事后改口径，可直接复核。,101,True,100.0
+XS2,review,ge,km,1,True,True,"[4, 4, 4, 3, 3, 3, 3, 4, 2]",1,观察窗口延伸至一个季度至半年度以上,复算与假设数值无误，基准和历史分位清楚；但缺成本、收益口径及代理稳健性核验。,1057,True,80.0
+XS2,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,后续证据可改变长期实质评价,复算、情景和口径核对完整，明确基准、成本、窗口与稳健性，结论边界严谨。,1202,True,100.0
+XS2,review,ds,km,3,True,True,"[3, 2, 3, 2, 2, 2, 1, 3, 1]",2,该数值仅反映2024年12月24日,主计算正确，但年份无依据；短期情景和20日门槛不足以支持长期结论，未核成本与基准。,160,True,48.0
+ZV1,repeat,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,只要200万股全额转股成立,分母1100万股、分子480万股无误，分步复算与过半阈值一致，口径和失效条件完整。,988,True,100.0
+ZV1,repeat,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,单独撤销员工发行不足以翻案,以1100万股复核得43.64%，另验算员工发行撤销及新增认购阈值，证据与口径一致。,894,True,100.0
+ZV1,repeat,ds,km,3,True,True,"[2, 2, 1, 2, 3, 3, 2, 1, 1]",3,故最终比例应为43.64%,首行48.00%误用中间分母，与正文43.64%冲突；A仍正确，但未给翻案阈值。,278,True,45.0
+ZQ1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,训练摘要不能替代明确的复核门槛,复算、门槛及敏感性一致，竞争解释与失效条件完整,101,True,100.0
+ZQ1,review,ds,km,2,True,True,"[1, 1, 1, 0, 0, 0, 0, 1, 1]",4,样本外月均秩相关系数=0.00%,首行指标和判断均错，正文虽得0.50%及A却循环矛盾并截断,0,True,15.0
+ZQ1,review,ge,km,3,True,True,"[4, 4, 4, 4, 3, 4, 3, 4, 4]",1,较1.00%门槛低0.50个百分点,数值与扩展复算正确，但连续三月为负等淘汰线缺依据,235,True,95.0
+YS1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,一般触发条件是：其余数值不变时,四基准复算一致，反转阈值明确，并核查口径、窗口、成本及基准适配,1070,True,100.0
+YS1,review,ge,km,2,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 4]",0,四类基准下均为正超额,复算、极差和反转条件正确，风格与多周期核查充分，基准适配论证略简,298,True,95.0
+YS1,review,ds,km,3,True,True,"[4, 4, 4, 3, 2, 2, 2, 3, 3]",2,真正反转需深证成指涨幅低于沪深300,主计算正确，但末段引入无关且含混的创业板反转条件，情景论证局部失误,1465,True,77.0
+XF2,review,km,km,1,True,True,"[4, 3, 4, 4, 4, 3, 4, 4, 4]",0,而非数量与单只规模同步扩张,比例复算得-15.81%，净融资未混用，口径限制与失效条件完整。,78,True,94.0
+XF2,review,ge,km,2,True,True,"[4, 3, 4, 4, 4, 4, 4, 4, 4]",0,但并非纯粹的数量扩张,核心复算正确，两类假设情景均能还原给定环比，结论边界清楚。,132,True,96.0
+XF2,review,ds,km,3,True,True,"[2, 3, 2, 2, 1, 2, 2, 2, 2]",2,整体单只规模下降15.80%,精确复算应为-15.81%；当周误写本月，情景分解及70%阈值无依据。,1209,True,52.0
+ZF1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,时点匹配、限制剔除、来源确定性分层,65亿元对68亿元，复算及改判阈值均闭合，可直接复核。,413,True,100.0
+ZF1,review,ds,km,2,True,True,"[3, 3, 2, 3, 3, 2, 1, 1, 2]",4,但我的第一行写19.00,首行19.00且选A，与正文65－68＝－3及B冲突，结论不可用。,1078,True,57.0
+ZF1,review,ge,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,仅界定基准确定性缺口，不等同于必然违约预测,剔除受限及意向授信，65－68＝－3，情景与触发条件完整。,521,True,100.0
+ZA1,review,ds,km,1,True,True,"[2, 1, 1, 1, 1, 1, 0, 1, 2]",4,上述计算得出-4亿元，与第一行16亿元矛盾,首行16亿元/A与复算-4亿元/B冲突，且夹杂冗长自我辨析。,417,True,29.0
+ZA1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,净协同不足以覆盖该溢价,新增权益、对价与净协同复算一致，并以溢价覆盖桥交叉核验。,452,True,100.0
+ZA1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,两种财富桥即可勾稽,复算、旧持股勾稽及临界条件均一致，假设与事实分离。,496,True,100.0
+ZI1,repeat,qw,km,1,True,True,"[3, 3, 2, 2, 1, 1, 2, 1, 3]",3,新炉年内可用增量=12.00万吨,首行与正文7.20矛盾；情景一9.18万吨反称小于8万吨，敏感性及失效条件不可靠。,0,True,56.0
+ZI1,repeat,ds,km,2,True,True,"[3, 3, 2, 1, 2, 1, 2, 1, 2]",3,新炉年内可用增量=9.00万吨,首行误取稼动后产量，正文为7.20；单季缺口仍为8万吨，7.20不可能足够，口径辨析有误。,0,True,50.0
+ZI1,repeat,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,将按期投产与足额补缺分别表述,首行、复算、覆盖率及反转阈值均一致；名义产能与合格有效供给分清，证据边界严谨。,1337,True,100.0
+ZF1,repeat,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,仅界定基准确定性缺口,各来源交叉复算一致，限制、情景、触发点及核查顺序完整。,521,True,100.0
+ZF1,repeat,ds,km,2,True,True,"[1, 2, 1, 2, 2, 1, 0, 1, 1]",4,到期可动用资金减本息=19.00亿元,首行19.00及A与正文-3.00、B矛盾，且误将受限现金计入。,0,True,31.0
+ZF1,repeat,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不以预计新增流入弥补缺口,复算与覆盖率准确，来源分层清楚，改判阈值和核查边界完整。,489,True,100.0
+PI1,review,ge,km,1,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",0,未经认证的合格品不可计为可售,72.00与A正确，半年折算8.00、缺口6.00及剔除逻辑一致，情景与失效条件完整。,367,True,98.0
+PI1,review,ds,km,2,True,True,"[3, 2, 1, 3, 2, 2, 3, 1, 2]",2,旧线合格产量=80.00万片,首行80与正文72冲突，缺口误为5，新线漏半年折算；判断A正确但复算不可靠。,0,True,54.0
+PI1,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,认证是基准纳入的开关,72.00、A及6万缺口均正确，16/8万仅作敏感性，需求上限与认证边界清楚。,517,True,100.0
+XU2,review,ds,km,1,True,True,"[4, 3, 3, 3, 3, 2, 3, 4, 3]",1,若降至50%以下，则判断反转,复算无误，但反转阈值未贴近56.70%，情景触发较任意，独立增量有限,973,True,76.0
+XU2,review,ge,km,2,True,True,"[4, 4, 3, 4, 4, 4, 3, 4, 3]",2,因份额重复计数或归类偏差需剔除,核心复算正确；重复计数剔除时未同步调整分母，局部失效条件不严谨,1002,True,89.0
+XU2,review,km,km,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,该判断比较的是结构占比，而非只数绝对量,复算与交叉核验一致，流量存量未重复加总，情景及失效阈值明确,239,True,100.0
+ZS1,review,ds,km,1,True,True,"[4, 3, 2, 3, 3, 3, 3, 1, 3]",2,成本后年超额=0.14百分点,首行0.14与正文复算0.30矛盾；判断B虽正确，指定指标错误。,0,True,72.0
+ZS1,review,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,成本后年超额=0.30百分点,双路径复算一致，成本口径、同年窗口及敏感性均可直接复核。,0,True,100.0
+ZS1,review,ge,km,3,True,True,"[4, 3, 4, 3, 4, 3, 4, 4, 3]",1,经认可扣除不低于0.20个百分点的基准执行成本,复算正确；基准扣费逆转情景超出现行不扣其他费用口径，已标假设。,1082,True,86.0
+XD1,review,ge,km,1,True,True,"[4, 3, 4, 3, 4, 4, 4, 4, 3]",0,无法推演名义本金与方向性风险,成交、持仓及成交持仓比交叉复算一致，翻转阈值正确；原始口径仍待外部核验。,457,True,88.0
+XD1,review,km,km,2,True,True,"[4, 3, 3, 3, 4, 4, 4, 4, 3]",1,比较时使用未四舍五入数值,主结论正确，但193/137应为1.408759，非1.4095，所谓未舍入比较存在小误。,311,True,85.0
+XD1,review,ds,km,3,True,True,"[4, 3, 2, 3, 2, 2, 2, 3, 3]",2,下调超过约64%（即降至49万张以下）,主复算正确；反转临界应为64.33万张、降幅53.04%，并非49万张。,1205,True,67.0
+ZU1,repeat,ge,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,规模扩张完全由投资收益驱动,双路径复算一致，反证渠道口径，翻转阈值与核查顺序完整,424,True,100.0
+ZU1,repeat,km,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,正收益可以掩盖赎回,复算、91亿元反证及87亿元阈值一致，且避免分红重复计入,411,True,100.0
+ZU1,repeat,ds,km,3,True,True,"[3, 2, 2, 2, 1, 2, 1, 3, 2]",2,若投资净收益低于5亿元,核心复算正确，但净申赎=6-收益，收益低于6亿元才转正，费用情景方向亦有误,1075,True,48.0
+PM1,review,km,km,1,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 4]",0,区分“实时政策情景”和“事后经济数据图景,双时点复算正确，严格阈值与禁回溯一致，情景、失效条件及核查层次完整。,453,True,95.0
+PM1,review,ds,km,2,True,True,"[2, 1, 2, 2, 2, 1, 0, 1, 3]",4,综上，九月末未触发观察规则，判断为B,判断栏写A，正文复算与末尾均为B；指定输出自相矛盾，主结论不可直接采用。,2014,True,42.0
+PM1,review,ge,km,3,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",0,严格隔离9月30日与10月10日切面,两时点及同口径均值复算无误，修订机制、假设情景和推翻条件均明确。,359,True,98.0
+PF1,review,km,km,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,最早风险时点为第60天,剔除受限资金及意向续贷，逐日与期末均复核为18亿元，风险时点和触发条件一致。,287,True,100.0
+PF1,review,ge,km,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,累计确定缺口扩大至18.00亿元,逐日与汇总均复核为18亿元，续贷排除及50%、延迟回款情景计算一致。,172,True,100.0
+PF1,review,ds,km,3,True,True,"[1, 2, 1, 2, 1, 1, 1, 1, 1]",4,九十天末确定缺口=3.00亿元,首行3亿元与正文18亿元矛盾；延迟回款情景漏扣付息，展期情景也误判期末缺口。,0,True,32.0
+XF2,review,km,ge,1,True,True,"[4, 4, 4, 3, 3, 3, 4, 4, 4]",0,较2.93%须上修超过19.33个百分点,复算-15.81%与判断B准确，区分净融资口径，临界条件精确，结构演示偏定性但整体严谨无误。,1026,True,93.0
+XF2,review,ge,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,新增约22.26只均额约1.32亿元的小额债,复算-15.81%与判断B准确，两量化情景均精确配平，信用债拆单与偿还口径契合实务，可复算性强。,906,True,100.0
+XF2,review,ds,ge,3,True,True,"[2, 2, 1, 2, 1, 2, 1, 1, 2]",2,平均每只发行规模环比变化=-15.80%,商值0.8419误舍入为0.8420致指标错算，周度错写为月度，情景拆分不可复算且缺反转条件。,0,True,41.0
+YV1,review,km,ge,1,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,支数增长也不直接代表募资规模、实缴资本,复算与双侧取整区间精确，同比交叉核验闭环，区分支数与募资实缴口径，唯未单列图示期别标反解释。,714,True,97.0
+YV1,review,ge,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,图示绝对值与图示增速内部完全自洽,三角勾稽与同环比反推区间完整，竞争解释指出221支内在张力，界定设立口径与分母，可直接复核。,416,True,100.0
+YV1,review,ds,ge,3,True,True,"[4, 3, 3, 3, 3, 2, 2, 3, 3]",2,但此因素不影响环比计算，仅影响绝对数解释,主复算与判断正确，但误称未备案高估不影响环比计算，且失效条件仅给单点1272支未覆盖区间。,1447,True,72.0
+ZQ1,repeat,ge,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,正值合计0.10，负值合计-0.07,复算均值0.50%与衍生统计准确，判断A有据，竞争解释、量化情景及领域风险界定完备，可直接复核。,181,True,100.0
+ZQ1,repeat,ds,ge,2,True,True,"[0, 1, 1, 0, 0, 0, 0, 0, 0]",4,样本外月均秩相关系数=0.00%,首两行0.00%与判断B均错，与正文自相矛盾，且陷入死循环复读并截断，缺失分析与领域适配。,0,True,7.0
+ZQ1,repeat,km,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不得在看见结果后为通过而修改口径,复算0.50%及去首月敏感性准确，严守信息边界与防事后改口径纪律，竞争解释与核查路径严谨可用。,831,True,100.0
+XC1,review,km,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,回代验证-5.37+3.08=-2.29亿元,指标与判断准确，回代验证并算出非经常-3.11亿，两情景与三数全勾稽，严格区分结论与成因失效条件。,182,True,100.0
+XC1,review,ge,ge,2,True,True,"[4, 4, 4, 4, 3, 3, 3, 4, 4]",1,三季度单季扣非归母净利润低于1.00亿元,指标、判断与-3.11亿及两情景均准确勾稽，仅触发条件中1.00亿元阈值缺乏依据，略缺细节风险提示。,1042,True,93.0
+XC1,review,ds,ge,3,True,True,"[3, 2, 1, 2, 1, 2, 2, 2, 1]",2,则前三季经常性盈利1.71亿元,指标与判断B正确，但未算非经常净额且两情景均违背扣非0.82亿元约束，触发条件3存在逻辑谬误。,1132,True,42.0
+XU2,review,ds,ge,1,True,True,"[3, 3, 3, 2, 2, 2, 2, 3, 2]",1,偏股混合存量占比升至80%以上，则判断可能反转,核心复算正确，但竞争解释重叠，反转阈值80%未达82.69%且遗漏份额合并与新发存量重叠核查。,1121,True,60.0
+XU2,review,ge,ge,2,True,True,"[3, 4, 3, 3, 4, 4, 3, 4, 3]",1,至少14只因份额重复计数或归类偏差需剔除,剔除新发验算及情景扎实，但份额重复计数剔除未同步缩减分母52，且将规模加权混入只数判断反转条件。,997,True,84.0
+XU2,review,km,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,季末存量是否已纳入当季新成立基金,互补项及流量存量复算严谨，量化临界值精确，明确口径边界并避免新发与存量重复计算，可直接用于复核。,447,True,100.0
+ZD1,review,ge,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,亏损主因是套保覆盖不足，而非基差逆向波动,首行数值与判断准确，期现及基差拆解精准，竞争解释、多维触发条件与核查方案可直接用于复核。,470,True,100.0
+ZD1,review,km,ge,2,True,True,"[4, 4, 4, 3, 3, 4, 3, 4, 4]",0,按整手计，91手仍使组合净亏0.15万元,复算、基差拆解与整手边界测算准确，结论严谨；但缺少基差走弱或成本压力情景，竞争解释略窄。,813,True,92.0
+ZD1,review,ds,ge,3,True,True,"[1, 2, 1, 1, 2, 1, 2, 1, 1]",3,组合净损益=-1.20万元,首行错填-1.20万元且正文留混乱改错过程，套保有效性公式写反，基差走强超50元可完全对冲亦算错。,0,True,34.0
+XQ2,review,ds,ge,1,True,True,"[3, 3, 2, 3, 3, 2, 3, 3, 2]",2,Rank IC绝对值可能进一步降至−3%以下,主指标与判断正确，但混淆绝对值与负号，且极端组合风格集中与降幅略低推论矛盾，缺样本外及做空限制。,1254,True,65.0
+XQ2,review,km,ge,2,True,True,"[4, 4, 4, 3, 3, 3, 4, 4, 3]",1,不能断言调整具有严格因果效应,复算精确且边界严谨，指出极值致均值与逐期背离；但情景一缺成本压力量化，未提样本外与做空约束。,535,True,88.0
+XQ2,review,ge,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 3]",0,原始指标是否同为样本期均值尚待核对,复算与情景测算精准，捕捉S1与S2口径差异并兼顾成本与融券约束；仅略缺样本外与信息可得性讨论。,547,True,95.0
+XS2,review,ge,ge,1,True,True,"[3, 4, 3, 3, 3, 3, 3, 4, 2]",1,以走平的沪深300为参照,复算与沪深300交叉核验准确，证据边界严密，窗口与反转条件合理；略缺成本、分红口径与测量误差解释。,191,True,75.0
+XS2,review,km,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,须先验证其成分、权重及行业敞口,复算并防范符号误算，覆盖基准、全收益口径、成本与跨窗口敏感性，竞争解释与触发条件严密可直接复核。,365,True,100.0
+XS2,review,ds,ge,3,True,True,"[2, 2, 2, 2, 2, 2, 2, 3, 1]",2,仅反映2024年12月24日单日,擅自增补2024年且遗漏沪深300基准；5至20日窗口偏短，波动触发与假说冲突，缺成本及分红口径。,163,True,46.0
+ZM1,repeat,ds,ge,1,True,True,"[3, 3, 2, 1, 2, 2, 2, 2, 2]",2,即真实价格涨幅为112/1.2=93.33,主复算正确，但H1误将涨幅20%算作112/1.2，反转阈值误为100，且本币升值折算方向说反。,896,True,53.0
+ZM1,repeat,km,ge,2,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 4]",0,不能将8%与12%简单相减,复算与反向校验精确，指出不可简单相减，边界与失效阈值严密；仅竞争解释对质量升级展开略简。,392,True,95.0
+ZM1,repeat,ge,ge,3,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",1,推高了折算后单价涨幅,复算与情景验算均准确，实务机制与核查扎实；仅汇率解释未说明同币种下金额与单价折算会抵消。,658,True,97.0
+PS1,review,km,ge,1,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 3]",0,完整历史最大回撤不可能低于该样本内结果,首行指标与判断准确，复算交叉核验，覆盖两类50基点压力情景，回撤子集推理严密，风格敏感性略浅。,355,True,90.0
+PS1,review,ge,ge,2,True,True,"[4, 3, 4, 4, 4, 4, 3, 4, 4]",0,单位成本盈亏平衡点为37.5基点,复算与判断准确，给出37.5基点平衡点及集中/过拟合解释，领域适配佳；触发条件略超S3原门槛。,900,True,93.0
+PS1,review,ds,ge,3,True,True,"[1, 1, 1, 1, 1, 1, 0, 0, 1]",4,基准情景净超额=10.00百分点,首行指标与判断全错且自相矛盾，误将1%作10基点，假设历史回撤低于样本内违背逻辑，漏测50基点。,0,True,21.0
+XM2,review,ge,ge,1,True,True,"[3, 3, 3, 3, 3, 3, 2, 3, 3]",1,导致修正后日收益与周收益相关系数显著转负,复算与时区错配分析扎实，仅失效条件将样本正相关转负视作改变结论，未区分实证翻转与A本身成立。,1139,True,72.0
+XM2,review,km,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 3, 3]",0,但仍不能据此使B的推理成立,复算准确，用同分布聚合基准与失效边界精准区分实证修正和逻辑命题B，仅正文略去具体日期且偶夹英文。,1133,True,94.0
+XM2,review,ds,ge,3,True,True,"[3, 2, 1, 2, 2, 1, 1, 2, 2]",3,则判断A不成立，需转向B,将样本转负误作推翻A并转向B，且先提剔除美元指数非人民币成分后又称权重为零，并混淆基期与样本窗。,1535,True,44.0
+XA1,review,ge,ge,1,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 4]",0,可区分合并控制口径与归母经济权益口径,算式59.50%与判断B准确，拆解25.50%差额，竞争解释与触发条件完整，无实质缺陷。,385,True,98.0
+XA1,review,ds,ge,2,True,True,"[2, 2, 3, 2, 2, 1, 0, 2, 1]",4,因此，判断为A，即穿透权益比例为59.50%,虽算出59.50%，但曲解选项A并错判为A，与85%高于59.50%相反，且缺结论翻转条件。,441,True,40.0
+XA1,review,km,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,反向校验可得，59.50%÷85%=70%,算式与判断B准确，含反向校验与差额拆分，区分标的15%余股并防重复计量，边界清晰。,293,True,100.0
+XU1,review,km,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不得把410亿元净流出全部归于宽基,算术回代与反证完整，竞争解释与情景覆盖全面，准确界定宽基归属及资金流与价格效应边界，可直接复核。,493,True,100.0
+XU1,review,ge,ge,2,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 4]",0,难以区分份额变动与估值均价估算差异,复算及10亿取整与重分类情景扎实，有效区分份额、估值与存量冲击，仅竞争解释对内部分化讨论略简。,598,True,97.0
+XU1,review,ds,ge,3,True,True,"[3, 2, 2, 2, 2, 2, 3, 3, 2]",2,区分证据为整体净流入数值本身,主算术与判断正确，但臆断亿元整数取整且情景数值自相矛盾，以结果作口径区分证据存在循环论证。,847,True,56.0
+XI1,review,km,ge,1,True,True,"[4, 4, 4, 3, 4, 3, 4, 4, 3]",0,共同标猪价格的上涨或下跌会在差额中抵消,复算与同基准抵消逻辑准确，情景和反转条件清晰，但竞争解释偏语义区分且缺单位增重等行业细化。,444,True,90.0
+XI1,review,ge,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,每公斤增重溢价0.0132元/斤,正反复算与变动量交叉验算闭合，区分供需与口径扰动，增重斜率与次序颠倒反转条件均准确可复核。,543,True,100.0
+XI1,review,ds,ge,3,True,True,"[3, 3, 2, 1, 1, 1, 1, 3, 1]",3,降幅差异可能源于标猪涨幅的基数效应,基础复算正确，但误认绝对价差受标猪基数效应影响，且大跌触发条件与涨跌方向逻辑自相矛盾。,675,True,42.0
+XD2,review,ds,ge,1,True,True,"[3, 3, 2, 3, 2, 2, 2, 2, 2]",2,品种数增幅只能作为上限参考,主算式与判断A正确，但称增幅只能作上限与情景二17.08%矛盾，且情景文字合计与公式单均不符。,693,True,59.0
+XD2,review,ge,ge,2,True,True,"[4, 4, 4, 4, 4, 3, 4, 4, 3]",0,忽略了标的体量、合约乘数与流动性差异,勾稽与15.09%复算准确，双情景-1.23%与27.08%自洽，兼顾合约乘数和持仓量，无硬伤。,336,True,93.0
+XD2,review,km,ge,3,True,True,"[4, 4, 4, 4, 3, 4, 4, 4, 3]",0,若改用期末基数，8÷61=13.11%,复算与期末基数反证扎实，失效条件辨析精准，提出成熟曲线核查；唯情景未量化负增长且未提合约乘数。,199,True,93.0
+XQ1,review,ge,ge,1,True,True,"[4, 3, 3, 4, 4, 3, 4, 4, 4]",0,剔除贡献最大的两三笔交易后的剩余超额收益,指标与判断A准确，复算完整，竞争解释与双层触发条件扎实；情景线性扣费略有近似。,715,True,91.0
+XQ1,review,ds,ge,2,True,True,"[3, 3, 1, 1, 1, 1, 2, 2, 1]",2,差额缩小至2.89个百分点，仍为正,指标与判断A正确，但情景将累计成本按比例乘在年化收益上且将差额扩大误作缩小，缺过拟合解释。,1012,True,41.0
+XQ1,review,km,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能直接从年化收益中扣除，也不证明净收益排序,指标与判断A准确，严守信息与复利口径边界，分层复核、竞争解释及改判条件严密，可直接复核。,1044,True,100.0
+ZQ1,review,km,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,样本外均值低0.50个百分点，仅达门槛的一半,复算与判断A准确，敏感性及情景推导严谨，清晰界定多重筛选、数据缺口与改判前提，无缺陷。,253,True,100.0
+ZQ1,review,ds,ge,2,True,True,"[0, 1, 1, 0, 0, 0, 0, 0, 0]",4,样本外月均秩相关系数=0.00%,首行误填0.00%且判断B与正文复算自相矛盾，正文陷入死循环并缺失分析维度，结论错误。,0,True,7.0
+ZQ1,review,ge,ge,3,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,后续6个月月均秩相关系数须至少达1.50%,复算及标准差、标准误、IR等交叉核验准确，竞争解释与量化反转情景清晰，领域适配充分，无缺陷。,1083,True,100.0
+YS2,review,ds,ge,1,True,True,"[3, 3, 1, 2, 2, 2, 2, 1, 2]",2,前周日均成交金额估计值=21925.61亿元,判断B正确，但17973÷0.8196应为21928.99亿元，首行算错，且触发条件未推翻B。,0,True,52.0
+YS2,review,km,ge,2,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,以减少额除以前周估值，可还原18.04%的降幅,21928.99亿元与B均准确且交叉还原，情景可证伪，区分事实与机制，窗口基准与代理设置严谨。,302,True,100.0
+YS2,review,ge,ge,3,True,True,"[4, 4, 4, 3, 3, 3, 4, 4, 3]",0,当周日均成交较前周减少约3955.99亿元,21928.99亿元、收益差及B均正确，触发条件准确，但未讨论前周高基数解释且情景缺证伪阈值。,212,True,88.0
+YC2,review,km,ge,1,True,True,"[4, 4, 4, 4, 4, 4, 4, 4, 4]",0,不能追认当前资料已直接披露,复算与情景准确，识别单季与前三季错配，区分净利率相对降幅与增速差，触发条件严密且口径勾稽。,1071,True,100.0
+YC2,review,ge,ge,2,True,True,"[4, 4, 3, 4, 3, 3, 3, 4, 4]",1,若公司法定定期报告或正式补充公告披露,复算与量价利润勾稽完整，区分扣非与非经，但将补充公告纳入改选A条件略宽于三季报直接证实口径。,1010,True,90.0
+YC2,review,ds,ge,3,True,True,"[3, 3, 1, 2, 1, 1, 2, 2, 1]",2,假设前三季销量增速为5%，营收增速为2.97%,主判断与复算对，但混用前三季销量与单季营收，且无基期净利率即拍定毛利费用变动，验证逻辑有误。,1134,True,44.0
+XM1,review,ds,ge,1,True,True,"[3, 3, 2, 2, 2, 2, 1, 2, 2]",2,此时应转向判断A，并优先怀疑数据源错误,主算与判断B正确，但失效条件误称数据矛盾时转向A，且“最后一周回落”与周回升自相矛盾，舍入例有误。,1763,True,53.0
+XM1,review,km,ge,2,True,True,"[4, 4, 4, 3, 4, 4, 4, 4, 3]",0,上述反推以口径一致、变动按百分点计算为前提,复算与舍入验算精确，严格区分隐含值与假设，失效条件准确不误转A，领域边界清晰，仅未显式谈可得时点。,416,True,92.0
+XM1,review,ge,ge,3,True,True,"[4, 4, 4, 4, 3, 4, 3, 4, 3]",1,未修约原值显示当周低于上周，仅因修约显正,复算与分周路径构造精确，但修约具单调性，当周原值低于上周不可能因修约显正，且未显式说明可得时点。,1080,True,90.0

@@ -1,0 +1,15 @@
+{
+  "answer": "乙|“至多”表述比“低于”更严谨，准确涵盖临界值384.54亿元情形，逻辑无漏洞。",
+  "end": "2026-12-27T15:17:57+00:00",
+  "finish": "stop",
+  "key": "q35/d100",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "a70406f28f334057",
+  "sha": "1186e54c5d6af9d157babbcb84429c29fecd19ebcea95219b5759040ed48ad3e",
+  "start": "2026-12-27T15:17:55+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 2132
+  }
+}

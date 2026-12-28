@@ -1,0 +1,560 @@
+{
+  "sources": {
+    "v4/data/long.psv": "778d5f0c39a0ba231285d9c543209a93922b86e116291bd60e232beae7e54e16",
+    "extensions/reports40/tasks.psv": "b2747515597f24dbfd75799578e4d72cc52e3add45528399a7e0f14eb41e47b9",
+    "v6/protocol.md": "570aecc2263d37d12787fefe6b21bc3a440f864c36635116ed7ef4995307e5ec",
+    "v6/common.py": "581368a4648a42afa297ee44106524c1ccb60f3de815d3aff4810d953e746ee9",
+    "v5/agent.yaml": "32e64a06d4b7aff03395a96bd24e12e6fa7f737930be4d764eb781a8b2dc5d46",
+    "v5/system.md": "d8178ea33737a58a0a679084ed61d35eeb8fcebd16c0801c3f5376f8dd0f2964",
+    "v5/common5.py": "c50e4b1fe911f7607214437a8c3a388c7e55764794fce657baa51a6f6c8ad830",
+    "v5/collect.py": "5cc2c8d4784809c4b9ca87a637d1a7dee78d577f61209f772a9468bb286e9a4a"
+  },
+  "work": {
+    "ds": [
+      {
+        "tag": "ds/write/XS1",
+        "sha": "5455c7debfc5815f8333419b7be6751da96e7c9f3859f9ee1366d7cbfce89217",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PD1",
+        "sha": "f1c96cf288fdcc794511b9a0082a0d404c8d9c97553de3a9ad1ee232f6658ab5",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XQ2",
+        "sha": "e50d5b604a0a999a2d620cb0ee330d16d68eb9ce42b8f5fed7fd0f1a97e9aa57",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XV2",
+        "sha": "a78a98a1e84b424bbe5230a2beb4167fedd3409837c649c2bb6eb6c6a0d3fb36",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XV1",
+        "sha": "d3290c38314c934da43e9a5c8361e5bd29b714b088a065c43aced5e8d4340525",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XU1",
+        "sha": "bfebb5b3a6341b5829671535ab6c0d30b5c929e54ae85205fdf83063bca0542a",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XF2",
+        "sha": "3610742d0dafdcc4faf28a8c1a71069b2f5843daf7fd44ac7898e46f8ff69044",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XQ1",
+        "sha": "d6c5be11ccd37ea5cdab554ed93c22462af7e7caace856bf7b945a784842d38d",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XU2",
+        "sha": "1fa6797bbb588a1e2272b1fe687539907d3e35c77fdf22c2e1d6363d08940f0e",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PI1",
+        "sha": "c1fb345bd831d9220cc958918bc5c228725ae82bf0bd141a1c86662313ef593f",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PQ1",
+        "sha": "dcdffd694e65b2ec678e63e21112a77b57ae3d61a05bfe45ab2b78afe1528a4b",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PF1",
+        "sha": "82f61a53d4a2be4e8a02e9948cf3d678537c161e401cf05806bd04cd33f9189e",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PU1",
+        "sha": "dffe3aec442d1c0170b6157270dd0213889f6578e24804389bf4c57ebb575276",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XI1",
+        "sha": "cdc480226721aa8ad892c481f9422522aa749f2ce6339f0995ba026b66244f54",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PC1",
+        "sha": "a8006bb9f88df361e574f72a604b01c6d6ddccd5729b72879031136fdceae362",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PS1",
+        "sha": "e87eb29de334a6ad7227f5e767afb73997a11a00e75db83c69e58c54094c1fad",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XF1",
+        "sha": "63b3020579e360b9a8ba58a0cd5bc15bed733e0c396f1e0e05bcb48af013429b",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XM2",
+        "sha": "e553032a173a5f52b13108d5ec91c3e7fdbf045651c9a0b10a99b14714cc237b",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PA1",
+        "sha": "e4b79e716824e8becb201164ad725feb9bbd66956353860f3c346bad11801cb1",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XA1",
+        "sha": "c47072648b2fdf6d1ba2fa15c0eb6caac065a85de3d6b16241a90cc85813a512",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XC2",
+        "sha": "12f50ad272290f3b628728cbe6216fe35200e8bd860194e3c3f3e2002fb5503f",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XD1",
+        "sha": "6e62987a9407c7eda126d260a7de3433ab1e3245351f45ede613c6439bd79d24",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XA2",
+        "sha": "eaa43f37cb0ff7700e205e33147d6f2d9383ca29643c1d9dae295232cd8892c1",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XC1",
+        "sha": "e4d72e5428ff0798dbb4a903bb5cd8ca72e37f7dbdf4dec542e2c1fedd30f5f1",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XI2",
+        "sha": "63aed8cc812ae007c3fc5454a85a93b56c0aa2f4e02b9f7d61d77e99d80e3514",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PV1",
+        "sha": "e4ef8654e2f2d859d4e76e765a600d0862fc3d9d0f838e7d1e6f0d97875f4540",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XD2",
+        "sha": "ac37e29938b6ed6897b7d805e157e1262424ac52243830352547672243c55bf4",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/PM1",
+        "sha": "9b2bbb6626545e04da3f19e4a78d68f8170fb3b35cb2802ad4f937e335dd5e0f",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XM1",
+        "sha": "7933ced07c2a113013feb34f627fd7843fc49fdc9c3dc979e74982bcb32e88d0",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/XS2",
+        "sha": "34ca55dc589f87fe7224a9256a2cd043fbf7ecd623beaeb083d8e51e93891e6c",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      }
+    ],
+    "ge": [
+      {
+        "tag": "ge/write/PF1",
+        "sha": "82f61a53d4a2be4e8a02e9948cf3d678537c161e401cf05806bd04cd33f9189e",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XC1",
+        "sha": "e4d72e5428ff0798dbb4a903bb5cd8ca72e37f7dbdf4dec542e2c1fedd30f5f1",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XQ1",
+        "sha": "d6c5be11ccd37ea5cdab554ed93c22462af7e7caace856bf7b945a784842d38d",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XD2",
+        "sha": "ac37e29938b6ed6897b7d805e157e1262424ac52243830352547672243c55bf4",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XS2",
+        "sha": "34ca55dc589f87fe7224a9256a2cd043fbf7ecd623beaeb083d8e51e93891e6c",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XU1",
+        "sha": "bfebb5b3a6341b5829671535ab6c0d30b5c929e54ae85205fdf83063bca0542a",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XF2",
+        "sha": "3610742d0dafdcc4faf28a8c1a71069b2f5843daf7fd44ac7898e46f8ff69044",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XF1",
+        "sha": "63b3020579e360b9a8ba58a0cd5bc15bed733e0c396f1e0e05bcb48af013429b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PS1",
+        "sha": "e87eb29de334a6ad7227f5e767afb73997a11a00e75db83c69e58c54094c1fad",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XI1",
+        "sha": "cdc480226721aa8ad892c481f9422522aa749f2ce6339f0995ba026b66244f54",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XQ2",
+        "sha": "e50d5b604a0a999a2d620cb0ee330d16d68eb9ce42b8f5fed7fd0f1a97e9aa57",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PD1",
+        "sha": "f1c96cf288fdcc794511b9a0082a0d404c8d9c97553de3a9ad1ee232f6658ab5",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PQ1",
+        "sha": "dcdffd694e65b2ec678e63e21112a77b57ae3d61a05bfe45ab2b78afe1528a4b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PA1",
+        "sha": "e4b79e716824e8becb201164ad725feb9bbd66956353860f3c346bad11801cb1",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PC1",
+        "sha": "a8006bb9f88df361e574f72a604b01c6d6ddccd5729b72879031136fdceae362",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XI2",
+        "sha": "63aed8cc812ae007c3fc5454a85a93b56c0aa2f4e02b9f7d61d77e99d80e3514",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XA2",
+        "sha": "eaa43f37cb0ff7700e205e33147d6f2d9383ca29643c1d9dae295232cd8892c1",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PI1",
+        "sha": "c1fb345bd831d9220cc958918bc5c228725ae82bf0bd141a1c86662313ef593f",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XM1",
+        "sha": "7933ced07c2a113013feb34f627fd7843fc49fdc9c3dc979e74982bcb32e88d0",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XC2",
+        "sha": "12f50ad272290f3b628728cbe6216fe35200e8bd860194e3c3f3e2002fb5503f",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PV1",
+        "sha": "e4ef8654e2f2d859d4e76e765a600d0862fc3d9d0f838e7d1e6f0d97875f4540",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PM1",
+        "sha": "9b2bbb6626545e04da3f19e4a78d68f8170fb3b35cb2802ad4f937e335dd5e0f",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XA1",
+        "sha": "c47072648b2fdf6d1ba2fa15c0eb6caac065a85de3d6b16241a90cc85813a512",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XV2",
+        "sha": "a78a98a1e84b424bbe5230a2beb4167fedd3409837c649c2bb6eb6c6a0d3fb36",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XU2",
+        "sha": "1fa6797bbb588a1e2272b1fe687539907d3e35c77fdf22c2e1d6363d08940f0e",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XV1",
+        "sha": "d3290c38314c934da43e9a5c8361e5bd29b714b088a065c43aced5e8d4340525",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XS1",
+        "sha": "5455c7debfc5815f8333419b7be6751da96e7c9f3859f9ee1366d7cbfce89217",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XM2",
+        "sha": "e553032a173a5f52b13108d5ec91c3e7fdbf045651c9a0b10a99b14714cc237b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/PU1",
+        "sha": "dffe3aec442d1c0170b6157270dd0213889f6578e24804389bf4c57ebb575276",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/XD1",
+        "sha": "6e62987a9407c7eda126d260a7de3433ab1e3245351f45ede613c6439bd79d24",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      }
+    ],
+    "km": [
+      {
+        "tag": "km/write/PF1",
+        "sha": "82f61a53d4a2be4e8a02e9948cf3d678537c161e401cf05806bd04cd33f9189e",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XQ2",
+        "sha": "e50d5b604a0a999a2d620cb0ee330d16d68eb9ce42b8f5fed7fd0f1a97e9aa57",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XS2",
+        "sha": "34ca55dc589f87fe7224a9256a2cd043fbf7ecd623beaeb083d8e51e93891e6c",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XM1",
+        "sha": "7933ced07c2a113013feb34f627fd7843fc49fdc9c3dc979e74982bcb32e88d0",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XQ1",
+        "sha": "d6c5be11ccd37ea5cdab554ed93c22462af7e7caace856bf7b945a784842d38d",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PC1",
+        "sha": "a8006bb9f88df361e574f72a604b01c6d6ddccd5729b72879031136fdceae362",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XI2",
+        "sha": "63aed8cc812ae007c3fc5454a85a93b56c0aa2f4e02b9f7d61d77e99d80e3514",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XA2",
+        "sha": "eaa43f37cb0ff7700e205e33147d6f2d9383ca29643c1d9dae295232cd8892c1",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PU1",
+        "sha": "dffe3aec442d1c0170b6157270dd0213889f6578e24804389bf4c57ebb575276",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XI1",
+        "sha": "cdc480226721aa8ad892c481f9422522aa749f2ce6339f0995ba026b66244f54",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PS1",
+        "sha": "e87eb29de334a6ad7227f5e767afb73997a11a00e75db83c69e58c54094c1fad",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XV2",
+        "sha": "a78a98a1e84b424bbe5230a2beb4167fedd3409837c649c2bb6eb6c6a0d3fb36",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XU2",
+        "sha": "1fa6797bbb588a1e2272b1fe687539907d3e35c77fdf22c2e1d6363d08940f0e",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PD1",
+        "sha": "f1c96cf288fdcc794511b9a0082a0d404c8d9c97553de3a9ad1ee232f6658ab5",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PA1",
+        "sha": "e4b79e716824e8becb201164ad725feb9bbd66956353860f3c346bad11801cb1",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XS1",
+        "sha": "5455c7debfc5815f8333419b7be6751da96e7c9f3859f9ee1366d7cbfce89217",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XM2",
+        "sha": "e553032a173a5f52b13108d5ec91c3e7fdbf045651c9a0b10a99b14714cc237b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XA1",
+        "sha": "c47072648b2fdf6d1ba2fa15c0eb6caac065a85de3d6b16241a90cc85813a512",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XD2",
+        "sha": "ac37e29938b6ed6897b7d805e157e1262424ac52243830352547672243c55bf4",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PM1",
+        "sha": "9b2bbb6626545e04da3f19e4a78d68f8170fb3b35cb2802ad4f937e335dd5e0f",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PV1",
+        "sha": "e4ef8654e2f2d859d4e76e765a600d0862fc3d9d0f838e7d1e6f0d97875f4540",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XF1",
+        "sha": "63b3020579e360b9a8ba58a0cd5bc15bed733e0c396f1e0e05bcb48af013429b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XC1",
+        "sha": "e4d72e5428ff0798dbb4a903bb5cd8ca72e37f7dbdf4dec542e2c1fedd30f5f1",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XF2",
+        "sha": "3610742d0dafdcc4faf28a8c1a71069b2f5843daf7fd44ac7898e46f8ff69044",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XD1",
+        "sha": "6e62987a9407c7eda126d260a7de3433ab1e3245351f45ede613c6439bd79d24",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XC2",
+        "sha": "12f50ad272290f3b628728cbe6216fe35200e8bd860194e3c3f3e2002fb5503f",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PQ1",
+        "sha": "dcdffd694e65b2ec678e63e21112a77b57ae3d61a05bfe45ab2b78afe1528a4b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XU1",
+        "sha": "bfebb5b3a6341b5829671535ab6c0d30b5c929e54ae85205fdf83063bca0542a",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/PI1",
+        "sha": "c1fb345bd831d9220cc958918bc5c228725ae82bf0bd141a1c86662313ef593f",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/XV1",
+        "sha": "d3290c38314c934da43e9a5c8361e5bd29b714b088a065c43aced5e8d4340525",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      }
+    ]
+  }
+}

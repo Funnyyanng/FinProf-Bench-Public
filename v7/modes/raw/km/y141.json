@@ -1,0 +1,13 @@
+{
+  "answer": "B|B敏感性复算正确：2.50%-2.13%=0.37个百分点；A误写为0.27。",
+  "bound": null,
+  "end": "2026-12-27T15:28:13+00:00",
+  "finish": "completed",
+  "key": "km/y141",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "08d12d0507b44680",
+  "sha": "4c9f0a2ff20bfeca6cea115cbce226bad9822e8da54a4db7da8fec723aba06f2",
+  "start": "2026-12-27T15:28:01+00:00",
+  "thinking": true,
+  "usage": {}
+}

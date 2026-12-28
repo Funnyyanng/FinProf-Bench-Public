@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2阈值复算错误，S2称缺口至多7.2万吨即可覆盖，实需7.3万吨，逻辑临界值有误。",
+  "end": "2026-12-27T15:18:43+00:00",
+  "finish": "stop",
+  "key": "q35/c010",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "bf26931011c6442d",
+  "sha": "c57d8e229782292959c5c7b06c61b7a4ec663f968c42080cad5f091d22079778",
+  "start": "2026-12-27T15:18:41+00:00",
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 2130
+  }
+}

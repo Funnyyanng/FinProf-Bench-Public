@@ -1,0 +1,12 @@
+{
+  "answer": "B|六月均值0.005未达门槛；七月达标需追加至少0.04，A的0.03不足。",
+  "end": "2026-12-27T15:14:11+00:00",
+  "finish": "completed",
+  "key": "km/x081",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "5066d2f5cd794a38",
+  "sha": "2ad8dae3818076f85faf21bd91a8ab8bd53c9c8aa602d82386c643584ad6c472",
+  "start": "2026-12-27T15:13:55+00:00",
+  "usage": {}
+}

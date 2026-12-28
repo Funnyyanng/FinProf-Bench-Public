@@ -1,0 +1,12 @@
+{
+  "answer": "B|B敏感性阈值正确：严格增加须低于480万元，A误将等于480万元纳入。",
+  "end": "2026-12-27T15:24:30+00:00",
+  "finish": "completed",
+  "key": "km/f001",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4631af6b61d84645",
+  "sha": "c1c90072b2bb62284ec33e9b9343cd3a84e0724563f81bba1105b9dba86c3944",
+  "start": "2026-12-27T15:24:23+00:00",
+  "usage": {}
+}

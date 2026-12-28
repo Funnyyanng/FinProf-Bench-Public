@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-27T13:10:11+00:00",
+  "end": "2026-12-27T13:10:30+00:00",
+  "model": "gemini-4-neon-medium",
+  "tag": "ge/pair/u15",
+  "prompt_sha": "af3538e5b3babc11323c7925fd2e60fff19f877b33936e37329d3050395dca3d",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 14063,
+    "output_tokens": 1606,
+    "total_tokens": 15669
+  },
+  "answer": "1|B|两者事实推理相同，但A原句重复冗余，B表述精炼专业。\n2|A|两者计算与结论一致，但B全文重复无增量，A更简洁。\n3|A|两者数据与判断均准确，但B机械重复拖沓，A更精炼。\n4|B|两者核算逻辑相同，但A重复表述无新增信息，B更简洁。\n5|B|两者测算结果一致，但A原文复述冗余，B表达清晰干练。"
+}

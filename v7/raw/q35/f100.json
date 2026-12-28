@@ -1,0 +1,15 @@
+{
+  "answer": "T |两份稿件核心计算、逻辑推导、敏感性分析及核查建议完全一致，结论与论证过程实质等价。",
+  "end": "2026-12-27T15:12:43+00:00",
+  "finish": "stop",
+  "key": "q35/f100",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "161c59db221a40d5",
+  "sha": "03e273e05dc833af7225dc95353bd5a42e8b1f357830eb6c3c61381c6a67e7ec",
+  "start": "2026-12-27T15:12:42+00:00",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 2106
+  }
+}

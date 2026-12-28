@@ -1,0 +1,15 @@
+{
+  "answer": "T|甲乙内容完全一致，计算逻辑、结论及分析框架均无差异，实质等价。",
+  "end": "2026-12-27T15:18:10+00:00",
+  "finish": "stop",
+  "key": "q35/e091",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "da2a83c2a62c4641",
+  "sha": "97b39a423dc1cf821a740e4839513046a801bfb109d5acecc9b949620361772e",
+  "start": "2026-12-27T15:18:04+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2693
+  }
+}

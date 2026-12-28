@@ -1,0 +1,15 @@
+{
+  "answer": "T|两篇稿件核心结论、复算逻辑、情景推演及核查建议完全一致，无实质差异。",
+  "end": "2026-12-27T15:14:17+00:00",
+  "finish": "stop",
+  "key": "q35/f000",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "88413314c1044d1e",
+  "sha": "eb42cfad75a79ff147b1c45b708f4d5c94f4864dd0045219ea7a05ab86fe7169",
+  "start": "2026-12-27T15:14:17+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 2191
+  }
+}

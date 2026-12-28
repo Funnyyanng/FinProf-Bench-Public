@@ -1,0 +1,15 @@
+{
+  "answer": "A|B项“至多”表述错误，计算显示库存需严格小于875吨（874.99...）方可覆盖，等于875吨时仍有微小亏损。",
+  "end": "2026-12-27T15:13:18+00:00",
+  "finish": "stop",
+  "key": "q35/x070",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e427e878c0434278",
+  "sha": "4b12746eaafc3d707fa1bc5b077c5bc95be12d8db8c20c802718f5ce5092b30c",
+  "start": "2026-12-27T15:13:17+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 335
+  }
+}

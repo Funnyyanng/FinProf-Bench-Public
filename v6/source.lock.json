@@ -1,0 +1,199 @@
+{
+  "sources": {
+    "v6/source.psv": "cd3e76c8d88efdf155b85a6f510e20903a21062247b58e985f50210edd74fda2",
+    "v6/protocol.md": "570aecc2263d37d12787fefe6b21bc3a440f864c36635116ed7ef4995307e5ec",
+    "v6/common.py": "581368a4648a42afa297ee44106524c1ccb60f3de815d3aff4810d953e746ee9",
+    "v5/agent.yaml": "32e64a06d4b7aff03395a96bd24e12e6fa7f737930be4d764eb781a8b2dc5d46",
+    "v5/system.md": "d8178ea33737a58a0a679084ed61d35eeb8fcebd16c0801c3f5376f8dd0f2964",
+    "v5/common5.py": "c50e4b1fe911f7607214437a8c3a388c7e55764794fce657baa51a6f6c8ad830",
+    "v5/collect.py": "5cc2c8d4784809c4b9ca87a637d1a7dee78d577f61209f772a9468bb286e9a4a"
+  },
+  "work": {
+    "ds": [
+      {
+        "tag": "ds/write/YM1",
+        "sha": "beba33f91cb0950416d542fb4902bea824911238cbc2e81d22f7e335faf82be7",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YS1",
+        "sha": "374feb371ea76438b86861df333871043dceb67467a58794793cedd77fabe9e9",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YI2",
+        "sha": "2e87d2576ad2125973da972a8e31840cb85cccc017408c689aa5cfa14d922559",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YS2",
+        "sha": "d3803bff7e6ac0a84109d8056d1b3dddb563a6f5772199680bb9f8d0db8fccbe",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YI1",
+        "sha": "a509d7852581a9799f157f09bf5aaa9e0026aa3eb8214d0c2125a3950e5e5a8b",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YV1",
+        "sha": "871ffb5a06f6841171ab956c675e8bb2843f690c67bc87bb46282220239622e2",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YC2",
+        "sha": "66651c2832bf5926b6eaee891cf7aeacfa55ce4ed7293f640e9a37583389aeda",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YM2",
+        "sha": "a919232fb2804c6b3240a08ca60fa2305d990951062ad2992e4ea7c4f4f1c7fd",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YC3",
+        "sha": "f6f7c17b9da9fc1546536cae0b7a24d1a4c3f11b1d498af80ca41dca41c4d57a",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      },
+      {
+        "tag": "ds/write/YC1",
+        "sha": "a6f9fb33f618ad0a9372146e948bfb9004e47ddad02da18a59a6ae98f7175f0c",
+        "limit": 2500,
+        "model": "deepseek-ai/DeepSeek-V4-Flash"
+      }
+    ],
+    "ge": [
+      {
+        "tag": "ge/write/YM1",
+        "sha": "beba33f91cb0950416d542fb4902bea824911238cbc2e81d22f7e335faf82be7",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YC1",
+        "sha": "a6f9fb33f618ad0a9372146e948bfb9004e47ddad02da18a59a6ae98f7175f0c",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YC2",
+        "sha": "66651c2832bf5926b6eaee891cf7aeacfa55ce4ed7293f640e9a37583389aeda",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YC3",
+        "sha": "f6f7c17b9da9fc1546536cae0b7a24d1a4c3f11b1d498af80ca41dca41c4d57a",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YS1",
+        "sha": "374feb371ea76438b86861df333871043dceb67467a58794793cedd77fabe9e9",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YS2",
+        "sha": "d3803bff7e6ac0a84109d8056d1b3dddb563a6f5772199680bb9f8d0db8fccbe",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YV1",
+        "sha": "871ffb5a06f6841171ab956c675e8bb2843f690c67bc87bb46282220239622e2",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YI2",
+        "sha": "2e87d2576ad2125973da972a8e31840cb85cccc017408c689aa5cfa14d922559",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YI1",
+        "sha": "a509d7852581a9799f157f09bf5aaa9e0026aa3eb8214d0c2125a3950e5e5a8b",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      },
+      {
+        "tag": "ge/write/YM2",
+        "sha": "a919232fb2804c6b3240a08ca60fa2305d990951062ad2992e4ea7c4f4f1c7fd",
+        "limit": null,
+        "model": "gemini-4-neon-medium"
+      }
+    ],
+    "km": [
+      {
+        "tag": "km/write/YC2",
+        "sha": "66651c2832bf5926b6eaee891cf7aeacfa55ce4ed7293f640e9a37583389aeda",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YI1",
+        "sha": "a509d7852581a9799f157f09bf5aaa9e0026aa3eb8214d0c2125a3950e5e5a8b",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YC1",
+        "sha": "a6f9fb33f618ad0a9372146e948bfb9004e47ddad02da18a59a6ae98f7175f0c",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YV1",
+        "sha": "871ffb5a06f6841171ab956c675e8bb2843f690c67bc87bb46282220239622e2",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YS2",
+        "sha": "d3803bff7e6ac0a84109d8056d1b3dddb563a6f5772199680bb9f8d0db8fccbe",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YI2",
+        "sha": "2e87d2576ad2125973da972a8e31840cb85cccc017408c689aa5cfa14d922559",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YC3",
+        "sha": "f6f7c17b9da9fc1546536cae0b7a24d1a4c3f11b1d498af80ca41dca41c4d57a",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YM2",
+        "sha": "a919232fb2804c6b3240a08ca60fa2305d990951062ad2992e4ea7c4f4f1c7fd",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YM1",
+        "sha": "beba33f91cb0950416d542fb4902bea824911238cbc2e81d22f7e335faf82be7",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      },
+      {
+        "tag": "km/write/YS1",
+        "sha": "374feb371ea76438b86861df333871043dceb67467a58794793cedd77fabe9e9",
+        "limit": null,
+        "model": "kimi-code/k3.1-pro"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "A|两选项均无法由增速推导绝对金额，且阈值设定（1.1%与1.0%）缺乏逻辑依据，研究价值均低。",
+  "end": "2026-12-27T15:13:49+00:00",
+  "finish": "stop",
+  "key": "q35/x151",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c911edfe515b49bd",
+  "sha": "7e3198972376f3114c674e43fc7ae4ea4c0353b48b99d85d6e211545707124fe",
+  "start": "2026-12-27T15:13:48+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 307
+  }
+}

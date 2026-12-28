@@ -1,0 +1,12 @@
+{
+  "answer": "B|第四季度合格增量为48÷4×75%×80%=7.2万吨，低于8万吨，覆盖阈值应为7.2万吨。",
+  "end": "2026-12-27T15:22:17+00:00",
+  "finish": "completed",
+  "key": "km/x010",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "130f5dd9bf7c4265",
+  "sha": "08a96c0d9e079bf9add28e6d54ba85e4b5f57ae56537850bcdd3b204c3d3e5e7",
+  "start": "2026-12-27T15:22:08+00:00",
+  "usage": {}
+}

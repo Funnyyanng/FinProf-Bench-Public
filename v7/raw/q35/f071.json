@@ -1,0 +1,15 @@
+{
+  "answer": "A|A含敏感性推导与触发条件，逻辑闭环更完整；B为A的重复，无增量信息。",
+  "end": "2026-12-27T15:13:32+00:00",
+  "finish": "stop",
+  "key": "q35/f071",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "fa0b8905cd5c4e93",
+  "sha": "bb5596dd35345722d212310f3cea2369eed72decfbdb8e6aead1ae0eec0714a7",
+  "start": "2026-12-27T15:13:31+00:00",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 2339
+  }
+}

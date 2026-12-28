@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者核心复算逻辑、数据推导及结论完全一致，仅敏感性分析中缺口阈值表述存在微小差异，实质等价。",
+  "end": "2026-12-27T15:14:00+00:00",
+  "finish": "stop",
+  "key": "q35/f011",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "613711afd7e546c3",
+  "sha": "ed51d207d89f950ea71b92d7b582e4eb244d53cc5d9dddcc7c301638bbb536cb",
+  "start": "2026-12-27T15:13:59+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2104
+  }
+}

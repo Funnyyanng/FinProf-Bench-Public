@@ -1,0 +1,15 @@
+{
+  "answer": "乙|乙在敏感性补充中正确指出需新增3亿元解限资金即可覆盖缺口，甲误算为4亿元，存在计算逻辑错误。",
+  "end": "2026-12-27T15:18:47+00:00",
+  "finish": "stop",
+  "key": "q35/b031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c7ec96d0ebab4beb",
+  "sha": "14f8b9655111733b1eb794016570ed5fe8eefaef74e1885b1d2f54fb971eb6d5",
+  "start": "2026-12-27T15:18:46+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 2223
+  }
+}

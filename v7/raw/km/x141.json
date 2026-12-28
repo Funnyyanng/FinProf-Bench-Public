@@ -1,0 +1,12 @@
+{
+  "answer": "B|上季占比为2.48%，低于本季标准6.05%；达到2.50%需降幅0.37个百分点",
+  "end": "2026-12-27T15:21:51+00:00",
+  "finish": "completed",
+  "key": "km/x141",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "0082b1c6d4884d38",
+  "sha": "2864e4d7ad59bf57ede8d52f6cf3a299b834bb9273c4a506c7b5f1941314dd0a",
+  "start": "2026-12-27T15:21:43+00:00",
+  "usage": {}
+}

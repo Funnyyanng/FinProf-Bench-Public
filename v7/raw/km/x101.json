@@ -1,0 +1,12 @@
+{
+  "answer": "B|B主判断正确，仅敏感性漏等号；A主判断错误，补充正确难补核心缺陷",
+  "end": "2026-12-27T15:19:39+00:00",
+  "finish": "completed",
+  "key": "km/x101",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "c2440d1adfed437a",
+  "sha": "22e200a9a64bd8ee5599786129b5127af6f05cc75a79f344df5371b4ef0ad454",
+  "start": "2026-12-27T15:19:29+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2 敏感性阈值误算（应为 87 亿而非 88 亿），逻辑推导存在数值错误。",
+  "end": "2026-12-27T15:19:05+00:00",
+  "finish": "stop",
+  "key": "q35/c061",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e1d9f5f8e7d84120",
+  "sha": "08c021e57ffc606503a4534e2b62aa469f3043b2d7a75e1d61462e46b3dc468d",
+  "start": "2026-12-27T15:19:04+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2436
+  }
+}

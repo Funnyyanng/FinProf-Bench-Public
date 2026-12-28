@@ -1,0 +1,13 @@
+{
+  "answer": "A|A的“至多384.54亿元”含等号，恰好达到900亿元；B误用严格小于。",
+  "bound": null,
+  "end": "2026-12-27T15:28:34+00:00",
+  "finish": "completed",
+  "key": "km/y101",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "7c3c18a3264240a3",
+  "sha": "b4bfb0b7c60ccff489ff9fbcf7a390f6b58dc7f327e734c0528436a8416001cc",
+  "start": "2026-12-27T15:28:28+00:00",
+  "thinking": true,
+  "usage": {}
+}

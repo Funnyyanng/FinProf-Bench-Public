@@ -1,0 +1,15 @@
+{
+  "answer": "B|订阅收入上期900万、本期830万，实际下降；敏感性临界值应为480万以下，B表述正确。",
+  "end": "2026-12-27T15:12:43+00:00",
+  "finish": "stop",
+  "key": "ds/x001",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "7c701005582745be",
+  "sha": "247d885125ce9fa859731c2937a51840869b713b4d7b938dd63cdd6605a41d68",
+  "start": "2026-12-27T15:12:41+00:00",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 306
+  }
+}

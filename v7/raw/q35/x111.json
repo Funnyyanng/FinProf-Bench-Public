@@ -1,0 +1,15 @@
+{
+  "answer": "B|S3明确销量为推断而非披露证实，且利润增速需严格高于营收增速（>2.97%）方能成立。",
+  "end": "2026-12-27T15:14:31+00:00",
+  "finish": "stop",
+  "key": "q35/x111",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c6fea84f9d394b15",
+  "sha": "7aaca2d664c38a909a6c246d476d6fc2e2c8905e6bfd990584c2d2babf8c1d94",
+  "start": "2026-12-27T15:14:30+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 305
+  }
+}

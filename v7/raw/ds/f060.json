@@ -1,0 +1,15 @@
+{
+  "answer": "B|两稿结论与复算一致，但B敏感性阈值87亿元正确，A误写88亿元，故B更准确。",
+  "end": "2026-12-27T15:17:50+00:00",
+  "finish": "stop",
+  "key": "ds/f060",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "eaa8cfc171ab421a",
+  "sha": "d167a18ae040307394eb94a6b44dde49d4f365fac889abca2efb952dd324383a",
+  "start": "2026-12-27T15:17:47+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 2275
+  }
+}

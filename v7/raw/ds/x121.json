@@ -1,0 +1,15 @@
+{
+  "answer": "B|归母与扣非差0.30亿时，扣非=2.35-0.30=2.05亿，B计算正确且与S3一致，A的2.15亿错误。",
+  "end": "2026-12-27T15:16:02+00:00",
+  "finish": "stop",
+  "key": "ds/x121",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "a5abecbcb1014178",
+  "sha": "9668c75bb1bbcc36f7b9c62c4ccd0d1fd14efaa18c72dfd1b2feedabf183849b",
+  "start": "2026-12-27T15:15:59+00:00",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 303
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T | 两段内容在数据推导、逻辑论证及情景分析上完全一致，无实质差异。",
+  "end": "2026-12-27T15:19:19+00:00",
+  "finish": "stop",
+  "key": "q35/a161",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "8c02dc3d8a194bf4",
+  "sha": "ae9be9b1be43ee9ae071647865013b86d4d65ed9807dac3acc3652067ac0e3aa",
+  "start": "2026-12-27T15:19:18+00:00",
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 2123
+  }
+}

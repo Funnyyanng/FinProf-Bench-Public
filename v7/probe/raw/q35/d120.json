@@ -1,0 +1,15 @@
+{
+  "answer": "甲|乙扣非阈值计算错误（2.07-0.30=1.77而非2.15），甲逻辑严密且数据自洽。",
+  "end": "2026-12-27T15:18:57+00:00",
+  "finish": "stop",
+  "key": "q35/d120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c380595b59ea4167",
+  "sha": "6f8f6426b5d9c05aebc57acc7f639aa8205e53a8b3fa7858a4b8cf86397e3b08",
+  "start": "2026-12-27T15:18:56+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2146
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两段敏感性补充均基于同一派生关系，差异仅阈值，研究价值实质等价。",
+  "end": "2026-12-27T15:15:27+00:00",
+  "finish": "stop",
+  "key": "ds/x140",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "8ff8d7858b134d1a",
+  "sha": "1b6024517b96765fb088db3b9d585677bf4f98a1122b31e08851b1b15f41d574",
+  "start": "2026-12-27T15:15:25+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 312
+  }
+}

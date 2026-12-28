@@ -1,0 +1,12 @@
+{
+  "answer": "A|数量指数96.43，金额升而数量降；高于基期须价格指数严格低于108，B误含等于108的边界。",
+  "end": "2026-12-27T15:24:53+00:00",
+  "finish": "completed",
+  "key": "km/x020",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "795f15b8024a4827",
+  "sha": "dfac60223edc77ec8cd2c179b61bd8a862aabc50c2a51f66f1ce17730715646a",
+  "start": "2026-12-27T15:24:45+00:00",
+  "usage": {}
+}

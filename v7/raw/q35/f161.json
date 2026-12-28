@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿核心逻辑、数据推演及结论完全一致，仅敏感性补充中“低于”与“至多”表述微调，实质价值无差异。",
+  "end": "2026-12-27T15:12:36+00:00",
+  "finish": "stop",
+  "key": "q35/f161",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "cb3f9367240e49ab",
+  "sha": "ae9be9b1be43ee9ae071647865013b86d4d65ed9807dac3acc3652067ac0e3aa",
+  "start": "2026-12-27T15:12:35+00:00",
+  "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 2123
+  }
+}

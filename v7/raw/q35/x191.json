@@ -1,0 +1,15 @@
+{
+  "answer": "A|1254至1475环比约17.5%，取整18%与正文一致；若环比超18%需Q2低于1250.5，即至多1250支，B更严谨。",
+  "end": "2026-12-27T15:14:36+00:00",
+  "finish": "stop",
+  "key": "q35/x191",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "410fd8b1546e4c19",
+  "sha": "8db2f6866900f16932baca79fa170481ef44b17ec88e6956b3dcf5cdbf8f2770",
+  "start": "2026-12-27T15:14:34+00:00",
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 362
+  }
+}

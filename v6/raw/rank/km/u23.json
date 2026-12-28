@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:06:49+00:00",
+  "end": "2026-12-27T13:07:15+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/rank/u23",
+  "prompt_sha": "96d6b07345c13b3d98968ac98469eab8a47ee91cde4c593b00d1f5138c171f99",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|BCADE|B给出达产门槛，C明确短缺，A仅作排查\n2|EADCB|E给出净申购转正门槛，A完成规模勾稽\n3|EDBAC|E给出订阅增长临界值，D拆解最完整\n4|DBEAC|D提出解限补救，B算清三亿元缺口\n5|DAEBC|D给出协同临界值，A避免旧持股重复计价"
+}

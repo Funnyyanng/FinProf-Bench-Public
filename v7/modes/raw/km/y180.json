@@ -1,0 +1,13 @@
+{
+  "answer": "B|两稿近乎相同，B“至少18031.2亿元”正确包含等号边界，A“高于”有误。",
+  "bound": null,
+  "end": "2026-12-27T15:29:30+00:00",
+  "finish": "completed",
+  "key": "km/y180",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "6aec72b6b5264a2e",
+  "sha": "2f7b9520cb626d4c4c2d4aa5b920053eef798e0c073ad392b28a90c485c1f034",
+  "start": "2026-12-27T15:29:24+00:00",
+  "thinking": true,
+  "usage": {}
+}

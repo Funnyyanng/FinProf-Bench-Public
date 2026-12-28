@@ -1,0 +1,15 @@
+{
+  "answer": "B|S2敏感性条件表述“低于”比S1“至多”更严谨，触发临界值逻辑更严密。",
+  "end": "2026-12-27T15:19:06+00:00",
+  "finish": "stop",
+  "key": "q35/c101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "e98865a948e0414c",
+  "sha": "66be9d661a7aefb8b2d96efdb91563428a6ac70b72a195a6f83fe4f613843298",
+  "start": "2026-12-27T15:19:05+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2132
+  }
+}

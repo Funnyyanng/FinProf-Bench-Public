@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:13:58+00:00",
+  "end": "2026-12-27T13:14:05+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/pair/u10",
+  "prompt_sha": "ddb18db65482f2fe7bf3c8afe07b165411ebe6dc1174e28ef9877a1700714a1d",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|T|计算与结论相同，仅栏目名不同\n2|T|成本核算与结论相同，仅标签不同\n3|T|净赎回推算相同，仅标签不同\n4|T|增量估值与结论相同，仅标签不同\n5|T|样本外均值核算相同，仅标签不同"
+}

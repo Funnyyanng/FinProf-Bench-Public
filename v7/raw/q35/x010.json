@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1-S3逻辑闭环且计算准确（48/4*0.75*0.8=7.2万吨），B的阈值7.2万吨表述为“至多”存在逻辑歧义，A更严谨。",
+  "end": "2026-12-27T15:13:42+00:00",
+  "finish": "stop",
+  "key": "q35/x010",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "dd0d12f60d1049b2",
+  "sha": "08a96c0d9e079bf9add28e6d54ba85e4b5f57ae56537850bcdd3b204c3d3e5e7",
+  "start": "2026-12-27T15:13:41+00:00",
+  "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 326
+  }
+}

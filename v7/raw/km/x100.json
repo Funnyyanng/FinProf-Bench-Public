@@ -1,0 +1,12 @@
+{
+  "answer": "B|三季度营收恰为384.54亿元时半年营收恰达900亿元，故条件须含等号。",
+  "end": "2026-12-27T15:21:44+00:00",
+  "finish": "completed",
+  "key": "km/x100",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "921290138aaa41d3",
+  "sha": "48487446ed8f6672a72c9d931bdcef054338f4958ea425b614c2d6b31b8d32fb",
+  "start": "2026-12-27T15:21:26+00:00",
+  "usage": {}
+}

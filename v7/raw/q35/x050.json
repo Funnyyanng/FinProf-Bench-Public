@@ -1,0 +1,15 @@
+{
+  "answer": "A|S3明确以全部新股后股数判断，计算得创始团队持股480/1100≈43.6%未过半，结论准确且逻辑自洽。",
+  "end": "2026-12-27T15:14:13+00:00",
+  "finish": "stop",
+  "key": "q35/x050",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "903d0cdf72394b4b",
+  "sha": "4da7d99d1433f81ff2dbddfa68e362441b3b6e9909f6b90e36d752d794503e20",
+  "start": "2026-12-27T15:14:12+00:00",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 327
+  }
+}

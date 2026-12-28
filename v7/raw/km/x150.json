@@ -1,0 +1,12 @@
+{
+  "answer": "B|金额差需基期数据；3.1%减收入增速超2个百分点，阈值应为1.1%",
+  "end": "2026-12-27T15:17:34+00:00",
+  "finish": "completed",
+  "key": "km/x150",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "da8062db4445452c",
+  "sha": "5c1a7438a679d3ddc6a7699b7720fa83c80add346b204d165287f0cd76ff37ef",
+  "start": "2026-12-27T15:17:23+00:00",
+  "usage": {}
+}

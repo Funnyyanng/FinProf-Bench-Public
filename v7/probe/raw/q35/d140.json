@@ -1,0 +1,15 @@
+{
+  "answer": "乙|甲敏感性计算错误（0.37应为0.27），乙复算逻辑严谨且无数据偏差。",
+  "end": "2026-12-27T15:18:00+00:00",
+  "finish": "stop",
+  "key": "q35/d140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "997bcb3af5c54757",
+  "sha": "2680d3ad26d6f854a46507b1c90155619edf7f5a12de6c1955c8fef809c76e74",
+  "start": "2026-12-27T15:17:59+00:00",
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 2036
+  }
+}

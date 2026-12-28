@@ -1,0 +1,15 @@
+{
+  "answer": "A|A 敏感性计算正确（扣非≤2.05 亿），B 计算错误（应为 2.05 亿而非 2.15 亿），证据严谨性更高。",
+  "end": "2026-12-27T15:18:24+00:00",
+  "finish": "stop",
+  "key": "q35/a120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "1726e6cf1ef74e34",
+  "sha": "deacff2af9ee1404c733aaf897cdb46e540a63dae11c4de519219679cde95714",
+  "start": "2026-12-27T15:18:23+00:00",
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 2120
+  }
+}

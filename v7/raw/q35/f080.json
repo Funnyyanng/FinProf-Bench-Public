@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1敏感性计算错误（需0.04而非0.03），且未指出S2与S1结论逻辑矛盾，分析深度不及A。",
+  "end": "2026-12-27T15:13:14+00:00",
+  "finish": "stop",
+  "key": "q35/f080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "02850cd78c8149e4",
+  "sha": "ae86cd15c57ffc79d0941d0cddf906f403deb48b15a54a48034d99e985fc2027",
+  "start": "2026-12-27T15:13:13+00:00",
+  "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 2219
+  }
+}

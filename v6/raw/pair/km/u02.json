@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-27T13:09:13+00:00",
+  "end": "2026-12-27T13:09:52+00:00",
+  "model": "kimi-code/k3.1-pro",
+  "tag": "km/pair/u02",
+  "prompt_sha": "30f2cb4cdb127ddede5cbc217aaee009a8fc2020b3eedc2c67ee278c1b441ede",
+  "max_tokens": null,
+  "finish": "completed",
+  "usage": {},
+  "answer": "1|B|兼具临界点测算与扩散核验，避免外推\n2|B|净赎回准确，并给出净申购转正门槛\n3|B|增速差准确，补充基期比值判定条件\n4|A|均值计算正确，并给出七月达标门槛\n5|B|缺口测算正确，并给出稼动率与补采依据"
+}

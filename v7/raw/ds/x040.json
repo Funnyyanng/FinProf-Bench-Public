@@ -1,0 +1,15 @@
+{
+  "answer": "B|净超额=1.4%-0.9%-0.2%=0.3%，低于0.5%门槛；且0.6%需换手≤2倍，S2为3倍，未达。",
+  "end": "2026-12-27T15:15:10+00:00",
+  "finish": "stop",
+  "key": "ds/x040",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "82b0f02a1c5e487b",
+  "sha": "a85672312554b92bafff88dbe1fb72b08ac599daaf18a0b9fd43389d44ac926d",
+  "start": "2026-12-27T15:15:08+00:00",
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 302
+  }
+}

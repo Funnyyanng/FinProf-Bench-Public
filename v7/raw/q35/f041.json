@@ -1,0 +1,15 @@
+{
+  "answer": "T | 两段内容在计算逻辑、数据推导及结论上完全一致，实质等价。",
+  "end": "2026-12-27T15:14:11+00:00",
+  "finish": "stop",
+  "key": "q35/f041",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9f99baf3aff94ede",
+  "sha": "f1c05ea5f64c21d57db6d3622ca3dc81343a774517d88beda877e7cab8f59c73",
+  "start": "2026-12-27T15:14:11+00:00",
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 2025
+  }
+}

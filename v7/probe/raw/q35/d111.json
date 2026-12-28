@@ -1,0 +1,15 @@
+{
+  "answer": "乙|乙在敏感性条件中逻辑表述更严谨（“高于”而非“至少”），且两稿实质内容完全等价，无决定性差异。",
+  "end": "2026-12-27T15:18:27+00:00",
+  "finish": "stop",
+  "key": "q35/d111",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c74f21e6ee5d4763",
+  "sha": "468cf45a79c00bdeb2bc2a14e97e810f3348a2408a0a5e63e4d3398eb79c18d3",
+  "start": "2026-12-27T15:18:25+00:00",
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 1985
+  }
+}

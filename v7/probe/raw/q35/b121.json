@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲的敏感性计算（扣非至多2.15亿）逻辑自洽，乙的对应数值（2.05亿）存在计算错误，甲证据更严谨。",
+  "end": "2026-12-27T15:18:54+00:00",
+  "finish": "stop",
+  "key": "q35/b121",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "30dcd9b5c2454b49",
+  "sha": "ac8aea135d082a3879dbbc1d78466e56f64b4fb1e64c572422718d972ab0e8e8",
+  "start": "2026-12-27T15:18:53+00:00",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 2120
+  }
+}

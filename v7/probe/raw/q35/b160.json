@@ -1,0 +1,15 @@
+{
+  "answer": "乙|甲在敏感性补充中逻辑错误（47+1.2=48.2，非“至多”），乙修正为“低于”且逻辑自洽。",
+  "end": "2026-12-27T15:18:01+00:00",
+  "finish": "stop",
+  "key": "q35/b160",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "b3a11ba0b8ab4844",
+  "sha": "bc1ab7a362048149613491c5a2a285bc288e1d5ac6e2c649892d81911afbf988",
+  "start": "2026-12-27T15:18:00+00:00",
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 2123
+  }
+}

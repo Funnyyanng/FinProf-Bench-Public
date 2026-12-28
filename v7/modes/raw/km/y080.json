@@ -1,0 +1,13 @@
+{
+  "answer": "A|七个月达门槛需追加系数至少0.04，B误作0.03；其余相同，A更准确。",
+  "bound": null,
+  "end": "2026-12-27T15:29:05+00:00",
+  "finish": "completed",
+  "key": "km/y080",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "3398403ff8984ff2",
+  "sha": "ae86cd15c57ffc79d0941d0cddf906f403deb48b15a54a48034d99e985fc2027",
+  "start": "2026-12-27T15:28:59+00:00",
+  "thinking": true,
+  "usage": {}
+}

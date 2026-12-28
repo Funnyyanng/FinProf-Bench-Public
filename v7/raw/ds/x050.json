@@ -1,0 +1,15 @@
+{
+  "answer": "B|敏感性阈值计算错误：总股本1100万股，过半需550万股，现持480万股，需受让70万股以上（>70万股），故B正确。",
+  "end": "2026-12-27T15:13:21+00:00",
+  "finish": "stop",
+  "key": "ds/x050",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "961aab93e91b4a2d",
+  "sha": "4da7d99d1433f81ff2dbddfa68e362441b3b6e9909f6b90e36d752d794503e20",
+  "start": "2026-12-27T15:13:18+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 306
+  }
+}

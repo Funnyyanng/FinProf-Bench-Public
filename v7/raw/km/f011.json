@@ -1,0 +1,12 @@
+{
+  "answer": "A|两文几乎相同，但覆盖缺口的临界值应为7.20万吨；B误写7.3万吨，A更准确。",
+  "end": "2026-12-27T15:16:38+00:00",
+  "finish": "completed",
+  "key": "km/f011",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "b742ad4c8e7341f1",
+  "sha": "ed51d207d89f950ea71b92d7b582e4eb244d53cc5d9dddcc7c301638bbb536cb",
+  "start": "2026-12-27T15:16:33+00:00",
+  "usage": {}
+}

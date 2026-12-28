@@ -1,0 +1,15 @@
+{
+  "answer": "T|两者结论、复算、逻辑及建议完全一致，无实质差异。",
+  "end": "2026-12-27T15:18:01+00:00",
+  "finish": "stop",
+  "key": "q35/e080",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "807f328ecdda4c9e",
+  "sha": "ed472ca77a64a0960d993538fcba9ef7b12349ec0319c98ada6aff47afeee460",
+  "start": "2026-12-27T15:18:00+00:00",
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 2219
+  }
+}

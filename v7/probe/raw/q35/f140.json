@@ -1,0 +1,15 @@
+{
+  "answer": "T|两稿复算逻辑、阈值推导、情景假设及核查路径完全一致，仅“当且仅当”与“不低于”存在非实质性措辞差异。",
+  "end": "2026-12-27T15:18:29+00:00",
+  "finish": "stop",
+  "key": "q35/f140",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c950617243214747",
+  "sha": "0582e8fa9122fa4332b569bbb5abe4522b45814f403366f51274b0ce86bb5cda",
+  "start": "2026-12-27T15:18:28+00:00",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 2036
+  }
+}

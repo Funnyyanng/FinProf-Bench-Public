@@ -1,0 +1,12 @@
+{
+  "answer": "A|其余内容相同，但超额超6点要求沪深300涨幅低于2.58%，B误写为2.68%。",
+  "end": "2026-12-27T15:23:18+00:00",
+  "finish": "completed",
+  "key": "km/f171",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "a410c47bedee4c3f",
+  "sha": "63988322d2525d4d86a30632fae700d091d887cb98777cb342c9dc4a3c1dd794",
+  "start": "2026-12-27T15:23:13+00:00",
+  "usage": {}
+}

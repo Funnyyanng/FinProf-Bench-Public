@@ -1,0 +1,15 @@
+{
+  "answer": "T|两份稿件核心判断、复算逻辑、限制分析及情景推演完全一致，仅敏感性补充措辞微调，实质价值等价。",
+  "end": "2026-12-27T15:19:25+00:00",
+  "finish": "stop",
+  "key": "q35/e161",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "669dce16ced04151",
+  "sha": "33c3fd20a446736fa95fed37e4ef427ffcefd0601099e12fd7ee50e6d93d1aad",
+  "start": "2026-12-27T15:19:24+00:00",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 2124
+  }
+}

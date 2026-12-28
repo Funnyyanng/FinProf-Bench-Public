@@ -1,0 +1,12 @@
+{
+  "answer": "B|两者主体相同，B的新增资金阈值3亿元与缺口一致，A误写为4亿元。",
+  "end": "2026-12-27T15:21:45+00:00",
+  "finish": "completed",
+  "key": "km/f031",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "8f14c062f2ae4737",
+  "sha": "eaf1ed8e00c2502124e8d241ad72d345211ebd1670d49e023525b4075aac944d",
+  "start": "2026-12-27T15:21:39+00:00",
+  "usage": {}
+}

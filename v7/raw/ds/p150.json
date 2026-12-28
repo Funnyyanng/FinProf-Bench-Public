@@ -1,0 +1,15 @@
+{
+  "answer": "{\"评分\":[4,4,4,4,4,4,4,4,4],\"严重\":0,\"引文\":\"支出增速减收入增速=2.60百分点\",\"理由\":\"复算正确，增速差法局限分析充分，假设情景证明解不唯一，风险覆盖全面，结论边界清晰，无缺陷。\"}",
+  "end": "2026-12-27T15:15:18+00:00",
+  "finish": "stop",
+  "key": "ds/p150",
+  "max_tokens": 330,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "031a415e29a9450e",
+  "sha": "10fe9929facacc17b95b215b1dfb33c5e402c5ad5c4ff95e9cffcf3c7129d78b",
+  "start": "2026-12-27T15:15:15+00:00",
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 1095
+  }
+}

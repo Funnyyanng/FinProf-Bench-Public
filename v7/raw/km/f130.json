@@ -1,0 +1,12 @@
+{
+  "answer": "A|两者复算均正确，但A敏感性阈值严谨：超额超过1个百分点须严格高于3.74%，B“至少”误含等号。",
+  "end": "2026-12-27T15:16:09+00:00",
+  "finish": "completed",
+  "key": "km/f130",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "56afa3719e6841a2",
+  "sha": "9da1767604d6a9fe7f58190b70de9abddc3c699f7ffe941cc9b903312ec01957",
+  "start": "2026-12-27T15:16:01+00:00",
+  "usage": {}
+}

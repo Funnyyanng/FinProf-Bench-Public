@@ -1,0 +1,12 @@
+{
+  "answer": "A|净超额达0.60%需换手倍数≤2，等于2时恰达标；A正确，B错误排除临界值。",
+  "end": "2026-12-27T15:16:10+00:00",
+  "finish": "completed",
+  "key": "km/x040",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "ed61c8a3ac3f437d",
+  "sha": "a85672312554b92bafff88dbe1fb72b08ac599daaf18a0b9fd43389d44ac926d",
+  "start": "2026-12-27T15:16:03+00:00",
+  "usage": {}
+}

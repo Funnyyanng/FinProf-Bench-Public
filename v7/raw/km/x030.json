@@ -1,0 +1,12 @@
+{
+  "answer": "B|可动用资金65亿元，缺口3亿元；B主判断正确，A主结论错误，B仅敏感性门槛有误。",
+  "end": "2026-12-27T15:23:57+00:00",
+  "finish": "completed",
+  "key": "km/x030",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "d2b9cdfe773f4349",
+  "sha": "f6d49ffd520192b68d13a8117aa4ca91ca64dd576bdac8ba57d6daf6470fe202",
+  "start": "2026-12-27T15:23:34+00:00",
+  "usage": {}
+}

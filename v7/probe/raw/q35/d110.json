@@ -1,0 +1,15 @@
+{
+  "answer": "甲|甲在敏感性补充中明确“高于”阈值，乙误用“至少”导致逻辑边界模糊，甲表述更严谨。",
+  "end": "2026-12-27T15:19:09+00:00",
+  "finish": "stop",
+  "key": "q35/d110",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "9663ed08156646b7",
+  "sha": "3d5a831e7b273c6c7ebd9bb05c2f0a06cb355963b2d99f5866c24416917e714b",
+  "start": "2026-12-27T15:19:08+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 1985
+  }
+}

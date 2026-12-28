@@ -1,0 +1,15 @@
+{
+  "answer": "甲；乙在敏感性补充中计算错误（扣非应降至2.05亿而非2.15亿），逻辑严谨性不足。",
+  "end": "2026-12-27T15:19:27+00:00",
+  "finish": "stop",
+  "key": "q35/b120",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "0bc4137164fd4b3d",
+  "sha": "0554736906b7dbe16566b3e3044eb1a5043c252546e7c974e7b7f174a26e0b06",
+  "start": "2026-12-27T15:19:25+00:00",
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 2120
+  }
+}

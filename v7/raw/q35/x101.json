@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1/S2数据自洽，上半年营收=1284.54-390.64=893.9亿<1284.54亿，A项逻辑成立且表述严谨。",
+  "end": "2026-12-27T15:13:15+00:00",
+  "finish": "stop",
+  "key": "q35/x101",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "04afe6d157c544ed",
+  "sha": "22e200a9a64bd8ee5599786129b5127af6f05cc75a79f344df5371b4ef0ad454",
+  "start": "2026-12-27T15:13:13+00:00",
+  "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 322
+  }
+}

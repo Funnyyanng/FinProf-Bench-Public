@@ -1,0 +1,12 @@
+{
+  "answer": "B|其余相同，B敏感性复算正确：差额达0.30亿元时，扣非应不高于2.05亿元。",
+  "end": "2026-12-27T15:20:37+00:00",
+  "finish": "completed",
+  "key": "km/f121",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "198ffda699d84ee2",
+  "sha": "b8bc78f0a778ad68e65c92732ae837948569c0037bc6283e61842f736c55ac53",
+  "start": "2026-12-27T15:20:29+00:00",
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|甲乙内容完全一致，复算逻辑、证据链及分析深度均无差异。",
+  "end": "2026-12-27T15:19:28+00:00",
+  "finish": "stop",
+  "key": "q35/e171",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "ec7d956a27d64cec",
+  "sha": "f8988670feae7ac2b93ed3975e2f0aa80b3ea0b431415764b277706496491168",
+  "start": "2026-12-27T15:19:27+00:00",
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 1874
+  }
+}

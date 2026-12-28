@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1+S2推得上季为2.48%，低于S3的3.92%；A项正确，B项错误。",
+  "end": "2026-12-27T15:13:42+00:00",
+  "finish": "stop",
+  "key": "q35/x141",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "c2a7c4bd76f349b0",
+  "sha": "2864e4d7ad59bf57ede8d52f6cf3a299b834bb9273c4a506c7b5f1941314dd0a",
+  "start": "2026-12-27T15:13:41+00:00",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 328
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "A|“达到22000”含等号，本周应至少18031.2亿元；A准确，B误用“高于”。",
+  "end": "2026-12-27T15:17:48+00:00",
+  "finish": "completed",
+  "key": "km/f181",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4ad9b08de94a432d",
+  "sha": "58181e7a7e97ee4630ddc254d05f550fea3947aace929a5c111eef3afd6104c7",
+  "start": "2026-12-27T15:17:41+00:00",
+  "usage": {}
+}

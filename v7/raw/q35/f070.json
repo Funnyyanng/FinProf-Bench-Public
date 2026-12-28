@@ -1,0 +1,15 @@
+{
+  "answer": "A|两者复算逻辑与结论完全一致，均准确识别套保比例不足导致净亏损，无实质差异。",
+  "end": "2026-12-27T15:13:31+00:00",
+  "finish": "stop",
+  "key": "q35/f070",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "2ab7990745e5415e",
+  "sha": "585ec3d33a79e27a865f457b821ad23d3a35f3202b5fb6867d8cfd5750ac864d",
+  "start": "2026-12-27T15:13:30+00:00",
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 2339
+  }
+}

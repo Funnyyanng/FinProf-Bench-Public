@@ -1,0 +1,15 @@
+{
+  "answer": "A|增量NPV=30-14-(160-200×70%)=16-20=-4亿元，为负；协同需>34亿才转正，故A正确。",
+  "end": "2026-12-27T15:14:01+00:00",
+  "finish": "stop",
+  "key": "ds/x091",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "bf059e3cf560440e",
+  "sha": "3b27f09c47bf64471f232ac16bb4d87238cc557a37f293a3528e78fba1df3507",
+  "start": "2026-12-27T15:13:58+00:00",
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 301
+  }
+}

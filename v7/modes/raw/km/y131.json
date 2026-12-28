@@ -1,0 +1,13 @@
+{
+  "answer": "B|两者核心结论一致；B正确排除3.74%的等号情形，A将“超过”误写为“至少”。",
+  "bound": null,
+  "end": "2026-12-27T15:28:48+00:00",
+  "finish": "completed",
+  "key": "km/y131",
+  "model": "kimi-code/k3.1-pro",
+  "ref": "4634859152934bb7",
+  "sha": "f49f4674d14cde4af5f2eed310acad0015268f4ae8b920b3b69f972e8ec9b9a5",
+  "start": "2026-12-27T15:28:42+00:00",
+  "thinking": true,
+  "usage": {}
+}

@@ -1,0 +1,15 @@
+{
+  "answer": "T|两段敏感性补充均基于同一数据，差异仅阈值0.27与0.37，但题设判断A/B与补充逻辑无直接冲突，实质等价。",
+  "end": "2026-12-27T15:16:13+00:00",
+  "finish": "stop",
+  "key": "ds/x141",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "75b3bd57bc45448e",
+  "sha": "2864e4d7ad59bf57ede8d52f6cf3a299b834bb9273c4a506c7b5f1941314dd0a",
+  "start": "2026-12-27T15:16:10+00:00",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 312
+  }
+}

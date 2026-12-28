@@ -1,0 +1,15 @@
+{
+  "answer": "A|按1254→1475复算环比为17.6%，取整18%与正文一致；敏感性中“超过18%”需第二季低于1250支，故B错。",
+  "end": "2026-12-27T15:14:12+00:00",
+  "finish": "stop",
+  "key": "ds/x190",
+  "max_tokens": 175,
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "ref": "81e40fc862b94a18",
+  "sha": "d4ddbb10ff79a2367855b6770d2d883aaa077a88c5588ddd006028fff8deb9dd",
+  "start": "2026-12-27T15:14:10+00:00",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 325
+  }
+}

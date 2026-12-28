@@ -1,0 +1,12 @@
+{
+  "answer": "A|环比超18%须使二季度基数低于1250支；等于1250支时恰为18%，B的“至多1250支”有误。",
+  "end": "2026-12-27T15:20:12+00:00",
+  "finish": "completed",
+  "key": "km/f191",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "5b81cec152804b11",
+  "sha": "61781a42f0f8065dea6ec746541de7eb11b2a62107d7f3c57e531688c5c03b68",
+  "start": "2026-12-27T15:19:57+00:00",
+  "usage": {}
+}

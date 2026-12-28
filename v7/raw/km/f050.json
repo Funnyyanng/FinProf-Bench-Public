@@ -1,0 +1,12 @@
+{
+  "answer": "B|唯一差异为敏感性阈值：受让老股须超过70万股才过半，B正确，A的69万股错误。",
+  "end": "2026-12-27T15:15:32+00:00",
+  "finish": "completed",
+  "key": "km/f050",
+  "max_tokens": null,
+  "model": "kimi-code/k3.1-pro",
+  "ref": "364969261344496c",
+  "sha": "8d38ac277b1c29383319f3098e98448bab5ac28af1f9a6424bd89fb6313dad88",
+  "start": "2026-12-27T15:15:24+00:00",
+  "usage": {}
+}

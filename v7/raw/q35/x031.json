@@ -1,0 +1,15 @@
+{
+  "answer": "A|S1+S2显示缺口4亿，S3错误计入意向授信，故需新增解限4亿而非3亿。",
+  "end": "2026-12-27T15:14:14+00:00",
+  "finish": "stop",
+  "key": "q35/x031",
+  "max_tokens": 175,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "ref": "1b7edc869fb84326",
+  "sha": "9014b80946e59b06b7ffa92ed82c8761996f051671c4b68fc1c732f98055c71d",
+  "start": "2026-12-27T15:14:13+00:00",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 329
+  }
+}
