@@ -1,0 +1,7 @@
+work|input|unit|depth|trace|where|url
+FinQA [1]|财报表格与文本中的数值问答|答案和推理程序|执行与程序准确率，衡量数值推理|支持事实及参考运算程序|PDF 第 2、7 页，第 6.1 节表 2|https://aclanthology.org/2021.emnlp-main.300.pdf#page=7
+FinanceBench [2]|上市公司披露文件的开卷问答|单题回答|区分答对、答错与拒答|原披露证据串及页码|第 3、5.1 节，PDF 第 3、8 页|https://arxiv.org/pdf/2311.11944v1#page=3
+FinResearchBench [4]|真实查询引导金融研究智能体|报告的逻辑树|最大深度得分占 40%，平均叶深得分占 60%|区分论点节点和证据节点|第 3.1.3、3.1.4、3.2 节，式 2|https://arxiv.org/pdf/2507.16248v3#page=3
+Deep FinResearch Bench [5]|按公司和季度匹配股票研究报告|整稿、预测、主张|四档评驱动、因果、反驳与条件性含义|提取原子主张与引文，联网核验|第 4.2、4.3.1、5.3 节，附录 A.4.4|https://arxiv.org/pdf/2604.21006v1#page=3
+FinReportBench [6]|按重建的研究轨迹写机构研报|报告与评阅条目|35 项分层看交付、研报属性与完整性|逐项引用渲染画面或文本证据|PDF 第 3 至 4 页，Evaluation Design，式 1|https://arxiv.org/pdf/2608.04374v1#page=4
+FinProf-Bench|据三条给定材料写中文研报|分项和稿对|驱动、机制、替代解释各五档，改判条件另列|材料号、原句、理由与可复算反例|本报告第 5 至 14 页、附录 B|

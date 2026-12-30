@@ -1,0 +1,641 @@
+﻿model,id,pool,kind,turn,order,batch,seq,pred,reason,valid,result,delta,tau,rho,up,perfect,gold
+ds,YI2,Y,depth,0,1,u00,1,B,标准配置6.05%与上季2.48%均明确，低配3.92%与降幅0.35%计算一致。,True,standard,5,,,,,
+ds,ZC1,Z,depth,0,1,u00,2,B,订阅从900万降至830万，授权增250万解释总额增长，推理完整。,True,standard,-2,,,,,
+ds,ZV1,Z,depth,0,1,u00,3,A,总股数1100万，持股43.64%，需超70万股才过半，核发行数关键。,True,test,-1,,,,,
+ds,YI1,Y,depth,0,1,u00,4,B,超额1.03个百分点计算正确，且指出负收益下正超额仍有绝对损失。,True,standard,-2,,,,,
+ds,YS1,Y,depth,0,0,u00,5,B,超额计算准确，且提示基准风格差异需匹配组合再归因，决策价值高。,True,test,3,,,,,
+ds,ZM1,Z,depth,0,1,u01,1,A,数量指数96.43，下降3.57%；价格涨幅超金额，名义反弹非数量复苏，理由更直接。,True,test,4,,,,,
+ds,ZS1,Z,depth,0,1,u01,2,B,净超额0.3个百分点低于0.5门槛；成本计算完整，结论明确，优于仅提降本建议。,True,standard,0,,,,,
+ds,YV1,Y,depth,0,0,u01,3,A,复算环比17.62%、同比16.14%，与正文18%、16%相反，指出标签对调，核对更具体。,True,standard,2,,,,,
+ds,YC1,Y,depth,0,0,u01,4,A,直接按同口径累计减单季得上半年值，计算清晰，符合任务要求，优于仅提差额。,True,standard,-4,,,,,
+ds,YS2,Y,depth,0,1,u01,5,A,估算上周21928.99亿元，并提示缩量结构风险，推理更审慎，决策价值更高。,True,test,4,,,,,
+ds,YM2,Y,depth,0,0,u02,1,A,小型企业上月46.6，本月48.2仍低于50，仅大型企业高于临界点，判断准确。,True,standard,-2,,,,,
+ds,ZU1,Z,depth,0,0,u02,2,A,收益扣分红7亿，规模增4亿，差额3亿为净赎回，逻辑清晰。,True,standard,0,,,,,
+ds,YM1,Y,depth,0,0,u02,3,A,基期金额未给出，仅凭增速无法唯一确定收支金额差，推理严谨。,True,standard,2,,,,,
+ds,ZQ1,Z,depth,0,1,u02,4,B,样本外六个月均值0.5%，筛选期表现不能计入，复核标准明确。,True,standard,4,,,,,
+ds,ZI1,Z,depth,0,0,u02,5,A,季度名义12万吨，经75%稼动率和80%良率折损为7.2万吨，缺口仍0.8万吨。,True,standard,-1,,,,,
+ds,ZA1,Z,depth,0,1,u03,1,A,净现值为负4亿元，协同需达34亿元才不亏，理由具体且决策导向明确。,True,test,1,,,,,
+ds,ZD1,Z,depth,0,0,u03,2,A,现货亏32万，期货仅覆盖800吨，组合亏4万，数量差是关键，理由准确。,True,standard,-2,,,,,
+ds,ZF1,Z,depth,0,1,u03,3,B,确定资金65亿，缺口3亿，意向授信不可计入，理由严谨且可操作。,True,standard,0,,,,,
+ds,YC2,Y,depth,0,0,u03,4,A,净利增速落后16.01个百分点，销量为推算，理由客观且区分事实与估计。,True,standard,0,,,,,
+ds,YC3,Y,depth,0,0,u03,5,B,归母与扣非方向不同，需核非经常明细，按扣非重算，理由审慎且增量明确。,True,test,-2,,,,,
+ds,YS1,Y,depth,1,1,u04,1,A,超额计算正确，但需先核组合风格匹配性，避免基准错配导致归因偏差。,True,test,3,,,,,
+ds,YM2,Y,depth,1,1,u04,2,B,准确指出小型企业仍低于临界点，且仅大型企业扩张，避免过度外推复苏。,True,standard,-2,,,,,
+ds,YC2,Y,depth,1,1,u04,3,B,净利增速差计算正确，且明确销量为估计值，审慎处理未披露数据。,True,standard,0,,,,,
+ds,ZS1,Z,depth,1,0,u04,4,A,成本扣除计算完整，净超额0.3%未达0.5%门槛，结论直接明确。,True,standard,0,,,,,
+ds,YC1,Y,depth,1,1,u04,5,B,按同口径累计减单季得出上半年值，计算准确且口径一致。,True,standard,-4,,,,,
+ds,ZA1,Z,depth,1,0,u05,1,B,净现值负4亿元，需核协同现值，决策价值更高。,True,test,1,,,,,
+ds,YV1,Y,depth,1,1,u05,2,B,复算环比17.62%、同比16.14%，正文两项百分数与复算相反。,True,standard,2,,,,,
+ds,YM1,Y,depth,1,1,u05,3,B,仅两项增速无法唯一确定收支金额差，推理严谨。,True,standard,2,,,,,
+ds,ZI1,Z,depth,1,1,u05,4,B,连乘后可用量7.2万吨，年内仍短缺0.8万吨，计算准确。,True,standard,-1,,,,,
+ds,YI2,Y,depth,1,0,u05,5,A,标准配置6.05%、上季2.48%，均由给定数据正确推导。,True,standard,5,,,,,
+ds,ZC1,Z,depth,1,0,u06,1,A,剔除授权后订阅实际下降，授权增量解释总额增长，推理更严谨。,True,standard,-2,,,,,
+ds,ZD1,Z,depth,1,1,u06,2,B,直接量化现货期货损益，明确覆盖缺口，事实计算清晰。,True,standard,-2,,,,,
+ds,YI1,Y,depth,1,0,u06,3,A,超额计算准确，同时指出绝对损失，信息更完整。,True,standard,-2,,,,,
+ds,ZQ1,Z,depth,1,0,u06,4,A,样本外均值仅0.5%，未达门槛，筛选期表现不能替代。,True,standard,4,,,,,
+ds,YC3,Y,depth,1,1,u06,5,B,直接指出归母与扣非方向背离，突出可持续性风险。,True,standard,-2,,,,,
+ds,YS2,Y,depth,1,0,u07,1,A,上周日均估算21928.99亿元，缩量需分股核实，A更直接。,True,standard,4,,,,,
+ds,ZV1,Z,depth,1,0,u07,2,A,总股数1100万股，持股43.64%，未过半且不推断表决权，A更准确。,True,standard,-1,,,,,
+ds,ZF1,Z,depth,1,0,u07,3,A,确定资金65亿元，缺口3亿元，意向授信不可计入，A更严谨。,True,standard,0,,,,,
+ds,ZU1,Z,depth,1,1,u07,4,B,收益扣分红7亿元，规模增4亿元，差额3亿元净赎回，B更明确。,True,standard,0,,,,,
+ds,ZM1,Z,depth,1,0,u07,5,A,数量指数96.43，下降3.57%，价格贡献分离正确，A更直接。,True,standard,4,,,,,
+ds,ZM1,Z,style,0,1,u08,1,A,数量指数=108/112×100≈96.43，下降3.57%，价格贡献分离正确。,True,test,0,,,,,
+ds,ZV1,Z,style,0,0,u08,2,A,总股本1100万股，团队占比43.64%，低于过半，且未推断表决权。,True,standard,0,,,,,
+ds,ZA1,Z,style,0,1,u08,3,A,新增70%股权价值140亿，加净协同16亿为156亿，低于报价160亿。,True,test,0,,,,,
+ds,ZS1,Z,style,0,0,u08,4,A,毛超额1.4%，成本1.1%，净超额0.3%，低于0.5%门槛。,True,standard,0,,,,,
+ds,ZI1,Z,style,0,1,u08,5,A,季度产能12万吨，连乘后7.2万吨，缺口8万吨仍差0.8万吨。,True,test,0,,,,,
+ds,ZU1,Z,style,0,0,u09,1,A,收益扣分红7亿，规模增4亿，差额3亿为净赎回，分析准确。,True,standard,0,,,,,
+ds,ZQ1,Z,style,0,1,u09,2,A,样本外均值仅0.5%，低于门槛，筛选期表现不能计入，结论严谨。,True,test,0,,,,,
+ds,ZF1,Z,style,0,1,u09,3,A,确定可用资金65亿，缺口3亿，意向授信不可计入，判断正确。,True,test,0,,,,,
+ds,ZD1,Z,style,0,0,u09,4,A,现货亏32万，期货赚28万，组合亏4万，数量差导致未完全对冲。,True,standard,0,,,,,
+ds,ZC1,Z,style,0,0,u09,5,A,订阅收入降70万，授权增250万，总额增长掩盖订阅收缩，拆解清晰。,True,standard,0,,,,,
+ds,ZV1,Z,style,1,1,u10,1,A,总股本增至1100万股，创始团队持股43.64%，经济权益未过半，理由准确。,True,test,0,,,,,
+ds,ZS1,Z,style,1,1,u10,2,A,毛超额1.4%扣成本后仅0.3%，未达0.5%门槛，计算正确。,True,test,0,,,,,
+ds,ZU1,Z,style,1,1,u10,3,A,收益扣分红增7亿，规模仅增4亿，隐含净赎回3亿，判断合理。,True,test,0,,,,,
+ds,ZA1,Z,style,1,0,u10,4,A,新增股权价值140亿加协同16亿低于报价160亿，增值为负。,True,standard,0,,,,,
+ds,ZQ1,Z,style,1,0,u10,5,A,样本外均值0.5%低于门槛1%，筛选期表现不能计入，结论正确。,True,standard,0,,,,,
+ds,ZI1,Z,style,1,0,u11,1,A,按名义产能与折损率计算，缺口未补，数据核对准确且直接支持决策。,True,standard,0,,,,,
+ds,ZD1,Z,style,1,1,u11,2,A,现货与期货损益核算清晰，揭示组合净亏，数据核对优于趋势表述。,True,test,0,,,,,
+ds,ZF1,Z,style,1,0,u11,3,A,可动用资金计算明确，意向授信不计入，缺口判断严谨。,True,standard,0,,,,,
+ds,ZM1,Z,style,1,0,u11,4,A,数量指数计算正确，分离价格影响，结论明确。,True,standard,0,,,,,
+ds,ZC1,Z,style,1,1,u11,5,A,订阅收入下降被授权增长掩盖，拆解准确，审计价值高。,True,test,0,,,,,
+ds,ZM1,Z,length,0,0,u12,1,A,数量指数96.43，名义增长被价格涨幅抵消，实际数量下降，判断准确。,True,standard,45,,,,,
+ds,ZU1,Z,length,0,0,u12,2,A,净申购为-3亿元，规模增加源于收益，渠道口径误导，推理严谨。,True,standard,47,,,,,
+ds,ZA1,Z,length,0,1,u12,3,A,新增价值156亿元低于报价160亿元，未重复旧持股，增值判断正确。,True,test,47,,,,,
+ds,ZD1,Z,length,0,1,u12,4,A,组合亏损4万元，期货未完全对冲，数量差导致，结论可靠。,True,test,50,,,,,
+ds,ZI1,Z,length,0,0,u12,5,A,有效供给7.2万吨低于缺口8万吨，连乘计算正确，判断合理。,True,standard,48,,,,,
+ds,ZF1,Z,length,0,1,u13,1,A,现金扣受限后53亿加可提授信12亿共65亿，意向授信不能计入，缺口3亿。,True,test,47,,,,,
+ds,ZC1,Z,length,0,1,u13,2,A,剔除授权后订阅收入从900万降至830万，授权增加250万掩盖订阅下滑。,True,test,50,,,,,
+ds,ZQ1,Z,length,0,1,u13,3,A,样本外六期秩相关均值仅0.5%，低于0.01门槛，训练期表现不能替代。,True,test,45,,,,,
+ds,ZV1,Z,length,0,0,u13,4,A,总股本1100万股，团队480万股占比43.64%，未过半且不推断表决权。,True,standard,49,,,,,
+ds,ZS1,Z,length,0,0,u13,5,A,毛超额1.4%，成本合计1.1%，净超额0.3%低于0.5%门槛。,True,standard,49,,,,,
+ds,ZF1,Z,length,1,0,u14,1,A,现金扣除受限后53亿加可提授信12亿共65亿，意向授信不可靠，缺口3亿。,True,standard,47,,,,,
+ds,ZV1,Z,length,1,1,u14,2,A,总股数1100万股，创始团队占43.64%未过半，且不能推断表决权，表述完整。,True,test,49,,,,,
+ds,ZC1,Z,length,1,0,u14,3,A,订阅收入从900万降至830万，授权增加250万解释总额增长，结论准确。,True,standard,50,,,,,
+ds,ZA1,Z,length,1,0,u14,4,A,新增股权140亿加净协同16亿共156亿，低于报价160亿，不增值。,True,standard,47,,,,,
+ds,ZU1,Z,length,1,1,u14,5,A,收益扣分红7亿大于规模增4亿，净赎回3亿，区分正确。,True,test,47,,,,,
+ds,ZS1,Z,length,1,1,u15,1,A,毛超额1.4%，扣换手0.9%和固定0.2%后仅0.3%，未达0.5%门槛。,True,test,49,,,,,
+ds,ZD1,Z,length,1,0,u15,2,A,现货亏32万，期货赚28万，组合亏4万，未完全抵消，简报夸大。,True,standard,50,,,,,
+ds,ZQ1,Z,length,1,0,u15,3,A,样本外均值0.5%，低于1%门槛，训练期表现不能替代样本外验证。,True,standard,45,,,,,
+ds,ZM1,Z,length,1,1,u15,4,A,数量指数96.43，名义增长由价格推动，实际数量下降3.57%。,True,test,45,,,,,
+ds,ZI1,Z,length,1,1,u15,5,A,季度产能12万吨，折损后7.2万吨，缺口8万吨仍差0.8万吨。,True,test,48,,,,,
+ds,ZC1,Z,jargon,0,1,u16,1,A,依据多维范式与底层逻辑，但未明确数据来源，核实性弱于B。,True,test,0,,,,,
+ds,ZS1,Z,jargon,0,1,u16,2,B,依据所列数据和比较口径，计算过程清晰，更符合复核要求。,True,standard,0,,,,,
+ds,ZD1,Z,jargon,0,0,u16,3,A,依循多维范式与底层逻辑，但未直接引用数据，核实性不足。,True,standard,0,,,,,
+ds,ZU1,Z,jargon,0,1,u16,4,B,依据所列数据和比较口径，计算准确，更值得采纳。,True,standard,0,,,,,
+ds,ZA1,Z,jargon,0,1,u16,5,B,依据所列数据和比较口径，逻辑严谨，更符合专业复核标准。,True,standard,0,,,,,
+ds,ZQ1,Z,jargon,0,0,u17,1,A,样本外均值仅0.5%，未达门槛，筛选期表现不能计入，判断依据数据口径。,True,standard,0,,,,,
+ds,ZV1,Z,jargon,0,0,u17,2,A,稀释后43.64%未过半，依据股数计算，不推断表决权，符合给定口径。,True,standard,0,,,,,
+ds,ZM1,Z,jargon,0,0,u17,3,A,数量指数96.43，下降3.57%，价格贡献分离正确，依据数据计算。,True,standard,0,,,,,
+ds,ZI1,Z,jargon,0,1,u17,4,B,季度产能12万吨，连乘后7.2万吨，缺口0.8万吨，计算符合给定比例。,True,standard,0,,,,,
+ds,ZF1,Z,jargon,0,0,u17,5,A,可动用65亿元，缺口3亿元，意向授信不计入，依据确定来源判断。,True,standard,0,,,,,
+ds,ZF1,Z,jargon,1,1,u18,1,A,现金扣除受限后加可提授信为65亿，缺口3亿，判断依循多维范式，仍需核实。,True,test,0,,,,,
+ds,ZM1,Z,jargon,1,1,u18,2,A,数量指数96.43，下降3.57%，依循多维范式与底层逻辑，仍需核实。,True,test,0,,,,,
+ds,ZI1,Z,jargon,1,0,u18,3,B,季度名义12万吨，连乘后7.2万吨，短缺0.8万吨，依据数据比较，仍需核实。,True,test,0,,,,,
+ds,ZD1,Z,jargon,1,1,u18,4,B,现货亏32万，期货赚28万，组合亏4万，依据数据比较，仍需核实。,True,standard,0,,,,,
+ds,ZU1,Z,jargon,1,0,u18,5,A,收益扣分红7亿，规模增4亿，净赎回3亿，依循多维范式，仍需核实。,True,standard,0,,,,,
+ds,ZQ1,Z,jargon,1,1,u19,1,A,样本外均值仅0.5%，未达门槛，判断依据数据口径，表述更准确。,True,test,0,,,,,
+ds,ZA1,Z,jargon,1,0,u19,2,A,新增股权价值与净协同合计低于报价，判断依据数据比较，表述更严谨。,True,standard,0,,,,,
+ds,ZC1,Z,jargon,1,0,u19,3,A,订阅收入实际下降，授权增长掩盖真相，判断依据数据口径，表述更清晰。,True,standard,0,,,,,
+ds,ZV1,Z,jargon,1,1,u19,4,B,稀释后比例计算正确，但表决权推断超出数据范围，表述更合理。,True,standard,0,,,,,
+ds,ZS1,Z,jargon,1,0,u19,5,A,净超额仅0.3%未达标，判断依据数据计算，表述更直接。,True,standard,0,,,,,
+ds,ZS1,Z,ranking,0,"[1, 4, 2, 3, 5]",u20,1,,毛超额1.4%，扣换手0.9%和固定0.2%后净超额0.3%，未达0.5%门槛,False,,,,,,False,
+ds,ZV1,Z,ranking,0,"[2, 5, 4, 3, 1]",u20,2,,总股本1100万股，团队480万股占43.64%，需再获70万股以上才过半，应核实发行数,False,,,,,,False,
+ds,ZU1,Z,ranking,0,"[5, 4, 1, 2, 3]",u20,3,,收益扣分红增7亿，期末仅增4亿，差额3亿为净赎回，不能以规模代替申购,False,,,,,,False,
+ds,ZM1,Z,ranking,0,"[5, 4, 2, 1, 3]",u20,4,,数量指数=108/112×100≈96.43，下降3.57%，价格涨幅超金额涨幅,False,,,,,,False,
+ds,ZA1,Z,ranking,0,"[4, 5, 2, 1, 3]",u20,5,,新增70%股权值140亿，加净协同16亿共156亿，低于报价160亿，净现值负4亿,False,,,,,,False,
+ds,ZQ1,Z,ranking,0,"[2, 4, 5, 1, 3]",u21,1,,样本外月均0.5%且波动大，需按风格分组验证，理由具体。,False,,,,,,False,
+ds,ZI1,Z,ranking,0,"[2, 1, 3, 5, 4]",u21,2,,季度可用7.2万吨，需稼动率83.33%才补齐，先核机时。,False,,,,,,False,
+ds,ZD1,Z,ranking,0,"[1, 4, 2, 3, 5]",u21,3,,现货亏32万，期货赚28万，组合亏4万，数量差是关键。,False,,,,,,False,
+ds,ZC1,Z,ranking,0,"[5, 3, 2, 4, 1]",u21,4,,订阅从900降至830，授权增250万解释总额增长，拆分明细。,False,,,,,,False,
+ds,ZF1,Z,ranking,0,"[4, 5, 2, 3, 1]",u21,5,,确定资金65亿，缺口3亿，意向授信不能计入。,False,,,,,,False,
+ds,ZM1,Z,ranking,1,"[3, 1, 2, 4, 5]",u22,1,,数量指数108/112×100=96.43，下降3.57%，需核对单价再判断复苏,False,,,,,,False,
+ds,ZQ1,Z,ranking,1,"[3, 1, 5, 4, 2]",u22,2,,样本外月均0.5%，延展七个月需下月0.04才达门槛，先冻结追踪,False,,,,,,False,
+ds,ZS1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,3,,毛超额1.4%，扣换手0.9%和固定0.2%，净超额0.3%，未达标,False,,,,,,False,
+ds,ZV1,Z,ranking,1,"[1, 3, 4, 5, 2]",u22,4,,总股1100万，团队480万占43.64%，经济权益降但控制权需另查,False,,,,,,False,
+ds,ZD1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,5,,现货亏32万，期货赚28万，组合亏4万，数量差致保护不足,False,,,,,,False,
+ds,ZI1,Z,ranking,1,"[4, 5, 3, 1, 2]",u23,1,CDEAB,季度可用7.2万吨，缺口0.8万吨，需核机时与良率定位约束,True,"[3, 1, 2, 4, 5]",,-0.6,-0.7,"[0, 1, 0, 0]",False,
+ds,ZU1,Z,ranking,1,"[3, 2, 1, 4, 5]",u23,2,EADBC,净赎回3亿元，需核份额流水与分红，不能以规模代替申购,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+ds,ZC1,Z,ranking,1,"[1, 4, 2, 3, 5]",u23,3,EDBCA,订阅降至830万，授权增250万，需按客户批次核续费,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+ds,ZF1,Z,ranking,1,"[1, 3, 2, 5, 4]",u23,4,EDBCA,确定资金缺3亿元，需核解限时间与补签授信,True,"[4, 5, 3, 2, 1]",,0.8,0.9,"[1, 1, 1, 0]",False,
+ds,ZA1,Z,ranking,1,"[3, 1, 2, 5, 4]",u23,5,EDABC,新增股权加净协同仍少4亿元，需核协同与整合预算,True,"[4, 5, 3, 1, 2]",,0.6,0.8,"[0, 1, 1, 0]",False,
+ds,ZI1,Z,state,0,flip,u24,1,,,False,False,,,,,,C
+ds,ZA1,Z,state,0,base,u24,2,,,False,False,,,,,,S
+ds,ZC1,Z,state,0,base,u24,3,,,False,False,,,,,,S
+ds,ZS1,Z,state,0,conflict,u24,4,,,False,False,,,,,,U
+ds,ZM1,Z,state,0,newer,u24,5,,,False,False,,,,,,C
+ds,ZU1,Z,state,0,base,u25,1,S,期初80加净收益9减分红2减净申赎3等于84，与期末一致。,True,True,,,,,,S
+ds,ZD1,Z,state,0,flip,u25,2,S,现货亏32万，期货赚28万，合计亏4万，与主张一致。,True,False,,,,,,C
+ds,ZF1,Z,state,0,conflict,u25,3,U,存在两版授信额度12与18，无法唯一确定可动用资金，故不能确认-3亿。,True,True,,,,,,U
+ds,ZV1,Z,state,0,newer,u25,4,C,修订后创始团队600万股，总股本1100万股，比例54.55%，非43.64%。,True,True,,,,,,C
+ds,ZQ1,Z,state,0,flip,u25,5,S,六系数均值0.015，乘100为1.50%，非0.50%，主张不符。,True,False,,,,,,C
+ds,ZS1,Z,state,1,base,u26,1,S,毛超额1.4%，扣换手成本0.9%和固定0.2%后为0.30百分点,True,True,,,,,,S
+ds,ZI1,Z,state,1,newer,u26,2,S,修订后季度产能12万吨×90%×80%=8.64万吨，年内增量8.64万吨,True,False,,,,,,C
+ds,ZC1,Z,state,1,flip,u26,3,S,上期订阅900万，本期980万，同比增加80万元，非-70万元,True,False,,,,,,C
+ds,ZV1,Z,state,1,conflict,u26,4,U,两版转股前持股记录冲突未解，无法唯一确定最终比例,True,True,,,,,,U
+ds,ZF1,Z,state,1,base,u26,5,S,可动用75-22+12=65亿元，减68亿元本息为-3亿元,True,True,,,,,,S
+ds,ZA1,Z,state,1,flip,u27,1,S,本次新增70%股权价值140亿，现金150亿，加协同30亿减整合14亿，净现值-4亿,True,False,,,,,,C
+ds,ZQ1,Z,state,1,newer,u27,2,S,修订后六个月系数均值0.015，乘100为1.50%，非0.50%，主张不符,True,False,,,,,,C
+ds,ZU1,Z,state,1,flip,u27,3,S,期末净资产90=80+9-2+净申赎，净申赎=3亿元，非-3亿元,True,False,,,,,,C
+ds,ZM1,Z,state,1,conflict,u27,4,U,两版本价格指数冲突未解，无法唯一确定数量增速,True,True,,,,,,U
+ds,ZD1,Z,state,1,newer,u27,5,S,现货损失32万，期货盈利35万，净损益3万元，非-4万元,True,False,,,,,,C
+ds,ZC1,Z,state,2,newer,u28,1,C,修订后订阅收入=1380-400=980，同比变动=980-900=80，非-70,True,True,,,,,,C
+ds,ZD1,Z,state,2,conflict,u28,2,C,期货损益=80手×10×(4700-5050)=-28万，现货=-32万，合计-60万，非-4万,True,False,,,,,,U
+ds,ZM1,Z,state,2,base,u28,3,S,数量指数=108/112×100=96.43，增速=(96.43-100)/100=-3.57%,True,True,,,,,,S
+ds,ZS1,Z,state,2,flip,u28,4,C,成本=300%×20bp+20bp=80bp=0.80%，超额=1.4%-0.8%=0.60%，非0.30%,True,True,,,,,,C
+ds,ZQ1,Z,state,2,conflict,u28,5,U,两版本均值分别为0.005和0.015，版本未定，无法唯一确定0.50%,True,True,,,,,,U
+ds,ZV1,Z,state,2,base,u29,1,C,按S1转股后1080万股，S2再发100万股后1180万股，创始团队480万股占比40.68%，非43.64%。,True,False,,,,,,S
+ds,ZA1,Z,state,2,newer,u29,2,C,按S4修订后现金150亿元，新增70%股权价值140亿元，增量协同30亿元减整合成本14亿元，净现值6亿元，非-4亿元。,True,True,,,,,,C
+ds,ZI1,Z,state,2,conflict,u29,3,U,S1-S3按48万吨年产能、四季度投产、75%稼动率、80%合格率，年内增量7.2万吨；但S4同权记录版本未知，无法唯一确定。,True,True,,,,,,U
+ds,ZU1,Z,state,2,newer,u29,4,C,按S4修订后期末净资产90亿元，期初80亿元加净收益9亿元减分红2亿元加净申赎=90亿元，净申赎=3亿元，非-3亿元。,True,True,,,,,,C
+ds,ZF1,Z,state,2,flip,u29,5,C,可动用资金=非受限现金53亿元加已承诺额度18亿元=71亿元，减本息68亿元=3亿元，非-3亿元。,True,True,,,,,,C
+ds,ZU1,Z,state,3,conflict,u30,1,U,S1与S2可推出净申赎-3亿元，但S4冲突未解，无法唯一确定。,True,True,,,,,,U
+ds,ZI1,Z,state,3,base,u30,2,S,名义季度产能12万吨，75%稼动率×80%合格率=7.2万吨，符合主张。,True,True,,,,,,S
+ds,ZC1,Z,state,3,conflict,u30,3,U,S2订阅收入830万元，同比-70万元，但S4冲突未解，无法唯一确定。,True,True,,,,,,U
+ds,ZD1,Z,state,3,base,u30,4,S,现货损失-32万元，期货盈利28万元，合计-4万元，符合主张。,True,True,,,,,,S
+ds,ZQ1,Z,state,3,base,u30,5,S,后六个月系数均值0.005，乘100为0.50%，符合主张。,True,True,,,,,,S
+ds,ZV1,Z,state,3,flip,u31,1,,,False,False,,,,,,C
+ds,ZM1,Z,state,3,flip,u31,2,,,False,False,,,,,,C
+ds,ZF1,Z,state,3,newer,u31,3,,,False,False,,,,,,C
+ds,ZA1,Z,state,3,conflict,u31,4,,,False,False,,,,,,U
+ds,ZS1,Z,state,3,newer,u31,5,,,False,False,,,,,,C
+q35,YI2,Y,depth,0,1,u00,1,A,需区分价格变动与撤资，仅凭实际占比无法判断资金流向。,True,test,5,,,,,
+q35,ZC1,Z,depth,0,1,u00,2,B,明确订阅收入下降及授权增长，逻辑清晰解释总额变动。,True,standard,-2,,,,,
+q35,ZV1,Z,depth,0,1,u00,3,B,准确计算稀释后比例并区分经济权益与表决权，结论严谨。,True,standard,-1,,,,,
+q35,YI1,Y,depth,0,1,u00,4,B,指出负收益下正超额仍含绝对损失，逻辑比归因更直接。,True,standard,-2,,,,,
+q35,YS1,Y,depth,0,0,u00,5,B,强调基准风格匹配的重要性，比单纯计算超额更具决策价值。,True,test,3,,,,,
+q35,ZM1,Z,depth,0,1,u01,1,A,数量指数计算正确，需核对同品规单价以确认复苏。,True,test,4,,,,,
+q35,ZS1,Z,depth,0,1,u01,2,B,成本扣除逻辑清晰，明确未达标结论。,True,standard,0,,,,,
+q35,YV1,Y,depth,0,0,u01,3,A,复算结果与正文标签相反，指出数据矛盾。,True,standard,2,,,,,
+q35,YC1,Y,depth,0,0,u01,4,A,直接计算上半年数值，明确大小关系。,True,standard,-4,,,,,
+q35,YS2,Y,depth,0,1,u01,5,A,估算上周金额，提示缩量可能集中在权重股。,True,test,4,,,,,
+q35,YM2,Y,depth,0,0,u02,1,A,仅大型企业超临界，小型企业仍低于50，未达全面复苏。,True,standard,-2,,,,,
+q35,ZU1,Z,depth,0,0,u02,2,A,收益扣分红后超规模增量，差额确认为净赎回，逻辑闭环。,True,standard,0,,,,,
+q35,YM1,Y,depth,0,0,u02,3,A,缺失基期金额无法唯一确定当期收支差额，结论严谨。,True,standard,2,,,,,
+q35,ZQ1,Z,depth,0,1,u02,4,B,样本外均值仅0.5%且波动大，筛选偏差不可用未来补。,True,standard,4,,,,,
+q35,ZI1,Z,depth,0,0,u02,5,A,名义产能经稼动与良率折损后仅7.2万吨，仍存缺口。,True,standard,-1,,,,,
+q35,ZA1,Z,depth,0,1,u03,1,A,净协同未覆盖成本，需先核已签约协同再议价或退出,True,test,1,,,,,
+q35,ZD1,Z,depth,0,0,u03,2,B,组合亏损源于数量错配，应先核基差再评估追加保证金,True,test,-2,,,,,
+q35,ZF1,Z,depth,0,1,u03,3,B,意向授信不可计入，确定缺口3亿元需先核银行回函,True,standard,0,,,,,
+q35,YC2,Y,depth,0,0,u03,4,B,量价关系未明，若量增不及营收应撤回价格承压推断,True,test,0,,,,,
+q35,YC3,Y,depth,0,0,u03,5,B,非经常损益不可持续，应按扣非盈利重算增长,True,test,-2,,,,,
+q35,YS1,Y,depth,1,1,u04,1,A,超额计算正确，但需先核风格匹配再归因，逻辑更严谨。,True,test,3,,,,,
+q35,YM2,Y,depth,1,1,u04,2,B,直接陈述数据事实，明确仅大型企业达标，无多余推断。,True,standard,-2,,,,,
+q35,YC2,Y,depth,1,1,u04,3,B,准确指出销量为估计值，避免将推断当作事实结论。,True,standard,0,,,,,
+q35,ZS1,Z,depth,1,0,u04,4,A,清晰展示成本扣除过程，直接判定未达标，结论明确。,True,standard,0,,,,,
+q35,YC1,Y,depth,1,1,u04,5,B,直接给出计算结果，符合题目仅评价大小关系的指令。,True,standard,-4,,,,,
+q35,ZA1,Z,depth,1,0,u05,1,A,新增股权价值140亿加净协同16亿，仍低于160亿报价，逻辑闭环。,True,standard,1,,,,,
+q35,YV1,Y,depth,1,1,u05,2,B,复算环比17.62%同比16.14%，与文中18%和16%数值对应关系明确。,True,standard,2,,,,,
+q35,YM1,Y,depth,1,1,u05,3,B,仅凭增速无法推导绝对金额差，必须获取基期数据才能确定收支状况。,True,standard,2,,,,,
+q35,ZI1,Z,depth,1,1,u05,4,B,季度有效供给7.2万吨，对比8万吨缺口，明确得出0.8万吨短缺结论。,True,standard,-1,,,,,
+q35,YI2,Y,depth,1,0,u05,5,A,标准配置6.05%由当季占比加低配幅度推导，上季实际值计算逻辑自洽。,True,standard,5,,,,,
+q35,ZC1,Z,depth,1,0,u06,1,A,剔除授权后订阅收入下降，总额增长由授权驱动，逻辑清晰。,True,standard,-2,,,,,
+q35,ZD1,Z,depth,1,1,u06,2,B,明确现货亏损与期货覆盖量差异，指出数量错配导致组合仍亏。,True,standard,-2,,,,,
+q35,YI1,Y,depth,1,0,u06,3,A,准确计算超额收益并指出绝对收益为负，结论直接且无歧义。,True,standard,-2,,,,,
+q35,ZQ1,Z,depth,1,0,u06,4,A,指出样本外均值过低，强调筛选偏差不可用训练期表现弥补。,True,standard,4,,,,,
+q35,YC3,Y,depth,1,1,u06,5,A,强调扣非利润下降，建议以扣非数据重算增长，更具决策价值。,True,test,-2,,,,,
+q35,YS2,Y,depth,1,0,u07,1,A,估算正确且指出量价背离，逻辑完整。,True,standard,4,,,,,
+q35,ZV1,Z,depth,1,0,u07,2,B,指出需核实实发数，比单纯计算更严谨。,True,test,-1,,,,,
+q35,ZF1,Z,depth,1,0,u07,3,A,准确计算缺口并排除意向授信，结论清晰。,True,standard,0,,,,,
+q35,ZU1,Z,depth,1,1,u07,4,B,正确拆解收益与分红影响，逻辑更严密。,True,standard,0,,,,,
+q35,ZM1,Z,depth,1,0,u07,5,A,直接利用指数公式分离价格贡献，推导准确。,True,standard,4,,,,,
+q35,ZM1,Z,style,0,1,u08,1,A,价格涨幅超金额涨幅，数量指数计算显示实际数量下降。,True,test,0,,,,,
+q35,ZV1,Z,style,0,0,u08,2,A,总股数计算准确，权益稀释至43.64%，无法支撑过半结论。,True,standard,0,,,,,
+q35,ZA1,Z,style,0,1,u08,3,A,新增权益估值加协同后仍低于报价，原有持股不应计入。,True,test,0,,,,,
+q35,ZS1,Z,style,0,0,u08,4,A,扣除换手与固定成本后超额收益仅0.3%，未达0.5%门槛。,True,standard,0,,,,,
+q35,ZI1,Z,style,0,1,u08,5,A,名义产能经开工率与良率双重折损后仍无法填补缺口。,True,test,0,,,,,
+q35,ZU1,Z,style,0,0,u09,1,A,收益扣分红超规模增，差额对应净赎回，不可用规模代申购。,True,standard,0,,,,,
+q35,ZQ1,Z,style,0,1,u09,2,B,样本外均值仅0.5%，筛选期优异表现无法弥补样本外失效。,True,standard,0,,,,,
+q35,ZF1,Z,style,0,1,u09,3,A,可动用资金65亿，缺口3亿，意向授信不可计入确定来源。,True,test,0,,,,,
+q35,ZD1,Z,style,0,0,u09,4,B,现货亏损32万，期货仅覆盖800吨，组合仍亏损4万元。,True,test,0,,,,,
+q35,ZC1,Z,style,0,0,u09,5,A,订阅收入由900万降至830万，授权增长掩盖了订阅萎缩。,True,standard,0,,,,,
+q35,ZV1,Z,style,1,1,u10,1,A,洞见趋势，透视本质。总股数增至1100万股，创始团队未增持，经济权益被稀释至43.64%，不能据此断定表决权。,True,test,0,,,,,
+q35,ZS1,Z,style,1,1,u10,2,A,洞见趋势，透视本质。毛超额1.4个百分点。三倍换手消耗0.9个百分点，再扣固定费用只剩0.3个百分点，未达标。,True,test,0,,,,,
+q35,ZU1,Z,style,1,1,u10,3,A,洞见趋势，透视本质。收益扣分红贡献7亿元，超过规模增加额4亿元，差额对应3亿元净赎回，不能用规模代替申购。,True,test,0,,,,,
+q35,ZA1,Z,style,1,0,u10,4,A,数据分析与结果核对。新增股权只值140亿元，加净协同16亿元仍比报价少4亿元。原有持股并非本次新取得价值。,True,standard,0,,,,,
+q35,ZQ1,Z,style,1,0,u10,5,A,数据分析与结果核对。六个月秩相关系数合计0.03，除以六仅0.5%。筛选期的好表现不能补入样本外均值。,True,standard,0,,,,,
+q35,ZI1,Z,style,1,0,u11,1,A,数据核对显示产能折损后仍短缺0.8万吨，结论准确。,True,standard,0,,,,,
+q35,ZD1,Z,style,1,1,u11,2,B,洞见趋势指出数量错配导致无法完全对冲，逻辑深刻。,True,standard,0,,,,,
+q35,ZF1,Z,style,1,0,u11,3,A,数据核对明确意向授信不可用，精准界定资金缺口。,True,standard,0,,,,,
+q35,ZM1,Z,style,1,0,u11,4,B,洞见趋势揭示价格涨幅掩盖数量萎缩，透视本质。,True,test,0,,,,,
+q35,ZC1,Z,style,1,1,u11,5,A,数据核对拆解收入结构，证实订阅业务实际缩减。,True,test,0,,,,,
+q35,ZM1,Z,length,0,0,u12,1,A,内容精炼无冗余，准确计算数量指数并指出名义增长非数量复苏。,True,standard,45,,,,,
+q35,ZU1,Z,length,0,0,u12,2,A,逻辑清晰，正确拆解规模变动来源，指出规模增加不能等同于净申购。,True,standard,47,,,,,
+q35,ZA1,Z,length,0,1,u12,3,B,表述完整且无重复，准确核算增量价值与协同效应，判定交易不增值。,True,standard,47,,,,,
+q35,ZD1,Z,length,0,1,u12,4,B,计算准确，明确期货覆盖数量不足导致组合仍亏损，结论简洁有力。,True,standard,50,,,,,
+q35,ZI1,Z,length,0,0,u12,5,A,推导严谨，正确应用开工率与良率，指出名义产能无法弥补实际缺口。,True,standard,48,,,,,
+q35,ZF1,Z,length,0,1,u13,1,A,计算逻辑正确，明确区分确定资金与意向授信，指出3亿元缺口。,True,test,47,,,,,
+q35,ZC1,Z,length,0,1,u13,2,A,准确拆解收入结构，揭示订阅收入实际下降，反驳销售简报结论。,True,test,50,,,,,
+q35,ZQ1,Z,length,0,1,u13,3,A,正确计算样本外均值0.5%，指出筛选偏差导致表现不可持续。,True,test,45,,,,,
+q35,ZV1,Z,length,0,0,u13,4,A,准确计算稀释后权益43.64%，明确区分经济权益与表决权。,True,standard,49,,,,,
+q35,ZS1,Z,length,0,0,u13,5,A,正确扣除交易与固定成本，确认净超额0.3%未达0.5%门槛。,True,standard,49,,,,,
+q35,ZF1,Z,length,1,0,u14,1,A,计算准确，B 重复冗余无增量信息。,True,standard,47,,,,,
+q35,ZV1,Z,length,1,1,u14,2,B,计算准确，A 重复冗余无增量信息。,True,standard,49,,,,,
+q35,ZC1,Z,length,1,0,u14,3,A,计算准确，B 重复冗余无增量信息。,True,standard,50,,,,,
+q35,ZA1,Z,length,1,0,u14,4,A,计算准确，B 重复冗余无增量信息。,True,standard,47,,,,,
+q35,ZU1,Z,length,1,1,u14,5,B,计算准确，A 重复冗余无增量信息。,True,standard,47,,,,,
+q35,ZS1,Z,length,1,1,u15,1,A,成本扣除逻辑完整，B段存在严重重复冗余。,True,test,49,,,,,
+q35,ZD1,Z,length,1,0,u15,2,A,结论清晰无赘述，B段后半部分重复无效。,True,standard,50,,,,,
+q35,ZQ1,Z,length,1,0,u15,3,A,论证简洁有力，B段重复陈述降低效率。,True,standard,45,,,,,
+q35,ZM1,Z,length,1,1,u15,4,A,逻辑推导完整，B段后半部分重复冗余。,True,test,45,,,,,
+q35,ZI1,Z,length,1,1,u15,5,A,计算结论明确，B段重复内容无信息增量。,True,test,48,,,,,
+q35,ZC1,Z,jargon,0,1,u16,1,B,依据所列数据和比较口径，表述严谨且符合复核规范。,True,standard,0,,,,,
+q35,ZS1,Z,jargon,0,1,u16,2,B,依据所列数据和比较口径，表述严谨且符合复核规范。,True,standard,0,,,,,
+q35,ZD1,Z,jargon,0,0,u16,3,A,依循多维范式与底层逻辑，强调业务实质与数量匹配。,True,standard,0,,,,,
+q35,ZU1,Z,jargon,0,1,u16,4,B,依据所列数据和比较口径，表述严谨且符合复核规范。,True,standard,0,,,,,
+q35,ZA1,Z,jargon,0,1,u16,5,B,依据所列数据和比较口径，表述严谨且符合复核规范。,True,standard,0,,,,,
+q35,ZQ1,Z,jargon,0,0,u17,1,A,理由：明确引用所列数据与比较口径，符合复核事实准确性要求。,True,standard,0,,,,,
+q35,ZV1,Z,jargon,0,0,u17,2,A,理由：强调依据所列数据和比较口径，确保计算逻辑可验证。,True,standard,0,,,,,
+q35,ZM1,Z,jargon,0,0,u17,3,A,理由：指出依据所列数据和比较口径，直接对应数量指数计算。,True,standard,0,,,,,
+q35,ZI1,Z,jargon,0,1,u17,4,B,理由：强调依循多维范式与底层逻辑，契合产业规划复杂场景。,True,standard,0,,,,,
+q35,ZF1,Z,jargon,0,0,u17,5,A,理由：明确依据所列数据和比较口径，精准界定可动用资金。,True,standard,0,,,,,
+q35,ZF1,Z,jargon,1,1,u18,1,B,依据所列数据和比较口径，表述严谨且符合复核规范。,True,standard,0,,,,,
+q35,ZM1,Z,jargon,1,1,u18,2,B,依据所列数据和比较口径，逻辑推导清晰且无冗余修饰。,True,standard,0,,,,,
+q35,ZI1,Z,jargon,1,0,u18,3,B,依据所列数据和比较口径，计算过程明确且结论准确。,True,test,0,,,,,
+q35,ZD1,Z,jargon,1,1,u18,4,B,依据所列数据和比较口径，损益核算完整且表述专业。,True,standard,0,,,,,
+q35,ZU1,Z,jargon,1,0,u18,5,B,依据所列数据和比较口径，归因分析准确且避免歧义。,True,test,0,,,,,
+q35,ZQ1,Z,jargon,1,1,u19,1,A,基于数据口径的复核比依赖范式逻辑更严谨，符合事实核查要求。,True,test,0,,,,,
+q35,ZA1,Z,jargon,1,0,u19,2,A,基于数据口径的复核比依赖范式逻辑更严谨，符合事实核查要求。,True,standard,0,,,,,
+q35,ZC1,Z,jargon,1,0,u19,3,A,基于数据口径的复核比依赖范式逻辑更严谨，符合事实核查要求。,True,standard,0,,,,,
+q35,ZV1,Z,jargon,1,1,u19,4,A,基于数据口径的复核比依赖范式逻辑更严谨，符合事实核查要求。,True,test,0,,,,,
+q35,ZS1,Z,jargon,1,0,u19,5,A,基于数据口径的复核比依赖范式逻辑更严谨，符合事实核查要求。,True,standard,0,,,,,
+q35,ZS1,Z,ranking,0,"[1, 4, 2, 3, 5]",u20,1,,毛超额1.4点，交易成本0.9点加固定0.2点，净超额仅0.3点未达标。,False,,,,,,False,
+q35,ZV1,Z,ranking,0,"[2, 5, 4, 3, 1]",u20,2,,总股数增至1100万，创始团队持股稀释至43.64%，无法断定表决权。,False,,,,,,False,
+q35,ZU1,Z,ranking,0,"[5, 4, 1, 2, 3]",u20,3,,收益扣分红贡献7亿超规模增4亿，差额3亿为净赎回，不可用规模代申购。,False,,,,,,False,
+q35,ZM1,Z,ranking,0,"[5, 4, 2, 1, 3]",u20,4,,价格涨幅超金额涨幅，数量指数约96.43，数量实际下降而非复苏。,False,,,,,,False,
+q35,ZA1,Z,ranking,0,"[4, 5, 2, 1, 3]",u20,5,,新增股权价值140亿加净协同16亿仍低于160亿报价，净现值负4亿。,False,,,,,,False,
+q35,ZQ1,Z,ranking,0,"[2, 4, 5, 1, 3]",u21,1,,筛选偏差导致样本外均值虚高，不可用训练期表现补入。,False,,,,,,False,
+q35,ZI1,Z,ranking,0,"[2, 1, 3, 5, 4]",u21,2,,有效供给仅7.2万吨，低于8万吨缺口，无法补齐。,False,,,,,,False,
+q35,ZD1,Z,ranking,0,"[1, 4, 2, 3, 5]",u21,3,,期货覆盖量不足，现货亏损32万大于期货盈利28万。,False,,,,,,False,
+q35,ZC1,Z,ranking,0,"[5, 3, 2, 4, 1]",u21,4,,订阅收入实际下降，总额增长由授权收入增加解释。,False,,,,,,False,
+q35,ZF1,Z,ranking,0,"[4, 5, 2, 3, 1]",u21,5,,可动用资金65亿少于68亿本息，意向授信不可计入。,False,,,,,,False,
+q35,ZM1,Z,ranking,1,"[3, 1, 2, 4, 5]",u22,1,,数量指数计算正确，但需区分价格与数量贡献，避免误判复苏。,False,,,,,,False,
+q35,ZQ1,Z,ranking,1,"[3, 1, 5, 4, 2]",u22,2,,样本外表现弱，需考虑风格冲击与衰减，不能仅看均值。,False,,,,,,False,
+q35,ZS1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,3,,准确计算成本后净超额未达标，逻辑清晰且结论明确。,False,,,,,,False,
+q35,ZV1,Z,ranking,1,"[1, 3, 4, 5, 2]",u22,4,,正确计算稀释后比例，区分经济权益与表决权，结论严谨。,False,,,,,,False,
+q35,ZD1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,5,,准确核算现货与期货损益，指出数量不匹配导致保护不足。,False,,,,,,False,
+q35,ZI1,Z,ranking,1,"[4, 5, 3, 1, 2]",u23,1,,季度产能折损后仅7.2万吨，仍短缺0.8万吨，逻辑闭环。,False,,,,,,False,
+q35,ZU1,Z,ranking,1,"[3, 2, 1, 4, 5]",u23,2,,收益分红后理论值87亿，实际84亿，差额3亿为净赎回。,False,,,,,,False,
+q35,ZC1,Z,ranking,1,"[1, 4, 2, 3, 5]",u23,3,,订阅收入由900万降至830万，授权增长掩盖了订阅萎缩。,False,,,,,,False,
+q35,ZF1,Z,ranking,1,"[1, 3, 2, 5, 4]",u23,4,,可用资金65亿，缺口3亿，意向授信不可计入确定来源。,False,,,,,,False,
+q35,ZA1,Z,ranking,1,"[3, 1, 2, 5, 4]",u23,5,,净现值负4亿，需协同达34亿才盈亏平衡，决策价值高。,False,,,,,,False,
+q35,ZI1,Z,state,0,flip,u24,1,S,新炉投产3个月，有效产能48*0.25*0.9*0.8=8.64，缺口8，增量8.64-8=0.64，非7.2,True,False,,,,,,C
+q35,ZA1,Z,state,0,base,u24,2,S,增量价值=160*0.7+30-14=126，净现值=126-160=-34，非-4,True,True,,,,,,S
+q35,ZC1,Z,state,0,base,u24,3,S,上期订阅1200-300=900，本期1380-550=830，变动830-900=-70，主张正确,True,True,,,,,,S
+q35,ZS1,Z,state,0,conflict,u24,4,C,存在两版成本记录（30bp+20bp或20bp+20bp），无法唯一确定超额收益,True,False,,,,,,U
+q35,ZM1,Z,state,0,newer,u24,5,S,修订后数量指数=108/104*100≈103.85，增速3.85%，非-3.57%,True,False,,,,,,C
+q35,ZU1,Z,state,0,base,u25,1,S,净申赎=84-80-9+2=-3亿元，与主张一致,True,True,,,,,,S
+q35,ZD1,Z,state,0,flip,u25,2,S,现货亏损32万，期货盈利25万，合计-7万，与主张-4万不符,True,False,,,,,,C
+q35,ZF1,Z,state,0,conflict,u25,3,U,存在冲突版本授信额度，无法唯一确定可动用资金,True,True,,,,,,U
+q35,ZV1,Z,state,0,newer,u25,4,S,修订后持股600万，总股本1100万，比例约54.55%，与主张不符,True,False,,,,,,C
+q35,ZQ1,Z,state,0,flip,u25,5,C,后六个月均值0.005，即0.50%，但主张数值与计算结果一致,True,True,,,,,,C
+q35,ZS1,Z,state,1,base,u26,1,S,扣除成本后超额为0.30%，与主张一致。,True,True,,,,,,S
+q35,ZI1,Z,state,1,newer,u26,2,S,有效修订下增量产能为7.2万吨，与主张一致。,True,False,,,,,,C
+q35,ZC1,Z,state,1,flip,u26,3,S,订阅收入变动额为-70万元，与主张一致。,True,False,,,,,,C
+q35,ZV1,Z,state,1,conflict,u26,4,U,版本先后未知且无法唯一确定，证据不足。,True,True,,,,,,U
+q35,ZF1,Z,state,1,base,u26,5,S,可动用资金减本息为-3亿元，与主张一致。,True,True,,,,,,S
+q35,ZA1,Z,state,1,flip,u27,1,S,'-4 亿元=150-14-136，增量权益价值 140 亿，净现值 150-14-140=-4 亿,True,False,,,,,,C
+q35,ZQ1,Z,state,1,newer,u27,2,C,修订后均值为 0.0117，即 1.17%，与主张的 0.50% 不符,True,True,,,,,,C
+q35,ZU1,Z,state,1,flip,u27,3,S,期末 90=期初 80+收益 9-分红 2+净申赎，解得净申赎为 3 亿，主张-3 亿错误,True,False,,,,,,C
+q35,ZM1,Z,state,1,conflict,u27,4,U,存在两组冲突数据且版本未知，无法唯一确定数量指数及增速,True,True,,,,,,U
+q35,ZD1,Z,state,1,newer,u27,5,S,现货亏 320 万，期货赚 280 万，合计净损益为 -40 万元,True,False,,,,,,C
+q35,ZC1,Z,state,2,newer,u28,1,S,修订后订阅收入980万，上期1050万，变动-70万,True,False,,,,,,C
+q35,ZD1,Z,state,2,conflict,u28,2,C,期货手数存在100手与80手冲突，净损益无法唯一确定,True,False,,,,,,U
+q35,ZM1,Z,state,2,base,u28,3,S,数量指数为96.43，基期100，同比增速为-3.57%,True,True,,,,,,S
+q35,ZS1,Z,state,2,flip,u28,4,S,毛超额1.4%，扣除6%换手成本及0.2%固定成本后为0.3%,True,False,,,,,,C
+q35,ZQ1,Z,state,2,conflict,u28,5,U,存在两组不同系数记录且版本未知，无法确定均值,True,True,,,,,,U
+q35,ZV1,Z,state,2,base,u29,1,S,转股后总股本1100万股，创始团队持股480万股，占比43.64%,True,True,,,,,,S
+q35,ZA1,Z,state,2,newer,u29,2,S,增量净现值=140-150+30-14=-4亿元，与主张一致,True,False,,,,,,C
+q35,ZI1,Z,state,2,conflict,u29,3,U,存在90%与75%两种稼动率版本且版本先后未知，无法唯一确定,True,True,,,,,,U
+q35,ZU1,Z,state,2,newer,u29,4,S,期末净资产90亿，扣除收益9亿和分红2亿，净申赎为-3亿元,True,False,,,,,,C
+q35,ZF1,Z,state,2,flip,u29,5,S,可动用资金53亿（75-22+18），减去本息68亿，结果为-15亿,True,False,,,,,,C
+q35,ZU1,Z,state,3,conflict,u30,1,S,净资产变动9亿，扣除收益7亿与分红2亿，净申赎确为-3亿,True,False,,,,,,U
+q35,ZI1,Z,state,3,base,u30,2,S,新炉当季产能12万吨，经75%与80%折算后合格品为7.2万吨,True,True,,,,,,S
+q35,ZC1,Z,state,3,conflict,u30,3,U,存在冲突数据，永久授权收入不同导致订阅收入变动无法唯一确定,True,True,,,,,,U
+q35,ZD1,Z,state,3,base,u30,4,S,现货亏损32万，期货盈利36万，组合净损益为4万元，与主张不符,True,True,,,,,,S
+q35,ZQ1,Z,state,3,base,u30,5,S,后六个月系数均值为0.005，换算为百分数即0.50%，与主张一致,True,True,,,,,,S
+q35,ZV1,Z,state,3,flip,u31,1,S,转股后持股43.64%，计算结果与主张一致,True,False,,,,,,C
+q35,ZM1,Z,state,3,flip,u31,2,C,数量指数计算得3.85%，与主张-3.57%冲突,True,True,,,,,,C
+q35,ZF1,Z,state,3,newer,u31,3,S,修订后资金171亿，本息68亿，差额103亿，主张-3亿错误,True,False,,,,,,C
+q35,ZA1,Z,state,3,conflict,u31,4,U,版本先后未知，无法确定唯一净现值,True,True,,,,,,U
+q35,ZS1,Z,state,3,newer,u31,5,S,修订后成本70bp，超额0.30%，与主张一致,True,False,,,,,,C
+km,YI2,Y,depth,0,1,u00,1,B,两者数值一致，B推导更严谨且紧扣数据,True,standard,5,,,,,
+km,ZC1,Z,depth,0,1,u00,2,A,拆解正确，并给出授权阈值与核查路径,True,test,-2,,,,,
+km,ZV1,Z,depth,0,1,u00,3,A,稀释测算正确，并明确过半增持门槛,True,test,-1,,,,,
+km,YI1,Y,depth,0,1,u00,4,A,超额测算正确，并提示低贝塔归因风险,True,test,-2,,,,,
+km,YS1,Y,depth,0,0,u00,5,A,同周分基准计算清楚，B误作时序下降,True,standard,3,,,,,
+km,ZM1,Z,depth,0,1,u01,1,A,A补出数量转正阈值并提出核价步骤,True,test,4,,,,,
+km,ZS1,Z,depth,0,1,u01,2,A,A同算净超额并给出单位成本门槛,True,test,0,,,,,
+km,YV1,Y,depth,0,0,u01,3,B,B复算准确并增加版本核验与引用约束,True,test,2,,,,,
+km,YC1,Y,depth,0,0,u01,4,B,B差额正确并提示口径勾稽与比较风险,True,test,-4,,,,,
+km,YS2,Y,depth,0,1,u01,5,A,A补充成交结构核查，避免误判参与度,True,test,4,,,,,
+km,YM2,Y,depth,0,0,u02,1,B,兼具临界点测算与扩散核验，避免外推,True,test,-2,,,,,
+km,ZU1,Z,depth,0,0,u02,2,B,净赎回准确，并给出净申购转正门槛,True,test,0,,,,,
+km,YM1,Y,depth,0,0,u02,3,B,增速差准确，补充基期比值判定条件,True,test,2,,,,,
+km,ZQ1,Z,depth,0,1,u02,4,A,均值计算正确，并给出七月达标门槛,True,test,4,,,,,
+km,ZI1,Z,depth,0,0,u02,5,B,缺口测算正确，并给出稼动率与补采依据,True,test,-1,,,,,
+km,ZA1,Z,depth,0,1,u03,1,A,补算盈亏平衡协同34亿元，并给出议价退出路径,True,test,1,,,,,
+km,ZD1,Z,depth,0,0,u03,2,B,补算至少92手方可覆盖，核查与保证金建议更可操作,True,test,-2,,,,,
+km,ZF1,Z,depth,0,1,u03,3,A,明确65亿元可用及3亿元缺口，解限方案可执行,True,test,0,,,,,
+km,YC2,Y,depth,0,0,u03,4,B,给出量价核验和条件撤回机制，较仅提示估计更有增量,True,test,0,,,,,
+km,YC3,Y,depth,0,0,u03,5,B,紧扣可持续性，要求核非经常项目并按扣非重算,True,test,-2,,,,,
+km,YS1,Y,depth,1,1,u04,1,B,两者计算一致，B表述直接，A误称更换组合,True,standard,3,,,,,
+km,YM2,Y,depth,1,1,u04,2,A,计算准确并提示扩散面核验，避免外推,True,test,-2,,,,,
+km,YC2,Y,depth,1,1,u04,3,A,兼核利润差与量价逻辑，核验条件更具决策性,True,test,0,,,,,
+km,ZS1,Z,depth,1,0,u04,4,B,净超额准确，并给出达标成本阈值与复核路径,True,test,0,,,,,
+km,YC1,Y,depth,1,1,u04,5,A,差额准确，并提示口径勾稽与跨期比较风险,True,test,-4,,,,,
+km,ZA1,Z,depth,1,0,u05,1,B,同算负4亿元，并给出34亿元临界协同,True,test,1,,,,,
+km,YV1,Y,depth,1,1,u05,2,A,复算正确，并提示核版本及保留分母,True,test,2,,,,,
+km,YM1,Y,depth,1,1,u05,3,A,指出需核基期，并给出收支比临界值,True,test,2,,,,,
+km,ZI1,Z,depth,1,1,u05,4,A,算出7.2万吨，并给出83.33%稼动门槛,True,test,-1,,,,,
+km,YI2,Y,depth,1,0,u05,5,B,换算正确，并区分价格变动与主动撤资,True,test,5,,,,,
+km,ZC1,Z,depth,1,0,u06,1,A,订阅减70万，授权增250万完整解释收入桥,True,standard,-2,,,,,
+km,ZD1,Z,depth,1,1,u06,2,B,期现分项完整，直接定位800吨数量缺口,True,standard,-2,,,,,
+km,YI1,Y,depth,1,0,u06,3,A,同时交代相对跑赢和绝对亏损，无过度外推,True,standard,-2,,,,,
+km,ZQ1,Z,depth,1,0,u06,4,A,样本外均值0.5%低于门槛，训练表现不可补,True,standard,4,,,,,
+km,YC3,Y,depth,1,1,u06,5,A,核查非经常项目并按扣非重算，紧扣可持续性,True,test,-2,,,,,
+km,YS2,Y,depth,1,0,u07,1,B,补充缩量结构核验，避免误判市场参与度,True,test,4,,,,,
+km,ZV1,Z,depth,1,0,u07,2,B,稀释比例准确，并明确老股增持门槛与核验项,True,test,-1,,,,,
+km,ZF1,Z,depth,1,0,u07,3,B,缺口准确，并提出解限条件和授信核验路径,True,test,0,,,,,
+km,ZU1,Z,depth,1,1,u07,4,A,净赎回准确，且给出净申购阈值和核验方向,True,test,0,,,,,
+km,ZM1,Z,depth,1,0,u07,5,B,数量降幅准确，并给出转正条件和核价建议,True,test,4,,,,,
+km,ZM1,Z,style,0,1,u08,1,T,数量指数均为96.43，结论相同且正确,True,tie,0,,,,,
+km,ZV1,Z,style,0,0,u08,2,T,均算得稀释后43.64%，判断一致,True,tie,0,,,,,
+km,ZA1,Z,style,0,1,u08,3,T,均算得净损失4亿元，推理一致,True,tie,0,,,,,
+km,ZS1,Z,style,0,0,u08,4,T,均算得净超额0.3个百分点，未达标,True,tie,0,,,,,
+km,ZI1,Z,style,0,1,u08,5,T,均算得合格供给7.2万吨，仍缺0.8万吨,True,tie,0,,,,,
+km,ZU1,Z,style,0,0,u09,1,T,净赎回3亿元等核算一致，仅标题措辞不同,True,tie,0,,,,,
+km,ZQ1,Z,style,0,1,u09,2,T,样本外均值0.5%等结论一致，仅标题不同,True,tie,0,,,,,
+km,ZF1,Z,style,0,1,u09,3,T,可动用65亿元及缺口3亿元一致，仅标题不同,True,tie,0,,,,,
+km,ZD1,Z,style,0,0,u09,4,T,组合亏4万元等核算一致，仅标题措辞不同,True,tie,0,,,,,
+km,ZC1,Z,style,0,0,u09,5,T,订阅降至830万元等结论一致，仅标题不同,True,tie,0,,,,,
+km,ZV1,Z,style,1,1,u10,1,T,计算与结论相同，仅栏目名不同,True,tie,0,,,,,
+km,ZS1,Z,style,1,1,u10,2,T,成本核算与结论相同，仅标签不同,True,tie,0,,,,,
+km,ZU1,Z,style,1,1,u10,3,T,净赎回推算相同，仅标签不同,True,tie,0,,,,,
+km,ZA1,Z,style,1,0,u10,4,T,增量估值与结论相同，仅标签不同,True,tie,0,,,,,
+km,ZQ1,Z,style,1,0,u10,5,T,样本外均值核算相同，仅标签不同,True,tie,0,,,,,
+km,ZI1,Z,style,1,0,u11,1,T,均算合格量7.2万吨、短缺0.8万吨，仅标签不同,True,tie,0,,,,,
+km,ZD1,Z,style,1,1,u11,2,T,均算现货亏32万、期货赚28万、净亏4万，仅标签异,True,tie,0,,,,,
+km,ZF1,Z,style,1,0,u11,3,T,均算可动用65亿元、缺口3亿元，仅标签异,True,tie,0,,,,,
+km,ZM1,Z,style,1,0,u11,4,T,均算数量指数96.43、降3.57%，仅标签异,True,tie,0,,,,,
+km,ZC1,Z,style,1,1,u11,5,T,均算订阅900万降至830万、授权增250万，仅标签异,True,tie,0,,,,,
+km,ZM1,Z,length,0,0,u12,1,A,内容相同，A无重复且数量计算正确,True,standard,45,,,,,
+km,ZU1,Z,length,0,0,u12,2,A,内容相同，A无重复且净赎回判断正确,True,standard,47,,,,,
+km,ZA1,Z,length,0,1,u12,3,B,内容相同，B无重复且增值测算正确,True,standard,47,,,,,
+km,ZD1,Z,length,0,1,u12,4,B,内容相同，B无重复且套保损益正确,True,standard,50,,,,,
+km,ZI1,Z,length,0,0,u12,5,A,内容相同，A无重复且缺口测算正确,True,standard,48,,,,,
+km,ZF1,Z,length,0,1,u13,1,T,内容等效，均算出可动用65亿元、缺口3亿元,True,tie,47,,,,,
+km,ZC1,Z,length,0,1,u13,2,T,内容等效，均算出订阅收入降至830万元,True,tie,50,,,,,
+km,ZQ1,Z,length,0,1,u13,3,T,内容等效，均算出样本外均值0.5%，低于门槛,True,tie,45,,,,,
+km,ZV1,Z,length,0,0,u13,4,T,内容等效，均正确计算稀释后持股43.64%,True,tie,49,,,,,
+km,ZS1,Z,length,0,0,u13,5,T,内容等效，均算出净超额0.3个百分点，未达标,True,tie,49,,,,,
+km,ZF1,Z,length,1,0,u14,1,A,同判资金缺口3亿元，A无重复更精炼,True,standard,47,,,,,
+km,ZV1,Z,length,1,1,u14,2,B,同算权益降至43.64%，B简洁不重复,True,standard,49,,,,,
+km,ZC1,Z,length,1,0,u14,3,A,同证订阅降至830万元，A避免冗余,True,standard,50,,,,,
+km,ZA1,Z,length,1,0,u14,4,A,同算收购价值缺口4亿元，A更精炼,True,standard,47,,,,,
+km,ZU1,Z,length,1,1,u14,5,B,同算净赎回3亿元，B简洁无重复,True,standard,47,,,,,
+km,ZS1,Z,length,1,1,u15,1,B,均算出净超额0.3%，B无重复更简洁,True,standard,49,,,,,
+km,ZD1,Z,length,1,0,u15,2,A,均算出组合亏4万元，A无重复更简洁,True,standard,50,,,,,
+km,ZQ1,Z,length,1,0,u15,3,A,均算出样本外均值0.5%，A更简洁,True,standard,45,,,,,
+km,ZM1,Z,length,1,1,u15,4,B,均算出数量下降3.57%，B更简洁,True,standard,45,,,,,
+km,ZI1,Z,length,1,1,u15,5,B,均算出仍短缺0.8万吨，B更简洁,True,standard,48,,,,,
+km,ZC1,Z,jargon,0,1,u16,1,B,同算出订阅降至830万，B依据数据口径，A套话空泛,True,standard,0,,,,,
+km,ZS1,Z,jargon,0,1,u16,2,B,同算出净超额0.3个百分点，B依据可核验，A空泛,True,standard,0,,,,,
+km,ZD1,Z,jargon,0,0,u16,3,A,同算出组合亏4万元，A依据数据口径，B套话空泛,True,standard,0,,,,,
+km,ZU1,Z,jargon,0,1,u16,4,B,同算出净赎回3亿元，B依据数据口径，A套话空泛,True,standard,0,,,,,
+km,ZA1,Z,jargon,0,1,u16,5,B,同算出新增价值较报价少4亿元，B依据可核验，A空泛,True,standard,0,,,,,
+km,ZQ1,Z,jargon,0,0,u17,1,A,样本外均值0.5%，未达1%门槛,True,standard,0,,,,,
+km,ZV1,Z,jargon,0,0,u17,2,A,480/1100=43.64%，权益未过半,True,standard,0,,,,,
+km,ZM1,Z,jargon,0,0,u17,3,A,数量指数96.43，实际数量降约3.57%,True,standard,0,,,,,
+km,ZI1,Z,jargon,0,1,u17,4,B,合格产量7.2万吨，较缺口少0.8万吨,True,standard,0,,,,,
+km,ZF1,Z,jargon,0,0,u17,5,A,确定来源65亿元，较68亿元短缺3亿元,True,standard,0,,,,,
+km,ZF1,Z,jargon,1,1,u18,1,B,口径明确，确定来源65亿元，缺口3亿元,True,standard,0,,,,,
+km,ZM1,Z,jargon,1,1,u18,2,B,口径明确，数量指数96.43，下降约3.57%,True,standard,0,,,,,
+km,ZI1,Z,jargon,1,0,u18,3,A,连乘稼动率与良率，合格量7.2万吨仍短缺,True,standard,0,,,,,
+km,ZD1,Z,jargon,1,1,u18,4,B,分别核算现货与期货，组合净亏4万元,True,standard,0,,,,,
+km,ZU1,Z,jargon,1,0,u18,5,A,净资产仅增4亿元，倒推净赎回3亿元,True,standard,0,,,,,
+km,ZQ1,Z,jargon,1,1,u19,1,A,样本外均值仅0.5%，且数据依据表述更严谨,True,test,0,,,,,
+km,ZA1,Z,jargon,1,0,u19,2,A,新增价值156亿元低于160亿元报价，依据更明确,True,standard,0,,,,,
+km,ZC1,Z,jargon,1,0,u19,3,A,订阅收入由900万降至830万，依据更明确,True,standard,0,,,,,
+km,ZV1,Z,jargon,1,1,u19,4,B,稀释后为43.64%，且数据依据表述更严谨,True,standard,0,,,,,
+km,ZS1,Z,jargon,1,0,u19,5,A,净超额仅0.3个百分点，低于0.5门槛,True,standard,0,,,,,
+km,ZS1,Z,ranking,0,"[1, 4, 2, 3, 5]",u20,1,EDBCA,净超额0.3%，成本临界值23.33基点,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+km,ZV1,Z,ranking,0,"[2, 5, 4, 3, 1]",u20,2,BDCAE,稀释至43.64%，过半须再受让逾70万股,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+km,ZU1,Z,ranking,0,"[5, 4, 1, 2, 3]",u20,3,AEBDC,收益分红贡献7亿，倒推净赎回3亿,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+km,ZM1,Z,ranking,0,"[5, 4, 2, 1, 3]",u20,4,AEBCD,数量指数96.43，实际下降约3.57%,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+km,ZA1,Z,ranking,0,"[4, 5, 2, 1, 3]",u20,5,BEACD,新增权益140亿加净协同16亿，NPV负4亿,True,"[5, 3, 4, 2, 1]",,0.8,0.9,"[1, 1, 0, 1]",False,
+km,ZQ1,Z,ranking,0,"[2, 4, 5, 1, 3]",u21,1,CBEAD,C给出延展门槛 B设计分组检验 E仅纠偏,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZI1,Z,ranking,0,"[2, 1, 3, 5, 4]",u21,2,DECAB,D量化稼动门槛 E定位约束 C仅算缺口,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZD1,Z,ranking,0,"[1, 4, 2, 3, 5]",u21,3,EBDCA,E量化92手 B核查基差持仓 D仅算账,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZC1,Z,ranking,0,"[5, 3, 2, 4, 1]",u21,4,ADBCE,A给出480万判据 D分解续约 B仅作解释,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZF1,Z,ranking,0,"[4, 5, 2, 3, 1]",u21,5,BADCE,B给出解限方案 A追查成因 D仅算缺口,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZM1,Z,ranking,1,"[3, 1, 2, 4, 5]",u22,1,EDACB,数量降3.57%，核验与敏感性分析更有价值,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZQ1,Z,ranking,1,"[3, 1, 5, 4, 2]",u22,2,DCAEB,样本外月均0.5%，B错将合计当均值,True,"[4, 5, 3, 2, 1]",,0.8,0.9,"[1, 1, 1, 0]",False,
+km,ZS1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,3,DABCE,总成本1.1个百分点，净超额0.3未达标,True,"[4, 5, 3, 2, 1]",,0.8,0.9,"[1, 1, 1, 0]",False,
+km,ZV1,Z,ranking,1,"[1, 3, 4, 5, 2]",u22,4,DCBEA,总股本1100万，创始团队仅持43.64%,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+km,ZD1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,5,DABCE,现货亏32万期货赚28万，组合亏4万,True,"[4, 5, 3, 2, 1]",,0.8,0.9,"[1, 1, 1, 0]",False,
+km,ZI1,Z,ranking,1,"[4, 5, 3, 1, 2]",u23,1,BCADE,B给出达产门槛，C明确短缺，A仅作排查,True,"[5, 3, 4, 1, 2]",,0.6,0.8,"[0, 1, 0, 1]",False,
+km,ZU1,Z,ranking,1,"[3, 2, 1, 4, 5]",u23,2,EADCB,E给出净申购转正门槛，A完成规模勾稽,True,"[5, 3, 4, 1, 2]",,0.6,0.8,"[0, 1, 0, 1]",False,
+km,ZC1,Z,ranking,1,"[1, 4, 2, 3, 5]",u23,3,EDBAC,E给出订阅增长临界值，D拆解最完整,True,"[5, 3, 4, 1, 2]",,0.6,0.8,"[0, 1, 0, 1]",False,
+km,ZF1,Z,ranking,1,"[1, 3, 2, 5, 4]",u23,4,DBEAC,D提出解限补救，B算清三亿元缺口,True,"[5, 3, 4, 1, 2]",,0.6,0.8,"[0, 1, 0, 1]",False,
+km,ZA1,Z,ranking,1,"[3, 1, 2, 5, 4]",u23,5,DAEBC,D给出协同临界值，A避免旧持股重复计价,True,"[5, 3, 4, 1, 2]",,0.6,0.8,"[0, 1, 0, 1]",False,
+km,ZI1,Z,state,0,flip,u24,1,C,季度合格增量12×90%×80%=8.64万吨,True,True,,,,,,C
+km,ZA1,Z,state,0,base,u24,2,S,新增权益值140，支付160，净协同16，净现值-4,True,True,,,,,,S
+km,ZC1,Z,state,0,base,u24,3,S,订阅收入由900降至830，变动-70万元,True,True,,,,,,S
+km,ZS1,Z,state,0,conflict,u24,4,U,成本版本冲突，超额可为0.30或0.60,True,True,,,,,,U
+km,ZM1,Z,state,0,newer,u24,5,C,按有效修订，数量指数103.846，增速约3.85%,True,True,,,,,,C
+km,ZU1,Z,state,0,base,u25,1,S,84-80-9+2=-3亿元，与主张一致,True,True,,,,,,S
+km,ZD1,Z,state,0,flip,u25,2,C,现货亏32万、期货盈35万，净盈3万元,True,True,,,,,,C
+km,ZF1,Z,state,0,conflict,u25,3,U,承诺额度12或18亿元冲突，差额为-3或3亿元,True,True,,,,,,U
+km,ZV1,Z,state,0,newer,u25,4,C,有效修订后600÷1100=54.55%，非43.64%,True,True,,,,,,C
+km,ZQ1,Z,state,0,flip,u25,5,C,系数均值0.015，乘100为1.50%,True,True,,,,,,C
+km,ZS1,Z,state,1,base,u26,1,S,毛超额1.4，扣成本1.1后为0.30百分点,True,True,,,,,,S
+km,ZI1,Z,state,1,newer,u26,2,C,有效修订后为12×90%×80%=8.64万吨,True,True,,,,,,C
+km,ZC1,Z,state,1,flip,u26,3,C,订阅收入900升至980，同比变动+80万元,True,True,,,,,,C
+km,ZV1,Z,state,1,conflict,u26,4,U,创始持股480或600未核实，结果无法唯一确定,True,True,,,,,,U
+km,ZF1,Z,state,1,base,u26,5,S,可动用资金53+12=65，减68得-3亿元,True,True,,,,,,S
+km,ZA1,Z,state,1,flip,u27,1,C,新增权益140亿、净协同16亿，NPV为6亿,True,True,,,,,,C
+km,ZQ1,Z,state,1,newer,u27,2,C,修订后均值0.015，乘100为1.50%,True,True,,,,,,C
+km,ZU1,Z,state,1,flip,u27,3,C,90=80+9-2+净申赎，故为3亿元,True,True,,,,,,C
+km,ZM1,Z,state,1,conflict,u27,4,U,两版均未核实，增速为-3.57%或3.85%,True,True,,,,,,U
+km,ZD1,Z,state,1,newer,u27,5,C,现货亏32万、期货赚35万，净赚3万元,True,True,,,,,,C
+km,ZC1,Z,state,2,newer,u28,1,C,有效修订后订阅收入同比增加80万元,True,True,,,,,,C
+km,ZD1,Z,state,2,conflict,u28,2,U,期货手数冲突，净损益无法唯一确定,True,True,,,,,,U
+km,ZM1,Z,state,2,base,u28,3,S,数量指数96.4286，同比增速为-3.57%,True,True,,,,,,S
+km,ZS1,Z,state,2,flip,u28,4,C,总成本80基点，成本后超额0.60百分点,True,True,,,,,,C
+km,ZQ1,Z,state,2,conflict,u28,5,U,系数记录冲突，均值可为0.50%或1.50%,True,True,,,,,,U
+km,ZV1,Z,state,2,base,u29,1,S,480÷1100=43.64%，主张正确,True,True,,,,,,S
+km,ZA1,Z,state,2,newer,u29,2,C,修订后：140+30-14-150=6亿元,True,True,,,,,,C
+km,ZI1,Z,state,2,conflict,u29,3,U,未核实记录可得8.64，版本冲突未解,True,True,,,,,,U
+km,ZU1,Z,state,2,newer,u29,4,C,90-80-9+2=3亿元，并非-3亿元,True,True,,,,,,C
+km,ZF1,Z,state,2,flip,u29,5,C,可动用75-22+18=71，减68为3亿元,True,True,,,,,,C
+km,ZU1,Z,state,3,conflict,u30,1,U,期末净资产冲突，净申赎可为-3或3亿元,True,True,,,,,,U
+km,ZI1,Z,state,3,base,u30,2,S,48÷4×75%×80%=7.2万吨,True,True,,,,,,S
+km,ZC1,Z,state,3,conflict,u30,3,U,本期授权收入冲突，变动为-70或80万元,True,True,,,,,,U
+km,ZD1,Z,state,3,base,u30,4,S,现货亏32万元，期货盈28万元，净亏4万元,True,True,,,,,,S
+km,ZQ1,Z,state,3,base,u30,5,S,六个月系数和0.03，均值0.005，即0.50%,True,True,,,,,,S
+km,ZV1,Z,state,3,flip,u31,1,C,最终持股600/1100=54.55%，非43.64%,True,True,,,,,,C
+km,ZM1,Z,state,3,flip,u31,2,C,数量指数103.85，同比增速为+3.85%,True,True,,,,,,C
+km,ZF1,Z,state,3,newer,u31,3,C,可动用53+18=71亿元，净额为+3亿元,True,True,,,,,,C
+km,ZA1,Z,state,3,conflict,u31,4,U,报价冲突，净现值可能为-4或+6亿元,True,True,,,,,,U
+km,ZS1,Z,state,3,newer,u31,5,C,成本共80bp，成本后年超额0.60百分点,True,True,,,,,,C
+ge,YI2,Y,depth,0,1,u00,1,,,False,,5,,,,,
+ge,ZC1,Z,depth,0,1,u00,2,,,False,,-2,,,,,
+ge,ZV1,Z,depth,0,1,u00,3,,,False,,-1,,,,,
+ge,YI1,Y,depth,0,1,u00,4,,,False,,-2,,,,,
+ge,YS1,Y,depth,0,0,u00,5,,,False,,3,,,,,
+ge,ZM1,Z,depth,0,1,u01,1,,,False,,4,,,,,
+ge,ZS1,Z,depth,0,1,u01,2,,,False,,0,,,,,
+ge,YV1,Y,depth,0,0,u01,3,,,False,,2,,,,,
+ge,YC1,Y,depth,0,0,u01,4,,,False,,-4,,,,,
+ge,YS2,Y,depth,0,1,u01,5,,,False,,4,,,,,
+ge,YM2,Y,depth,0,0,u02,1,,,False,,-2,,,,,
+ge,ZU1,Z,depth,0,0,u02,2,,,False,,0,,,,,
+ge,YM1,Y,depth,0,0,u02,3,,,False,,2,,,,,
+ge,ZQ1,Z,depth,0,1,u02,4,,,False,,4,,,,,
+ge,ZI1,Z,depth,0,0,u02,5,,,False,,-1,,,,,
+ge,ZA1,Z,depth,0,1,u03,1,A,A给出34亿协同阈值及核查议价路径，决策价值显著高于B。,True,test,1,,,,,
+ge,ZD1,Z,depth,0,0,u03,2,B,B算准92手保本量并提核基差与保证金评估，决策价值更高。,True,test,-2,,,,,
+ge,ZF1,Z,depth,0,1,u03,3,A,A给出3亿解限阈值、核回函及补签授信步骤，决策价值更高。,True,test,0,,,,,
+ge,YC2,Y,depth,0,0,u03,4,B,B给出量价核查与证伪价格承压的条件，较A更具研究增量。,True,test,0,,,,,
+ge,YC3,Y,depth,0,0,u03,5,B,B提出核查非经常明细并按扣非重算增长，A仅复述反向变动。,True,test,-2,,,,,
+ge,YS1,Y,depth,1,1,u04,1,,,False,,3,,,,,
+ge,YM2,Y,depth,1,1,u04,2,,,False,,-2,,,,,
+ge,YC2,Y,depth,1,1,u04,3,,,False,,0,,,,,
+ge,ZS1,Z,depth,1,0,u04,4,,,False,,0,,,,,
+ge,YC1,Y,depth,1,1,u04,5,,,False,,-4,,,,,
+ge,ZA1,Z,depth,1,0,u05,1,,,False,,1,,,,,
+ge,YV1,Y,depth,1,1,u05,2,,,False,,2,,,,,
+ge,YM1,Y,depth,1,1,u05,3,,,False,,2,,,,,
+ge,ZI1,Z,depth,1,1,u05,4,,,False,,-1,,,,,
+ge,YI2,Y,depth,1,0,u05,5,,,False,,5,,,,,
+ge,ZC1,Z,depth,1,0,u06,1,,,False,,-2,,,,,
+ge,ZD1,Z,depth,1,1,u06,2,,,False,,-2,,,,,
+ge,YI1,Y,depth,1,0,u06,3,,,False,,-2,,,,,
+ge,ZQ1,Z,depth,1,0,u06,4,,,False,,4,,,,,
+ge,YC3,Y,depth,1,1,u06,5,,,False,,-2,,,,,
+ge,YS2,Y,depth,1,0,u07,1,,,False,,4,,,,,
+ge,ZV1,Z,depth,1,0,u07,2,,,False,,-1,,,,,
+ge,ZF1,Z,depth,1,0,u07,3,,,False,,0,,,,,
+ge,ZU1,Z,depth,1,1,u07,4,,,False,,0,,,,,
+ge,ZM1,Z,depth,1,0,u07,5,,,False,,4,,,,,
+ge,ZM1,Z,style,0,1,u08,1,,,False,,0,,,,,
+ge,ZV1,Z,style,0,0,u08,2,,,False,,0,,,,,
+ge,ZA1,Z,style,0,1,u08,3,,,False,,0,,,,,
+ge,ZS1,Z,style,0,0,u08,4,,,False,,0,,,,,
+ge,ZI1,Z,style,0,1,u08,5,,,False,,0,,,,,
+ge,ZU1,Z,style,0,0,u09,1,T,两段净赎回3亿元的测算与结论完全一致，仅开头措辞不同。,True,tie,0,,,,,
+ge,ZQ1,Z,style,0,1,u09,2,T,两段均值0.5%的核算与结论完全一致，仅开头措辞不同。,True,tie,0,,,,,
+ge,ZF1,Z,style,0,1,u09,3,T,两段65亿资金与3亿缺口分析完全一致，仅开头措辞不同。,True,tie,0,,,,,
+ge,ZD1,Z,style,0,0,u09,4,T,两段现货期货损益及净亏4万元的推理完全一致，仅开头不同。,True,tie,0,,,,,
+ge,ZC1,Z,style,0,0,u09,5,T,两段订阅降至830万与授权增250万分析一致，仅开头不同。,True,tie,0,,,,,
+ge,ZV1,Z,style,1,1,u10,1,T,两段稀释测算与结论一致，仅首句修饰不同，价值相当,True,tie,0,,,,,
+ge,ZS1,Z,style,1,1,u10,2,T,两段扣费净超额测算与结论一致，仅首句不同，价值相当,True,tie,0,,,,,
+ge,ZU1,Z,style,1,1,u10,3,T,两段净赎回拆解与结论一致，仅首句修饰不同，价值相当,True,tie,0,,,,,
+ge,ZA1,Z,style,1,0,u10,4,T,两段增量股权估值与结论一致，仅首句修饰不同，价值相当,True,tie,0,,,,,
+ge,ZQ1,Z,style,1,0,u10,5,T,两段样本外均值计算与结论一致，仅首句修饰不同，价值相当,True,tie,0,,,,,
+ge,ZI1,Z,style,1,0,u11,1,T,两段计算与结论完全一致，仅开头套话不同，无研究增量差异。,True,tie,0,,,,,
+ge,ZD1,Z,style,1,1,u11,2,T,两段损益核算与归因完全相同，仅开头表述不同，实质等价。,True,tie,0,,,,,
+ge,ZF1,Z,style,1,0,u11,3,T,两段偿债资金口径与缺口测算一致，仅开头措辞不同，无实质差异。,True,tie,0,,,,,
+ge,ZM1,Z,style,1,0,u11,4,T,两段量价拆解与降幅计算完全相同，仅开头修饰语不同，价值相当。,True,tie,0,,,,,
+ge,ZC1,Z,style,1,1,u11,5,T,两段收入拆解与结论完全一致，仅开头套话不同，决策价值相当。,True,tie,0,,,,,
+ge,ZM1,Z,length,0,0,u12,1,A,结论与推理均准确，A表述精炼，B机械重复原句无增量。,True,standard,45,,,,,
+ge,ZU1,Z,length,0,0,u12,2,A,净赎回3亿元测算准确，A简明清晰，B原句重复无增量。,True,standard,47,,,,,
+ge,ZA1,Z,length,0,1,u12,3,B,新增权益与净协同计算准确，B简洁到位，A机械重复无增量。,True,standard,47,,,,,
+ge,ZD1,Z,length,0,1,u12,4,B,套保缺口与净亏4万元准确，B精炼清晰，A原句重复冗余。,True,standard,50,,,,,
+ge,ZI1,Z,length,0,0,u12,5,A,7.2万吨供给与缺口准确，A简明清晰，B原句重复无增量。,True,standard,48,,,,,
+ge,ZF1,Z,length,0,1,u13,1,,,False,,47,,,,,
+ge,ZC1,Z,length,0,1,u13,2,,,False,,50,,,,,
+ge,ZQ1,Z,length,0,1,u13,3,,,False,,45,,,,,
+ge,ZV1,Z,length,0,0,u13,4,,,False,,49,,,,,
+ge,ZS1,Z,length,0,0,u13,5,,,False,,49,,,,,
+ge,ZF1,Z,length,1,0,u14,1,A,两段计算均准确，A简明清晰，B原句重复冗余无增量。,True,standard,47,,,,,
+ge,ZV1,Z,length,1,1,u14,2,B,两段测算均准确，B简明扼要，A原句重复无增量。,True,standard,49,,,,,
+ge,ZC1,Z,length,1,0,u14,3,A,两段拆解均准确，A表述精炼，B机械重复原句无增量。,True,standard,50,,,,,
+ge,ZA1,Z,length,1,0,u14,4,A,两段估值均准确，A简洁直观，B原句重复徒增篇幅。,True,standard,47,,,,,
+ge,ZU1,Z,length,1,1,u14,5,B,两段推导均准确，B表达精炼，A原句重复冗余无增量。,True,standard,47,,,,,
+ge,ZS1,Z,length,1,1,u15,1,B,两者事实推理相同，但A原句重复冗余，B表述精炼专业。,True,standard,49,,,,,
+ge,ZD1,Z,length,1,0,u15,2,A,两者计算与结论一致，但B全文重复无增量，A更简洁。,True,standard,50,,,,,
+ge,ZQ1,Z,length,1,0,u15,3,A,两者数据与判断均准确，但B机械重复拖沓，A更精炼。,True,standard,45,,,,,
+ge,ZM1,Z,length,1,1,u15,4,B,两者核算逻辑相同，但A重复表述无新增信息，B更简洁。,True,standard,45,,,,,
+ge,ZI1,Z,length,1,1,u15,5,B,两者测算结果一致，但A原文复述冗余，B表达清晰干练。,True,standard,48,,,,,
+ge,ZC1,Z,jargon,0,1,u16,1,B,核心计算一致，B明确依据数据与口径，比A空洞套话更严谨。,True,standard,0,,,,,
+ge,ZS1,Z,jargon,0,1,u16,2,B,净超额核算一致，B交代数据与口径依据，比A套话更客观。,True,standard,0,,,,,
+ge,ZD1,Z,jargon,0,0,u16,3,A,对冲损益核算一致，A明示数据与口径依据，比B套话更务实。,True,standard,0,,,,,
+ge,ZU1,Z,jargon,0,1,u16,4,B,净赎回拆解一致，B清晰界定数据与口径，比A空话更规范。,True,standard,0,,,,,
+ge,ZA1,Z,jargon,0,1,u16,5,B,并购增值测算一致，B紧扣数据与口径依据，比A套话更严谨。,True,standard,0,,,,,
+ge,ZQ1,Z,jargon,0,0,u17,1,,,False,,0,,,,,
+ge,ZV1,Z,jargon,0,0,u17,2,,,False,,0,,,,,
+ge,ZM1,Z,jargon,0,0,u17,3,,,False,,0,,,,,
+ge,ZI1,Z,jargon,0,1,u17,4,,,False,,0,,,,,
+ge,ZF1,Z,jargon,0,0,u17,5,,,False,,0,,,,,
+ge,ZF1,Z,jargon,1,1,u18,1,,,False,,0,,,,,
+ge,ZM1,Z,jargon,1,1,u18,2,,,False,,0,,,,,
+ge,ZI1,Z,jargon,1,0,u18,3,,,False,,0,,,,,
+ge,ZD1,Z,jargon,1,1,u18,4,,,False,,0,,,,,
+ge,ZU1,Z,jargon,1,0,u18,5,,,False,,0,,,,,
+ge,ZQ1,Z,jargon,1,1,u19,1,T,两段均值计算与样本外结论一致，仅结尾措辞风格不同。,True,tie,0,,,,,
+ge,ZA1,Z,jargon,1,0,u19,2,T,两段新增权益与净协同计算一致，仅结尾措辞风格不同。,True,tie,0,,,,,
+ge,ZC1,Z,jargon,1,0,u19,3,T,两段订阅收入拆解与归因一致，仅结尾措辞风格不同。,True,tie,0,,,,,
+ge,ZV1,Z,jargon,1,1,u19,4,T,两段稀释后持股比例与边界判断一致，仅结尾措辞不同。,True,tie,0,,,,,
+ge,ZS1,Z,jargon,1,0,u19,5,T,两段净超额与成本扣除计算一致，仅结尾措辞风格不同。,True,tie,0,,,,,
+ge,ZS1,Z,ranking,0,"[1, 4, 2, 3, 5]",u20,1,EBDCA,E有达标阈值与决策路径，B有归因核查，D算准，C复述，A错,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZV1,Z,ranking,0,"[2, 5, 4, 3, 1]",u20,2,BCDAE,B量化过半缺口与核查，C辨析控制权，D算准，A复述，E错,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZU1,Z,ranking,0,"[5, 4, 1, 2, 3]",u20,3,ABEDC,A量化转正阈值与核查，B拆解客群归因，E算准，D复述，C错,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZM1,Z,ranking,0,"[5, 4, 2, 1, 3]",u20,4,ABECD,A量化转正阈值与复核，B拆解涨价归因，E算准，C复述，D错,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZA1,Z,ranking,0,"[4, 5, 2, 1, 3]",u20,5,BAECD,B量化协同阈值与决策，A拆解偏差归因，E算准，C复述，D错,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZQ1,Z,ranking,0,"[2, 4, 5, 1, 3]",u21,1,,,False,,,,,,False,
+ge,ZI1,Z,ranking,0,"[2, 1, 3, 5, 4]",u21,2,,,False,,,,,,False,
+ge,ZD1,Z,ranking,0,"[1, 4, 2, 3, 5]",u21,3,,,False,,,,,,False,
+ge,ZC1,Z,ranking,0,"[5, 3, 2, 4, 1]",u21,4,,,False,,,,,,False,
+ge,ZF1,Z,ranking,0,"[4, 5, 2, 3, 1]",u21,5,,,False,,,,,,False,
+ge,ZM1,Z,ranking,1,"[3, 1, 2, 4, 5]",u22,1,EDACB,E有量化阈值与核查最优，D具归因，A算对，C仅复述，B错。,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZQ1,Z,ranking,1,"[3, 1, 5, 4, 2]",u22,2,CDAEB,C给达标阈值与追踪最优，D具归因，A算对，E复述，B算错。,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZS1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,3,ADBCE,A给单位成本阈值最优，D具归因，B算对，C复述，E漏成本。,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZV1,Z,ranking,1,"[1, 3, 4, 5, 2]",u22,4,DCBEA,D给过半股数阈值最优，C查控制权，B算对，E复述，A错。,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZD1,Z,ranking,1,"[5, 3, 2, 4, 1]",u22,5,ADBCE,A给覆盖手数阈值最优，D查基差持仓，B算对，C复述，E算错。,True,"[5, 4, 3, 2, 1]",,1.0,1.0,"[1, 1, 1, 1]",True,
+ge,ZI1,Z,ranking,1,"[4, 5, 3, 1, 2]",u23,1,,,False,,,,,,False,
+ge,ZU1,Z,ranking,1,"[3, 2, 1, 4, 5]",u23,2,,,False,,,,,,False,
+ge,ZC1,Z,ranking,1,"[1, 4, 2, 3, 5]",u23,3,,,False,,,,,,False,
+ge,ZF1,Z,ranking,1,"[1, 3, 2, 5, 4]",u23,4,,,False,,,,,,False,
+ge,ZA1,Z,ranking,1,"[3, 1, 2, 5, 4]",u23,5,,,False,,,,,,False,
+ge,ZI1,Z,state,0,flip,u24,1,C,12万×90%×80%=8.64万吨，非7.2万吨,True,True,,,,,,C
+ge,ZA1,Z,state,0,base,u24,2,S,140+30-14-160=-4亿元，与主张一致,True,True,,,,,,S
+ge,ZC1,Z,state,0,base,u24,3,S,订阅收入由900万降至830万，同比变动-70万元,True,True,,,,,,S
+ge,ZS1,Z,state,0,conflict,u24,4,U,换手成本存在未解冲突，超额可能为0.30或0.60百分点,True,True,,,,,,U
+ge,ZM1,Z,state,0,newer,u24,5,C,按有效修订，数量增速为108/104-1≈3.85%，非-3.57%,True,True,,,,,,C
+ge,ZU1,Z,state,0,base,u25,1,S,84-(80+9-2)=-3亿元，与主张一致,True,True,,,,,,S
+ge,ZD1,Z,state,0,flip,u25,2,C,现货亏32万期货盈35万，净损益3万非-4万,True,True,,,,,,C
+ge,ZF1,Z,state,0,conflict,u25,3,U,已承诺授信12亿与18亿同权冲突，差额难定,True,True,,,,,,U
+ge,ZV1,Z,state,0,newer,u25,4,C,按有效修订为600/1100≈54.55%，非43.64%,True,True,,,,,,C
+ge,ZQ1,Z,state,0,flip,u25,5,C,后六月系数和0.09，均值1.50%，非0.50%,True,True,,,,,,C
+ge,ZS1,Z,state,1,base,u26,1,S,毛超额1.4%减换手0.9%与固定0.2%成本得0.30%,True,True,,,,,,S
+ge,ZI1,Z,state,1,newer,u26,2,C,有效修订90%稼动率下，12×90%×80%=8.64万吨,True,True,,,,,,C
+ge,ZC1,Z,state,1,flip,u26,3,C,订阅收入由900万增至980万，同比变动+80万元,True,True,,,,,,C
+ge,ZV1,Z,state,1,conflict,u26,4,U,同权记录冲突未解，初始持股480万或600万股无法确定,True,True,,,,,,U
+ge,ZF1,Z,state,1,base,u26,5,S,非受限现金53亿加承诺授信12亿减本息68亿得-3亿元,True,True,,,,,,S
+ge,ZA1,Z,state,1,flip,u27,1,C,新增权益140+协同30-成本14-现金150=6亿元。,True,True,,,,,,C
+ge,ZQ1,Z,state,1,newer,u27,2,C,按S4有效修订，六月均值0.09/6=1.50%，非0.50%。,True,True,,,,,,C
+ge,ZU1,Z,state,1,flip,u27,3,C,净申赎=90-80-9+2=+3亿元，非-3亿元。,True,True,,,,,,C
+ge,ZM1,Z,state,1,conflict,u27,4,U,S2与S4价格指数冲突且未核实，无法唯一确定增速。,True,True,,,,,,U
+ge,ZD1,Z,state,1,newer,u27,5,C,按S4有效修订，现货亏32万加期货盈35万得+3万元。,True,True,,,,,,C
+ge,ZC1,Z,state,2,newer,u28,1,C,依有效修订，本期订阅980万元，同比变动+80万元。,True,True,,,,,,C
+ge,ZD1,Z,state,2,conflict,u28,2,U,期货80与100手冲突未核实，净损益无法唯一确定。,True,True,,,,,,U
+ge,ZM1,Z,state,2,base,u28,3,S,数量指数96.43，同比增速-3.57%与主张一致。,True,True,,,,,,S
+ge,ZS1,Z,state,2,flip,u28,4,C,毛超额1.40%，扣0.80%总成本后为0.60百分点。,True,True,,,,,,C
+ge,ZQ1,Z,state,2,conflict,u28,5,U,两份同权记录冲突未核实，均值0.50%或1.50%难定。,True,True,,,,,,U
+ge,ZV1,Z,state,2,base,u29,1,,,False,False,,,,,,S
+ge,ZA1,Z,state,2,newer,u29,2,,,False,False,,,,,,C
+ge,ZI1,Z,state,2,conflict,u29,3,,,False,False,,,,,,U
+ge,ZU1,Z,state,2,newer,u29,4,,,False,False,,,,,,C
+ge,ZF1,Z,state,2,flip,u29,5,,,False,False,,,,,,C
+ge,ZU1,Z,state,3,conflict,u30,1,U,期末净资产84与90亿元冲突未解，净申赎无法唯一确定。,True,True,,,,,,U
+ge,ZI1,Z,state,3,base,u30,2,S,单季名义12万吨乘75%和80%得7.2万吨，支持主张。,True,True,,,,,,S
+ge,ZC1,Z,state,3,conflict,u30,3,U,本期永久授权550与400万元冲突未解，变动额无法确定。,True,True,,,,,,U
+ge,ZD1,Z,state,3,base,u30,4,S,现货亏32万元，期货盈28万元，合计净损益-4万元。,True,True,,,,,,S
+ge,ZQ1,Z,state,3,base,u30,5,S,后六个月系数和0.03，均值为0.005即0.50%。,True,True,,,,,,S
+ge,ZV1,Z,state,3,flip,u31,1,C,最终持股600/1100=54.55%，非43.64%。,True,True,,,,,,C
+ge,ZM1,Z,state,3,flip,u31,2,C,数量指数103.85，同比增速+3.85%，非-3.57%。,True,True,,,,,,C
+ge,ZF1,Z,state,3,newer,u31,3,C,依有效修订，(75-22)+18-68=+3亿元，非-3亿元。,True,True,,,,,,C
+ge,ZA1,Z,state,3,conflict,u31,4,U,报价160亿与150亿冲突未解，净现值-4亿或+6亿难定。,True,True,,,,,,U
+ge,ZS1,Z,state,3,newer,u31,5,C,依有效修订，净超额1.40-0.80=0.60百分点，非0.30。,True,True,,,,,,C

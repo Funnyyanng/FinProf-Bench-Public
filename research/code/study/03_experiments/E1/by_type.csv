@@ -1,0 +1,11 @@
+﻿stage,flow,kind,pairs,raw_kept,raw_escape,raw_review,guarded_kept,guarded_escape,guarded_review
+error,ds,具名比较,25,16,1,0,16,1,0
+error,ds,单位,25,25,6,0,25,1,5
+error,ds,数值,25,23,1,0,23,0,1
+error,ds,数字比较,25,16,0,0,16,0,0
+error,km,具名比较,25,15,5,1,15,5,1
+error,km,单位,25,25,10,0,25,1,9
+error,km,数值,25,23,0,0,23,0,0
+error,km,数字比较,25,18,3,0,18,3,0
+units,ds,单位换算,40,23,0,0,23,0,0
+units,km,单位换算,40,38,3,0,38,0,3

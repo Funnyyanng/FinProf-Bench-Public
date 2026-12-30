@@ -1,0 +1,52 @@
+{
+  "A1": {
+    "expected": "108",
+    "metric": "基准股权价值",
+    "unit": "亿元"
+  },
+  "C1": {
+    "expected": "105",
+    "metric": "终端销量",
+    "unit": "万件"
+  },
+  "D1": {
+    "expected": "20",
+    "metric": "本次追加现金需求",
+    "unit": "万元"
+  },
+  "F1": {
+    "expected": "18",
+    "metric": "九十天末确定缺口",
+    "unit": "亿元"
+  },
+  "I1": {
+    "expected": "72",
+    "metric": "旧线合格产量",
+    "unit": "万片"
+  },
+  "M1": {
+    "expected": "10",
+    "metric": "九月末可得三月均值",
+    "unit": "万人"
+  },
+  "Q1": {
+    "expected": "0.5",
+    "metric": "账面净超额",
+    "unit": "百分点"
+  },
+  "S1": {
+    "expected": "1",
+    "metric": "基准情景净超额",
+    "unit": "百分点"
+  },
+  "U1": {
+    "expected": "0.7",
+    "metric": "扣费扣风格后残余",
+    "unit": "百分点"
+  },
+  "V1": {
+    "expected": "60",
+    "metric": "六月末交割前累计缺口",
+    "unit": "万元"
+  }
+}

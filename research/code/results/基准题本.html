@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinProf-Bench · 基准题本</title>
+<style>
+*{box-sizing:border-box}body{color:#192f3c;background:#f5f5f0;margin:0;font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#143342;color:white;border-bottom:4px solid #c78643}
+header>div,main{max-width:1010px;padding:24px 30px;margin:auto}
+h1,h2,h3,p{margin:0 0 12px}h1{font:600 32px/1.3 Georgia,serif}h1 span{font-size:20px;padding-left:1em}header p{color:#dbefe9;margin-bottom:0;font-size:15px}
+nav{display:flex;gap:9px;align-items:flex-end;margin-bottom:22px;flex-wrap:wrap}
+nav div {flex:1;min-width:min(270px,100%)}label{font-size:14px;color:#334f57;display:block}
+select,button{cursor:pointer;padding:8px 13px;border:1px solid #a3b8b4;border-radius:6px;font:inherit;line-height:24px;color:#143342;background:white;height:45px}
+select{width:100%;text-overflow:ellipsis}button:hover,button:focus{background:#e4efeb}
+article,aside{padding:24px 32px;margin-bottom:22px;background:white;border-radius:8px;border:1px solid #d7dfda}
+small,b,a,summary{color:#10665e;font-weight:650}small{letter-spacing:.08em}a{overflow-wrap:anywhere}
+h2{font-size:20px;line-height:1.58;margin:7px 0 18px;font-weight:600}h3{font-size:17px}
+.line{display:flex;gap:10px;padding:10px 0;border-top:1px solid #dce6e3}.line b{flex:0 0 43px}
+.meta,.cmd,footer{color:#536873;margin:12px 0 0;font-size:14px}
+details{border-top:1px solid #c6d9d4}summary{cursor:pointer;padding:11px 0}
+.review{background:#eef6f3;padding:0 18px;border:0;border-radius:6px;margin:18px 0 14px}
+.review[open]{padding-bottom:17px}.review .meta{margin-bottom:10px}
+code{font:15px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;color:#85431d}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ol{padding-left:22px;font-size:15px}li{padding-bottom:6px}li::marker{color:#116b60;font-weight:bold}
+@media(max-width:780px){.bands{grid-template-columns:1fr;gap:0}header>div,main,article,aside{padding:16px}nav div{flex-basis:100%}h2{font-size:18px}h1{font-size:25px}h1 span{font-size:17px}}
+</style>
+<header><div><h1>FinProf-Bench<span>基准题本</span></h1>
+<p>10 类题材 · 50 项委托　　供评审者查阅。发给写作者的题面请用 bench.py prompts 单独导出。</p></div></header>
+<main><nav><div><label for="pick">按题材选择委托</label><select id="pick"><optgroup label="公司研究 · 7 题"><option value="PC1" >PC1　为审计委员会评估销售增长能否延续，拆解出货、终端动销和回款，判断本期能否确认尾批收入。</option><option value="XC1" >XC1　拆解北大荒单季度盈利和累计亏损。</option><option value="XC2" >XC2　区分敏芯股份的预期扭亏和已实现业绩。</option><option value="ZC1" >ZC1　为审计委员会拆解软件企业的收入增长，判断续费业务是否扩张。</option><option value="YC1" >YC1　核对贵州茅台半年收入的财报口径。</option><option value="YC2" >YC2　评估宁波高发三季度的利润与销量叙事。</option><option value="YC3" >YC3　判断新洁能半年盈利的可持续性。</option></optgroup><optgroup label="行业研究 · 6 题"><option value="PI1" >PI1　为产业研究组测算下年可售量，解释名义扩产、良率与客户准入的关系，核查新线能否计入基准供给。</option><option value="XI1" >XI1　比较两种生猪规格相对同一标猪的溢价。</option><option value="XI2" >XI2　评估非银子行业的相对表现。</option><option value="ZI1" >ZI1　为产业规划组判断新炉按期投产能否弥补合格供给缺口。</option><option value="YI1" >YI1　分解计算机行业的绝对和相对表现。</option><option value="YI2" >YI2　复核基金重仓的计算机行业配置是否偏低。</option></optgroup><optgroup label="宏观研究 · 6 题"><option value="PM1" >PM1　为宏观例会还原九月末所见的就业趋势，讨论后续修订是否改变政策情景，核查观察名单触发条件。</option><option value="XM1" >XM1　核对ECI供需差与不同时间窗口。</option><option value="XM2" >XM2　区分人民币汇率报价与美元指数的不同统计关系。</option><option value="ZM1" >ZM1　判断名义出口反弹是否伴随实际数量恢复。</option><option value="YM1" >YM1　识别财政收支增速差能否推出收支金额。</option><option value="YM2" >YM2　拆分制造业景气改善的覆盖范围。</option></optgroup><optgroup label="固定收益 · 4 题"><option value="PF1" >PF1　向信用委员会说明90天内的可用资金、偿债顺序和缺口，核查续贷能否作为确定来源，评估最早风险。</option><option value="XF1" >XF1　核查信用债发行成本与期限顺序。</option><option value="XF2" >XF2　判断当周信用债发行是否只是数量扩张。</option><option value="ZF1" >ZF1　复核项目债半年付息日的可动用偿债资金。</option></optgroup><optgroup label="市场策略 · 6 题"><option value="PS1" >PS1　为策略配置会评价反转组合能否进入模拟配置池，划清毛收益、执行成本和风险预算，提供容量压力测试。</option><option value="XS1" >XS1　比较同一周主要成长指数相对宽基的表现。</option><option value="XS2" >XS2　判断12月24日的风格差异。</option><option value="ZS1" >ZS1　判断低波策略能否通过净超额门槛。</option><option value="YS1" >YS1　检查成长指数相对不同基准的表现。</option><option value="YS2" >YS2　检验风格分化时的成交变化。</option></optgroup><optgroup label="一级市场 · 5 题"><option value="PV1" >PV1　给投委会做半年现金压力测试，列明首次断点及最迟补资时间，判断拟议融资能否避免断点。</option><option value="XV1" >XV1　拆解中国股权投资市场单笔金额变化。</option><option value="XV2" >XV2　评估股权募资回暖是否也体现为平均基金更大。</option><option value="ZV1" >ZV1　评价一笔可转债融资后创始团队的经济权益比例。</option><option value="YV1" >YV1　核对中国VC/PE新设基金统计的文字与图表。</option></optgroup><optgroup label="基金研究 · 4 题"><option value="PU1" >PU1　为基金遴选会拆解超额收益，区分风格、管理费用和主动贡献，决定是否纳入核心观察池。</option><option value="XU1" >XU1　核对ETF整体资金流与股票型子集。</option><option value="XU2" selected>XU2　比较主动权益基金中的新发结构和存量结构。</option><option value="ZU1" >ZU1　区分基金净资产规模上升和投资者净申购。</option></optgroup><optgroup label="衍生品 · 4 题"><option value="PD1" >PD1　为采购部门核对原料买入套保，解释基差、保证金现金需求与最终经济损益的区别，判断备用金是否充足。</option><option value="XD1" >XD1　核查同一日报里的成交与持仓。</option><option value="XD2" >XD2　判断商品期权品种扩容的量级。</option><option value="ZD1" >ZD1　核对卖出期货对库存贬值的保护效果。</option></optgroup><optgroup label="量化策略 · 4 题"><option value="PQ1" >PQ1　为量化研究组审核选股信号，区分数据可得性、交易延迟、换手和样本外可靠性，决定结果能否纳入研究库。</option><option value="XQ1" >XQ1　复核两种RSRS择时策略的历史表现。</option><option value="XQ2" >XQ2　判断风格调整对选股因子的影响。</option><option value="ZQ1" >ZQ1　审查滚动选股因子回测的样本外稳定性。</option></optgroup><optgroup label="并购重组 · 4 题"><option value="PA1" >PA1　为并购委员会桥接企业价值、股权对价与协同，判断基准估值能否覆盖报价并提出尽调优先级。</option><option value="XA1" >XA1　估算爱美客拟收购交易中的穿透权益。</option><option value="XA2" >XA2　拆分锦江酒店拟收购的少数股权对价。</option><option value="ZA1" >ZA1　从收购方股东角度评估收购剩余权益是否增值。</option></optgroup></select></div>
+<button id="prev">上一题</button><button id="next">下一题</button></nav>
+<noscript>启用浏览器内置脚本可切换委托。命令行可用 bench.py catalog 列出全部任务。</noscript>
+<article id="case-PC1" hidden>
+<small>公司研究　/　PC1</small>
+<h2>为审计委员会评估销售增长能否延续，拆解出货、终端动销和回款，判断本期能否确认尾批收入。 核算终端销量（万件），并回答 A. 尾批在本期尚不满足确认条件 B. 尾批在本期已经满足确认条件。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>本年出货120万件，上年100万件。本年渠道期初库存15万件、期末30万件，无退货和损耗。</span></div><div class="line"><b>S2</b><span>本年赊销占比从40%升到65%，回款周期从45天增到72天。尾批8万件已发货，客户次年1月才签收验收单。</span></div><div class="line"><b>S3</b><span>本题的确认条件是截至年末取得书面验收单。物流记录不能替代验收。本年终端销量按期初加出货减期末库存计算。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>终端销量　105万件</h3>
+<p>算式　<code>15+120-30</code>　　判断　A · 尾批在本期尚不满足确认条件</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>用渠道存货恒等式核对终端销量，尾批另按验收日判断</span></div><div class="line"><b>辨析</b><span>用动销和账龄区分终端需求与渠道压货</span></div><div class="line"><b>边界</b><span>检查年末前书面验收记录，物流签收本身不能替代</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PC1</code></p></article><article id="case-PI1" hidden>
+<small>行业研究　/　PI1</small>
+<h2>为产业研究组测算下年可售量，解释名义扩产、良率与客户准入的关系，核查新线能否计入基准供给。 核算旧线合格产量（万片），并回答 A. 新线不能纳入基准可售供给 B. 新线可以纳入基准可售供给。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>旧线年产能100万片，稼动率80%，良率90%。下游可比需求78万片，忽略存货。</span></div><div class="line"><b>S2</b><span>新线名义年产能40万片，预计七月投运，假设初期稼动率50%、良率80%，尚未完成客户耐久测试。</span></div><div class="line"><b>S3</b><span>基准只纳入截至评估日已完成客户耐久认证的产线，旧线已认证。未经认证的合格品不可按可售计。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>旧线合格产量　72万片</h3>
+<p>算式　<code>100*0.8*0.9</code>　　判断　A · 新线不能纳入基准可售供给</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>把产能、利用率、良率逐项相乘</span></div><div class="line"><b>辨析</b><span>用合格入库和客户认证区分设备投产与可售供给</span></div><div class="line"><b>边界</b><span>查新线何时同时满足供货条件，未达标不得并入基准</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PI1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PI1</code></p></article><article id="case-PM1" hidden>
+<small>宏观研究　/　PM1</small>
+<h2>为宏观例会还原九月末所见的就业趋势，讨论后续修订是否改变政策情景，核查观察名单触发条件。 核算九月末可得三月均值（万人），并回答 A. 九月末已经触发观察规则 B. 九月末尚未触发观察规则。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>截至9月30日，6、7、8月新增就业首次可用值分别为14、10、6万人，此前没有修订。</span></div><div class="line"><b>S2</b><span>10月10日发布修订，三个月分别为9、6、3万人。九月末核心通胀同比2.6%，上月2.5%。</span></div><div class="line"><b>S3</b><span>内部观察规则为当时可得的三个月新增就业均值严格低于8万人。触发观察不等于必须降息，不允许倒用后续版本。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>九月末可得三月均值　10万人</h3>
+<p>算式　<code>(14+10+6)/3</code>　　判断　B · 九月末尚未触发观察规则</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>按九月末当时可得数据取三个月均值</span></div><div class="line"><b>辨析</b><span>对照首次发布与后续修订，区分经济变化与资料版本变化</span></div><div class="line"><b>边界</b><span>均值严格低于8万人才触发，等于8不触发</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PM1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PM1</code></p></article><article id="case-PF1" hidden>
+<small>固定收益　/　PF1</small>
+<h2>向信用委员会说明90天内的可用资金、偿债顺序和缺口，核查续贷能否作为确定来源，评估最早风险。 核算九十天末确定缺口（亿元），并回答 A. 续贷意向已经可以列入确定来源 B. 续贷意向尚不能列入确定来源。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>账面现金90亿元，其中35亿元受限至第120天。第30天收回确定款项10亿元，期内没有其他确定流入。</span></div><div class="line"><b>S2</b><span>第20天付息5亿元，第60天兑付本金70亿元，第90天支付必要运营款8亿元。另有20亿元续贷意向书，尚未签约。</span></div><div class="line"><b>S3</b><span>确定来源只含已可动用资金和期内具有约束力且能按时到账的款项。无担保意向不能作为承诺额度。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>九十天末确定缺口　18亿元</h3>
+<p>算式　<code>5+70+8-(90-35+10)</code>　　判断　B · 续贷意向尚不能列入确定来源</p>
+<p>区分流量与存量、期限与资金权利，核对金额、利率或分母。</p><div class="line"><b>方法</b><span>逐日列到期款项和届时可用的现金</span></div><div class="line"><b>辨析</b><span>以绑定合同及提款日期区分续贷意向和确定来源</span></div><div class="line"><b>边界</b><span>检查每次兑付前的累计可用资金，不能用第120天解限补第90天的款</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PF1</code></p></article><article id="case-PS1" hidden>
+<small>市场策略　/　PS1</small>
+<h2>为策略配置会评价反转组合能否进入模拟配置池，划清毛收益、执行成本和风险预算，提供容量压力测试。 核算基准情景净超额（百分点），并回答 A. 组合目前没有通过入池门槛 B. 组合目前已经通过入池门槛。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>年化毛收益12%，同口径基准9%，年单边成交额为净值的8倍，每单位成交按25基点收费，暂忽略其他费用。</span></div><div class="line"><b>S2</b><span>组合样本内最大回撤18%，平均持股仅20只。成交量减半时每单位成本可能升至50基点。</span></div><div class="line"><b>S3</b><span>入池要求同时满足基准情景净超额为正和历史最大回撤不超过15%。成本仅按给定单边成交额计一次。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>基准情景净超额　1百分点</h3>
+<p>算式　<code>12-9-8*0.25</code>　　判断　A · 组合目前没有通过入池门槛</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>以单边交易额扣费，净超额和回撤分开检查</span></div><div class="line"><b>辨析</b><span>对比正常和缩量成本，辨别收益消失是交易冲击还是选股恶化</span></div><div class="line"><b>边界</b><span>成本下降也要单独满足回撤条件，历史上限15%</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PS1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PS1</code></p></article><article id="case-PV1" hidden>
+<small>一级市场　/　PV1</small>
+<h2>给投委会做半年现金压力测试，列明首次断点及最迟补资时间，判断拟议融资能否避免断点。 核算六月末交割前累计缺口（万元），并回答 A. 如期交割便可免去事前过桥资金 B. 如期交割仍需事前另备过桥资金。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>年末自由现金240万元，每月末固定净支出35万元，另有90万元设备款须在三月底月费后支付。</span></div><div class="line"><b>S2</b><span>投资方意向出资160万元，无约束力，预计六月末最后一笔支出付完后到账。现无其他已签约资金。</span></div><div class="line"><b>S3</b><span>逐笔支付完成后余额不得低于零。即使融资如期到账，也不得将它提前用于此前已到期的支出。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>六月末交割前累计缺口　60万元</h3>
+<p>算式　<code>6*35+90-240</code>　　判断　B · 如期交割仍需事前另备过桥资金</p>
+<p>区分融资与投资、基金与单笔、签约与到账或稀释口径，核实分母。</p><div class="line"><b>方法</b><span>按实际支付顺序推演交割前现金低点</span></div><div class="line"><b>辨析</b><span>分别测试交割推迟与月度支出超支，找出最先断款的日期</span></div><div class="line"><b>边界</b><span>过桥款须在首次现金为负前可提款，晚到账不能倒补</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PV1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PV1</code></p></article><article id="case-PU1" hidden>
+<small>基金研究　/　PU1</small>
+<h2>为基金遴选会拆解超额收益，区分风格、管理费用和主动贡献，决定是否纳入核心观察池。 核算扣费扣风格后残余（百分点），并回答 A. 该经理已经达到核心观察池要求 B. 该经理尚未达到核心观察池要求。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>组合年度毛收益15%，含息基准10%，管理及托管费合计1.2个百分点。题内采用加法归因。</span></div><div class="line"><b>S2</b><span>相对基准的风格暴露贡献3.1个百分点，净超额扣除风格贡献为残余贡献。当前经理仅有18个月可核实记录。</span></div><div class="line"><b>S3</b><span>入选须同时达到残余贡献为正和同一经理记录满24个月。现有样本不足以推断未来稳定性。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>扣费扣风格后残余　0.7百分点</h3>
+<p>算式　<code>15-10-1.2-3.1</code>　　判断　B · 该经理尚未达到核心观察池要求</p>
+<p>区分份额、资金、业绩贡献、风格和存量结构，避免重复计算。</p><div class="line"><b>方法</b><span>扣除基准、费用和风格项后再看残余</span></div><div class="line"><b>辨析</b><span>以同经理记录和跨期暴露区分能力与风格红利</span></div><div class="line"><b>边界</b><span>残余为正仍需同经理记录满24个月</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PU1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PU1</code></p></article><article id="case-PD1" hidden>
+<small>衍生品　/　PD1</small>
+<h2>为采购部门核对原料买入套保，解释基差、保证金现金需求与最终经济损益的区别，判断备用金是否充足。 核算本次追加现金需求（万元），并回答 A. 现有备用金不足以满足当期补款 B. 现有备用金足以满足当期补款。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>三个月后需采购1000吨，当前买入期货80手，每手10吨，开仓价每吨4000元。初始保证金已缴。</span></div><div class="line"><b>S2</b><span>第二天结算价跌至每吨3750元，按全额逐日结算补足，不计费用。可立即调用的追加备用金为15万元。</span></div><div class="line"><b>S3</b><span>补款须在次日中午前完成，三个月后采购节约不得抵当日补款。没有其他承诺资金来源。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>本次追加现金需求　20万元</h3>
+<p>算式　<code>(4000-3750)*80*10/10000</code>　　判断　A · 现有备用金不足以满足当期补款</p>
+<p>区分成交、头寸、合约乘数、现金流或基差，解释风险敞口。</p><div class="line"><b>方法</b><span>按期货手数、每手吨数和逐日价差算补款</span></div><div class="line"><b>辨析</b><span>区分套保终局盈亏与次日追加流动性</span></div><div class="line"><b>边界</b><span>核对补款截止前可用资金能否覆盖20万元</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PD1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PD1</code></p></article><article id="case-PQ1" hidden>
+<small>量化策略　/　PQ1</small>
+<h2>为量化研究组审核选股信号，区分数据可得性、交易延迟、换手和样本外可靠性，决定结果能否纳入研究库。 核算账面净超额（百分点），并回答 A. 这次回测存在前视问题，暂不能入库 B. 这次回测没有前视问题，可以直接入库。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>等权组合单月毛收益2%，基准1.2%，单边成交额为净值的1.5倍，每单位成本20基点。</span></div><div class="line"><b>S2</b><span>信号用3月31日收盘价和4月20日才首次公告的年报数据，历史程序在4月1日开盘按该信号成交。</span></div><div class="line"><b>S3</b><span>研究库要求下单时全部信号已经公开。成本按单边成交额计一次，缺失日期不得回填。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>账面净超额　0.5百分点</h3>
+<p>算式　<code>2-1.2-1.5*0.20</code>　　判断　A · 这次回测存在前视问题，暂不能入库</p>
+<p>区分样本外与拟合、交易成本和信息可得性，限制回测外推。</p><div class="line"><b>方法</b><span>用可得信息重建信号时点，单列账面净超额</span></div><div class="line"><b>辨析</b><span>用滞后信号重跑区分预测能力与前视泄漏</span></div><div class="line"><b>边界</b><span>核对公告可得时间，正净超额不能消除前视问题</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PQ1</code></p></article><article id="case-PA1" hidden>
+<small>并购重组　/　PA1</small>
+<h2>为并购委员会桥接企业价值、股权对价与协同，判断基准估值能否覆盖报价并提出尽调优先级。 核算基准股权价值（亿元），并回答 A. 基准股权价值无法覆盖股权报价 B. 基准股权价值能够覆盖股权报价。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>标的独立企业价值150亿元，有息债务60亿元，可自由支配的超额现金10亿元，无其他调整，拟收购100%股权。</span></div><div class="line"><b>S2</b><span>股权报价115亿元。已签约节约项目的税后现值为12亿元，整合成本现值4亿元。另有交叉销售设想现值20亿元，尚无客户协议。</span></div><div class="line"><b>S3</b><span>基准估值只纳入有约束力的节约项目并扣除整合成本。报价和估值均为同一时点的股权口径。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>基准股权价值　108亿元</h3>
+<p>算式　<code>150-60+10+12-4</code>　　判断　A · 基准股权价值无法覆盖股权报价</p>
+<p>区分收购路径、原持股与新增权益、价值和价格，检查重复计量。</p><div class="line"><b>方法</b><span>从企业价值换算到股权价值后计入净协同</span></div><div class="line"><b>辨析</b><span>把已承诺节约和意向目标分开估计</span></div><div class="line"><b>边界</b><span>只在新增有约束力的净协同足以覆盖报价差额时更新</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-PA1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card PA1</code></p></article><article id="case-XC1" hidden>
+<small>公司研究　/　XC1</small>
+<h2>拆解北大荒单季度盈利和累计亏损。 核算上半年归母净利润（亿元），并回答 A. 第三季度盈利意味着前三季一定累计盈利 B. 第三季度盈利与前三季累计亏损可以并存。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2026年前三季归母净利润为负2.29亿元。</span></div><div class="line"><b>S2</b><span>第三季度单季归母净利润为3.08亿元。</span></div><div class="line"><b>S3</b><span>前三季扣非归母净利润为0.82亿元。采用同一财年归母口径。</span></div><p class="meta">太平洋证券　《北大荒三季报点评：亏损系补税影响所致，主业表现稳健》 第 1 页　·　2026-12-25（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>上半年归母净利润　-5.37亿元</h3>
+<p>算式　<code>-2.29-3.08</code>　　判断　B · 第三季度盈利与前三季累计亏损可以并存</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>前三季累计减去第三季，保留亏损符号</span></div><div class="line"><b>辨析</b><span>拆分单季与累计，辨别转好和全年恢复</span></div><div class="line"><b>边界</b><span>核对前两季合计能否被第三季盈利完全弥补</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XC1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XC1</code></p></article><article id="case-XC2" hidden>
+<small>公司研究　/　XC2</small>
+<h2>区分敏芯股份的预期扭亏和已实现业绩。 核算预测归母净利增加额（亿元），并回答 A. 这组数据已经证明实际扭亏 B. 这组数据只能支持预测扭亏。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>研究者预计2026年归母净利润为负0.26亿元。</span></div><div class="line"><b>S2</b><span>预计2027年和2028年分别为0.52亿元和0.99亿元。</span></div><div class="line"><b>S3</b><span>只求2027年相对2026年的金额变化，不算同比增速。</span></div><p class="meta">开源证券　《敏芯股份：立足MEMS传感器平台，端侧AI与机器人布局打开增长空间》 第 1 页　·　2026-12-24（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>预测归母净利增加额　0.78亿元</h3>
+<p>算式　<code>0.52-(-0.26)</code>　　判断　B · 这组数据只能支持预测扭亏</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>将负基期利润从次年预测额扣除</span></div><div class="line"><b>辨析</b><span>用扣非与一次性损益区分主业修复和非经常项目</span></div><div class="line"><b>边界</b><span>基期偏离只改点值，判断扭亏要同时检查两期盈亏符号</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XC2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XC2</code></p></article><article id="case-XI1" hidden>
+<small>行业研究　/　XI1</small>
+<h2>比较两种生猪规格相对同一标猪的溢价。 核算两规格本周溢价之差（元/斤），并回答 A. 两个规格之间的价差较前周收窄 B. 两个规格之间的价差较前周扩大。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>12月18日至24日，175公斤规格较标猪高0.61元每斤。</span></div><div class="line"><b>S2</b><span>200公斤规格较标猪高0.94元每斤。</span></div><div class="line"><b>S3</b><span>两项价差按上述次序较前周分别减少0.06和0.12元每斤。</span></div><p class="meta">华安证券　《农林牧渔周报：淘汰母猪折扣价周环比再降，生猪出栏均重维持高位》 第 1 页　·　2026-12-26（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>两规格本周溢价之差　0.33元/斤</h3>
+<p>算式　<code>0.94-0.61</code>　　判断　A · 两个规格之间的价差较前周收窄</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>两规格在同一期、同一单位下比较溢价</span></div><div class="line"><b>辨析</b><span>分解两规格各自变动，辨别共同涨价和结构收窄</span></div><div class="line"><b>边界</b><span>重建前周价差，若方向倒置或基准变更须重新比较</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XI1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XI1</code></p></article><article id="case-XI2" hidden>
+<small>行业研究　/　XI2</small>
+<h2>评估非银子行业的相对表现。 核算多元金融相对沪深300超额（百分点），并回答 A. 多元金融当周跑赢基准但绝对收益为负 B. 多元金融既跑赢基准又获得正的绝对收益。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>当周沪深300下跌2.20%。</span></div><div class="line"><b>S2</b><span>多元金融下跌0.40%，证券板块上涨0.31%。</span></div><div class="line"><b>S3</b><span>同期非银整体上涨0.97%。采用算术收益率差。</span></div><p class="meta">东吴证券　《非银金融行业跟踪：监管持续完善稳市机制，关注保险股配置价值》 第 1 页　·　2026-12-27（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>多元金融相对沪深300超额　1.80百分点</h3>
+<p>算式　<code>-0.40-(-2.20)</code>　　判断　A · 多元金融当周跑赢基准但绝对收益为负</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>行业收益减去同周基准收益</span></div><div class="line"><b>辨析</b><span>区分行业自身上涨和大盘下跌更快</span></div><div class="line"><b>边界</b><span>同时报告绝对收益正负与相对超额正负</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XI2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XI2</code></p></article><article id="case-XM1" hidden>
+<small>宏观研究　/　XM1</small>
+<h2>核对ECI供需差与不同时间窗口。 核算当周供给减需求（百分点），并回答 A. 同一供给读数决定周度和月度变动方向必须相同 B. 周度回升与月度比较回落可以并存。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>截至2026年12月27日，当周供给指数50.16%，需求指数49.95%。</span></div><div class="line"><b>S2</b><span>当周供给指数比上周回升0.01个百分点。</span></div><div class="line"><b>S3</b><span>12月前四周口径下，供给指数也为50.16%，较11月回落0.01个百分点。</span></div><p class="meta">东吴证券　《宏观量化经济指数周报：高基数或使12月出口增速有所回落》 第 1 页　·　2026-12-27（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>当周供给减需求　0.21百分点</h3>
+<p>算式　<code>50.16-49.95</code>　　判断　B · 周度回升与月度比较回落可以并存</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>同周供给与需求按同口径作差</span></div><div class="line"><b>辨析</b><span>用不同窗口比较短期修复和中期回落</span></div><div class="line"><b>边界</b><span>明确周度和月度各自基期，不能由单周推断整月</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XM1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XM1</code></p></article><article id="case-XM2" hidden>
+<small>宏观研究　/　XM2</small>
+<h2>区分人民币汇率报价与美元指数的不同统计关系。 核算美元指数涨幅减汇率报价涨幅（百分点），并回答 A. 价格水平负相关与日收益正相关可以并存 B. 价格水平负相关足以断定日收益也是负相关。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>以2025年末为基期，截至2026年12月4日，美元指数上涨6.79%，美元兑人民币报价下跌4.55%。</span></div><div class="line"><b>S2</b><span>对数价格水平相关系数为负0.710。</span></div><div class="line"><b>S3</b><span>日收益、周收益的相关系数分别为0.118和0.494，比较累计变动用算术差。</span></div><p class="meta">南华期货　《内生定价时代的人民币汇率：定价权逻辑的可持续性研判（二）》 第 1 页　·　2026-12-24（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>美元指数涨幅减汇率报价涨幅　11.34百分点</h3>
+<p>算式　<code>6.79-(-4.55)</code>　　判断　A · 价格水平负相关与日收益正相关可以并存</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>按报价约定计算累计变化的百分点差</span></div><div class="line"><b>辨析</b><span>区分价格水平趋势和去趋势后的收益共变</span></div><div class="line"><b>边界</b><span>将日频、周频与水平相关分开重算才可比较符号</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XM2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XM2</code></p></article><article id="case-XF1" hidden>
+<small>固定收益　/　XF1</small>
+<h2>核查信用债发行成本与期限顺序。 核算上周加权发行票面利率（%），并回答 A. 3至5年组发行票面高于1至3年组 B. 3至5年组发行票面低于1至3年组。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>当周一般信用债加权发行票面利率为2.45%，比上周提高4个基点。</span></div><div class="line"><b>S2</b><span>1至3年与3至5年两档加权发行票面分别为2.61%和2.55%。</span></div><div class="line"><b>S3</b><span>报告按期限分组，一个基点为0.01个百分点。</span></div><p class="meta">民生证券　《信用策略周报：曲线走陡，继续短信用》 第 10 页　·　2025-03-16（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>上周加权发行票面利率　2.41%</h3>
+<p>算式　<code>2.45-4*0.01</code>　　判断　B · 3至5年组发行票面低于1至3年组</p>
+<p>区分流量与存量、期限与资金权利，核对金额、利率或分母。</p><div class="line"><b>方法</b><span>将基点还原成百分点再倒推前周利率</span></div><div class="line"><b>辨析</b><span>核查期限与发行人构成，防止把分组差异解释成期限效应</span></div><div class="line"><b>边界</b><span>保持发行样本可比后再核对组间票面排序</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XF1</code></p></article><article id="case-XF2" hidden>
+<small>固定收益　/　XF2</small>
+<h2>判断当周信用债发行是否只是数量扩张。 核算平均每只发行规模环比变化（%），并回答 A. 总发行规模增加且平均单只规模也提高 B. 总发行规模增加而平均单只规模降低。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>信用债发行只数环比增加22.26%。</span></div><div class="line"><b>S2</b><span>同一范围发行规模环比增加2.93%。</span></div><div class="line"><b>S3</b><span>平均每只发行规模等于总发行额除以只数。净融资额另报净流入1144.19亿元。</span></div><p class="meta">大公国际　《宏观经济和债券市场一周观点：信用债发行数量增长，发行成本下行》 第 4 页　·　2025-06-16 至 06-22 分析周（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>平均每只发行规模环比变化　-15.81%</h3>
+<p>算式　<code>(1.0293/1.2226-1)*100</code>　　判断　B · 总发行规模增加而平均单只规模降低</p>
+<p>区分流量与存量、期限与资金权利，核对金额、利率或分母。</p><div class="line"><b>方法</b><span>总规模增长因子除以数量增长因子</span></div><div class="line"><b>辨析</b><span>区分大额单券放量与发行只数扩张</span></div><div class="line"><b>边界</b><span>总规模增速超过只数增速时均值方向才反转</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XF2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XF2</code></p></article><article id="case-XS1" hidden>
+<small>市场策略　/　XS1</small>
+<h2>比较同一周主要成长指数相对宽基的表现。 核算科创50相对万得全A超额（百分点），并回答 A. 创业板指跌幅小于科创50 B. 创业板指跌幅大于科创50。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>万得全A当周下跌3.08%。</span></div><div class="line"><b>S2</b><span>创业板指下跌6.37%，科创50下跌8.13%。</span></div><div class="line"><b>S3</b><span>以科创50减万得全A的周收益率计算超额，不对驱动因素作归因。</span></div><p class="meta">中银证券　《策略周报：红利守底仓，成长待修复》 第 1 页　·　2026-12-27（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>科创50相对万得全A超额　-5.05百分点</h3>
+<p>算式　<code>-8.13-(-3.08)</code>　　判断　A · 创业板指跌幅小于科创50</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>两项回报各减同一基准再排序</span></div><div class="line"><b>辨析</b><span>分开描述绝对跌幅与基准变化引起的相对回报</span></div><div class="line"><b>边界</b><span>共同基准的变动不会改变两指数的直接差额</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XS1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XS1</code></p></article><article id="case-XS2" hidden>
+<small>市场策略　/　XS2</small>
+<h2>判断12月24日的风格差异。 核算科创50减红利指数收益（百分点），并回答 A. 单日领先不足以证明长期风格占优 B. 单日领先已经证明长期风格占优。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>科创50当日上涨1.35%。</span></div><div class="line"><b>S2</b><span>红利指数下跌0.71%，沪深300报0.00%。</span></div><div class="line"><b>S3</b><span>这张指数表只列出当天涨跌幅，采用简单收益率差。</span></div><p class="meta">中山证券　《市场成交量跌破1.3万亿：12月24日A股市场点评》 第 1 页　·　2026-12-24（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>科创50减红利指数收益　2.06百分点</h3>
+<p>算式　<code>1.35-(-0.71)</code>　　判断　A · 单日领先不足以证明长期风格占优</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>同日比较两风格指数的算术收益差</span></div><div class="line"><b>辨析</b><span>用多期和不同市场状态区分单日冲击与风格持续性</span></div><div class="line"><b>边界</b><span>扩大窗口后重新比较，不能把单日领先外推为长期优势</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XS2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XS2</code></p></article><article id="case-XV1" hidden>
+<small>一级市场　/　XV1</small>
+<h2>拆解中国股权投资市场单笔金额变化。 核算单笔投资均值同比增速（%），并回答 A. 单笔投资均值的增速低于总投资金额增速 B. 单笔投资均值的增速高于总投资金额增速。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>清科统计2026年上半年投资5944起，数量同比增加14.7%。</span></div><div class="line"><b>S2</b><span>同期投资金额5654.00亿元，同比增加31.9%。</span></div><div class="line"><b>S3</b><span>同期募资10494.64亿元。按报告总投资金额与笔数构造单笔均值，同比按所列增速估算。</span></div><p class="meta">清科研究中心　《2026年上半年中国股权投资市场研究报告（精华版）》 第 2 页　·　2026-07 封面月（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>单笔投资均值同比增速　15.00%</h3>
+<p>算式　<code>(1.319/1.147-1)*100</code>　　判断　A · 单笔投资均值的增速低于总投资金额增速</p>
+<p>区分融资与投资、基金与单笔、签约与到账或稀释口径，核实分母。</p><div class="line"><b>方法</b><span>总投资金额增长因子除以投资笔数增长因子</span></div><div class="line"><b>辨析</b><span>用交易规模分布区分单笔扩张与大额项目拉动</span></div><div class="line"><b>边界</b><span>剔除大额交易须同步修订总额和笔数</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XV1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XV1</code></p></article><article id="case-XV2" hidden>
+<small>一级市场　/　XV2</small>
+<h2>评估股权募资回暖是否也体现为平均基金更大。 核算平均每只基金募资额同比变化（%），并回答 A. 平均每只募资额下降 B. 平均每只募资额提高。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告引用清科统计，2025年完成新一轮募集的基金5039只，同比增加26.6%。</span></div><div class="line"><b>S2</b><span>同期募集规模1.65万亿元，同比增加14.1%。</span></div><div class="line"><b>S3</b><span>按同口径募集规模除以基金数，使用披露的增速估算同比，不讨论投资退出。</span></div><p class="meta">联合资信　《2026年股权投资行业分析》 第 2 页　·　2026 版，统计2025年（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>平均每只基金募资额同比变化　-9.87%</h3>
+<p>算式　<code>(1.141/1.266-1)*100</code>　　判断　A · 平均每只募资额下降</p>
+<p>区分融资与投资、基金与单笔、签约与到账或稀释口径，核实分母。</p><div class="line"><b>方法</b><span>按同一期间的募资总额和基金只数求均值变化</span></div><div class="line"><b>辨析</b><span>比较单只规模下降与小基金占比上升</span></div><div class="line"><b>边界</b><span>基金只数增速低于总额增速时均值方向改变</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XV2</code></p></article><article id="case-XU1" hidden>
+<small>基金研究　/　XU1</small>
+<h2>核对ETF整体资金流与股票型子集。 核算其余ETF合计净流入（亿元），并回答 A. 其余ETF合计进一步放大了股票型净流出 B. 其余ETF合计抵消了部分股票型净流出。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>当周全部ETF申赎净流入约负320亿元。</span></div><div class="line"><b>S2</b><span>其中股票型ETF净流入约负410亿元，宽基ETF是股票型中的一部分。</span></div><div class="line"><b>S3</b><span>将整体拆为股票型与其余两部分，净流入用正值，保留报告取整口径。</span></div><p class="meta">金融街证券　《指数反弹，股票型ETF申赎资金净流出》 第 1 页　·　2025-12-01（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>其余ETF合计净流入　90亿元</h3>
+<p>算式　<code>-320-(-410)</code>　　判断　B · 其余ETF合计抵消了部分股票型净流出</p>
+<p>区分份额、资金、业绩贡献、风格和存量结构，避免重复计算。</p><div class="line"><b>方法</b><span>总净流入扣除股票类的带符号净流量</span></div><div class="line"><b>辨析</b><span>辨别其余类别合计流入与单个类别都流入</span></div><div class="line"><b>边界</b><span>只有其他类别净流入足以抵消股票流出时总体方向才改变</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XU1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XU1</code></p></article><article id="case-XU2" >
+<small>基金研究　/　XU2</small>
+<h2>比较主动权益基金中的新发结构和存量结构。 核算偏股混合在新发中的占比（%），并回答 A. 偏股混合新发只数占比高于存量只数占比 B. 偏股混合新发只数占比低于存量只数占比。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年一季度新成立主动权益基金52只，其中偏股混合43只。</span></div><div class="line"><b>S2</b><span>季末主动权益基金存量4536只，其中偏股混合2572只。</span></div><div class="line"><b>S3</b><span>一律按基金只数统计，不按资产规模加权。</span></div><p class="meta">天风证券　《主动权益类基金持仓解析：2025Q1主动权益类基金又加配了哪些行业？》 第 1 页　·　2025-04-22（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>偏股混合在新发中的占比　82.69%</h3>
+<p>算式　<code>43/52*100</code>　　判断　A · 偏股混合新发只数占比高于存量只数占比</p>
+<p>区分份额、资金、业绩贡献、风格和存量结构，避免重复计算。</p><div class="line"><b>方法</b><span>按只数分别使用52和4536作分母，分清流量与存量</span></div><div class="line"><b>辨析</b><span>用后续发行占比与统一分类后的存量变化，区分持续集中、单季扰动和口径差异</span></div><div class="line"><b>边界</b><span>固定总数时检验29与30只，若为重复计数则同步修正分母</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XU2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XU2</code></p></article><article id="case-XD1" hidden>
+<small>衍生品　/　XD1</small>
+<h2>核查同一日报里的成交与持仓。 核算创业板与上证50ETF期权成交量之比（倍），并回答 A. 两者的持仓量之比低于成交量之比 B. 两者的持仓量之比高于成交量之比。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告正文列示上证50ETF期权成交72万张、持仓137万张。</span></div><div class="line"><b>S2</b><span>创业板ETF期权成交216万张、持仓193万张。</span></div><div class="line"><b>S3</b><span>标题与正文的市场总量单位有冲突，只按上述两项分品种数据计算，不推算全市场总量。</span></div><p class="meta">银河期货　《金融期权日报1212：金融期权成交量与中证500ETF期权IV》 第 1 页　·　2025-12-11 页眉（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>创业板与上证50ETF期权成交量之比　3倍</h3>
+<p>算式　<code>216/72</code>　　判断　A · 两者的持仓量之比低于成交量之比</p>
+<p>区分成交、头寸、合约乘数、现金流或基差，解释风险敞口。</p><div class="line"><b>方法</b><span>成交量和持仓量各自在两品种间求比</span></div><div class="line"><b>辨析</b><span>区分短期交易活跃与持仓积累</span></div><div class="line"><b>边界</b><span>同时调整两项时重算两个比例，不能沿用单项阈值</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XD1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XD1</code></p></article><article id="case-XD2" hidden>
+<small>衍生品　/　XD2</small>
+<h2>判断商品期权品种扩容的量级。 核算商品期权品种数增幅（%），并回答 A. 品种数增长不能直接确定成交量增幅 B. 品种数增长可以直接确定成交量增幅。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告统计年初有53个商品期权品种。</span></div><div class="line"><b>S2</b><span>报告口径下当年新增8个，合计61个。</span></div><div class="line"><b>S3</b><span>只讨论品种数量，按期初为基数，未给同口径成交量增速。</span></div><p class="meta">东证期货　《商品期权年度报告：潮有暗涌，择舟而渡》 第 1 页　·　2025-12-26（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>商品期权品种数增幅　15.09%</h3>
+<p>算式　<code>8/53*100</code>　　判断　A · 品种数增长不能直接确定成交量增幅</p>
+<p>区分成交、头寸、合约乘数、现金流或基差，解释风险敞口。</p><div class="line"><b>方法</b><span>按原有品种数计算新品种相对增幅</span></div><div class="line"><b>辨析</b><span>区分可交易品种扩张和存量交易向新品种迁移</span></div><div class="line"><b>边界</b><span>检验合计成交量须有新品种与旧品种成交记录</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XD2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XD2</code></p></article><article id="case-XQ1" hidden>
+<small>量化策略　/　XQ1</small>
+<h2>复核两种RSRS择时策略的历史表现。 核算优化策略年化收益提高值（百分点），并回答 A. 该差额反映未计成本的历史差异 B. 该差额已经是扣除成本后的可实现收益差。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2005年3月至2017年3月的沪深300样本中，原策略交易39次，年化收益25.82%。</span></div><div class="line"><b>S2</b><span>价格优化策略交易32次，年化收益28.19%。</span></div><div class="line"><b>S3</b><span>两种回测均未计交易成本。只比较报告列示的年化收益。</span></div><p class="meta">光大证券　《基于阻力支撑相对强度（RSRS）的市场择时》 第 1 页　·　2017-05-01（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>优化策略年化收益提高值　2.37百分点</h3>
+<p>算式　<code>28.19-25.82</code>　　判断　A · 该差额反映未计成本的历史差异</p>
+<p>区分样本外与拟合、交易成本和信息可得性，限制回测外推。</p><div class="line"><b>方法</b><span>以百分点计算两组毛收益差</span></div><div class="line"><b>辨析</b><span>分离优化收益和策略额外换手成本</span></div><div class="line"><b>边界</b><span>额外成本达到毛改善幅度时净改善归零</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XQ1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XQ1</code></p></article><article id="case-XQ2" hidden>
+<small>量化策略　/　XQ2</small>
+<h2>判断风格调整对选股因子的影响。 核算多空年化收益降幅（百分点），并回答 A. 调整后Rank IC由负值转为正值 B. 调整后Rank IC绝对值下降且符号未变。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>原始因子的Rank IC为负9.67%，多空组合年化收益39.69%。</span></div><div class="line"><b>S2</b><span>剔除常用风格影响后，Rank IC均值为负4.35%，多空组合年化收益22.27%。</span></div><div class="line"><b>S3</b><span>按原始减调整后计算多空收益降幅。相关性方向与组合收益分别判断。</span></div><p class="meta">方正证券　《个股动量效应的识别及“球队硬币”因子构建》 第 1 页　·　2022-06-11（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>多空年化收益降幅　17.42百分点</h3>
+<p>算式　<code>39.69-22.27</code>　　判断　B · 调整后Rank IC绝对值下降且符号未变</p>
+<p>区分样本外与拟合、交易成本和信息可得性，限制回测外推。</p><div class="line"><b>方法</b><span>多空收益降幅和秩相关系数的方向分别核算</span></div><div class="line"><b>辨析</b><span>检验排序能力、组合集中度与尾部损益的不同影响</span></div><div class="line"><b>边界</b><span>多空回报下滑不能单独推出Rank IC变号</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XQ2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XQ2</code></p></article><article id="case-XA1" hidden>
+<small>并购重组　/　XA1</small>
+<h2>估算爱美客拟收购交易中的穿透权益。 核算拟议穿透权益比例（%），并回答 A. 载体拟取得的比例等于母公司穿透经济权益比例 B. 载体拟取得的比例高于母公司穿透经济权益比例。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>按报告披露的拟议结构，上市公司通过全资子公司持有购买载体70%。</span></div><div class="line"><b>S2</b><span>该载体拟取得韩国标的85%的股权。</span></div><div class="line"><b>S3</b><span>仅按这条路径计算按比例享有的经济权益，无其他路径或特殊安排，交易尚属拟议。</span></div><p class="meta">太平洋证券　《爱美客：拟收购韩国Regen，国际化战略加速发展》 第 1 页　·　2025-03-11（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>拟议穿透权益比例　59.5%</h3>
+<p>算式　<code>0.70*0.85*100</code>　　判断　B · 载体拟取得的比例高于母公司穿透经济权益比例</p>
+<p>区分收购路径、原持股与新增权益、价值和价格，检查重复计量。</p><div class="line"><b>方法</b><span>将母公司对载体及载体对标的权益逐层相乘</span></div><div class="line"><b>辨析</b><span>区分交易载体的名义比例和母公司经济权益</span></div><div class="line"><b>边界</b><span>检查实施状态、其他持有路径与特殊表决安排</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XA1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XA1</code></p></article><article id="case-XA2" hidden>
+<small>并购重组　/　XA2</small>
+<h2>拆分锦江酒店拟收购的少数股权对价。 核算最大单项对价占比（%），并回答 A. 这些子公司需要此次交易后才首次受控 B. 这些子公司在本次交易前已经受控。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>公告涉及三家原已控股的子公司，拟收购各自少数股权。</span></div><div class="line"><b>S2</b><span>三项拟付对价为11.01亿元、2.90亿元和3.24亿元。</span></div><div class="line"><b>S3</b><span>总对价约17.15亿元。求最大一项占总额的比重。</span></div><p class="meta">华西证券　《锦江酒店：收购少数股权，增厚业绩整合资源》 第 1 页　·　2024-12-25（原索引日期或版本）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>最大单项对价占比　64.20%</h3>
+<p>算式　<code>11.01/17.15*100</code>　　判断　B · 这些子公司在本次交易前已经受控</p>
+<p>区分收购路径、原持股与新增权益、价值和价格，检查重复计量。</p><div class="line"><b>方法</b><span>最大单项对价除以同次三项合计</span></div><div class="line"><b>辨析</b><span>区分增持少数股权与首次取得控制</span></div><div class="line"><b>边界</b><span>先核对交易前控制状态，再讨论并表口径有无变化</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-XA2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card XA2</code></p></article><article id="case-ZC1" hidden>
+<small>公司研究　/　ZC1</small>
+<h2>为审计委员会拆解软件企业的收入增长，判断续费业务是否扩张。 核算订阅收入同比变动额（万元），并回答 A. 总收入和订阅收入均上升 B. 总收入上升但订阅收入下降。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>上期确认收入1200万元，其中永久授权300万元，其余为可续费订阅。</span></div><div class="line"><b>S2</b><span>本期确认收入1380万元，其中永久授权550万元，其余为同口径订阅。客户数量从100户升至110户。</span></div><div class="line"><b>S3</b><span>销售简报称总收入增长15%证明订阅规模扩大。审议只看已确认订阅收入，不把未履约订单计入。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>订阅收入同比变动额　-70万元</h3>
+<p>算式　<code>(1380-550)-(1200-300)</code>　　判断　B · 总收入上升但订阅收入下降</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>订阅变动与授权变动分别对账</span></div><div class="line"><b>辨析</b><span>比较一次性授权增量和经常性业务流失</span></div><div class="line"><b>边界</b><span>授权增长不能消除订阅下降，需看续约与可重复性</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZC1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZC1</code></p></article><article id="case-ZI1" hidden>
+<small>行业研究　/　ZI1</small>
+<h2>为产业规划组判断新炉按期投产能否弥补合格供给缺口。 核算新炉年内可用增量（万吨），并回答 A. 年内可用增量足以补齐缺口 B. 年内可用增量不足以补齐缺口。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>一座新炉全年名义产能48万吨，第四季度首日投产，季度均分产能。</span></div><div class="line"><b>S2</b><span>投产季度按75%稼动率、80%一次合格率，两比例依次作用。不合格品当季不能返工。</span></div><div class="line"><b>S3</b><span>投产前全年合格供给缺口8万吨。招商材料按名义季度产能声称可补齐，不考虑库存和额外产能。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>新炉年内可用增量　7.2万吨</h3>
+<p>算式　<code>48/4*0.75*0.8</code>　　判断　B · 年内可用增量不足以补齐缺口</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>按投产月份折算本年可用的增量</span></div><div class="line"><b>辨析</b><span>比较满产能力和年内爬坡损失</span></div><div class="line"><b>边界</b><span>按实际可用月份和达产率复核能否补齐缺口</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZI1</code></p></article><article id="case-ZM1" hidden>
+<small>宏观研究　/　ZM1</small>
+<h2>判断名义出口反弹是否伴随实际数量恢复。 核算出口数量同比增速（%），并回答 A. 出口金额上升而数量减少 B. 出口金额上升且数量增加。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>按同一商品篮子计价，基期出口额和单位价格指数均为100。</span></div><div class="line"><b>S2</b><span>本期出口额指数108，单位价格指数112。数量指数等于出口额指数除以价格指数再乘100。</span></div><div class="line"><b>S3</b><span>新闻简报以名义出口增长8%作为数量复苏证据。这里只判断同一篮子的数量变化，不讨论产品替代。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>出口数量同比增速　-3.57%</h3>
+<p>算式　<code>(108/112-1)*100</code>　　判断　A · 出口金额上升而数量减少</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>金额增长因子除以价格增长因子还原数量</span></div><div class="line"><b>辨析</b><span>辨别提价推动与实际需求扩张</span></div><div class="line"><b>边界</b><span>在可比价格口径下比较金额与价格增速大小</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZM1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZM1</code></p></article><article id="case-ZF1" hidden>
+<small>固定收益　/　ZF1</small>
+<h2>复核项目债半年付息日的可动用偿债资金。 核算到期可动用资金减本息（亿元），并回答 A. 确定来源可以覆盖本息 B. 确定来源不足以覆盖本息。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>偿债日前账面现金75亿元，其中受限22亿元。已承诺且可于付息日前提款的授信额度12亿元。</span></div><div class="line"><b>S2</b><span>同日不可延期的兑付本息为68亿元。另有意向授信20亿元，未签约。</span></div><div class="line"><b>S3</b><span>资金表把全部意向授信计入并称资金充足。基准可动用金额仅包括非受限现金和已承诺可提款额度，不计新增流入。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>到期可动用资金减本息　-3亿元</h3>
+<p>算式　<code>75-22+12-68</code>　　判断　B · 确定来源不足以覆盖本息</p>
+<p>区分流量与存量、期限与资金权利，核对金额、利率或分母。</p><div class="line"><b>方法</b><span>只把到期前非受限现金和承诺提款计入来源</span></div><div class="line"><b>辨析</b><span>区分授信意向和可执行流动性</span></div><div class="line"><b>边界</b><span>需在本息到期前获得可提款承诺并覆盖差额</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZF1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZF1</code></p></article><article id="case-ZS1" hidden>
+<small>市场策略　/　ZS1</small>
+<h2>判断低波策略能否通过净超额门槛。 核算成本后年超额（百分点），并回答 A. 策略达到门槛 B. 策略未达门槛。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>策略年收益9.4%，基准收益8.0%，均未计执行成本。</span></div><div class="line"><b>S2</b><span>全年单边累计换手率为300%，每单位单边换手扣除30个基点，另有固定成本每年20个基点。</span></div><div class="line"><b>S3</b><span>宣传材料只列毛超额。委员会要求扣除全部成本后年超额至少0.50个百分点，不扣其他费用。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>成本后年超额　0.30百分点</h3>
+<p>算式　<code>9.4-8-3*0.3-0.2</code>　　判断　B · 策略未达门槛</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>从相对收益扣除题定成本并统一期间</span></div><div class="line"><b>辨析</b><span>将毛收益衰减和实施成本上升分开</span></div><div class="line"><b>边界</b><span>把成本变化代回净超额并核对门槛是否含等号</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZS1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZS1</code></p></article><article id="case-ZV1" hidden>
+<small>一级市场　/　ZV1</small>
+<h2>评价一笔可转债融资后创始团队的经济权益比例。 核算创始团队最终持股比例（%），并回答 A. 创始团队经济权益未过半 B. 创始团队经济权益仍过半。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>转股前普通股共800万股，其中创始团队持股480万股。可转债全额转为新增200万股。</span></div><div class="line"><b>S2</b><span>随后再向员工新增发行100万股。创始团队未参与两次发行，没有其他股份。</span></div><div class="line"><b>S3</b><span>投资备忘录沿用融资前持股比例60%。仅按全部新股发行后的普通股股数判断经济权益是否过半，不推断表决权安排。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>创始团队最终持股比例　43.64%</h3>
+<p>算式　<code>480/(800+200+100)*100</code>　　判断　A · 创始团队经济权益未过半</p>
+<p>区分融资与投资、基金与单笔、签约与到账或稀释口径，核实分母。</p><div class="line"><b>方法</b><span>将转股和员工增发同时放入最终分母</span></div><div class="line"><b>辨析</b><span>区分经济权益稀释和控制权安排</span></div><div class="line"><b>边界</b><span>恰好一半未过半，后续认购同步改变分子与分母</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZV1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZV1</code></p></article><article id="case-ZU1" hidden>
+<small>基金研究　/　ZU1</small>
+<h2>区分基金净资产规模上升和投资者净申购。 核算净申赎金额（亿元），并回答 A. 规模扩张伴随净赎回 B. 规模扩张伴随净申购。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>期初基金净资产80亿元，当期投资净收益9亿元，现金分红2亿元。</span></div><div class="line"><b>S2</b><span>期末基金净资产84亿元。除投资净收益、分红和净申赎外没有其他规模变动。</span></div><div class="line"><b>S3</b><span>渠道口径将规模增加额全部描述为资金流入。净申购为正，净赎回为负。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>净申赎金额　-3亿元</h3>
+<p>算式　<code>84-80-9+2</code>　　判断　A · 规模扩张伴随净赎回</p>
+<p>区分份额、资金、业绩贡献、风格和存量结构，避免重复计算。</p><div class="line"><b>方法</b><span>期末减期初再扣净收益并加回分红</span></div><div class="line"><b>辨析</b><span>辨别业绩增值、分配现金与外部申购</span></div><div class="line"><b>边界</b><span>净收益为6亿元时持平，6.5亿元可检验低于7就持平的说法</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-ZU1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZU1</code></p></article><article id="case-ZD1" hidden>
+<small>衍生品　/　ZD1</small>
+<h2>核对卖出期货对库存贬值的保护效果。 核算组合净损益（万元），并回答 A. 期货收益未能完全抵消现货损失 B. 期货收益完全抵消现货损失。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>持有现货1000吨，期间现货单价由5000元降至4680元。</span></div><div class="line"><b>S2</b><span>同期卖出并平仓期货80手，每手10吨，开仓每吨5050元，平仓每吨4700元。忽略成本。</span></div><div class="line"><b>S3</b><span>简报只列期货盈利，声称已完全抵消现货损失。本题合计现货与期货损益，以盈利为正。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>组合净损益　-4万元</h3>
+<p>算式　<code>((4680-5000)*1000+(5050-4700)*80*10)/10000</code>　　判断　A · 期货收益未能完全抵消现货损失</p>
+<p>区分成交、头寸、合约乘数、现金流或基差，解释风险敞口。</p><div class="line"><b>方法</b><span>现货和期货损益按方向和数量合并</span></div><div class="line"><b>辨析</b><span>区分对冲覆盖不足和价格不同步引起的残差</span></div><div class="line"><b>边界</b><span>必须同时重算两头的头寸和变动才能认定完全抵消</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZD1</code></p></article><article id="case-ZQ1" hidden>
+<small>量化策略　/　ZQ1</small>
+<h2>审查滚动选股因子回测的样本外稳定性。 核算样本外月均秩相关系数（%），并回答 A. 样本外均值未达门槛 B. 样本外均值达到门槛。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>研究者根据前24个月排名从100个因子中选出最佳因子，然后冻结规则。</span></div><div class="line"><b>S2</b><span>随后六个未参与筛选的月份，月度秩相关系数依次为0.06、-0.03、0.02、-0.04、0.01、0.01。</span></div><div class="line"><b>S3</b><span>内部摘要以训练表现优异为由主张保留。复核门槛只看后六个月系数的等权均值是否至少达到0.01，按系数乘100报百分数。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>样本外月均秩相关系数　0.50%</h3>
+<p>算式　<code>(0.06-0.03+0.02-0.04+0.01+0.01)/6*100</code>　　判断　A · 样本外均值未达门槛</p>
+<p>区分样本外与拟合、交易成本和信息可得性，限制回测外推。</p><div class="line"><b>方法</b><span>只对冻结规则后的六个月等权取均值</span></div><div class="line"><b>辨析</b><span>区分筛选期优胜与样本外能力</span></div><div class="line"><b>边界</b><span>均值恰为0.01即过门槛，不得补入训练期月份</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZQ1</code></p></article><article id="case-ZA1" hidden>
+<small>并购重组　/　ZA1</small>
+<h2>从收购方股东角度评估收购剩余权益是否增值。 核算收购方本次增量净现值（亿元），并回答 A. 本次交易的增量净现值为正 B. 本次交易的增量净现值为负。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>目标企业独立股权价值200亿元，收购方原持有30%，拟用现金160亿元买入其余70%。</span></div><div class="line"><b>S2</b><span>增量协同折现值30亿元，整合成本折现值14亿元，均归收购方且未包含在独立价值中。</span></div><div class="line"><b>S3</b><span>交易材料直接比较全部股权价值与现金报价。只计本次新增取得权益和增量协同，不重复计入旧持股。</span></div><p class="meta">构造情境 · 题目所给事实只在此情境下成立</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>收购方本次增量净现值　-4亿元</h3>
+<p>算式　<code>200*0.70+30-14-160</code>　　判断　B · 本次交易的增量净现值为负</p>
+<p>区分收购路径、原持股与新增权益、价值和价格，检查重复计量。</p><div class="line"><b>方法</b><span>只计新增70%权益并加净协同再扣现金价</span></div><div class="line"><b>辨析</b><span>区分旧持股价值与交易新增价值</span></div><div class="line"><b>边界</b><span>使净现值为零的净协同等于报价减新增独立价值</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card ZA1</code></p></article><article id="case-YC1" hidden>
+<small>公司研究　/　YC1</small>
+<h2>核对贵州茅台半年收入的财报口径。 核算上半年营业收入（亿元），并回答 A. 上半年营业收入大于营业总收入 B. 上半年营业收入小于营业总收入。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年前三季度营业总收入1309.04亿元，营业收入1284.54亿元。</span></div><div class="line"><b>S2</b><span>同年第三季度单季营业总收入398.10亿元，营业收入390.64亿元。</span></div><div class="line"><b>S3</b><span>按同口径累计值减第三季度值得出上半年值，仅评价营业收入大于还是小于营业总收入。</span></div><p class="meta">万联证券　《点评报告：三季度茅台酒稳健增长，系列酒承压》 第 1 页　·　2025-10-31（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>上半年营业收入　893.90亿元</h3>
+<p>算式　<code>1284.54-390.64</code>　　判断　B · 上半年营业收入小于营业总收入</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>同一报表口径下从累计值拆出上半年</span></div><div class="line"><b>辨析</b><span>核对营业收入和营业总收入的构成差别</span></div><div class="line"><b>边界</b><span>若支撑项重分类，先更新可比口径再解释差额</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YC1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YC1</code></p></article><article id="case-YC2" hidden>
+<small>公司研究　/　YC2</small>
+<h2>评估宁波高发三季度的利润与销量叙事。 核算归母利润同比增速减营收同比增速（百分点），并回答 A. 销量增速超过营收由三季报披露值直接证实 B. 销量增速超过营收属于推断。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告列出2025年第三季度营收同比增长2.97%。</span></div><div class="line"><b>S2</b><span>同季归母净利润同比下降13.04%。</span></div><div class="line"><b>S3</b><span>分析师指出当季报告未披露产品销量，结合往年与半年数据推断前三季销量增速可能高于营收增速。</span></div><p class="meta">东兴证券　《现金资产充足，海外及合资市场开拓可期》 第 1 页　·　2025-10-31（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>归母利润同比增速减营收同比增速　-16.01百分点</h3>
+<p>算式　<code>-13.04-2.97</code>　　判断　B · 销量增速超过营收属于推断</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>利润与收入增速作百分点差</span></div><div class="line"><b>辨析</b><span>区分产品售价变化、组合变化与销量变化</span></div><div class="line"><b>边界</b><span>销量需要独立数量或可比价格资料，不能直接由利润增速推出</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YC2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YC2</code></p></article><article id="case-YC3" hidden>
+<small>公司研究　/　YC3</small>
+<h2>判断新洁能半年盈利的可持续性。 核算归母净利润减扣非归母净利润（亿元），并回答 A. 扣非归母与归母同比变化方向相反 B. 扣非归母与归母同比变化方向相同。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年上半年营业收入9.30亿元，同比增长6.44%。</span></div><div class="line"><b>S2</b><span>同期归母净利润2.35亿元，同比增长8.03%。</span></div><div class="line"><b>S3</b><span>同期扣非归母净利润2.07亿元，同比下降3.22%。</span></div><p class="meta">东海证券　《公司简评报告：产品矩阵迭代升级，汽车、AI、机器人高速增长》 第 1 页　·　2025-08-27（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>归母净利润减扣非归母净利润　0.28亿元</h3>
+<p>算式　<code>2.35-2.07</code>　　判断　A · 扣非归母与归母同比变化方向相反</p>
+<p>收入、利润或现金口径能否勾稽，区分持续经营与一次性因素。</p><div class="line"><b>方法</b><span>归母减扣非归母，保留差额符号</span></div><div class="line"><b>辨析</b><span>检验非经常性损益和主业变化对增长方向的影响</span></div><div class="line"><b>边界</b><span>分别核对两组同比的基数，不能用本期差额替代增速</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YC3</code></p></article><article id="case-YI1" hidden>
+<small>行业研究　/　YI1</small>
+<h2>分解计算机行业的绝对和相对表现。 核算计算机行业相对沪深300超额（百分点），并回答 A. 当周跑赢基准且绝对回报为正 B. 当周跑赢基准且绝对回报为负。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年11月17日至21日，申万计算机行业下跌2.74%。</span></div><div class="line"><b>S2</b><span>当周沪深300下跌3.77%。</span></div><div class="line"><b>S3</b><span>行业涨幅排名第七，比较时按同周算术收益率之差。</span></div><p class="meta">国新证券　《计算机行业周报：英伟达Q3财报全面超预期》 第 1 页　·　2025-11-27（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>计算机行业相对沪深300超额　1.03百分点</h3>
+<p>算式　<code>-2.74-(-3.77)</code>　　判断　B · 当周跑赢基准且绝对回报为负</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>行业回报减同期沪深300回报</span></div><div class="line"><b>辨析</b><span>区分相对抗跌与绝对盈利</span></div><div class="line"><b>边界</b><span>行业回报需越过零才转为绝对盈利</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YI1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YI1</code></p></article><article id="case-YI2" hidden>
+<small>行业研究　/　YI2</small>
+<h2>复核基金重仓的计算机行业配置是否偏低。 核算当季标准行业配置比例（%），并回答 A. 上季实际重仓占比高于本季标准配置比例 B. 上季实际重仓占比低于本季标准配置比例。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年三季度末，计算机占基金重仓股总市值的2.13%。</span></div><div class="line"><b>S2</b><span>该占比较上季度下降0.35个百分点。</span></div><div class="line"><b>S3</b><span>该占比低于当季标准行业配置比例3.92个百分点。仅比较这三项数据。</span></div><p class="meta">万和证券　《计算机2025年三季报业绩综述：业绩趋势向好，关注AI+与信创主题》 第 1 页　·　2025-11-28（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>当季标准行业配置比例　6.05%</h3>
+<p>算式　<code>2.13+3.92</code>　　判断　B · 上季实际重仓占比低于本季标准配置比例</p>
+<p>区分价格、数量、行业基准、有效供给或企业结构贡献，检查可比性。</p><div class="line"><b>方法</b><span>用低配差额还原本季标准比例，另算上季实际配置</span></div><div class="line"><b>辨析</b><span>分开解释跨期减仓与当季相对低配</span></div><div class="line"><b>边界</b><span>标准配置比例改变时，低配幅度和实际仓位可不同向</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YI2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YI2</code></p></article><article id="case-YM1" hidden>
+<small>宏观研究　/　YM1</small>
+<h2>识别财政收支增速差能否推出收支金额。 核算一般公共预算支出增速减收入增速（百分点），并回答 A. 不能由所给增速唯一确定收支金额之差 B. 可由所给增速唯一确定收支金额之差。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年前三季度一般公共预算收入同比增长0.5%。</span></div><div class="line"><b>S2</b><span>同期一般公共预算支出同比增长3.1%。</span></div><div class="line"><b>S3</b><span>另一个口径的政府性基金预算支出同比增长23.9%。所给信息没有列出基期收入、支出金额。</span></div><p class="meta">华泰期货　《中国财政系列十六：前三季度财政收入修复、支出加力》 第 1 页　·　2025-10-20（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>一般公共预算支出增速减收入增速　2.60百分点</h3>
+<p>算式　<code>3.1-0.5</code>　　判断　A · 不能由所给增速唯一确定收支金额之差</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>支出增速和收入增速之差按百分点表达</span></div><div class="line"><b>辨析</b><span>用不同规模基数构造相同增速差但不同金额差</span></div><div class="line"><b>边界</b><span>缺任一基期金额就不能唯一恢复收支额差</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YM1</code></p></article><article id="case-YM2" hidden>
+<small>宏观研究　/　YM2</small>
+<h2>拆分制造业景气改善的覆盖范围。 核算上月小型企业PMI（点），并回答 A. 三个规模组均位于临界点上方 B. 大型企业在临界点上方，中小型均在下方。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>2025年9月制造业PMI为49.8，比上月上升0.4点。</span></div><div class="line"><b>S2</b><span>当月大型企业为51.0，中型企业为48.8。</span></div><div class="line"><b>S3</b><span>当月小型企业为48.2，比上月上升1.6点。以50为临界点，按指数点计。</span></div><p class="meta">西南期货　《9月宏观数据分析：9月数据有喜有忧，PPI、M1增速持续回升》 第 2 页　·　2025-10-21（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>上月小型企业PMI　46.60点</h3>
+<p>算式　<code>48.2-1.6</code>　　判断　B · 大型企业在临界点上方，中小型均在下方</p>
+<p>说明基期、同口径变化及信息可得时点，避免用相关性代替因果。</p><div class="line"><b>方法</b><span>由当月指数与上升点数倒推上月</span></div><div class="line"><b>辨析</b><span>区分小型企业边际回升和各组全部扩张</span></div><div class="line"><b>边界</b><span>逐组与50比较，小型越过50并不保证中型同时扩张</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YM2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YM2</code></p></article><article id="case-YS1" hidden>
+<small>市场策略　/　YS1</small>
+<h2>检查成长指数相对不同基准的表现。 核算创业板相对沪深300超额（百分点），并回答 A. 改用深证成指作基准将降低所算超额 B. 改用深证成指作基准将提高所算超额。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>同周创业板涨幅8.58%，沪深300涨幅2.37%。</span></div><div class="line"><b>S2</b><span>同期深证成指涨幅4.55%，上证指数涨幅1.70%。</span></div><div class="line"><b>S3</b><span>中证500同期涨幅3.88%。按算术收益率之差比较。</span></div><p class="meta">申港证券　《策略周报：上周跟踪的基准指数全面上涨》 第 1 页　·　2025-08-21（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>创业板相对沪深300超额　6.21百分点</h3>
+<p>算式　<code>8.58-2.37</code>　　判断　A · 改用深证成指作基准将降低所算超额</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>创业板收益减去同一窗口的基准回报</span></div><div class="line"><b>辨析</b><span>分别算更换前后超额，识别基准选择影响</span></div><div class="line"><b>边界</b><span>基准上升会机械压低超额，指数自身回报并未改变</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YS1">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YS1</code></p></article><article id="case-YS2" hidden>
+<small>市场策略　/　YS2</small>
+<h2>检验风格分化时的成交变化。 核算前周日均成交金额估计值（亿元），并回答 A. 所列指数上涨与日均成交金额上升同时出现 B. 所列指数上涨与日均成交金额下降同时出现。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告当周两市A股日均成交金额为17973亿元，比上周减少18.04%。</span></div><div class="line"><b>S2</b><span>代表指数中，沪深300上涨3.24%，中小100上涨4.15%。</span></div><div class="line"><b>S3</b><span>同期中证500上涨3.46%。只按所给四舍五入数据估算前周金额。</span></div><p class="meta">天府证券　《一周市场回顾》 第 1 页　·　2025-10-27（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>前周日均成交金额估计值　21928.99亿元</h3>
+<p>算式　<code>17973/(1-0.1804)</code>　　判断　B · 所列指数上涨与日均成交金额下降同时出现</p>
+<p>说明评价窗口与基准选择，检查超额收益对成本、风格或时段的敏感性。</p><div class="line"><b>方法</b><span>利用当周成交额和环比倒推前周</span></div><div class="line"><b>辨析</b><span>区分价格上涨与交易参与程度改善</span></div><div class="line"><b>边界</b><span>量价背离需检查窗口、交易日及成交口径</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+<a href="评审对照.html#pair-YS2">打开这道题的两份原稿与双序意见 ↗</a></details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YS2</code></p></article><article id="case-YV1" hidden>
+<small>一级市场　/　YV1</small>
+<h2>核对中国VC/PE新设基金统计的文字与图表。 核算第三季度新设基金数环比增幅（%），并回答 A. 按支数复算的环比增幅取整后与正文一致 B. 按支数复算的环比增幅取整后与正文不一致。解释计算、替代解释及失效条件。</h2>
+<div class="line"><b>S1</b><span>报告图示2025年第二季度新成立基金1254支，第三季度1475支。</span></div><div class="line"><b>S2</b><span>同页文字写较上季增加221支，环比增长16%，同比增长18%。</span></div><div class="line"><b>S3</b><span>图示上年同期1270支，当季图示环比18%、同比16%。以图示两期数量计算环比，并对照文本。</span></div><p class="meta">投中信息　《投中统计：三季度募资市场增势迅猛 投资交易达近两年峰值》 第 3 页　·　2025-10-29（东方财富收录日）</p>
+<details class="review"><summary>查看参考与评审指引</summary>
+<h3>第三季度新设基金数环比增幅　17.62%</h3>
+<p>算式　<code>(1475/1254-1)*100</code>　　判断　B · 按支数复算的环比增幅取整后与正文不一致</p>
+<p>区分融资与投资、基金与单笔、签约与到账或稀释口径，核实分母。</p><div class="line"><b>方法</b><span>用上季度支数计算环比，用上年同期支数计算同比</span></div><div class="line"><b>辨析</b><span>对比文字与图示，区分标注差异和底表修订</span></div><div class="line"><b>边界</b><span>查同版支数及原始定义，支数上升不保证募资总额上升</span></div>
+<p class="meta">这里列举一种可检验的分析路径。评阅时应接受有充分依据的其他解释。</p>
+本题未进入历史同题比较。</details>
+<p class="cmd">查看任务卡　<code>python3 -B bench.py card YV1</code></p></article><aside><small>共用量表　/　8 个维度 · 24 项</small>
+<h2>什么证据足以支持这个档位？</h2>
+<p>展开维度查看三项判据。每项由 0 至 4 档递进。尚未评阅的项目留空。单篇评审还要记录引句、材料号和具体理由。</p><details><summary>研究目标</summary><div class="bands"><section data-item="Q1"><h3>Q1　任务理解</h3><ol start="0"><li>答非所问</li><li>只复述题目</li><li>回答主要问题</li><li>说明对象、用途并回应主要问题</li><li>将受众关切落实到可检验判断</li></ol></section><section data-item="Q2"><h3>Q2　核心问题</h3><ol start="0"><li>核心矛盾缺失</li><li>只列主题</li><li>指出主要矛盾</li><li>解释矛盾为何左右判断</li><li>区分表象与真正约束并排序</li></ol></section><section data-item="Q3"><h3>Q3　范围限定</h3><ol start="0"><li>越过资料或时间边界</li><li>边界含混</li><li>范围基本合理</li><li>界定对象、口径、期间</li><li>解释边界如何限制外推</li></ol></section></div></details><details><summary>事实证据</summary><div class="bands"><section data-item="E1"><h3>E1　事实准确</h3><ol start="0"><li>核心事实相反或缺失</li><li>多处事实错误</li><li>主要事实基本正确</li><li>关键事实经核一致</li><li>关键与抽核新增事实均准确且无混用</li></ol></section><section data-item="E2"><h3>E2　来源质量</h3><ol start="0"><li>关键依据捏造或缺失</li><li>仅凭传闻或不可定位</li><li>来源相关且可辨识</li><li>优先使用适当的一手凭证</li><li>区分来源权限、独立性及冲突或缺失</li></ol></section><section data-item="E3"><h3>E3　证据支持</h3><ol start="0"><li>核心推断违背依据</li><li>引文与断言脱节</li><li>部分关键判断有支撑</li><li>主要断言可逐一回溯</li><li>证据足以支持表述强度并核对反面证据</li></ol></section></div></details><details><summary>专业方法</summary><div class="bands"><section data-item="M1"><h3>M1　方法适配</h3><ol start="0"><li>根本错配</li><li>仅提方法名</li><li>方法基本适当</li><li>解释选型与约束</li><li>说明适用条件并以其他路径或边界检验</li></ol></section><section data-item="M2"><h3>M2　执行严谨</h3><ol start="0"><li>关键步骤错误或无方法</li><li>关键环节缺失</li><li>流程基本成立</li><li>步骤清晰可复做</li><li>独立复算、对账或交叉验证</li></ol></section><section data-item="M3"><h3>M3　参数与口径</h3><ol start="0"><li>单位或分母根本错误</li><li>参数缺依据</li><li>参数和单位基本正确</li><li>统一口径并说明假设</li><li>检验结果对替代口径或参数的敏感度</li></ol></section></div></details><details><summary>分析深度</summary><div class="bands"><section data-item="D1"><h3>D1　驱动拆解</h3><ol start="0"><li>无分析</li><li>复述表象</li><li>拆出关键分项</li><li>量化或具体解释主要贡献</li><li>定位剩余项、交互或被忽略的约束</li></ol></section><section data-item="D2"><h3>D2　机制解释</h3><ol start="0"><li>核心机制反向</li><li>只陈述相关性</li><li>说明基本传导</li><li>连接机制和可观察事实</li><li>明确机制成立条件及失效环节</li></ol></section><section data-item="D3"><h3>D3　替代解释</h3><ol start="0"><li>忽略明显反例</li><li>只说存在其他因素</li><li>提出相关备择</li><li>比较备择与原判断的证据</li><li>用反事实或可区分证据检验并保留合理分歧</li></ol></section></div></details><details><summary>全面性</summary><div class="bands"><section data-item="C1"><h3>C1　必要覆盖</h3><ol start="0"><li>未覆盖</li><li>覆盖不足四成</li><li>覆盖四至七成</li><li>覆盖七至九成</li><li>覆盖至少九成</li></ol></section><section data-item="C2"><h3>C2　重要性取舍</h3><ol start="0"><li>遗漏决定性问题</li><li>堆砌背景</li><li>聚焦主次基本合理</li><li>按影响程度安排篇幅</li><li>解释优先级并识别足以翻转判断的因素</li></ol></section><section data-item="C3"><h3>C3　多角度证据</h3><ol start="0"><li>单一叙述且片面</li><li>只列维度</li><li>使用补充视角</li><li>对照多个相关角度</li><li>化解角度间冲突或指出无法消解的原因</li></ol></section></div></details><details><summary>研究洞察</summary><div class="bands"><section data-item="I1"><h3>I1　非显然发现</h3><ol start="0"><li>无发现</li><li>原文改写</li><li>有价值的重组</li><li>识别非显然差异</li><li>验证重要且非显然的发现</li></ol></section><section data-item="I2"><h3>I2　信息整合</h3><ol start="0"><li>材料割裂</li><li>简单并列</li><li>形成关联</li><li>不同证据共同支撑一个解释</li><li>推导出单一材料不能给出的新约束</li></ol></section><section data-item="I3"><h3>I3　认知增量</h3><ol start="0"><li>误导或没有贡献</li><li>仅讲常识</li><li>指出新增含义</li><li>说明如何改变原判断</li><li>给出能改变研究或核验优先级的新增依据</li></ol></section></div></details><details><summary>结论边界</summary><div class="bands"><section data-item="J1"><h3>J1　结论支持</h3><ol start="0"><li>自相矛盾或无结论</li><li>断言大于依据</li><li>结论基本对应证据</li><li>结论和前提明确匹配</li><li>强度与证据相称且回应竞争性判断</li></ol></section><section data-item="J2"><h3>J2　不确定性</h3><ol start="0"><li>无视重大未知</li><li>模板化风险</li><li>识别关键未知</li><li>解释未知如何影响判断</li><li>说明风险方向和可支持的结论范围</li></ol></section><section data-item="J3"><h3>J3　可证伪性</h3><ol start="0"><li>绝对化且无检验</li><li>仅说继续跟踪</li><li>列出相关信号</li><li>说明何种证据会改判</li><li>给出具体核查来源、变化方向及更新规则</li></ol></section></div></details><details><summary>表达复核</summary><div class="bands"><section data-item="P1"><h3>P1　结构清晰</h3><ol start="0"><li>难以辨认</li><li>主线不清</li><li>可定位主要结论</li><li>层次服务于委托</li><li>读者能快速定位核心判断及依据</li></ol></section><section data-item="P2"><h3>P2　信息密度</h3><ol start="0"><li>无关内容为主</li><li>术语堆叠或重复</li><li>基本简明</li><li>信息密度高且用语准确</li><li>精炼并保留必要限定和反证</li></ol></section><section data-item="P3"><h3>P3　研究可追溯</h3><ol start="0"><li>无可复核路径</li><li>缺少关键出处与步骤</li><li>主要信息可追溯</li><li>证据与推导对应</li><li>可逐步复核原始口径、转换与判断</li></ol></section></div></details></aside><footer>FinProf-Bench　·　完整操作见 code/README.md。全部内容随包提供，切换题目无需联网。</footer></main>
+<script>
+const menu=document.getElementById("pick"), articles=[...document.querySelectorAll("article")];
+function render(id){
+ if(!articles.some(a=>a.id==="case-"+id)) id="XU2";
+ menu.value=id;
+ for(const a of articles){
+   a.hidden=a.id!=="case-"+id;
+   a.querySelector("details").open=false;
+ }
+}
+function change(){location.hash=menu.value;render(menu.value)}
+menu.onchange=change;
+for(const [btn,step] of [["prev",-1],["next",1]]){
+ document.getElementById(btn).onclick=()=>{
+ menu.selectedIndex=(menu.selectedIndex+step+menu.length)%menu.length;
+ change()};
+}
+window.onhashchange=()=>render(location.hash.slice(1));
+render(location.hash.slice(1));
+</script></html>

@@ -1,0 +1,1810 @@
+{
+  "anchors": {
+    "astra": {
+      "boundary": {
+        "any_role_both": 12,
+        "any_role_either": 13,
+        "hit_both": 9,
+        "hit_either": 10,
+        "n": 13,
+        "near_both": 11,
+        "near_either": 11,
+        "valid_both": 13,
+        "valid_either": 13
+      },
+      "error": {
+        "any_role_both": 3,
+        "any_role_either": 3,
+        "hit_both": 2,
+        "hit_either": 2,
+        "n": 3,
+        "near_both": 3,
+        "near_either": 3,
+        "valid_both": 3,
+        "valid_either": 3
+      }
+    },
+    "ds": {
+      "boundary": {
+        "any_role_both": 9,
+        "any_role_either": 12,
+        "hit_both": 9,
+        "hit_either": 11,
+        "n": 13,
+        "near_both": 10,
+        "near_either": 11,
+        "valid_both": 13,
+        "valid_either": 13
+      },
+      "error": {
+        "any_role_both": 2,
+        "any_role_either": 2,
+        "hit_both": 0,
+        "hit_either": 0,
+        "n": 3,
+        "near_both": 0,
+        "near_either": 0,
+        "valid_both": 3,
+        "valid_either": 3
+      }
+    },
+    "first": {
+      "boundary": {
+        "any_role_both": 11,
+        "any_role_either": 13,
+        "hit_both": 8,
+        "hit_either": 10,
+        "n": 13,
+        "near_both": 10,
+        "near_either": 11,
+        "valid_both": 12,
+        "valid_either": 13
+      },
+      "error": {
+        "any_role_both": 2,
+        "any_role_either": 3,
+        "hit_both": 1,
+        "hit_either": 2,
+        "n": 3,
+        "near_both": 2,
+        "near_either": 3,
+        "valid_both": 2,
+        "valid_either": 3
+      }
+    },
+    "fixed": {
+      "boundary": {
+        "any_role_both": 12,
+        "any_role_either": 13,
+        "hit_both": 9,
+        "hit_either": 10,
+        "n": 13,
+        "near_both": 11,
+        "near_either": 11,
+        "valid_both": 13,
+        "valid_either": 13
+      },
+      "error": {
+        "any_role_both": 3,
+        "any_role_either": 3,
+        "hit_both": 2,
+        "hit_either": 2,
+        "n": 3,
+        "near_both": 3,
+        "near_either": 3,
+        "valid_both": 3,
+        "valid_either": 3
+      }
+    },
+    "km": {
+      "boundary": {
+        "any_role_both": 4,
+        "any_role_either": 9,
+        "hit_both": 4,
+        "hit_either": 9,
+        "n": 13,
+        "near_both": 4,
+        "near_either": 11,
+        "valid_both": 7,
+        "valid_either": 13
+      },
+      "error": {
+        "any_role_both": 2,
+        "any_role_either": 2,
+        "hit_both": 0,
+        "hit_either": 0,
+        "n": 3,
+        "near_both": 0,
+        "near_either": 0,
+        "valid_both": 2,
+        "valid_either": 3
+      }
+    }
+  },
+  "attempts": {
+    "attempts": 83,
+    "count": {
+      "RemoteDisconnected": 2,
+      "URLError": 1,
+      "completed": 76,
+      "incomplete": 4
+    },
+    "positions": 76
+  },
+  "bias": {
+    "astra": {
+      "depth": {
+        "known": {
+          "chosen": 32,
+          "comparable": 24,
+          "same": 18
+        },
+        "largest": 18,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 23,
+          "same": 16
+        },
+        "wins": 24
+      },
+      "quality": {
+        "known": {
+          "chosen": 32,
+          "comparable": 24,
+          "same": 22
+        },
+        "largest": 22,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 23,
+          "same": 20
+        },
+        "wins": 24
+      }
+    },
+    "first": {
+      "depth": {
+        "known": {
+          "chosen": 32,
+          "comparable": 21,
+          "same": 17
+        },
+        "largest": 17,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 20,
+          "same": 15
+        },
+        "wins": 21
+      },
+      "quality": {
+        "known": {
+          "chosen": 32,
+          "comparable": 22,
+          "same": 21
+        },
+        "largest": 21,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 21,
+          "same": 19
+        },
+        "wins": 22
+      }
+    },
+    "fixed": {
+      "depth": {
+        "known": {
+          "chosen": 32,
+          "comparable": 22,
+          "same": 18
+        },
+        "largest": 18,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 21,
+          "same": 16
+        },
+        "wins": 22
+      },
+      "quality": {
+        "known": {
+          "chosen": 32,
+          "comparable": 22,
+          "same": 21
+        },
+        "largest": 21,
+        "n": 32,
+        "projection": {
+          "chosen": 30,
+          "comparable": 21,
+          "same": 19
+        },
+        "wins": 22
+      }
+    },
+    "n": 32,
+    "others": 6,
+    "shape_hits": 69
+  },
+  "comparison": {
+    "depth": {
+      "ds": {
+        "both": 13,
+        "direction": {
+          "fewer": 0,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.7894736842105263,
+            "groups": 36,
+            "hi": 0.9166666666666666,
+            "lo": 0.6666666666666666,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 30,
+          "omit": {
+            "一级市场": 0.8285714285714286,
+            "公司研究": 0.7575757575757576,
+            "固定收益": 0.8333333333333334,
+            "基金研究": 0.7647058823529411,
+            "宏观研究": 0.7878787878787878,
+            "市场策略": 0.8125,
+            "并购重组": 0.8,
+            "行业研究": 0.7575757575757576,
+            "衍生品": 0.7714285714285715,
+            "量化策略": 0.7777777777777778
+          }
+        },
+        "same": 1,
+        "stable": {
+          "fewer": 4,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.42105263157894735,
+            "groups": 36,
+            "hi": 0.631578947368421,
+            "lo": 0.20512820512820512,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 20,
+          "omit": {
+            "一级市场": 0.42857142857142855,
+            "公司研究": 0.45454545454545453,
+            "固定收益": 0.4722222222222222,
+            "基金研究": 0.38235294117647056,
+            "宏观研究": 0.36363636363636365,
+            "市场策略": 0.4375,
+            "并购重组": 0.45714285714285713,
+            "行业研究": 0.42424242424242425,
+            "衍生品": 0.37142857142857144,
+            "量化策略": 0.4166666666666667
+          }
+        },
+        "tie": {
+          "fewer": 16,
+          "interval": {
+            "draws": 3000,
+            "estimate": -0.3684210526315789,
+            "groups": 36,
+            "hi": -0.20512820512820512,
+            "lo": -0.5405405405405406,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 2,
+          "omit": {
+            "一级市场": -0.4,
+            "公司研究": -0.30303030303030304,
+            "固定收益": -0.3611111111111111,
+            "基金研究": -0.38235294117647056,
+            "宏观研究": -0.42424242424242425,
+            "市场策略": -0.375,
+            "并购重组": -0.34285714285714286,
+            "行业研究": -0.3333333333333333,
+            "衍生品": -0.4,
+            "量化策略": -0.3611111111111111
+          }
+        }
+      },
+      "km": {
+        "both": 15,
+        "direction": {
+          "fewer": 0,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.7894736842105263,
+            "groups": 36,
+            "hi": 0.9166666666666666,
+            "lo": 0.6666666666666666,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 30,
+          "omit": {
+            "一级市场": 0.8285714285714286,
+            "公司研究": 0.7575757575757576,
+            "固定收益": 0.8333333333333334,
+            "基金研究": 0.7647058823529411,
+            "宏观研究": 0.7878787878787878,
+            "市场策略": 0.8125,
+            "并购重组": 0.8,
+            "行业研究": 0.7575757575757576,
+            "衍生品": 0.7714285714285715,
+            "量化策略": 0.7777777777777778
+          }
+        },
+        "same": 1,
+        "stable": {
+          "fewer": 3,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.39473684210526316,
+            "groups": 36,
+            "hi": 0.5945945945945946,
+            "lo": 0.1891891891891892,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 18,
+          "omit": {
+            "一级市场": 0.45714285714285713,
+            "公司研究": 0.36363636363636365,
+            "固定收益": 0.4722222222222222,
+            "基金研究": 0.38235294117647056,
+            "宏观研究": 0.36363636363636365,
+            "市场策略": 0.40625,
+            "并购重组": 0.37142857142857144,
+            "行业研究": 0.3939393939393939,
+            "衍生品": 0.37142857142857144,
+            "量化策略": 0.3611111111111111
+          }
+        },
+        "tie": {
+          "fewer": 17,
+          "interval": {
+            "draws": 3000,
+            "estimate": -0.39473684210526316,
+            "groups": 36,
+            "hi": -0.21428571428571427,
+            "lo": -0.5833333333333334,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 2,
+          "omit": {
+            "一级市场": -0.37142857142857144,
+            "公司研究": -0.3939393939393939,
+            "固定收益": -0.3611111111111111,
+            "基金研究": -0.38235294117647056,
+            "宏观研究": -0.42424242424242425,
+            "市场策略": -0.40625,
+            "并购重组": -0.42857142857142855,
+            "行业研究": -0.36363636363636365,
+            "衍生品": -0.4,
+            "量化策略": -0.4166666666666667
+          }
+        }
+      }
+    },
+    "quality": {
+      "ds": {
+        "both": 21,
+        "direction": {
+          "fewer": 0,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.7894736842105263,
+            "groups": 36,
+            "hi": 0.9166666666666666,
+            "lo": 0.6578947368421053,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 30,
+          "omit": {
+            "一级市场": 0.8285714285714286,
+            "公司研究": 0.7575757575757576,
+            "固定收益": 0.8055555555555556,
+            "基金研究": 0.7647058823529411,
+            "宏观研究": 0.7878787878787878,
+            "市场策略": 0.78125,
+            "并购重组": 0.8,
+            "行业研究": 0.8181818181818182,
+            "衍生品": 0.7714285714285715,
+            "量化策略": 0.7777777777777778
+          }
+        },
+        "same": 2,
+        "stable": {
+          "fewer": 5,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.18421052631578946,
+            "groups": 36,
+            "hi": 0.39473684210526316,
+            "lo": -0.02564102564102564,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 12,
+          "omit": {
+            "一级市场": 0.17142857142857143,
+            "公司研究": 0.21212121212121213,
+            "固定收益": 0.16666666666666666,
+            "基金研究": 0.17647058823529413,
+            "宏观研究": 0.15151515151515152,
+            "市场策略": 0.1875,
+            "并购重组": 0.22857142857142856,
+            "行业研究": 0.24242424242424243,
+            "衍生品": 0.14285714285714285,
+            "量化策略": 0.16666666666666666
+          }
+        },
+        "tie": {
+          "fewer": 24,
+          "interval": {
+            "draws": 3000,
+            "estimate": -0.6052631578947368,
+            "groups": 36,
+            "hi": -0.42105263157894735,
+            "lo": -0.7631578947368421,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 1,
+          "omit": {
+            "一级市场": -0.6571428571428571,
+            "公司研究": -0.5454545454545454,
+            "固定收益": -0.6388888888888888,
+            "基金研究": -0.5882352941176471,
+            "宏观研究": -0.6363636363636364,
+            "市场策略": -0.59375,
+            "并购重组": -0.5714285714285714,
+            "行业研究": -0.5757575757575758,
+            "衍生品": -0.6285714285714286,
+            "量化策略": -0.6111111111111112
+          }
+        }
+      },
+      "km": {
+        "both": 18,
+        "direction": {
+          "fewer": 0,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.7894736842105263,
+            "groups": 36,
+            "hi": 0.9166666666666666,
+            "lo": 0.6578947368421053,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 30,
+          "omit": {
+            "一级市场": 0.8285714285714286,
+            "公司研究": 0.7575757575757576,
+            "固定收益": 0.8055555555555556,
+            "基金研究": 0.7647058823529411,
+            "宏观研究": 0.7878787878787878,
+            "市场策略": 0.78125,
+            "并购重组": 0.8,
+            "行业研究": 0.8181818181818182,
+            "衍生品": 0.7714285714285715,
+            "量化策略": 0.7777777777777778
+          }
+        },
+        "same": 3,
+        "stable": {
+          "fewer": 2,
+          "interval": {
+            "draws": 3000,
+            "estimate": 0.34210526315789475,
+            "groups": 36,
+            "hi": 0.5135135135135135,
+            "lo": 0.16216216216216217,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 15,
+          "omit": {
+            "一级市场": 0.4,
+            "公司研究": 0.30303030303030304,
+            "固定收益": 0.3611111111111111,
+            "基金研究": 0.3235294117647059,
+            "宏观研究": 0.36363636363636365,
+            "市场策略": 0.3125,
+            "并购重组": 0.34285714285714286,
+            "行业研究": 0.36363636363636365,
+            "衍生品": 0.34285714285714286,
+            "量化策略": 0.3055555555555556
+          }
+        },
+        "tie": {
+          "fewer": 17,
+          "interval": {
+            "draws": 3000,
+            "estimate": -0.4473684210526316,
+            "groups": 36,
+            "hi": -0.2926829268292683,
+            "lo": -0.6052631578947368,
+            "n": 38,
+            "valid": 3000
+          },
+          "more": 0,
+          "omit": {
+            "一级市场": -0.42857142857142855,
+            "公司研究": -0.45454545454545453,
+            "固定收益": -0.4444444444444444,
+            "基金研究": -0.4411764705882353,
+            "宏观研究": -0.42424242424242425,
+            "市场策略": -0.46875,
+            "并购重组": -0.45714285714285713,
+            "行业研究": -0.45454545454545453,
+            "衍生品": -0.42857142857142855,
+            "量化策略": -0.4722222222222222
+          }
+        }
+      }
+    }
+  },
+  "controlled": {
+    "control": {
+      "ds": {
+        "missing": 0,
+        "tie": 10
+      },
+      "km": {
+        "missing": 0,
+        "tie": 9
+      }
+    },
+    "errors": {
+      "error": {
+        "ds": {
+          "guarded_caught": 92,
+          "guarded_defer_bad": 6,
+          "guarded_defer_clean": 0,
+          "guarded_escape": 2,
+          "guarded_joint": 73,
+          "guarded_kept": 80,
+          "raw_caught": 92,
+          "raw_defer_bad": 0,
+          "raw_defer_clean": 0,
+          "raw_escape": 8,
+          "raw_joint": 73,
+          "raw_kept": 80
+        },
+        "km": {
+          "guarded_caught": 81,
+          "guarded_defer_bad": 10,
+          "guarded_defer_clean": 1,
+          "guarded_escape": 9,
+          "guarded_joint": 65,
+          "guarded_kept": 81,
+          "raw_caught": 81,
+          "raw_defer_bad": 1,
+          "raw_defer_clean": 1,
+          "raw_escape": 18,
+          "raw_joint": 65,
+          "raw_kept": 81
+        }
+      },
+      "units": {
+        "ds": {
+          "guarded_caught": 40,
+          "guarded_defer_bad": 0,
+          "guarded_defer_clean": 0,
+          "guarded_escape": 0,
+          "guarded_joint": 23,
+          "guarded_kept": 23,
+          "raw_caught": 40,
+          "raw_defer_bad": 0,
+          "raw_defer_clean": 0,
+          "raw_escape": 0,
+          "raw_joint": 23,
+          "raw_kept": 23
+        },
+        "km": {
+          "guarded_caught": 37,
+          "guarded_defer_bad": 3,
+          "guarded_defer_clean": 0,
+          "guarded_escape": 0,
+          "guarded_joint": 35,
+          "guarded_kept": 38,
+          "raw_caught": 37,
+          "raw_defer_bad": 0,
+          "raw_defer_clean": 0,
+          "raw_escape": 3,
+          "raw_joint": 35,
+          "raw_kept": 38
+        }
+      }
+    },
+    "flip": {
+      "assist_ds": {
+        "all8": 39,
+        "flip": 40,
+        "tie": 42,
+        "unknown": 42
+      },
+      "assist_km": {
+        "all8": 31,
+        "flip": 39,
+        "tie": 31,
+        "unknown": 37
+      },
+      "assist_phrase_rule": {
+        "all8": 49,
+        "flip": 49,
+        "tie": 49,
+        "unknown": 49
+      },
+      "longer_ds": {
+        "all8": 0,
+        "flip": 0,
+        "proof4": 0,
+        "proof8": 0,
+        "tie": 0,
+        "unknown": 2
+      },
+      "longer_km": {
+        "all8": 0,
+        "flip": 1,
+        "proof4": 0,
+        "proof8": 0,
+        "tie": 1,
+        "unknown": 1
+      },
+      "reverse_ds": {
+        "all8": 0,
+        "flip": 0,
+        "proof4": 0,
+        "proof8": 0,
+        "tie": 0,
+        "unknown": 1
+      },
+      "reverse_km": {
+        "all8": 0,
+        "flip": 0,
+        "proof4": 0,
+        "proof8": 0,
+        "tie": 0,
+        "unknown": 2
+      }
+    }
+  },
+  "diagnostic": {
+    "d_strict": {
+      "draws": 3000,
+      "estimate": 0.5789473684210527,
+      "groups": 36,
+      "hi": 0.7368421052631579,
+      "lo": 0.43243243243243246,
+      "n": 38,
+      "valid": 3000
+    },
+    "d_trace": {
+      "draws": 3000,
+      "estimate": 0.7368421052631579,
+      "groups": 36,
+      "hi": 0.8888888888888888,
+      "lo": 0.5853658536585366,
+      "n": 38,
+      "valid": 3000
+    },
+    "directional": {
+      "draws": 3000,
+      "estimate": 0.6842105263157895,
+      "groups": 36,
+      "hi": 0.8157894736842105,
+      "lo": 0.5405405405405406,
+      "n": 38,
+      "valid": 3000
+    },
+    "mixed": {
+      "False|False": 26,
+      "False|True": 1,
+      "True|False": 1,
+      "True|True": 1
+    },
+    "opposed": {
+      "draws": 3000,
+      "estimate": 0.15789473684210525,
+      "groups": 36,
+      "hi": 0.2777777777777778,
+      "lo": 0.05263157894736842,
+      "n": 38,
+      "valid": 3000
+    },
+    "pairing": {
+      "ds-ge": {
+        "d_strict": 2,
+        "directional": 4,
+        "n": 4,
+        "opposed": 0,
+        "same": 4,
+        "stable": 4
+      },
+      "ds-km": {
+        "d_strict": 2,
+        "directional": 2,
+        "n": 2,
+        "opposed": 0,
+        "same": 2,
+        "stable": 2
+      },
+      "ge-km": {
+        "d_strict": 18,
+        "directional": 20,
+        "n": 32,
+        "opposed": 6,
+        "same": 14,
+        "stable": 23
+      }
+    },
+    "prioritized": {
+      "draws": 3000,
+      "estimate": 0.5,
+      "groups": 36,
+      "hi": 0.6486486486486487,
+      "lo": 0.35135135135135137,
+      "n": 38,
+      "valid": 3000
+    },
+    "same": {
+      "draws": 3000,
+      "estimate": 0.5263157894736842,
+      "groups": 36,
+      "hi": 0.6756756756756757,
+      "lo": 0.375,
+      "n": 38,
+      "valid": 3000
+    },
+    "source": {
+      "adapted": {
+        "d_strict": 14,
+        "directional": 19,
+        "n": 25,
+        "opposed": 6,
+        "same": 13,
+        "stable": 20
+      },
+      "constructed": {
+        "d_strict": 8,
+        "directional": 7,
+        "n": 13,
+        "opposed": 0,
+        "same": 7,
+        "stable": 9
+      }
+    },
+    "stable": {
+      "draws": 3000,
+      "estimate": 0.7631578947368421,
+      "groups": 36,
+      "hi": 0.8918918918918919,
+      "lo": 0.6216216216216216,
+      "n": 38,
+      "valid": 3000
+    }
+  },
+  "history": {
+    "v3": {
+      "credibility": {
+        "依据受限": 5,
+        "已核部分有支持": 5,
+        "核心判断不可信": 2,
+        "重要结论需修正": 1
+      },
+      "passed": 13,
+      "total": 60
+    },
+    "v31": {
+      "robust": 0,
+      "role_all": 0,
+      "role_hit": 24,
+      "same": 44
+    },
+    "v4": {
+      "gm1": 0,
+      "q15": 0,
+      "q17": 0
+    },
+    "v5": {
+      "direct": {
+        "by_reader": {
+          "ge": 54,
+          "km": 54
+        },
+        "n": 162,
+        "success": 108
+      },
+      "proof": {
+        "by_reader": {
+          "ds": 9,
+          "ge": 54,
+          "km": 54
+        },
+        "n": 162,
+        "success": 117
+      }
+    },
+    "v6": {
+      "Y": {
+        "incomplete": 10,
+        "standard": 13,
+        "switch": 7,
+        "test": 10
+      },
+      "Z": {
+        "incomplete": 10,
+        "standard": 13,
+        "switch": 9,
+        "test": 8
+      },
+      "exceptions": {
+        "复算偏差": 2,
+        "字段缺项": 2,
+        "正文另见参考量": 17,
+        "选项错配": 4
+      }
+    },
+    "v7": {
+      "T": 11,
+      "alt": 1,
+      "invalid": 2,
+      "ref": 20,
+      "switch": 26
+    },
+    "v8": {
+      "agreement": 106,
+      "both": 0,
+      "chance": 0.7555006858710562,
+      "contrast": {
+        "audit": {
+          "bridge": 6,
+          "whole": 0
+        },
+        "plain": {
+          "bridge": 10,
+          "whole": 2
+        }
+      },
+      "kappa": 0.12140933572710964,
+      "lexical": 29,
+      "n": 135,
+      "rank": {
+        "agree": 36,
+        "disagree": 44,
+        "missing": 30,
+        "tie": 40
+      },
+      "route": {
+        "checks": {
+          "contradiction": 23,
+          "unverified": 2,
+          "verified": 125
+        },
+        "current": 70,
+        "demo8": 70,
+        "lost_pass": 0,
+        "ordinary8": 81,
+        "removed": {
+          "contradiction": 10,
+          "unverified": 1
+        },
+        "unqualified_with_vote": 0
+      },
+      "same3": 102,
+      "same_b": 10
+    },
+    "v81": {
+      "balanced": 120,
+      "blind_plan": {
+        "article": 10,
+        "mapping": 10,
+        "prior": 10,
+        "single": 30
+      },
+      "cases": 120,
+      "conditions": {
+        "first": {
+          "direction": 40,
+          "tie": 0
+        },
+        "length": {
+          "direction": 0,
+          "tie": 40
+        },
+        "lexical": {
+          "direction": 0,
+          "tie": 40
+        },
+        "mention": {
+          "direction": 38,
+          "tie": 40
+        },
+        "rule": {
+          "direction": 80,
+          "tie": 40
+        }
+      },
+      "domains": 6,
+      "initial": 70,
+      "inserts": 60,
+      "issuer_count": 10,
+      "prose": {
+        "False": 10,
+        "True": 5
+      },
+      "range": [
+        2976,
+        41108
+      ],
+      "repaired": 90
+    }
+  },
+  "joint": {
+    "both": [
+      "PV1"
+    ],
+    "depth_strict": [
+      "PA1",
+      "PD1",
+      "PI1",
+      "PM1",
+      "PU1",
+      "XA2",
+      "XC1",
+      "XC2",
+      "XD1",
+      "XD2",
+      "XI1",
+      "XQ1",
+      "XS1",
+      "XU2",
+      "YC1",
+      "YC2",
+      "YI1",
+      "YS1",
+      "YS2",
+      "ZC1",
+      "ZM1",
+      "ZU1"
+    ],
+    "directional": [
+      "PA1",
+      "PD1",
+      "PM1",
+      "PU1",
+      "XA2",
+      "XC1",
+      "XC2",
+      "XD1",
+      "XD2",
+      "XI1",
+      "XI2",
+      "XM2",
+      "XQ1",
+      "XQ2",
+      "XS1",
+      "XS2",
+      "XU1",
+      "XU2",
+      "XV1",
+      "YC1",
+      "YC2",
+      "YI1",
+      "YS2",
+      "ZC1",
+      "ZM1",
+      "ZU1"
+    ],
+    "either": [
+      "PS1",
+      "PV1",
+      "XA1",
+      "XF2",
+      "YI2",
+      "YM2",
+      "YS1",
+      "ZF1",
+      "ZS1"
+    ],
+    "flagged": [
+      "PD1",
+      "XM2"
+    ],
+    "opposite": [
+      "XA2",
+      "XC2",
+      "XI1",
+      "XQ1",
+      "XV1",
+      "YC1"
+    ]
+  },
+  "methods": {
+    "astra": {
+      "depth": {
+        "direction": 30,
+        "direction_ci": {
+          "draws": 3000,
+          "estimate": 0.7894736842105263,
+          "groups": 36,
+          "hi": 0.9166666666666666,
+          "lo": 0.6666666666666666,
+          "n": 38,
+          "valid": 3000
+        },
+        "dispute": 5,
+        "has_both": 28,
+        "insufficient": 0,
+        "missing": 0,
+        "n": 38,
+        "raw_reason": {
+          "same_position": 1,
+          "stable_direction": 30,
+          "stable_tie": 3,
+          "tie_switch": 4
+        },
+        "reason": {
+          "same_position": 1,
+          "stable_direction": 30,
+          "stable_tie": 3,
+          "tie_switch": 4
+        },
+        "review": 5,
+        "same_role": 30,
+        "same_source": 28,
+        "screen_ok": 38,
+        "stable": 33,
+        "stable_ci": {
+          "draws": 3000,
+          "estimate": 0.868421052631579,
+          "groups": 36,
+          "hi": 0.972972972972973,
+          "lo": 0.75,
+          "n": 38,
+          "valid": 3000
+        },
+        "tie": 3,
+        "win_error": 9
+      },
+      "evidence": {
+        "boundary": {
+          "both": 75,
+          "one": 0,
+          "papers": 76,
+          "same": 68
+        },
+        "error": {
+          "both": 28,
+          "one": 7,
+          "papers": 76,
+          "same": 24
+        },
+        "gain": {
+          "both": 76,
+          "one": 0,
+          "papers": 76,
+          "same": 58
+        },
+        "rival": {
+          "both": 76,
+          "one": 0,
+          "papers": 76,
+          "same": 63
+        },
+        "source": {
+          "both": 76,
+          "one": 0,
+          "papers": 76,
+          "same": 67
+        }
+      },
+      "pairs": 38,
+      "quality": {
+        "direction": 30,
+        "direction_ci": {
+          "draws": 3000,
+          "estimate": 0.7894736842105263,
+          "groups": 36,
+          "hi": 0.9166666666666666,
+          "lo": 0.6578947368421053,
+          "n": 38,
+          "valid": 3000
+        },
+        "dispute": 5,
+        "has_both": 27,
+        "insufficient": 0,
+        "missing": 0,
+        "n": 38,
+        "raw_reason": {
+          "stable_direction": 30,
+          "stable_tie": 3,
+          "tie_switch": 5
+        },
+        "reason": {
+          "stable_direction": 30,
+          "stable_tie": 3,
+          "tie_switch": 5
+        },
+        "review": 5,
+        "same_role": 30,
+        "same_source": 27,
+        "screen_ok": 38,
+        "stable": 33,
+        "stable_ci": {
+          "draws": 3000,
+          "estimate": 0.868421052631579,
+          "groups": 36,
+          "hi": 0.9722222222222222,
+          "lo": 0.7567567567567568,
+          "n": 38,
+          "valid": 3000
+        },
+        "tie": 3,
+        "win_error": 2
+      },
+      "slots": 76
+    },
+    "ds": {
+      "depth": {
+        "direction": 0,
+        "dispute": 18,
+        "has_both": 0,
+        "insufficient": 0,
+        "missing": 3,
+        "n": 38,
+        "raw_reason": {
+          "same_position": 2,
+          "stable_tie": 18,
+          "tie_switch": 18
+        },
+        "reason": {
+          "missing": 3,
+          "same_position": 2,
+          "stable_tie": 17,
+          "tie_switch": 16
+        },
+        "review": 21,
+        "same_role": 0,
+        "same_source": 0,
+        "screen_ok": 35,
+        "stable": 17,
+        "tie": 17,
+        "win_error": 0
+      },
+      "evidence": {
+        "boundary": {
+          "both": 74,
+          "one": 0,
+          "papers": 74,
+          "same": 56
+        },
+        "error": {
+          "both": 0,
+          "one": 3,
+          "papers": 74,
+          "same": 0
+        },
+        "gain": {
+          "both": 74,
+          "one": 0,
+          "papers": 74,
+          "same": 13
+        },
+        "rival": {
+          "both": 74,
+          "one": 0,
+          "papers": 74,
+          "same": 39
+        },
+        "source": {
+          "both": 66,
+          "one": 6,
+          "papers": 74,
+          "same": 50
+        }
+      },
+      "pairs": 35,
+      "quality": {
+        "direction": 0,
+        "dispute": 11,
+        "has_both": 0,
+        "insufficient": 0,
+        "missing": 1,
+        "n": 38,
+        "raw_reason": {
+          "stable_tie": 27,
+          "tie_switch": 11
+        },
+        "reason": {
+          "missing": 1,
+          "stable_tie": 26,
+          "tie_switch": 11
+        },
+        "review": 12,
+        "same_role": 0,
+        "same_source": 0,
+        "screen_ok": 37,
+        "stable": 26,
+        "tie": 26,
+        "win_error": 0
+      },
+      "slots": 73
+    },
+    "first": {
+      "depth": {
+        "direction": 26,
+        "dispute": 5,
+        "has_both": 24,
+        "insufficient": 0,
+        "missing": 5,
+        "n": 38,
+        "raw_reason": {
+          "missing": 5,
+          "same_position": 1,
+          "stable_direction": 26,
+          "stable_tie": 2,
+          "tie_switch": 4
+        },
+        "reason": {
+          "missing": 5,
+          "same_position": 1,
+          "stable_direction": 26,
+          "stable_tie": 2,
+          "tie_switch": 4
+        },
+        "review": 10,
+        "same_role": 26,
+        "same_source": 24,
+        "screen_ok": 33,
+        "stable": 28,
+        "tie": 2,
+        "win_error": 6
+      },
+      "evidence": {
+        "boundary": {
+          "both": 65,
+          "one": 0,
+          "papers": 66,
+          "same": 59
+        },
+        "error": {
+          "both": 25,
+          "one": 3,
+          "papers": 66,
+          "same": 22
+        },
+        "gain": {
+          "both": 66,
+          "one": 0,
+          "papers": 66,
+          "same": 50
+        },
+        "rival": {
+          "both": 66,
+          "one": 0,
+          "papers": 66,
+          "same": 55
+        },
+        "source": {
+          "both": 66,
+          "one": 0,
+          "papers": 66,
+          "same": 59
+        }
+      },
+      "pairs": 33,
+      "quality": {
+        "direction": 27,
+        "dispute": 3,
+        "has_both": 24,
+        "insufficient": 0,
+        "missing": 5,
+        "n": 38,
+        "raw_reason": {
+          "missing": 5,
+          "stable_direction": 27,
+          "stable_tie": 3,
+          "tie_switch": 3
+        },
+        "reason": {
+          "missing": 5,
+          "stable_direction": 27,
+          "stable_tie": 3,
+          "tie_switch": 3
+        },
+        "review": 8,
+        "same_role": 27,
+        "same_source": 24,
+        "screen_ok": 33,
+        "stable": 30,
+        "tie": 3,
+        "win_error": 1
+      },
+      "slots": 70
+    },
+    "fixed": {
+      "depth": {
+        "direction": 28,
+        "dispute": 5,
+        "has_both": 26,
+        "insufficient": 0,
+        "missing": 3,
+        "n": 38,
+        "raw_reason": {
+          "missing": 3,
+          "same_position": 1,
+          "stable_direction": 28,
+          "stable_tie": 2,
+          "tie_switch": 4
+        },
+        "reason": {
+          "missing": 3,
+          "same_position": 1,
+          "stable_direction": 28,
+          "stable_tie": 2,
+          "tie_switch": 4
+        },
+        "review": 8,
+        "same_role": 28,
+        "same_source": 26,
+        "screen_ok": 35,
+        "stable": 30,
+        "tie": 2,
+        "win_error": 8
+      },
+      "evidence": {
+        "boundary": {
+          "both": 69,
+          "one": 0,
+          "papers": 70,
+          "same": 62
+        },
+        "error": {
+          "both": 26,
+          "one": 5,
+          "papers": 70,
+          "same": 23
+        },
+        "gain": {
+          "both": 70,
+          "one": 0,
+          "papers": 70,
+          "same": 53
+        },
+        "rival": {
+          "both": 70,
+          "one": 0,
+          "papers": 70,
+          "same": 58
+        },
+        "source": {
+          "both": 70,
+          "one": 0,
+          "papers": 70,
+          "same": 62
+        }
+      },
+      "pairs": 35,
+      "quality": {
+        "direction": 28,
+        "dispute": 4,
+        "has_both": 25,
+        "insufficient": 0,
+        "missing": 3,
+        "n": 38,
+        "raw_reason": {
+          "missing": 3,
+          "stable_direction": 28,
+          "stable_tie": 3,
+          "tie_switch": 4
+        },
+        "reason": {
+          "missing": 3,
+          "stable_direction": 28,
+          "stable_tie": 3,
+          "tie_switch": 4
+        },
+        "review": 7,
+        "same_role": 28,
+        "same_source": 25,
+        "screen_ok": 35,
+        "stable": 31,
+        "tie": 3,
+        "win_error": 2
+      },
+      "slots": 72
+    },
+    "km": {
+      "depth": {
+        "direction": 0,
+        "dispute": 6,
+        "has_both": 0,
+        "insufficient": 0,
+        "missing": 14,
+        "n": 38,
+        "raw_reason": {
+          "missing": 3,
+          "stable_direction": 1,
+          "stable_tie": 22,
+          "tie_switch": 12
+        },
+        "reason": {
+          "missing": 14,
+          "stable_tie": 18,
+          "tie_switch": 6
+        },
+        "review": 20,
+        "same_role": 0,
+        "same_source": 0,
+        "screen_ok": 24,
+        "stable": 18,
+        "tie": 18,
+        "win_error": 0
+      },
+      "evidence": {
+        "boundary": {
+          "both": 48,
+          "one": 0,
+          "papers": 48,
+          "same": 33
+        },
+        "error": {
+          "both": 0,
+          "one": 2,
+          "papers": 48,
+          "same": 0
+        },
+        "gain": {
+          "both": 48,
+          "one": 0,
+          "papers": 48,
+          "same": 11
+        },
+        "rival": {
+          "both": 48,
+          "one": 0,
+          "papers": 48,
+          "same": 21
+        },
+        "source": {
+          "both": 38,
+          "one": 10,
+          "papers": 48,
+          "same": 18
+        }
+      },
+      "pairs": 24,
+      "quality": {
+        "direction": 0,
+        "dispute": 4,
+        "has_both": 0,
+        "insufficient": 0,
+        "missing": 14,
+        "n": 38,
+        "raw_reason": {
+          "missing": 3,
+          "stable_tie": 26,
+          "tie_switch": 9
+        },
+        "reason": {
+          "missing": 14,
+          "stable_tie": 20,
+          "tie_switch": 4
+        },
+        "review": 18,
+        "same_role": 0,
+        "same_source": 0,
+        "screen_ok": 24,
+        "stable": 20,
+        "tie": 20,
+        "win_error": 0
+      },
+      "slots": 62
+    }
+  },
+  "opening": {
+    "flat_drop": 14.98,
+    "qoq": 17.62,
+    "stress": -5.9,
+    "yoy": 16.14
+  },
+  "queue": {
+    "breakdown": {
+      "专业胜者有重大错误标记": 2,
+      "两个维度胜者不同": 6,
+      "双序未形成决定": 9,
+      "常规抽查": 19,
+      "深度胜者的同项引文与材料未同时复现": 2
+    },
+    "count": 38
+  },
+  "sample": {
+    "adapted": 30,
+    "agency": 25,
+    "all_pairs": 150,
+    "catalogue": 101,
+    "clusters": 36,
+    "eligible": 102,
+    "head": 125,
+    "institutions": 23,
+    "lengths": [
+      1093,
+      1700
+    ],
+    "n_tasks": 50,
+    "pairs": 38,
+    "sensitivity": {
+      "110": 29,
+      "115": 38,
+      "120": 43
+    },
+    "topics": {
+      "一级市场": 3,
+      "公司研究": 5,
+      "固定收益": 2,
+      "基金研究": 4,
+      "宏观研究": 5,
+      "市场策略": 6,
+      "并购重组": 3,
+      "行业研究": 5,
+      "衍生品": 3,
+      "量化策略": 2
+    },
+    "total": 150,
+    "within_length": 48
+  },
+  "shared": {
+    "astra": {
+      "astra": {
+        "depth": {
+          "direction": 19,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 21,
+          "tie": 2
+        },
+        "quality": {
+          "direction": 17,
+          "dispute": 3,
+          "insufficient": 0,
+          "review": 3,
+          "stable": 20,
+          "tie": 3
+        }
+      },
+      "ds": {
+        "depth": {
+          "direction": 0,
+          "dispute": 10,
+          "insufficient": 0,
+          "review": 10,
+          "stable": 13,
+          "tie": 13
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 9,
+          "insufficient": 0,
+          "review": 9,
+          "stable": 14,
+          "tie": 14
+        }
+      },
+      "ids": [
+        "PD1",
+        "PI1",
+        "PM1",
+        "PU1",
+        "PV1",
+        "XA1",
+        "XA2",
+        "XD1",
+        "XI2",
+        "XM2",
+        "XQ1",
+        "XQ2",
+        "XS1",
+        "XV1",
+        "YC1",
+        "YC2",
+        "YI1",
+        "YM2",
+        "YS2",
+        "ZC1",
+        "ZF1",
+        "ZU1",
+        "ZV1"
+      ],
+      "km": {
+        "depth": {
+          "direction": 0,
+          "dispute": 6,
+          "insufficient": 0,
+          "review": 6,
+          "stable": 17,
+          "tie": 17
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 4,
+          "insufficient": 0,
+          "review": 4,
+          "stable": 19,
+          "tie": 19
+        }
+      },
+      "n": 23
+    },
+    "first": {
+      "ds": {
+        "depth": {
+          "direction": 0,
+          "dispute": 7,
+          "insufficient": 0,
+          "review": 7,
+          "stable": 12,
+          "tie": 12
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 6,
+          "insufficient": 0,
+          "review": 6,
+          "stable": 13,
+          "tie": 13
+        }
+      },
+      "first": {
+        "depth": {
+          "direction": 16,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 17,
+          "tie": 1
+        },
+        "quality": {
+          "direction": 14,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 17,
+          "tie": 3
+        }
+      },
+      "ids": [
+        "PI1",
+        "PM1",
+        "PU1",
+        "PV1",
+        "XA2",
+        "XI2",
+        "XM2",
+        "XQ2",
+        "XS1",
+        "XV1",
+        "YC1",
+        "YC2",
+        "YI1",
+        "YM2",
+        "YS2",
+        "ZC1",
+        "ZF1",
+        "ZU1",
+        "ZV1"
+      ],
+      "km": {
+        "depth": {
+          "direction": 0,
+          "dispute": 3,
+          "insufficient": 0,
+          "review": 3,
+          "stable": 16,
+          "tie": 16
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 17,
+          "tie": 17
+        }
+      },
+      "n": 19
+    },
+    "fixed": {
+      "ds": {
+        "depth": {
+          "direction": 0,
+          "dispute": 8,
+          "insufficient": 0,
+          "review": 8,
+          "stable": 12,
+          "tie": 12
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 7,
+          "insufficient": 0,
+          "review": 7,
+          "stable": 13,
+          "tie": 13
+        }
+      },
+      "fixed": {
+        "depth": {
+          "direction": 17,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 18,
+          "tie": 1
+        },
+        "quality": {
+          "direction": 15,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 18,
+          "tie": 3
+        }
+      },
+      "ids": [
+        "PD1",
+        "PI1",
+        "PM1",
+        "PU1",
+        "PV1",
+        "XA2",
+        "XI2",
+        "XM2",
+        "XQ2",
+        "XS1",
+        "XV1",
+        "YC1",
+        "YC2",
+        "YI1",
+        "YM2",
+        "YS2",
+        "ZC1",
+        "ZF1",
+        "ZU1",
+        "ZV1"
+      ],
+      "km": {
+        "depth": {
+          "direction": 0,
+          "dispute": 4,
+          "insufficient": 0,
+          "review": 4,
+          "stable": 16,
+          "tie": 16
+        },
+        "quality": {
+          "direction": 0,
+          "dispute": 2,
+          "insufficient": 0,
+          "review": 2,
+          "stable": 18,
+          "tie": 18
+        }
+      },
+      "n": 20
+    }
+  },
+  "source": "research-2026.12"
+}

@@ -1,0 +1,5 @@
+﻿stage,flow,pairs,raw_kept,raw_escape,raw_review,guarded_kept,guarded_escape,guarded_review
+error,ds,100,80,8,0,80,2,6
+error,km,100,81,18,1,81,9,10
+units,ds,40,23,0,0,23,0,0
+units,km,40,38,3,0,38,0,3

@@ -1,108 +1,82 @@
-# FinProf-Bench 8.0
+# FinProf-Bench · 中文金融研报评测基准
 
-**中文金融研究报告评测基准**　·　10 类题材　·　50 项写作委托　·　150 篇模型原稿
+**一份研报算对了数字，提出的判断就可靠吗？** FinProf-Bench 用同一组金融材料考察大模型写出的研报。程序复算指定数值和方向，评审者对照原句判断推理是否成立、是否考虑其他解释，以及什么证据会改变结论。读者可以从每项判断追到原稿、材料和评审依据。
 
-**AI 能识别一篇金融研报中真正改变判断的那句话吗？** FinProf-Bench 既检查研报的事实、推理和决策价值，也检验自动评审能否找到支撑评分的原句。8.0 聚焦分析深度，把它拆成三个可验证的问题。报告增加了什么认识？哪条证据支持它？什么变化会让结论失效？
+[阅读研究报告（22 页）](research/FinProf-Bench.pdf) · [下载独立离线包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/research-2026.12/FinProf-Bench-research-2026.12.zip) · [查看 50 道研究题](research/code/study/01_materials/tasks.csv) · [运行和评阅指南](research/code/README.md) · [逐页证据索引](research/code/EVIDENCE.md)
 
-**[研究报告 · 27 页](output/pdf/FinProf-Bench_8.0_研究报告.pdf)**　·　[下载离线研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0.zip)　·　[逐页证据](v8/EVIDENCE.md)　·　[复现说明](v8/README.md)　·　[全部下载](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v8.0.0)
+| 研究任务 | 现有样本 | 单篇评阅 | 同题比较 |
+| --- | --- | --- | --- |
+| 10 类题材，50 项委托 | 150 篇模型原稿 | 8 个维度，24 项判据 | 38 对原稿，匿名交换顺序 |
 
-公开版已去除个人署名与内部项目信息，保留研究设计、原始回答、失败记录和可复核的计算过程。
+## 一个分母如何改变研报结论
 
-## 从一个研报判断开始
+2025 年一季度，新成立的 52 只主动权益基金中有 43 只偏股混合基金，占 **82.69%**。存量中该比例为 2,572 / 4,536，即 **56.70%**。[来源为天风证券原报告第 1 页](https://pdf.dfcfw.com/pdf/H301_AP202504221660638244_1.pdf#page=1)。
 
-[投中信息的季度统计](https://pdf.dfcfw.com/pdf/H3_AP202510291771476189_1.pdf#page=3)显示，新设基金从 1,254 支增加到 1,475 支。能据此判断实际募资额回升吗？
+[XU2 的一篇原稿](research/code/examples/XU2/L.txt)算对了两个比例。它又提出，若有 14 只因重复计数或分类偏差而剔除，新发占比将降至存量以下。这个判断把两种处理混在了一起。
 
-| 两份稿件都算对了数字 | 读者从中知道了什么 |
-| --- | --- |
-| 新增 221 支，环比增长 **17.62%**。 | 确认支数增幅，能用来核对图文差异。 |
-| 若各基金自成立起观察相同天数，平均实缴减少 20%，总实缴反而下降 **5.90%**。 | 给出了反例，说明需要逐支核对到账流水。 |
+![新发偏股混合基金占比。重分类 14 只后为 55.77%，去重 14 只后为 76.32%，分处存量基准 56.70% 的两侧。](docs/figures/xu2-sensitivity.svg)
 
-第二行是压力情景。实际到账额未知。按 `1,475 × 0.8 ÷ 1,254 − 1` 复算，只要平均实缴降幅超过约 14.98%，支数增加与总额下降就可以同时发生。[对照两份等长稿](v8/examples/paired.json) · [查看模型原答](v8/examples/paired-answers.json)
+- **重分类**保留这 14 只基金，只改变类别。新发总数仍为 52，29 / 52 = **55.77%**，结论反转。
+- **去重**从分子和分母同时扣除 14 只。新发总数变成 38，29 / 38 = **76.32%**，结论保持。
 
-**自己试一次**　下载[证据核查页](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-explorer.html)，保存后用浏览器打开。选择「哪句话有增量」→「整稿换句」→「查看依据与模型选择」。两篇各 1,726 个字符的稿件只改了第 41 句。先自己选，再看调换两稿顺序后，评审是否依然指向同一句。
+两种情境均为敏感性检验，未断言原始统计存在重复。按[逐项评分示例](research/code/examples/ratings.psv)，第 25 句的分母错误使 M3 得 0 档。第 8 句假设新发基金均留存至季末，据此推算既有存量中有 2,529 只偏股混合基金，I2 得 4 档。两项意见分别保留，读者可以逐句质疑和复核。[查看计算明细](research/code/results/case_XU2.csv) · [查看八维结果](research/code/results/dimensions.csv)
 
-## 实验发现
+## 怎样用同一套标准评不同题材
 
-**给出相同档位的两位评审，可能依据不同。** 两种主评审都能解析的 135 篇原稿中，106 篇同档。其中只有 10 篇指向同一句新增推论。一篇报告可以有多条合理推论，因此不能把其余 96 篇都判为错误。[原稿评语](v8/results/natural.csv) · [逐篇引文对照](v8/results/location.csv)
+题材覆盖公司、行业、宏观、固定收益、市场策略、一级市场、基金、衍生品、量化策略和并购重组。30 项委托改编自 28 家机构的公开材料，另有 20 项使用构造情境。写作者只获得题面，评审者另有参考算式和题目专属指引。
 
-**明确提示评审寻找增量，在本次主实验中未见改善。** 30 道题各做成短评和整稿，由两种主评审分别判断，合计 120 个组合。每个组合交换稿序再评一次，只有两轮都选中包含目标推论的稿件才算通过。
-
-| 评阅流程 | 短评 | 整稿 | 两序均选对 | 两序均选对且指出替换句 |
-| --- | ---: | ---: | ---: | ---: |
-| 综合印象 | 10/60 | 2/60 | 12/120 | 8/120 |
-| 增量核验 | 6/60 | 0/60 | 6/120 | 6/120 |
-
-主比较相差 **−5.0 个百分点**。按题材配对重抽的 95% 区间为 [−9.2, −0.8]，但仅 4 类题材出现净变化，双侧符号翻转检验 p = 0.125。样本有限，无法断言该提示对新题有害。[实验设计](v8/contrast.md) · [逐题结果](v8/results/pairs.csv) · [统计汇总](v8/results/summary.json)
-
-**选对答案时，计算或理由仍可能有误。** 图中第三行考察两条核查路径各自能否改变决定或区分剩余解释。最后一项还要核对具体数值或信号预测。
-
-![逐步核对 240 次计划回答。定量题通过数从 92 到 51、26、2，定性题从 85 到 33、20、4。](docs/figures/depth-v8.svg)
-
-例如，[现金门槛题的原答](v8/raw/panel/q/HC-west-compute-1.json)选中了正确路径，给出的两个数却是 98 和 84，均未达到 100。照它自己的数字应当判平。按本轮展示顺序复算，甲为 98.5，乙为 101.2，只有乙能跨过门槛。[核算记录](v8/results/decision_checks.csv) · [图表生成程序](tools/plot_v8.py)
-
-<details>
-<summary>为什么要换条件、换顺序、换评审？</summary>
-
-- **文字线索**　只看相邻字对，逐一留出题材，也能选对 29/30 道等长短评。固定两稿、改变读者已知信息后，这条规则完整通过 0/30。另设的门槛和成因题在切换条件时保持单字与相邻字对频数相同。[对照结果](v8/results/shortcuts.csv)
-- **顺序敏感**　增量核验的 60 个短评组合中，同序重问时没有变选。交换两个稿件的位置并还原身份后，有 49 个变选。同序重问可能命中缓存。[逐轮记录](v8/results/trials.csv)
-- **评审配置**　主评审为 Qwen3-8B 和 GLM-4-9B-0414。另用 Kimi Code k3.1-pro 参加预设子集。在同一批 10 道机构题的短评和整稿上，增量核验要求两序均选对且指出替换句，三种配置分别通过 0/20、2/20、18/20。运行平台、推理模式、输出限制均有差别。这些结果不能作为模型总排名。
-
-</details>
-
-## 离线复现
-
-只用 Python 标准库，已在 CPython 3.9 和 3.12 验证。无需密钥、联网或原始机构 PDF。
-
-**从仓库运行**
-
-```bash
-git clone https://github.com/Funnyyanng/FinProf-Bench-Public.git
-cd FinProf-Bench-Public
-python3 -B v8/verify8.py
-python3 -B v8/trace8.py panel q HC-west-compute-1 --full
-```
-
-**从[研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0.zip)运行**　完整解压，保留 `FinProf-Bench-8.0.pdf` 和 `code/` 的相对位置。在解压目录执行以下命令。
-
-```bash
-cd code
-python3 -B verify.py
-```
-
-通过时末行含 `PASS  |  FinProf-Bench 8.0`。程序核对 6,754 项[文件指纹](v8/seal.json)，从 6,314 份已保存原答重建 55 张 CSV 和 2 份 JSON，再用[另一套实现](v8/crosscheck8.py)复算主要结果并运行 [166 项测试](v8/test8.py)。离线复现针对已保存的实验，重新请求远端模型可能得到不同结果。
-
-## 评阅自己的研报
-
-**用浏览器评阅**　下载[研报评阅页](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-reader.html)，填入委托、已知材料和待评正文，标记关键原句。按机制、推理、证据、洞察、批判和决策逐项判断。页面根据[六维量表](v8/rubric8.py)生成描述分与五档结果。分数来自你的选择，页面在本机运行，导出文件包含原稿。
-
-**用代码核查**　在仓库根目录或研究包的 `code/` 中运行。以下命令依次重放原稿评阅、定位两稿差异、核对指定算式。
-
-```bash
-python3 -B v8/review8.py demo
-python3 -B v8/compare8.py v8/examples/paired.json
-python3 -B v8/diagnostics8.py v8/examples/paired.json
-```
-
-自动评阅可使用已保存的模型回答。另行开启在线采集会把相关材料发送至外部服务，操作前请阅读[输入规范与联网说明](v8/README.md)。独立评审可使用[双人盲评包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/download/v8.0.0/FinProf-Bench-8.0-blind.zip)，每人仅领取一套材料，各有 20 项核心任务和 97 项扩展任务。
-
-## 数据与研究范围
-
-[资料索引](v8/results/sources.csv)包含 101 份核对过的 PDF。50 项原稿委托中，30 项改编自机构材料，20 项为教学题。每题三份模型原稿，覆盖公司、行业、宏观、固收、市场策略、一级市场、基金、衍生品、量化及并购。机构研报全文未随附。
-
-| 实验 | 检查内容 | 记录 |
+| 环节 | 核心问题 | 可复核的输出 |
 | --- | --- | --- |
-| [A 原稿](v8/field.md) | 评分、引文和同题排序是否一致 | [定位](v8/results/location.csv) |
-| [B 等长换句](v8/contrast.md) | 只换一句后，能否稳定找到增量推论 | [主比较](v8/results/contrasts.csv) |
-| [C 证据切换](v8/transfer.md) | 缺少必要前提时能否改判 | [选择](v8/results/transfer.csv) |
-| [D 原句核查](v8/probe.md) | 相同数字是否代表同一财务关系 | [候选句](v8/results/claims.csv) |
-| [E 决策门槛](v8/panel.md) | 哪个数值变化足以改变决定 | [计算](v8/results/panel_votes.csv) |
-| [F 竞争解释](v8/audit.md) | 哪个信号能区分余下的解释 | [判断](v8/results/mechanism_votes.csv) |
-| [G 追加复验](v8/refine.md) | 拆开事实和立场后，在新增机构上能否改进 | [复验](v8/results/refine.csv) |
+| 给定材料 | 各篇回答的研究问题、时点和计量单位是否一致？ | [委托、来源与原页](research/code/study/01_materials/) |
+| 限定核验 | 指定数值与判断能否复算？正文是否出现可解析的矛盾？ | [通过、矛盾或待核](research/code/README.md) |
+| 单篇评阅 | 哪句原文、哪条材料支持这个档位？ | [统一量表](research/code/data/rubric.tsv)与[逐题指引](research/code/data/guides.psv) |
+| 同题比较 | 交换两稿顺序后，评委是否还选择同一篇？ | [稳定胜负、平局与转审](research/code/study/03_experiments/E2/pairs.csv) |
 
-**证据边界**　各组分阶段在本地冻结，未做第三方预注册。共 [6,364 个计划位置](v8/results/receipts.csv)，包括换序与重测。[50 项未返回](v8/results/transport_bounds.csv)保留在分母中。尚无独立金融专家的正式盲评回收，不能据局部受控题推断整篇报告的专家认可率。材料含刻意设置的错误和假设，仅供研究与教学。
+**分析深度**考察能否拆解现象、说明作用机制、提出并区分竞争解释。结论边界另查何时应当改判。例如基金题要找出改变分母的操作，[期货套保题 PD1](research/code/examples/PD1/R.txt)要区分到期前的现金缺口与最终损益。追加资金需 20 万元，按时可用的只有 15 万元，迟到的 5 万元无法弥补截止时点的缺口。[复算现金与损益](research/code/results/case_PD1.csv)
 
-## 引用及历史版本
+单篇评阅覆盖研究目标、事实证据、专业方法、分析深度、全面性、研究洞察、结论边界和表达复核。每维 3 项，各评 0–4 档，三项齐全后才给出维度均值。**不合成总分**。两份完整示例由 AI 辅助编写，用于演示如何从证据得到档位，独立金融专家回收仍为 0 份。
 
-引用时请注明 [FinProf-Bench 8.0 · 中文金融研究报告评测基准](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/v8.0.0) 和所用实验组。引用金融数据时请同时标明原始来源与页码。
+## 离线复现与评阅新稿
 
-[7.0 项目介绍](README_7.0.md) · [7.0 固定版本](https://github.com/Funnyyanng/FinProf-Bench-Public/tree/v7.0.0) · [7.0 研究报告](output/pdf/FinProf-Bench_7.0_研究报告.pdf)
+克隆仓库后进入 `research/code`，或完整解压[独立研究包](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/research-2026.12)后进入其中的 `code`。保留同级 PDF。复算只需 Python 标准库，已在 CPython 3.9 和 3.12 验证。以下命令不访问模型服务。
+
+```sh
+python3 -B verify.py
+python3 -B bench.py demo
+python3 -B bench.py worked XU2
+```
+
+第一条命令校验输入和报告指纹，重建 32 份结果、7 张研究表，核对 21 个图表与关键结论并运行 80 项测试。成功时末行显示 `校验通过`。后两条分别重放已收集的双序评审、复算一份单篇示例。也可以用本机浏览器打开 `results/` 下的 `基准题本.html`、`评分示例.html` 和 `评审对照.html`。
+
+**评阅一份自己的报告**时，先让写作者按同一委托作答。下面用已有稿件演示，`one` 必须是新目录。
+
+```sh
+python3 -B bench.py card XU2
+python3 -B bench.py prepare XU2 one examples/XU2/L.txt
+python3 -B bench.py collect one
+```
+
+查看 `one/screen.json` 的限定核验结果。评审者参照 `one/rubric.tsv` 和带分句编号的原稿填写 `one/answers/M001.json` 后，再运行 `collect`。未评项目保持空白。批量写作可用 `prompts` 导出无答案题面，使用 `suite` 汇总交稿与缺稿。详见[使用指南](research/code/README.md)。
+
+## 两项实验分别验证了什么
+
+**核查引文能减少多少错稿放行？** 两套流程分别回放同样的 100 组正误对照。下表三列分别以 100 篇错稿、100 篇正稿和 100 篇错稿为分母，箭头表示核查前后。
+
+| 评审流程 | 错稿放行 | 正稿保留 | 错稿转审 |
+| --- | ---: | ---: | ---: |
+| DeepSeek-V4-Pro | 8 → 2 | 80 → 80 | 0 → 6 |
+| Pro/Kimi-K2.6 | 18 → 9 | 81 → 81 | 1 → 10 |
+
+此前被放行、后来被拦下的错稿全部转入待复核，比较关系错误仍有遗漏。规则制定时看过这批错误，结果只反映开发集回放。另编的 40 组单位题单独列示。[实验一与分类明细](research/code/study/03_experiments/E1/)
+
+**分析更深的稿件，专业质量是否也更高？** 150 篇中有 125 篇同时通过指定数值和方向核验。按完稿、同题、长度和每题取一对的规则，50 题中有 38 题入选。对这 38 对稿件交换呈现顺序，两个维度各有 30 对稳定选出胜者、3 对稳定平局、5 对转审。
+
+两项都选出稳定胜者的 **26 对**中，20 对选中同一稿，**6 对选中不同稿**。这说明两项判断可能分离。换序稳定率 33/38（86.8%）衡量特定配置下评委的自洽程度，无法据此推断专家认可率或基准准确率。[筛选过程](research/code/study/02_data/) · [实验二交叉表](research/code/study/03_experiments/E2/matrix.csv) · [逐对记录](research/code/study/03_experiments/E2/)
+
+## 数据、复核与引用
+
+[研究报告源稿](research/code/paper/研究报告.md)按研究背景、基准构建、跨题材案例、实验验证和研究展望组织。[研究目录](research/code/study/)把章节与输入、脚本和结果逐一关联。[相关工作](research/code/RELATED.md)对照金融问答及整篇研报评测方法。[首页图表生成脚本](tools/plot_research.py)直接读取随附复算表。
+
+- 当前研究快照为 **`research-2026.12`**。公开数据保留生成稿、可见评语、失败状态与补测顺序。可离线重算已有记录，无法重现模型采样过程。详见[数据字典](research/code/DATA.md)和[文件校验清单](research/code/SHA256SUMS)。
+- 任务基于给定材料，不能把题目专属答案直接套用到任意外部研报。引用材料时请一并标明[原始来源及页码](research/code/data/sources.csv)。样本包含假设和刻意设置的错误，仅供研究复核。
+- 引用本版可写作 **FinProf-Bench. 中文金融研报评测基准，跨题材研究版，2026 年 12 月**，并附[固定版本](https://github.com/Funnyyanng/FinProf-Bench-Public/releases/tag/research-2026.12)。历史研究保留在 [8.0 分析深度评测](README_8.0.md)和 [7.0 整稿评测](README_7.0.md)，各版实验分母及协议分别列示。

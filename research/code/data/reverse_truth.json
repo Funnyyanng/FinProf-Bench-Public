@@ -1,0 +1,7202 @@
+{
+  "00aed81cf2da2055734327e34dd8c5ccbff3ea2189de682585900776567ac8ee": {
+    "expected": "A",
+    "id": "CP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "02d0d9a3826768a980f1dd3429097a8918b812ab1f1e1d3af312feb7cf225551": {
+    "expected": "C",
+    "id": "SB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "02fedf2c8097cb5f98873c701787fc50bad38cc43b05bd736e9a72730a37f561": {
+    "expected": "A",
+    "id": "MM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "03b46fa511cf4389e2a531c94f06d899644746ce89c63323c8649f6029dfed81": {
+    "expected": "C",
+    "id": "UB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "03bbdc415b0ea434244eca1b15ed362e5f8fab2f791bf277e41a53f87c426d0d": {
+    "expected": "B",
+    "id": "QR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-853/95225",
+          "-321/130162"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "03fbd516bc86ee925dc37851e487a66df4e02f3af03414d7ad44901fb6de1614": {
+    "expected": "D",
+    "id": "FB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "6"
+        ],
+        "choice": "C",
+        "fill": 26
+      },
+      {
+        "change": [
+          "8",
+          "-18"
+        ],
+        "choice": "A",
+        "fill": 50
+      }
+    ],
+    "state": "D"
+  },
+  "050a5152fe087e95c1c92357c4ddfec0a1bcfa513342bb72739a29f7c58f2403": {
+    "expected": "C",
+    "id": "AP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "05a11c0c0aec826a5798b14ae25addf4646a673079b94912a2b456f27b124cc4": {
+    "expected": "D",
+    "id": "DR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-991/133952",
+          "31/954"
+        ],
+        "choice": "A",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-991/133952",
+          "-2873/181578"
+        ],
+        "choice": "C",
+        "fill": 571
+      }
+    ],
+    "state": "D"
+  },
+  "0623439face418edfd139a181159b4c2b21bddfeec2e8344c6e98383152a8225": {
+    "expected": "B",
+    "id": "UP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "07b9f4516234667d66bc4f8ea6612b0896dc9caa040e88e846f00d0c0fb19877": {
+    "expected": "A",
+    "id": "AM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "0900ccfadca585657d3374a6f6451865cb8e5ec67c4834e583dda7b31e43b540": {
+    "expected": "D",
+    "id": "UR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1576/25359",
+          "206/158065"
+        ],
+        "choice": "C",
+        "fill": 474
+      },
+      {
+        "change": [
+          "-2968/92769",
+          "206/158065"
+        ],
+        "choice": "B",
+        "fill": 578
+      }
+    ],
+    "state": "D"
+  },
+  "0a67ed5c1fb6de4e92ab75c275e23c4f88cdd706065ab775c14c53d089631ceb": {
+    "expected": "B",
+    "id": "AM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "0b95ee0ef45d0580f5f81a2e6cf8bf71323abeb08d435a09ff9f2cc9b4bd39e5": {
+    "expected": "A",
+    "id": "DP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "0c5c10f58660299140991a912c6b4e694c919b30577cbddd5ceda1da2cf82fea": {
+    "expected": "B",
+    "id": "VM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "0d452b8f567e598c7a23098f47dfe87164c4d6752f506f4c194b59b8c22a043d": {
+    "expected": "B",
+    "id": "CE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "0d563e3b59f29f4701f08be1c3b569cff4f10dd7cb11369e2edf001558d91d31": {
+    "expected": "A",
+    "id": "CE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "0e34ac56ef2d94a5327edeeb00d18d3efbc13ee77b242475372b940ef632aa1d": {
+    "expected": "C",
+    "id": "SR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "-139/61498"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "10c79bbf5ecb68dec2c828583498d2de999e6a183cc687a898f357fd11b32169": {
+    "expected": "C",
+    "id": "QM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "10f16873b0d1e2b82885814e5ecac9182c7caadc31c4e839abc7080a87480f03": {
+    "expected": "C",
+    "id": "UB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "115f2c994400b019e3edd4fde5cf5332e11b0f0ee6a3bb791ee04804ac5e861c": {
+    "expected": "C",
+    "id": "MP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "118460715842023efc66e4e89cc7283da5a7ae25b969ec5cce8cb8a350edac7c": {
+    "expected": "A",
+    "id": "MP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "12146f221212cd6370432085d744916e2ef48695e3bdfab46217030e00387187": {
+    "expected": "D",
+    "id": "FP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": 17
+      },
+      {
+        "change": [
+          "-10",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "129b16935311483085e91e21e277b98821e799ccef538c57f99f94d9b13c74d2": {
+    "expected": "D",
+    "id": "FM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "11"
+        ],
+        "choice": "B",
+        "fill": 72
+      },
+      {
+        "change": [
+          "-6",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 88
+      }
+    ],
+    "state": "D"
+  },
+  "12a84d5afd28898e7b56ca271f82dd6aa420dc5fccb21f1b749c25c9c96b994e": {
+    "expected": "C",
+    "id": "MM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "135664c6a6535f524d05a793052a075f8955b07d9ce610446546a2cfd988c607": {
+    "expected": "B",
+    "id": "CM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "144ed2841d6ef18fef4b589823e3b47afaf23a75e65454149e8f197728734c1a": {
+    "expected": "D",
+    "id": "DM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": 154
+      },
+      {
+        "change": [
+          "-17",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 178
+      }
+    ],
+    "state": "D"
+  },
+  "1472721b21c3a89bf37a87a52dbac97d3d7e2cadf1b548ae08fc7345253d88ad": {
+    "expected": "B",
+    "id": "FM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "14daa29228b943c522499ecdbe92525629e235c17cfc2c0e7387816249955ede": {
+    "expected": "D",
+    "id": "SR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "1477/30432"
+        ],
+        "choice": "B",
+        "fill": 480
+      },
+      {
+        "change": [
+          "-1118/199857",
+          "-4855/184494"
+        ],
+        "choice": "C",
+        "fill": 582
+      }
+    ],
+    "state": "D"
+  },
+  "14db86cf570e19c558301e02a6c2c21b3d4baad5e0b00beb1ab7c6efbbb204b6": {
+    "expected": "A",
+    "id": "SP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "1570e614947df7c284d453c6fa31a0f6dd155f62b8b640cadeb5cd8fb72f2b5c": {
+    "expected": "B",
+    "id": "FB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "15b3e8fc6208776df49e365560aac8baf8ef7daea021d319a0b925e68edb7f70": {
+    "expected": "C",
+    "id": "MR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-463/181178",
+          "-358/68085"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "166368c6f23895b021fcc4154bc23c26b1672a450585fd68f1a28717b48d2547": {
+    "expected": "D",
+    "id": "DE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "7"
+        ],
+        "choice": "C",
+        "fill": 25
+      },
+      {
+        "change": [
+          "-4",
+          "-18"
+        ],
+        "choice": "B",
+        "fill": 50
+      }
+    ],
+    "state": "D"
+  },
+  "16cbd3c200b9bba77b01aaba4ee03d65a9bb7e215c4064a0bf64167e88eafc79": {
+    "expected": "C",
+    "id": "VM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "171b406d9b13870bd5bb03cd0781b6b49cdb457af0709d0345852da5ac4ffe12": {
+    "expected": "D",
+    "id": "ME",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "12"
+        ],
+        "choice": "B",
+        "fill": 12
+      },
+      {
+        "change": [
+          "4",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 29
+      }
+    ],
+    "state": "D"
+  },
+  "179100bfcb941895eed4e761660254eaf5fbb7f17e6154f201a06f5e4b856e06": {
+    "expected": "D",
+    "id": "MP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "2"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "A",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "17ef9e9aade14ab9498770fb4d4dbf65884db5b798c32358dcd3e89a6e242a9f": {
+    "expected": "A",
+    "id": "IE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "181314ef9d7122189e2c2a5ac2d664a64ca59a675d12920cb10b4f4bba5bee01": {
+    "expected": "B",
+    "id": "AE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "199c6933d39023f400198d5909fc51cc45e43ffb0f039202bf836a67eefdd584": {
+    "expected": "C",
+    "id": "DE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "19d52f1a049473ba5d92f8d30aa3c490867744bd23aafd31299834f85ea8eb0d": {
+    "expected": "C",
+    "id": "FR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-419/195625",
+          "-491/58685"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "1aaa1137eb65479440747748214061f68fe364655cdf276110266320510bc78d": {
+    "expected": "A",
+    "id": "FP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "1ae4899213468d4c52c39a41998a41c589182c57ebf6c8b50fe2ca3a5b283648": {
+    "expected": "A",
+    "id": "AR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-7/1891",
+          "26/1431"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "1af06bd2757373ffe96cad9cf4d5c92933dc10be2e6d8c0eac763cdf1ecfa75b": {
+    "expected": "D",
+    "id": "SB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "6"
+        ],
+        "choice": "B",
+        "fill": 21
+      },
+      {
+        "change": [
+          "-6",
+          "-13"
+        ],
+        "choice": "C",
+        "fill": 40
+      }
+    ],
+    "state": "D"
+  },
+  "1c02a18c3b474154fe4948832ee4b21af434921c003dbb433d2cd7a084592ae9": {
+    "expected": "C",
+    "id": "AP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "1c9843a72b86b4a69c4bb368104ebe51b3c30e763d6f225a37660f42ea81f5bf": {
+    "expected": "B",
+    "id": "IM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "1d2034e01fb3cdc0301275d83f39bd226275da24ec5612ef63f938d33ea33c1f": {
+    "expected": "A",
+    "id": "CM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "1d4e3e030719f9dfa14a2c93cb3a8b8e92fe4f78a3b54ad1ed0f737bc24de4aa": {
+    "expected": "C",
+    "id": "CP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "1dada570ab8c7fb2c89c860d199b6972fbcc2b8c80e79239997fd5229dd63031": {
+    "expected": "B",
+    "id": "FE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "1e6cc448e37d172371493cdb822654a946c754891aa7b95371e1dbff2d2d6056": {
+    "expected": "C",
+    "id": "IR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1118/89745",
+          "93/39562"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "2084e4898812ca597d2fe702028b708b7ab22f9187074ac61d3fc664782836c4": {
+    "expected": "C",
+    "id": "SE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "20fcbc2b3f95fdc364b8e2bb57c9bd3f32f1d54210ab89938960b2e48f8b1beb": {
+    "expected": "B",
+    "id": "CR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1569/142102",
+          "113/43941"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "22125c08e619253f2443cf8d4cc6634c94b21660fec8ddc841c99868cf5f39b2": {
+    "expected": "B",
+    "id": "UB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "225de10335df120f0d60fb14b7f7c11fe5287cec0dd6740d08b0248f11e16e63": {
+    "expected": "D",
+    "id": "IP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "8"
+        ],
+        "choice": "A",
+        "fill": 10
+      },
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "23a01818bb1011dc5521bec21dec957ce0f64cb740950167c6523d98db78680a": {
+    "expected": "A",
+    "id": "QM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "24ae52a0cea5c91b288ebd859c1cc55478ae01b9e7207e60b53306e2ceb404d4": {
+    "expected": "D",
+    "id": "CP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 18
+      },
+      {
+        "change": [
+          "-11",
+          "4"
+        ],
+        "choice": "B",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "24cbec3ec4f65c0f3ee2e061a499d16a37fa77ab02e9c4d56e1b3ad60d66513b": {
+    "expected": "A",
+    "id": "UP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "24e31d1b23afe1ec2312b2ce4a4be0345608406587beb4fc607ec7aca6fff08c": {
+    "expected": "D",
+    "id": "FR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2711/195625",
+          "19/776"
+        ],
+        "choice": "C",
+        "fill": 504
+      },
+      {
+        "change": [
+          "2711/195625",
+          "-2237/58685"
+        ],
+        "choice": "B",
+        "fill": 605
+      }
+    ],
+    "state": "D"
+  },
+  "24fb288e2c01ed807ba00094374692bb04c275f07c4e1da5c479a962ae9e6090": {
+    "expected": "A",
+    "id": "QR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-853/95225",
+          "-321/130162"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "250011f3e003410f373d1193d1085f8ed3c6cc51ca247f8a7a0a1e963f6e3388": {
+    "expected": "A",
+    "id": "DE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "2530611e674bd5e085ecdd840717ead4c60d1c432e104600463d265d5a20175e": {
+    "expected": "D",
+    "id": "UE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-5",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 28
+      }
+    ],
+    "state": "D"
+  },
+  "26427880670172df9808bb9276fc5ed9c50fe7928e7f47f7da4aafcb7c830937": {
+    "expected": "D",
+    "id": "UR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1576/25359",
+          "206/158065"
+        ],
+        "choice": "C",
+        "fill": 474
+      },
+      {
+        "change": [
+          "-2968/92769",
+          "206/158065"
+        ],
+        "choice": "A",
+        "fill": 578
+      }
+    ],
+    "state": "D"
+  },
+  "274cfdeaa7e611f2cdc115b6151379560c2ce3987b9ec2d67aa4e7d054cf2c87": {
+    "expected": "A",
+    "id": "QE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-1"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "28cf5eb119a8710ab150c1126fd46e6fa2fafea052f18af62734075824f671f3": {
+    "expected": "A",
+    "id": "ME",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "29702d3661912c71b863319f7f0c61716efc6c64f07975333e9d97c42e966049": {
+    "expected": "A",
+    "id": "VB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "2974454c16ae0f4b83505bcb47618f920d07e43c999f2779aa95282828c90144": {
+    "expected": "D",
+    "id": "CE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "15"
+        ],
+        "choice": "A",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-3",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "297a9717338456256e4451fa5e2d31f66d876ea8965db811fdde85fdf223a712": {
+    "expected": "C",
+    "id": "DE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "2a8fd8d53be5d3e1f406e93b94eeac2369fb02eb4ac773a936f5434c0b0ccc89": {
+    "expected": "A",
+    "id": "IB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "2ac089bc7750afdd1965ab2c33a37307d1124ae01a95ca8c28172f6972e37ced": {
+    "expected": "A",
+    "id": "UB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "2ac213ae115bdf926dacc031901e28e8f2dbb98af4baaf348a961b4c01bdb1bb": {
+    "expected": "C",
+    "id": "DM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "2c1386f188093e3b31f4e83c02fe670fc9c76d45c183b6f80f81c73237fd00ed": {
+    "expected": "C",
+    "id": "VP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-1"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "2c5307f6601e4271969dc1610f19c318118cbc007ca37cfaaf423bd9886a81a2": {
+    "expected": "C",
+    "id": "QB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "2c81d7699a7fbe14411855f928cadb58d46c32731e6596a4959e26da69507e26": {
+    "expected": "D",
+    "id": "AP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "15",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-6",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "2cb3e0982212e0b462270f3e9f6f1a2f018d1a95b831fe825b23551b611721e5": {
+    "expected": "D",
+    "id": "QB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": 11
+      },
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "2eb2751e118eed0074b46dca57c651581f4cdae66e78de4561c213b857885ffc": {
+    "expected": "A",
+    "id": "SM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "2f46df384cf6e3d54759a2ef57f8a84d6998f4358b9d723f25214de97d6cd6ce": {
+    "expected": "A",
+    "id": "QE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "2fab7651309c8cffda5d4e018b404fb09c995bcc4c4ec21163bb1a7cbc640e39": {
+    "expected": "B",
+    "id": "MR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1735/181178",
+          "-358/68085"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "304e59195c7da02929e1063acfc709925425af31ac81d54a8a451a32ca6e1562": {
+    "expected": "A",
+    "id": "VP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "6"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "30bb39faa6badbd7a3791a783ae1aeaa4a11290816c98b64f79805bdb6bf64cc": {
+    "expected": "B",
+    "id": "UE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "31ae99472de314c4402ca82c32d64dca735a68740618cc2248f1b799e77998b5": {
+    "expected": "A",
+    "id": "VR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "15/1537",
+          "389/194649"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "324689b19f4b2b56e0c1527a6cc6a989a8fa3268ff38c9cedf54c8c2dd014efe": {
+    "expected": "D",
+    "id": "FM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "11"
+        ],
+        "choice": "A",
+        "fill": 72
+      },
+      {
+        "change": [
+          "-6",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 88
+      }
+    ],
+    "state": "D"
+  },
+  "328e14ad895ac9d4b5426cb2e407b41b6395146acb232434e0d0384350a6e684": {
+    "expected": "B",
+    "id": "DB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "336ef664954fc622ef743a191479a0dbe589e7a7f5e667c386c92618e970bbd0": {
+    "expected": "B",
+    "id": "UR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-479/185538",
+          "206/158065"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "341d441be5f50ff3a093598b451426785fa52e511c07eebcb2b2c5e630baf912": {
+    "expected": "C",
+    "id": "UP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "34332905228000732f54e75cd9fc2b2738f5dc6190ead5c99513deb4cb810780": {
+    "expected": "D",
+    "id": "CE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "15"
+        ],
+        "choice": "B",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-3",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "34a20bb20bd5e4d86b518989fdddaeb8af2eb15633ff924db549bd81b871ff7d": {
+    "expected": "D",
+    "id": "IB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "9"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "34c70d1063454f635534b43b527314ec3fba4d9dd9dab82715d1a4ede21c2f21": {
+    "expected": "C",
+    "id": "VB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "34f6d99a1f5997385c3d925580f4569dd473a1b38c40417325fe9a08d78a3ca4": {
+    "expected": "B",
+    "id": "FB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "35bf5bdbabad36e64064f69998007473196ac32cb3809903dfd430690b3f8d85": {
+    "expected": "D",
+    "id": "FP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": 17
+      },
+      {
+        "change": [
+          "-10",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "35e8f61141c1aa3db1cd58f940ad33c1b699ef2f68d1b35813f5bf521fabeb39": {
+    "expected": "B",
+    "id": "UM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "36a8ff4573126fa4c4d95b928af36ab29ada5932fcac271fb4b2572916ef4803": {
+    "expected": "D",
+    "id": "VP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "8"
+        ],
+        "choice": "B",
+        "fill": 28
+      },
+      {
+        "change": [
+          "-4",
+          "-20"
+        ],
+        "choice": "C",
+        "fill": 56
+      }
+    ],
+    "state": "D"
+  },
+  "36e9002a08bc488e6c291f7f34f082de2ba598cb9d0cfd83174eed3c91bcc386": {
+    "expected": "B",
+    "id": "VE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "36f2a7577c730570bd0e6c190f4e7f60c2a6c3c4e8b5fccaf1d6f0d51e20d5db": {
+    "expected": "A",
+    "id": "DP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "37d766155eca5db364b609d1dbf26675b97987d0de06166adabd94560bcd7d92": {
+    "expected": "B",
+    "id": "DE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "384d560b79000d636a80135eae8a8951c4ce0fb56f60865125f540cde11881e9": {
+    "expected": "D",
+    "id": "UM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 34
+      },
+      {
+        "change": [
+          "-4",
+          "4"
+        ],
+        "choice": "A",
+        "fill": 45
+      }
+    ],
+    "state": "D"
+  },
+  "3888a138154c8e6c14f15934ae7420a73fda2dd79c237378e55b94ddab4d3218": {
+    "expected": "D",
+    "id": "QE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-1"
+        ],
+        "choice": "A",
+        "fill": 11
+      },
+      {
+        "change": [
+          "-5",
+          "-1"
+        ],
+        "choice": "C",
+        "fill": 27
+      }
+    ],
+    "state": "D"
+  },
+  "3a93bcffc1e06d9fa4fc52a1df7cbb6c783345372ba6ebc4fb900ddc72e4b4b4": {
+    "expected": "B",
+    "id": "DR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "205/133952",
+          "-283/47382"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "3a9e1e947b967cfe12396a2d34dc388c9892b01ed55834b71544733b777e9cfa": {
+    "expected": "D",
+    "id": "QM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "3"
+        ],
+        "choice": "C",
+        "fill": 41
+      },
+      {
+        "change": [
+          "-5",
+          "3"
+        ],
+        "choice": "B",
+        "fill": 53
+      }
+    ],
+    "state": "D"
+  },
+  "3b49c60a809885fc667f8d0e00196227da5f7e1a3a7ca5bfa18edf737553e60f": {
+    "expected": "C",
+    "id": "QE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "3bf3948fbfabe35681184d96d38b3b8202e954da002e225b9fb52d5369ebbdc4": {
+    "expected": "D",
+    "id": "QP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "12",
+          "1"
+        ],
+        "choice": "C",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-4",
+          "1"
+        ],
+        "choice": "A",
+        "fill": 28
+      }
+    ],
+    "state": "D"
+  },
+  "3d4f3530c07c641d04e655f50b8165283af1ce7616ccc64e83a6c3cc8a94de9e": {
+    "expected": "B",
+    "id": "SR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "139/66619",
+          "-139/61498"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "3e3d740d99162d17fc408e25674bcb88aba4c70382a47e884bdc4382ab64a507": {
+    "expected": "D",
+    "id": "CB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 27
+      }
+    ],
+    "state": "D"
+  },
+  "3ef50c047784b73672f7cd45e50680ec17e5b40e11cca140e13f71acfd2531c9": {
+    "expected": "B",
+    "id": "QM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "3fe36433834a06fcdcc297e74f0a84e023f453a633a9dc1f159464e6051641a3": {
+    "expected": "B",
+    "id": "VP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-1"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "4052673cd8210cde77853a0bb5160e7a30013b88929ebf96f06a0835f82de4db": {
+    "expected": "D",
+    "id": "DB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "15"
+        ],
+        "choice": "B",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-6",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 34
+      }
+    ],
+    "state": "D"
+  },
+  "40cc22e21116c964b4ed58e9b8b413be422556ad502055eda0029841be3c5139": {
+    "expected": "D",
+    "id": "AP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "15",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-6",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "41448f0874f2c960a73f8c280380bf10178784ff056ca6d3604656c8c1b4a7d4": {
+    "expected": "C",
+    "id": "FB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "414c7f60eaada2881dcf231264e4c3d26a35124b363892e9a8a944117e882cc6": {
+    "expected": "B",
+    "id": "QB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "41526f4795da515c1b2edccc729ca9cb2630e57ecc6e152627fdf6047d45f2ef": {
+    "expected": "D",
+    "id": "SE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "10"
+        ],
+        "choice": "C",
+        "fill": 11
+      },
+      {
+        "change": [
+          "4",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "42065c2ed771afd7b87b4286c47edd145e9dd7934cac2614a853fbabaf11b0c0": {
+    "expected": "C",
+    "id": "DM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "429d0bd5defa5101cb051a574d9a66c37a8fb5f00495c767ff080bcd4f3009ab": {
+    "expected": "A",
+    "id": "VE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "4352030eff114963ced3db266eb2f10bd826eb04c71153490b63a3ce9cd78b0e": {
+    "expected": "C",
+    "id": "VP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-1"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "43ef6bad158f6262564b7cf3b8f1e039f9f2f04a3a0ae4e387659912ee81896b": {
+    "expected": "D",
+    "id": "MR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "9601/149150",
+          "407/68085"
+        ],
+        "choice": "C",
+        "fill": 475
+      },
+      {
+        "change": [
+          "-5801/181178",
+          "407/68085"
+        ],
+        "choice": "B",
+        "fill": 577
+      }
+    ],
+    "state": "D"
+  },
+  "440b4a2fd805aada58223249b9601894bcabd129d4147042e4a1fa30ca6671e4": {
+    "expected": "B",
+    "id": "FP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "444440f5dcc2ad4d7fd6a421475064ddab1a3bde444eb8cc0c806a4eb3267b30": {
+    "expected": "C",
+    "id": "QR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-853/95225",
+          "1491/130162"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "4444b38cf42ebeadcfdaa4b8df84dfee27b1afc4cf84e7d6b60bd050ab8e8d39": {
+    "expected": "B",
+    "id": "AE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "44d5c287a673b3f1451e6eaaf8e8f0e2d6c1e2c42ede3690bb5a3ab4afc677b1": {
+    "expected": "C",
+    "id": "QB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "45158033a676aa9031e0f604131945689a04fcf43d1592d076532a2d39663b74": {
+    "expected": "D",
+    "id": "VB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 17
+      },
+      {
+        "change": [
+          "-11",
+          "5"
+        ],
+        "choice": "B",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "45b3898487f9c2b8c884c617d3b2d6dfb89af326342c12204d6020bd06d7fa80": {
+    "expected": "D",
+    "id": "VE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "12"
+        ],
+        "choice": "C",
+        "fill": 10
+      },
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "45d0e7ed4e38b77edeccdd0c211abb5ad3839f7ac30e0417506c453616b52d47": {
+    "expected": "C",
+    "id": "FP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "47d6e3228a24f2ef849d4079d34e79158032221560282fecc169cd37ec38e2c1": {
+    "expected": "B",
+    "id": "QE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-1"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "496efd8b8d2ca3e6c122665a42031cb8081eae18bac35b950884512fac34741e": {
+    "expected": "D",
+    "id": "AR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "436/14579",
+          "26/1431"
+        ],
+        "choice": "C",
+        "fill": 478
+      },
+      {
+        "change": [
+          "-139/8845",
+          "26/1431"
+        ],
+        "choice": "A",
+        "fill": 580
+      }
+    ],
+    "state": "D"
+  },
+  "49fbf76445f39269bd5f7ac7ac2662c6c427a9465993a847a8541071ace39dcb": {
+    "expected": "D",
+    "id": "IB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "9"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "4ad56f3a2a4b0be9012ef1714c8b55c7b766b35dc6c0680d225c2f839d170058": {
+    "expected": "B",
+    "id": "DP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "4b2432113caadfe2f807c34ee4ee457a49f4d286ef89ebf97b9b9f462142f74b": {
+    "expected": "A",
+    "id": "CB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "4be7314dbbe0eb7da460535ac70fd2a89fe2f4882098599072a3269da9b4c041": {
+    "expected": "A",
+    "id": "SB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "4c9deb427c7cab35a482af8679f9d152d7d97060e312d723c3d51287086f6b68": {
+    "expected": "D",
+    "id": "CR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1569/142102",
+          "1490/72329"
+        ],
+        "choice": "A",
+        "fill": 479
+      },
+      {
+        "change": [
+          "-1569/142102",
+          "-491/43941"
+        ],
+        "choice": "C",
+        "fill": 582
+      }
+    ],
+    "state": "D"
+  },
+  "4f21375364fc738c47a36f8ce4c69cf3e1993d9c84eb34720bb560fad195591a": {
+    "expected": "D",
+    "id": "QE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-1"
+        ],
+        "choice": "B",
+        "fill": 11
+      },
+      {
+        "change": [
+          "-5",
+          "-1"
+        ],
+        "choice": "C",
+        "fill": 27
+      }
+    ],
+    "state": "D"
+  },
+  "4facd7936fa5575aa211eb456e20266ec62cc01fc9b3814d5875c20d044496a4": {
+    "expected": "C",
+    "id": "CB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "50dd62f5bda81836a944745e92c8ca9ff12420c1803370b609fc7e6bbea1d3f0": {
+    "expected": "C",
+    "id": "SP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "522b08dfd15569181b807772fa5dcc97023d67e9ed4d7e4a8710ed450b2fcdef": {
+    "expected": "C",
+    "id": "UE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "528f38fd67da3c5d5f13ffbe42642f8d050f3e1d10d52a93703dc45259761533": {
+    "expected": "A",
+    "id": "SE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "52b80ddefddde1f568e7f9f842b51dafefb177674c5af734a9252b188e27c5e7": {
+    "expected": "A",
+    "id": "UP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "5319d8b30b9010d4dadb3c41357f0d8bf1b8a00278ad4998a8f8a452b8db1ccf": {
+    "expected": "B",
+    "id": "DM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "53354963d393a45ab9df190526faa0a731f570a23d9d7b9973187a8a847e1645": {
+    "expected": "B",
+    "id": "UB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "5460dd70f6e029d5f32de55b8cd44161500bc7dad968b61b64ff545760902c93": {
+    "expected": "C",
+    "id": "MM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "54cd993a32a9911f5acab57560156f85a15cd380b5665fee80a4599b0cc7e837": {
+    "expected": "D",
+    "id": "MR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "9601/149150",
+          "407/68085"
+        ],
+        "choice": "C",
+        "fill": 475
+      },
+      {
+        "change": [
+          "-5801/181178",
+          "407/68085"
+        ],
+        "choice": "A",
+        "fill": 577
+      }
+    ],
+    "state": "D"
+  },
+  "56791a04efe2d07a5d20f36529d9ed0c287f62513f046ac9aed79b63bb75b72d": {
+    "expected": "C",
+    "id": "VR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-38/16907",
+          "389/194649"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "56ecc8ef9a3fb3417bd603114b40ea0df12ae9adb5ec3691e193022ed0cdf618": {
+    "expected": "A",
+    "id": "CR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1569/142102",
+          "113/43941"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "57941611116211f800fd19b136f444b05e9006964ee0551288cd20d355e73e14": {
+    "expected": "B",
+    "id": "SE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "58f34b9087dfcdd13932e0244c6869463bad95979d5b9b9cdbdf000ea6ccb9c8": {
+    "expected": "A",
+    "id": "IM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "5a016bb86b2f4ad4257c8e2ffd6d0d2f832ec31b3a6a9283c34af598274c0bd2": {
+    "expected": "A",
+    "id": "SB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "5a794e8ce071d7d8954829cae07806271b9e2dcfefea54eaa3c89f3c119b38e7": {
+    "expected": "C",
+    "id": "CE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "5ce9acd9806830c63696b7ff91a77ba56414d298aee2e96c03874d3746e54f45": {
+    "expected": "C",
+    "id": "UE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "5cf480cd3539f771c99aac2317968b5b72a50c167b2ee5b810288d1a03353350": {
+    "expected": "D",
+    "id": "FE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "8"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-9",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": 22
+      }
+    ],
+    "state": "D"
+  },
+  "5e04a3ef5e29c5a69464d56dc51a6a5211742b88c9bef7522655e2ea80a2277e": {
+    "expected": "B",
+    "id": "ME",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "5ec6a9fc4df86520fbff7ad13436251d6a95877ff12f19f5d7353f35d84baf25": {
+    "expected": "B",
+    "id": "DR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-991/133952",
+          "47/15794"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "608d0f77c3aadcf856bc4452f5b05f7182b5a69c7f31dc04699874f73d1ed547": {
+    "expected": "C",
+    "id": "AE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "61b28d849f06a4b10b2d68f50e9fbc83d3316be45dcda2d91fe89f05ebc20989": {
+    "expected": "D",
+    "id": "MB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 27
+      },
+      {
+        "change": [
+          "-17",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": 51
+      }
+    ],
+    "state": "D"
+  },
+  "61eeb68f933e59a20fb1b13dcd300a17e702b97afeb195776c10d6a3d47eade6": {
+    "expected": "C",
+    "id": "QE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "6215f6a7bb8d4b2faaefb4d51e37ba3e1c6d466364c4ac1dba3a14edf4ce1ff2": {
+    "expected": "A",
+    "id": "UM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "6469f9bcfb167d02292dbe58ef6041030b3e1ed1c9d3c38374a354b2ad4c5bc4": {
+    "expected": "D",
+    "id": "QB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": 11
+      },
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "646c7e91a74562f3fe2a34b0bbdc919b543096e375f7d6574e5156c0481e7eb1": {
+    "expected": "A",
+    "id": "MP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "64b3988375056ab0fd2dd246ff7d582bab519b2ec3af7ed0f32228c7375199f2": {
+    "expected": "D",
+    "id": "DB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "15"
+        ],
+        "choice": "A",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-6",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 34
+      }
+    ],
+    "state": "D"
+  },
+  "651e72a1a3d924ff4e7c22ad9cb9beac7fac5012fa4a9f0530ce4369e47db876": {
+    "expected": "D",
+    "id": "IM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": 107
+      },
+      {
+        "change": [
+          "-13",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 127
+      }
+    ],
+    "state": "D"
+  },
+  "65279896c64287e59f108b6f16cc2894d20d16b3f01440d5bdd8ab00ba3dbcdc": {
+    "expected": "C",
+    "id": "IE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "66354e1a699d6ab5ea79f182fc3bca862f1947730d617f98512e707e1f98333f": {
+    "expected": "D",
+    "id": "CP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 18
+      },
+      {
+        "change": [
+          "-11",
+          "4"
+        ],
+        "choice": "A",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "66d05a5ec6d7c71e3febf7f19a65d1eb2c4cbe6a427c21c3f3b969eaf5b361f8": {
+    "expected": "D",
+    "id": "QR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "10258/139761",
+          "1491/130162"
+        ],
+        "choice": "A",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-6798/170233",
+          "1491/130162"
+        ],
+        "choice": "C",
+        "fill": 581
+      }
+    ],
+    "state": "D"
+  },
+  "672cc6984ee04067e76fef268fef78af17d3d7b883fe0ce6e288bb3311597ac7": {
+    "expected": "D",
+    "id": "IR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7264/73935",
+          "-1951/197810"
+        ],
+        "choice": "B",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-4772/89745",
+          "-1951/197810"
+        ],
+        "choice": "C",
+        "fill": 579
+      }
+    ],
+    "state": "D"
+  },
+  "67f5d744ecf4d4052654e8a10821a5cc47626ef39bf8a1ce21d8a63243184227": {
+    "expected": "A",
+    "id": "DE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "690f728bb3256201b212a520ccf031a434bf4ee32b99aa32677d7c22897386fe": {
+    "expected": "A",
+    "id": "VE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "699702ff2a4ae3f3f9d5e0c1805d28df6276194617f8f985975b611abb7dc824": {
+    "expected": "C",
+    "id": "AR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "97/39711",
+          "26/1431"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "69ebc7cbda30c2355f3ce8c4bd68aa921ae1b0200e6c34accc9084d2538f5b58": {
+    "expected": "D",
+    "id": "ME",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "12"
+        ],
+        "choice": "A",
+        "fill": 12
+      },
+      {
+        "change": [
+          "4",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 29
+      }
+    ],
+    "state": "D"
+  },
+  "6b215c14fe36a98f415db293f2f6e069b678ebd0652d4aa14d3d6d409f92ef72": {
+    "expected": "B",
+    "id": "VP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "6"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "6b56f6b78af3d5b380ce1678b686f435b561cccae93a53529921c407f5629ed4": {
+    "expected": "A",
+    "id": "QM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "6c79c18a1f57961759e06e80da43ac7d873f5005dc4b99619e9a717c46fac761": {
+    "expected": "C",
+    "id": "ME",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "6ca393952659d457bfaf43b5604a15227297ce00d5436b072e013125a054861b": {
+    "expected": "C",
+    "id": "VE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "6caff13280752dc7b7fa798995f3b5712b880456cab20f97c31a8a7fe12d5279": {
+    "expected": "A",
+    "id": "UB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "6cd1ca099fad3646813f9d8b617472fce05d25dc350ef79737fb2bbd33b13b66": {
+    "expected": "B",
+    "id": "CP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "6dbcf4d252e1681bc33488e1d23ba4cb989826fff420a58e06a374917601effd": {
+    "expected": "B",
+    "id": "VR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "15/1537",
+          "389/194649"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "6ddecae5aeedb622079aa9629aaec8a450d1a5875733d89313b9cb18f9fc4bd8": {
+    "expected": "C",
+    "id": "DB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "6e03db0a45d39e5b1a0114b2d68b1fb35d9747fb7dbe6d6d7572e784d198b944": {
+    "expected": "B",
+    "id": "SP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "6e306fd3549e747db9380571a9502cfb93dee45aab9bfab058d77f28cdde2d32": {
+    "expected": "D",
+    "id": "IP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "8"
+        ],
+        "choice": "B",
+        "fill": 10
+      },
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "6eb8b3a2262c73db482cdb011f128f35cbea36830952c6013e2a70f6b7610b1a": {
+    "expected": "B",
+    "id": "MP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "6f32de305fa1c744822d7e3232d4fc7be85996d8fc45b69e057ac964c265fbeb": {
+    "expected": "B",
+    "id": "FR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2711/195625",
+          "-491/58685"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7099290c76dab2fab1fcb6c5c0b38982020ba694e21270c07c14340b4a6cdb40": {
+    "expected": "D",
+    "id": "SM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 48
+      },
+      {
+        "change": [
+          "4",
+          "-8"
+        ],
+        "choice": "B",
+        "fill": 60
+      }
+    ],
+    "state": "D"
+  },
+  "71049b76095ea9aa6abb129f6531b186de49531c0222e99e4ba50a4d6b17254c": {
+    "expected": "C",
+    "id": "SP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "7114f805d8950a3708f9c2237a4a73f90eac01b340b7d240c8e57943c561e7c2": {
+    "expected": "A",
+    "id": "MM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7161d41a88612fb716ec225063f400b0ff216e3f4206a6586b1e40f1d24cc2fb": {
+    "expected": "B",
+    "id": "FP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "71b3c913a4b005d9ab53f4f39f0410b1129c932c7db15967049a10611dd776ca": {
+    "expected": "A",
+    "id": "QR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2/7325",
+          "1491/130162"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7214f2f37fbe382e5a382959ce55bc1199dbcb60a9e9bcbc55f86f4998414842": {
+    "expected": "C",
+    "id": "AR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "97/39711",
+          "26/1431"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "7362d5a36fa50ef64f08c75d22df5682cc4608134c8c510614aadf3ef037a946": {
+    "expected": "A",
+    "id": "SE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "73a740c0555954300adf5c162afc17615675e1209758f5c7e4277db5c9eb7173": {
+    "expected": "B",
+    "id": "QE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "755129003f55cbe6fc51a542aeb6554bca20211fc17e2f0c9fae82b38a44932b": {
+    "expected": "A",
+    "id": "VM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "76084b0cecf9efeef89c29d9a9f64c5ebdbad4db521277e401a6003339f26b32": {
+    "expected": "D",
+    "id": "SM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 48
+      },
+      {
+        "change": [
+          "4",
+          "-8"
+        ],
+        "choice": "A",
+        "fill": 60
+      }
+    ],
+    "state": "D"
+  },
+  "7667552cb6d90879c0febc0f341ab0af18a684ddac6e78601db9d16e74833f08": {
+    "expected": "A",
+    "id": "DR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "205/133952",
+          "-283/47382"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "76a918a4283e296db6d893fbf4d271462cfed0adbce0ff0f6155ca508994ddd4": {
+    "expected": "C",
+    "id": "DR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "205/133952",
+          "47/15794"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "78571f1a06007d5f4bc6e5a6c3245b3963075a7dcc1f27d02f0e47fb9b1fce21": {
+    "expected": "C",
+    "id": "CR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "935/142102",
+          "113/43941"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "78a202eea58c3a9a7f33f75a0a5e40ffd70ab014ff15d68aac7dd4a9046ada2e": {
+    "expected": "C",
+    "id": "IM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "795e35e0ba8c2b06115c6480aa40f307d5bdf49f70798a59e58580963b3753ef": {
+    "expected": "D",
+    "id": "SP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "14"
+        ],
+        "choice": "A",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "-7"
+        ],
+        "choice": "C",
+        "fill": 35
+      }
+    ],
+    "state": "D"
+  },
+  "797541d3418204e77b5cc12db2e4e8268a2aa7bb09394505af0337a3c5fb7885": {
+    "expected": "B",
+    "id": "IR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1118/89745",
+          "-1951/197810"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "79eba6cb9e4fd44972dec7a2121ce2a0b1ef5533e457b5aa0f3fda3941a7666e": {
+    "expected": "B",
+    "id": "CB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7a5191b57123782d9fe96bcc71ef46334192372dec3eb3b356d23ac641a6885a": {
+    "expected": "D",
+    "id": "AE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "9"
+        ],
+        "choice": "A",
+        "fill": 8
+      },
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "7ae551b008c839d82b52b57dcfc18cf25ddbfdcc658531088707371d64c9fad3": {
+    "expected": "B",
+    "id": "IR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-587/89745",
+          "93/39562"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7c75b2104334a9ef3333b5f92d54096dd5cea7d38ff1e5b4fba18db4ede25625": {
+    "expected": "B",
+    "id": "CP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7c8abc296ae1b0da4e631afd75d7949581978167df4a9d3c872de465790ca5df": {
+    "expected": "B",
+    "id": "UE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "7d128ca02e313f0982f66bb021d4d4db127c6ce3f9507a1718e0ffa156b02b3e": {
+    "expected": "B",
+    "id": "CE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7d4bdfeff170b124d5037ca66071e4f9480417a925e80438df70aeaf60dcd9ab": {
+    "expected": "C",
+    "id": "FM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "7d537e727c9ddbb4fa0f7c45750acc8107804013606dd8bb2d700be950ffee96": {
+    "expected": "A",
+    "id": "MB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7d72b7ca2630498b9f8b188f8e7d41226d3f61d7b0870153e491de3d60c7080b": {
+    "expected": "B",
+    "id": "SM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "7f11e1c6f3369aff336da18519a03b053d2bc58fc6c6ed391a0d6696d1bec9a4": {
+    "expected": "A",
+    "id": "QB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "7fda7e17d50944aa6706668321ab5ce2a007e0e95d0b5519d52b6c3f384e740b": {
+    "expected": "B",
+    "id": "AP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "80516ef009cae325189577f32303b05d3855fe09aed4de20d9c6a9343c34784e": {
+    "expected": "C",
+    "id": "SM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "81d7400782b9ff50d75b9415152d81f2ef8ef87e8739461622a5eb6d100661f5": {
+    "expected": "D",
+    "id": "FB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "6"
+        ],
+        "choice": "C",
+        "fill": 26
+      },
+      {
+        "change": [
+          "8",
+          "-18"
+        ],
+        "choice": "B",
+        "fill": 50
+      }
+    ],
+    "state": "D"
+  },
+  "82a5c8cdf5081761558fe1629668c833caae8c6adac7a80f77330d2303fd4cb3": {
+    "expected": "A",
+    "id": "FR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2711/195625",
+          "-491/58685"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "84241762d9807fe41f909283bbc5a6761d0567bd61b95b4d4064159696b22592": {
+    "expected": "C",
+    "id": "DP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "8457df5ae97fd9ede941f4e35703bad0f7daa61e572a08a73fe685b6e4285b4d": {
+    "expected": "B",
+    "id": "VR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-38/16907",
+          "-269/64883"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "84992d3bd99b9d9f8d137fa73be231e3259c8b5e9cdcaf371b81a00a4f934153": {
+    "expected": "D",
+    "id": "DP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "14"
+        ],
+        "choice": "C",
+        "fill": 12
+      },
+      {
+        "change": [
+          "4",
+          "-6"
+        ],
+        "choice": "B",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "84aef183642cf8a5ac4c381b0f904315d7a86df9304097b3776d866c1bcf674b": {
+    "expected": "B",
+    "id": "DB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "852530b0cb32b313ee11ed5640d2cd365950dd11a86d986fbb7a4dd965077f21": {
+    "expected": "A",
+    "id": "IB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "86130b34e41a2f0661499f7cc5950d37d7321710c8afd34262dcafc284dbe9cf": {
+    "expected": "A",
+    "id": "IP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "864476e1b7236ead30468a287f9d2d5f1b3826c4b4fbb4fb5650aa38478aef50": {
+    "expected": "A",
+    "id": "FR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-419/195625",
+          "188/58685"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "87acd3616078a6821b1d7caf8ed31d6ae5ec57d85680b44718bf7135664d1755": {
+    "expected": "A",
+    "id": "SR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "584/92247"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "88ea1faedad57a5d08b2d14474aea84d8217881f40bfb86673d4e60783fc484c": {
+    "expected": "A",
+    "id": "FM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "8a1a0bff18bdd538b83069921fcaadd9d27333342485e35251f39d3402613dc7": {
+    "expected": "B",
+    "id": "IE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "8a264869a58d2c6e7108bc0366670e902966732cf622e2524a24f7709628b4cf": {
+    "expected": "B",
+    "id": "IB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "8aa7b06a2d15304319e88124611666b43b6d6b1b43b2b3dd0d2650f63347ec36": {
+    "expected": "C",
+    "id": "QR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-853/95225",
+          "1491/130162"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "8b40c6b1b8bf313405c958a52aaaddd3b060c78c1d7fdc798f4f6f85f2467f34": {
+    "expected": "D",
+    "id": "AB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "25",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 22
+      },
+      {
+        "change": [
+          "-11",
+          "4"
+        ],
+        "choice": "B",
+        "fill": 58
+      }
+    ],
+    "state": "D"
+  },
+  "8d5f320bbc511991245e889001e0e3d05445f5daf3796f6d0d6606d4aaa14f7e": {
+    "expected": "C",
+    "id": "IE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "8d697959e7ad2aa429edc5849ed788d1f588a94b880766f90a4457d3097c7b91": {
+    "expected": "B",
+    "id": "AR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "97/39711",
+          "-7/1431"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "8da4940dab805c92abba6c2e3bdbfa6f5bce240aedf1ed5f15a94fbe0f275747": {
+    "expected": "A",
+    "id": "QB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "8db67c750360ff1b9a028a02856072ef720a06f63ea021dfd9731f1974645248": {
+    "expected": "C",
+    "id": "IB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "8de227433d95ffddbdaf82e20885fc4b1c181bfa79ed4791253e66ef01d31b84": {
+    "expected": "D",
+    "id": "VR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "15/1537",
+          "4231/142025"
+        ],
+        "choice": "A",
+        "fill": 475
+      },
+      {
+        "change": [
+          "15/1537",
+          "-2633/173121"
+        ],
+        "choice": "C",
+        "fill": 579
+      }
+    ],
+    "state": "D"
+  },
+  "8e5145d68bb74b2ea47333c33f8ce3da0a374daa8d09c504e3e7f35f46dd7c4f": {
+    "expected": "B",
+    "id": "SB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "8e9b1905599f67a443dd697b3360f9842160b72da359633949cf69d0b094dab0": {
+    "expected": "B",
+    "id": "SR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "584/92247"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "8eb1f26cd77246ef5d271d5b3bc526cb9da793e54cc919f9cad41f005fbbf600": {
+    "expected": "B",
+    "id": "VE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "8ef4222ed5a318de32b69ab81b242dc0b1ef207def10ef9dc03d2c9a3dee2fb1": {
+    "expected": "A",
+    "id": "DB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "91763d9dee260d1bd7c1586303f83409b4de4530966982f341f8f8a2672f61d2": {
+    "expected": "A",
+    "id": "AB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "918373b97661b76e7c8cac25acd611fe6d6cf9b1e271ab939a218a32c1de709b": {
+    "expected": "D",
+    "id": "AM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "11"
+        ],
+        "choice": "A",
+        "fill": 66
+      },
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 82
+      }
+    ],
+    "state": "D"
+  },
+  "91bfeb0e9d2882f24bbabf6d82e038a4df5bd13b8e2680988c0a6fcb03ea38a0": {
+    "expected": "B",
+    "id": "UP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "932908c93c9bde806ad1ad1fe174d74609847d5e6138dd9dc4d629212e7570de": {
+    "expected": "C",
+    "id": "IB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "932d8e1434a8a5f92bc166c1c4e823e350a0cf85fc74006f6d3563bbe71ef9c2": {
+    "expected": "B",
+    "id": "FR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-419/195625",
+          "188/58685"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "940ea5a9ee99ec05c3b42144283c1ef964ba386f5cfa5fd92cef8370b1a30b75": {
+    "expected": "B",
+    "id": "FM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "9528d02b2af9239c6113169d5b8d9a6b627cbb62c6d5ff6d9ab2add004bb3d25": {
+    "expected": "B",
+    "id": "MB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "954b92bbc15610ecd45aa905c93bc2f2501b92bb6c61e0dbd8d379963105a2bb": {
+    "expected": "B",
+    "id": "VM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "956df76805e39f6a27f556f3095fde3ad30af7be4b9d4065851f5d10e42b762e": {
+    "expected": "C",
+    "id": "CE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "96db21c4e81aee6d3a132481a0beda5b9c136fa2161d272580fdaabc14ea802d": {
+    "expected": "C",
+    "id": "IP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "97d355bdaccc2ff40fac60aacae330b5c83bb35bea9c2c36f882eb7d45a7e633": {
+    "expected": "B",
+    "id": "QP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-1"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "984381addfd148812c1978ce6894abdac43b94aeb4a60c8dcda044995cf93d20": {
+    "expected": "D",
+    "id": "IR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7264/73935",
+          "-1951/197810"
+        ],
+        "choice": "A",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-4772/89745",
+          "-1951/197810"
+        ],
+        "choice": "C",
+        "fill": 579
+      }
+    ],
+    "state": "D"
+  },
+  "98f579d62f9548e1c03d9b394126a292cf7e5fb39acb09b99c6ae9f6d8a6900b": {
+    "expected": "B",
+    "id": "AM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "9c7fd58049120460337a7dc0292792644edc85f695b4cec9318249540dee5dda": {
+    "expected": "A",
+    "id": "MB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "9d2e3906ec88045c4abc7044787a2fa41fdd8f67cbbdb65c0f4e0b0c952f3584": {
+    "expected": "C",
+    "id": "QP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "1"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "9d3218d9fd90827e469dc1cc85e10e8d8dc6b6987a158a36134cac0ecff3b4cd": {
+    "expected": "C",
+    "id": "DR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "205/133952",
+          "47/15794"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "9dce7c214140968529367b4cd7e4a1350e500fddd289db987aa3bc676edb6577": {
+    "expected": "A",
+    "id": "CM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "9e7f5c788b9e32ea34c6d023e3dd881580444773dfd869d168ead03c14ee334a": {
+    "expected": "D",
+    "id": "AB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "25",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 22
+      },
+      {
+        "change": [
+          "-11",
+          "4"
+        ],
+        "choice": "A",
+        "fill": 58
+      }
+    ],
+    "state": "D"
+  },
+  "9eb71fc1f1928b5e21e5fd7d4eb9acd28280d05db7d2665a3da72391e5e76c85": {
+    "expected": "C",
+    "id": "AE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "9eed87b0bfa36b3f32094314643c815c42fbc570e3a2868fcf42e37776785902": {
+    "expected": "B",
+    "id": "UR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1447/185538",
+          "-1359/158065"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "9f1616787d202031a9e228332ce034a57cee51770c2afdfdb9ce7ec62b7ffbbd": {
+    "expected": "B",
+    "id": "AP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "9f869bb76fd76121e3d8f4766cb88553c4b6ce1a5951dc984e1443c453de4ce6": {
+    "expected": "B",
+    "id": "MP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "9ff6db5117dc42abf4f449ab2a56320b4ae2964d17bbfd10846a337745522c59": {
+    "expected": "C",
+    "id": "IP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "a0daebf3ad43919c598ff39a4003ed8893082b78641459c4812d16fa64d027f4": {
+    "expected": "A",
+    "id": "UR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-479/185538",
+          "206/158065"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "a2812018f2c2c185036276c2945f15f3ca9226f22edd68f21d3dafe6e0ddfb7e": {
+    "expected": "C",
+    "id": "IR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1118/89745",
+          "93/39562"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "a282f94faf0b65b8ebf5412c30b2152bee9b3f019b84a220cf139f8cda1c25bf": {
+    "expected": "D",
+    "id": "DE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "7"
+        ],
+        "choice": "C",
+        "fill": 25
+      },
+      {
+        "change": [
+          "-4",
+          "-18"
+        ],
+        "choice": "A",
+        "fill": 50
+      }
+    ],
+    "state": "D"
+  },
+  "a37150a5099ed0bfa42d6bf6687d376a06c35964be6d5894b3cbdfd4619048d6": {
+    "expected": "B",
+    "id": "DM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "a3b641712bebd1f4c26e006318a8111964f4ee3dc9377de3a1ee6eb37ee31037": {
+    "expected": "D",
+    "id": "IE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "9"
+        ],
+        "choice": "C",
+        "fill": 10
+      },
+      {
+        "change": [
+          "3",
+          "-3"
+        ],
+        "choice": "A",
+        "fill": 22
+      }
+    ],
+    "state": "D"
+  },
+  "a402755dc3c0d0878b745480ae7be558652a46be09b83aa3f6bc3c8b40165743": {
+    "expected": "B",
+    "id": "SB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "a695c057eb794c5f51184d784335e3ef00621aaee48ffbd3168c92cc41adbed4": {
+    "expected": "D",
+    "id": "MM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 53
+      },
+      {
+        "change": [
+          "3",
+          "-7"
+        ],
+        "choice": "A",
+        "fill": 65
+      }
+    ],
+    "state": "D"
+  },
+  "a69722b9e17c6120991f20caf0b43091ea9970d25d5370c1e806d80134ce84b1": {
+    "expected": "A",
+    "id": "AP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "a7f18444462b7ea3ffbf7301a74fb0bc7274bab288fecd6452a97a4b539f9092": {
+    "expected": "D",
+    "id": "VB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 17
+      },
+      {
+        "change": [
+          "-11",
+          "5"
+        ],
+        "choice": "A",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "a81aab4a87a9031d901cfecf90dd1b106cc6323cd0123de515a5b02b55ece54e": {
+    "expected": "A",
+    "id": "DB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "a88cbdc11066661727b4a77d88bebd86e2239377f154bf1330cf09b3324cc41b": {
+    "expected": "C",
+    "id": "CR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "935/142102",
+          "113/43941"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "a90556deb53aa172995c5de6e0016ad4d59e4b689efc4d034800c91ba43890c8": {
+    "expected": "A",
+    "id": "VM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "a980e44d174d30d48d7cd1588527d497f067af36620ebd2ca2758e37f89c7fd8": {
+    "expected": "C",
+    "id": "DP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "aa11db113735ac30548f28af873027b8b2eb63277c5264d762214fda0007d25e": {
+    "expected": "B",
+    "id": "IP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "ab537cccb558125c58f35f0d256c3bb19b84e4ea2c198ba2edbe362cf9f2c7ee": {
+    "expected": "A",
+    "id": "QP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "1"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "ac0b8133a275ce6faf8a69c7d2a1f88dd1f0bc1265e80c533ebba763ead08afa": {
+    "expected": "D",
+    "id": "UM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "4"
+        ],
+        "choice": "C",
+        "fill": 34
+      },
+      {
+        "change": [
+          "-4",
+          "4"
+        ],
+        "choice": "B",
+        "fill": 45
+      }
+    ],
+    "state": "D"
+  },
+  "ac51643c4d1e3c4289e64514a66d1fdfeac45be9e3438de78953f6faa5300d28": {
+    "expected": "D",
+    "id": "QM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "3"
+        ],
+        "choice": "C",
+        "fill": 41
+      },
+      {
+        "change": [
+          "-5",
+          "3"
+        ],
+        "choice": "A",
+        "fill": 53
+      }
+    ],
+    "state": "D"
+  },
+  "acf96f9a9f57f4ced4c5220e97940a535523d53ce503d720e4c992165abc9a1d": {
+    "expected": "C",
+    "id": "UR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1447/185538",
+          "206/158065"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "add543a5a947de9bb98611ab81bc3076009944374a4285429133dc540c3ccbf1": {
+    "expected": "D",
+    "id": "CB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": 27
+      }
+    ],
+    "state": "D"
+  },
+  "ade9e9614267092d318588fe58b9f173d1196e42a9e47e6e073629f0e6abfaf2": {
+    "expected": "D",
+    "id": "VM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "7"
+        ],
+        "choice": "B",
+        "fill": 107
+      },
+      {
+        "change": [
+          "-3",
+          "-13"
+        ],
+        "choice": "C",
+        "fill": 127
+      }
+    ],
+    "state": "D"
+  },
+  "ae235f9f693bcc443cd6167cb8b959cd0191a3c5b5f1547f92e2ca3f9af0da3d": {
+    "expected": "D",
+    "id": "VP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "8"
+        ],
+        "choice": "A",
+        "fill": 28
+      },
+      {
+        "change": [
+          "-4",
+          "-20"
+        ],
+        "choice": "C",
+        "fill": 56
+      }
+    ],
+    "state": "D"
+  },
+  "ae4cd05d1e875675a871d9346c14e40021533504aef249cdbd0cdbaae3d627e9": {
+    "expected": "B",
+    "id": "IM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "ae76f61575afd4c28099dbefff60cc7316afca59628c49c416e67527188a65c8": {
+    "expected": "C",
+    "id": "MR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-463/181178",
+          "-358/68085"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "aef77f1f147c40ce6a90a99f41ce5ac85bfe1870b1fb6dafb2f032751ebd4936": {
+    "expected": "C",
+    "id": "CP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "aff1d960a2fa748c6ff5467476f30033b14282d3ccf626cb76879cf549812d00": {
+    "expected": "B",
+    "id": "QP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "1"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "b156ed0bd891f810c3082446ca42048fab5624712d71bb29bc913cdbfa0fdb46": {
+    "expected": "C",
+    "id": "FM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b1852a7093e76598a50c187e7f61f0fd01daa0a85669817a6ce56e7770807419": {
+    "expected": "B",
+    "id": "MR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-463/181178",
+          "407/68085"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "b27969aa58efc399809e6904d5e9b354b4f442e88044a18eccedc4b4db161a9d": {
+    "expected": "C",
+    "id": "AB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b27e02f400986128647a28c1aa728f488a9fa8f1daa785139f6166a0fec76035": {
+    "expected": "D",
+    "id": "SR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "1477/30432"
+        ],
+        "choice": "A",
+        "fill": 480
+      },
+      {
+        "change": [
+          "-1118/199857",
+          "-4855/184494"
+        ],
+        "choice": "C",
+        "fill": 582
+      }
+    ],
+    "state": "D"
+  },
+  "b35a870ce58a4199e3e22e5629c04f741b979f7b7f3df3b0ef49882ed60ea352": {
+    "expected": "A",
+    "id": "FB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "b43a3c53baa73d4a64b5152cf252916e345d3eb6462045ba33b0bcd0a92fa599": {
+    "expected": "B",
+    "id": "QB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "b4c21dbd47c557ca4eeb10118d8862898b0ed3f0b84850069c057bc98eab239c": {
+    "expected": "A",
+    "id": "IR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1118/89745",
+          "-1951/197810"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "b628291190933a44218b0cf511e7c4e3442bdd580d3051f73b6d9c0ea37ba8d2": {
+    "expected": "A",
+    "id": "FP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "b6b3010022ec901bf631c5117139b9888ec20e3fb8ab48e4382b3db3a9e5c8d9": {
+    "expected": "D",
+    "id": "SB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "6"
+        ],
+        "choice": "A",
+        "fill": 21
+      },
+      {
+        "change": [
+          "-6",
+          "-13"
+        ],
+        "choice": "C",
+        "fill": 40
+      }
+    ],
+    "state": "D"
+  },
+  "b715e6d05330dca9a34288df6b9cc8ffe6f23e4b94a5c873f0e86112a7a458fb": {
+    "expected": "C",
+    "id": "FP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b7415cdc888f063072f1d10d28bdb37d7ecd9ba1a52375b3ba483196c35feab8": {
+    "expected": "C",
+    "id": "MP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b7e8950941c2bcf26b481029b5172864f8a0a7d04f3a954686175ef98cd90751": {
+    "expected": "C",
+    "id": "UM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b84e89f62c820b385062c82f15cdba2d78a70ccee644c9bb1ff7167c7d6c3435": {
+    "expected": "C",
+    "id": "FE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b8d04a8970d16842826a20e6c89b38fe200750f8ed31d6c91891d6a8232c2d6c": {
+    "expected": "C",
+    "id": "MB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "b8d598d3d62a9d24ea437650ef96cb29d197c59719d703f3bc06a09463da6ed2": {
+    "expected": "A",
+    "id": "IM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "b8e0b81dcf704971012efc69b24563c5f2e972003025836a0375f7e0240840a6": {
+    "expected": "C",
+    "id": "VR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-38/16907",
+          "389/194649"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "bb7e649799a6e8444e8258b53ff531976a111e83e4adac610ae6f280bf2abaa0": {
+    "expected": "B",
+    "id": "CB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "bc02edd6ff949e71d6315fb370e28e44046fa2b2f85664759a1d9c2fd23ebaad": {
+    "expected": "D",
+    "id": "SE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "10"
+        ],
+        "choice": "C",
+        "fill": 11
+      },
+      {
+        "change": [
+          "4",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "bdd3aa05e99c849197d9a566afc0da1c63d1e96ff82ee6ee754bb257bfe582bf": {
+    "expected": "A",
+    "id": "AB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "bdd730e36177c516666493a1061f8e8c49381196ebf97e373468153a54308f50": {
+    "expected": "B",
+    "id": "IB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "be2f95852dc1d51fad9419f3ce75de7b58e5fc40f3145b6dab1e278074df7882": {
+    "expected": "A",
+    "id": "CP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "beebdffd2dd003f88d6124b36b3af1775dbf9e75896af6efd8da5514df4c4c5b": {
+    "expected": "D",
+    "id": "UE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "11",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-5",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 28
+      }
+    ],
+    "state": "D"
+  },
+  "bf955b88768dd0e2e06b8554f8efa2bfa03efc271e9fa88fe33e6011c2c693d4": {
+    "expected": "C",
+    "id": "FB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "bf9d97a7dea231f963737b4f82749dc917bc8af27f85bc024b9a5b74e079a07d": {
+    "expected": "D",
+    "id": "AM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "11"
+        ],
+        "choice": "B",
+        "fill": 66
+      },
+      {
+        "change": [
+          "5",
+          "-5"
+        ],
+        "choice": "C",
+        "fill": 82
+      }
+    ],
+    "state": "D"
+  },
+  "c052a8be7affc8222baec96110d4130539301da5b1a0d803d4e3b2f2a7c63ade": {
+    "expected": "C",
+    "id": "SB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "c055112a7f216c9fc5f7dd67463deb635cc573d1a0ba9300871b815bd29964d1": {
+    "expected": "A",
+    "id": "ME",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "c06c6faf0138b09d118396ad5c3e907773009744e42b0fe399b067982781172e": {
+    "expected": "B",
+    "id": "AR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-7/1891",
+          "26/1431"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c08cf2b7a1949b2ecb23778635cebfd19319fbd38cb2acb8e4659d02c1be5bc9": {
+    "expected": "C",
+    "id": "MB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "c0df9dec9213b9c5a4b1a17eb5862518e387b9586c7b5c99905d3d0626e68f77": {
+    "expected": "A",
+    "id": "VR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-38/16907",
+          "-269/64883"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c1297f545199d54341ae07a3443f43c48d90c8b937dd23b02a5859b74726a223": {
+    "expected": "D",
+    "id": "UB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "17",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "5"
+        ],
+        "choice": "B",
+        "fill": 39
+      }
+    ],
+    "state": "D"
+  },
+  "c1e8e11cf8653cd828015ffcb492d542057ea289137caf88349056b66ca211b3": {
+    "expected": "A",
+    "id": "FE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "c27aa65391b2405b56aac7be7f672a03f7d19ef3bf476aa794db8775414b3bb2": {
+    "expected": "B",
+    "id": "QR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2/7325",
+          "1491/130162"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "c305ab17c80df7e5705c5afcb68d66d7dfe9a108b5074db5551a2ea3c26b0e2e": {
+    "expected": "A",
+    "id": "VB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c40b75a6f12f8b90f946d9ebe282daf79bb0740faf2ce04f2157a4f70a71b6cc": {
+    "expected": "B",
+    "id": "VB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c459a2aef2e26e82b0cb51f4c2b90e3871be2ed88604e521e830e1a702a73018": {
+    "expected": "B",
+    "id": "MM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "c65f79d27cb936dafc0ed9491f05f792c42c60bda056a4022ffb659caf192339": {
+    "expected": "B",
+    "id": "AB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "c676d2e9e70731b2e84e15579e98a82e8341a372f88f7ee0e9f4881339008004": {
+    "expected": "A",
+    "id": "FE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "9",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c6feca1fcba57c0fe4b24e3f57598bfac4493817c293933327d57ee8067cb2b5": {
+    "expected": "A",
+    "id": "UE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c7152811d4cad80ec94146c212847fd45c6a259e023c079e31e594c8d5bccd8f": {
+    "expected": "A",
+    "id": "SR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "139/66619",
+          "-139/61498"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "c79cdcd92f55f364f7f21e43736224eeecd45c19b00ee098737d67e01cc73dd2": {
+    "expected": "C",
+    "id": "CM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "c8511c04a7fafbe351ee4ff970b9ecc4b5e7a1f72091a72f8199b83f9328f218": {
+    "expected": "D",
+    "id": "FR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2711/195625",
+          "19/776"
+        ],
+        "choice": "C",
+        "fill": 504
+      },
+      {
+        "change": [
+          "2711/195625",
+          "-2237/58685"
+        ],
+        "choice": "A",
+        "fill": 605
+      }
+    ],
+    "state": "D"
+  },
+  "c88f8edd42b9bc85b8f8ed69e06f3d68a86fae0fd91af2f108cb3f72fc1fe3bf": {
+    "expected": "D",
+    "id": "FE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "8"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-9",
+          "-5"
+        ],
+        "choice": "A",
+        "fill": 22
+      }
+    ],
+    "state": "D"
+  },
+  "c99380193fee541b3a57d71051fa775237b88a487d0ee2434769ee0a9ae44f61": {
+    "expected": "C",
+    "id": "VE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "ca79180559f5dc6f6ec75afecf5fc15ccce1279fa308918eb6c5a0a2a134af07": {
+    "expected": "B",
+    "id": "AB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "cab9229377249f6e14924b9175b26732dc360a0329036ac3a1d155d97190ffbd": {
+    "expected": "C",
+    "id": "FR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-419/195625",
+          "-491/58685"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "cb42ce656c9f6c406fbd3e50bd7230638922044873d79a8b7392a842507185b0": {
+    "expected": "D",
+    "id": "IM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": 107
+      },
+      {
+        "change": [
+          "-13",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 127
+      }
+    ],
+    "state": "D"
+  },
+  "cb8494fcc33086d57650a7be51d940ced69759428eff6d782d3d68ae4c460f38": {
+    "expected": "D",
+    "id": "IE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "9"
+        ],
+        "choice": "C",
+        "fill": 10
+      },
+      {
+        "change": [
+          "3",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": 22
+      }
+    ],
+    "state": "D"
+  },
+  "cbb8723f0997aee6a9e4b795d10c23e715a7a51b1aa6374a18f650365fa155f5": {
+    "expected": "D",
+    "id": "MB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 27
+      },
+      {
+        "change": [
+          "-17",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": 51
+      }
+    ],
+    "state": "D"
+  },
+  "cc7db094d9647798cb3ebd0633bae949cd3f7703ff17766176e81a8dcc0c9003": {
+    "expected": "C",
+    "id": "DB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "cc9745888e21f2e6394c2c290270bb138d82d4de70c33c8fd16f98412d21cd98": {
+    "expected": "B",
+    "id": "DP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "cd215b9cfb365a83e878e53fc9b2de5f27864ab38af7e5add565086d6e57f483": {
+    "expected": "B",
+    "id": "MM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "cd95cf744e747ecb28c9131bc43008c9a9b174a932ab2eb3148226f7b7583db8": {
+    "expected": "D",
+    "id": "SP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "14"
+        ],
+        "choice": "B",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "-7"
+        ],
+        "choice": "C",
+        "fill": 35
+      }
+    ],
+    "state": "D"
+  },
+  "cdfe8729365a9973fa57098f8d5af06f6115934ec0a8f5e3677bb7ca3c03f31f": {
+    "expected": "A",
+    "id": "IR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-587/89745",
+          "93/39562"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "ce22ab9c035b2b7f0c1eee23dbc668fb72de8456f610db945f5be0464505a2f1": {
+    "expected": "A",
+    "id": "DM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "cf0931a3661fa41d0d01f43e8286ad6d37d6eafa30bfe9bc3a25845cdd82fa12": {
+    "expected": "D",
+    "id": "DM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "7",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": 154
+      },
+      {
+        "change": [
+          "-17",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": 178
+      }
+    ],
+    "state": "D"
+  },
+  "cfb2043ad4c7de36a2db6be6dae19668b45cb34b8a22f06b183b205b26a203ca": {
+    "expected": "A",
+    "id": "VP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-1"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "d160f106f290467269c5a4bb93ce2ed09fb409da24af32eff102b2415c196b78": {
+    "expected": "D",
+    "id": "DR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-991/133952",
+          "31/954"
+        ],
+        "choice": "B",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-991/133952",
+          "-2873/181578"
+        ],
+        "choice": "C",
+        "fill": 571
+      }
+    ],
+    "state": "D"
+  },
+  "d1749ae962eb754a54b55e8b7e60227e8ee8c747c6ba4b69d4731ebe632090a3": {
+    "expected": "C",
+    "id": "UM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "d3caaa571ada18288a9ca66f698f259d9f21e4f76a641c26d52782f077ac1024": {
+    "expected": "B",
+    "id": "SP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "d44374e07dce96f46c090fe00c4d9c2ca363ea531b5a063a206f258eb77ee009": {
+    "expected": "B",
+    "id": "QM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "d6284ebac76caaf3fc228e6e3a8fe26baed503bce65b793ff4ad799f2ecfbd19": {
+    "expected": "A",
+    "id": "IE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "d657717852f2d65ce4996b544038c402c5a6cc7be760eb1dc560ae1d1ed7d529": {
+    "expected": "C",
+    "id": "QP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "1"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "d70645dbeb4b293bc749205f57427bb5b0dcbdfa0bf3801acd34cd39c26c3509": {
+    "expected": "C",
+    "id": "CM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "d7439281e3aceff384a876037386b2e08a853c2369f215752c8eb9bf46652ce1": {
+    "expected": "D",
+    "id": "VE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "12"
+        ],
+        "choice": "C",
+        "fill": 10
+      },
+      {
+        "change": [
+          "6",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": 26
+      }
+    ],
+    "state": "D"
+  },
+  "d7514e8e98e0d0f4b98c8637f5103bb53cfe2d96fd1794cf702138bb5992b39a": {
+    "expected": "A",
+    "id": "UR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1447/185538",
+          "-1359/158065"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "d7a92b452ccb067b7e1893a73219c3de6db876e1156c1b93b814a7752ac93cab": {
+    "expected": "D",
+    "id": "MP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "2"
+        ],
+        "choice": "C",
+        "fill": 9
+      },
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "B",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "d7b245ad14c40de21732156bd22c825da73d672d530540497bde8085f1f4aa73": {
+    "expected": "B",
+    "id": "IP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "6",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "d8113feb346cf5693320e3c1244ebcab9a88fdc3234681ee18dba497dc0b2c6c": {
+    "expected": "A",
+    "id": "QP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-1"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "d8206d86d3f125f51d1d72c53f0fb60e0a4cee1387b8feee744e32e11a38c066": {
+    "expected": "A",
+    "id": "UE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "d8b16bf5b5e7f407bc87594782af26121023e755101db3af070c57a6a4963a56": {
+    "expected": "A",
+    "id": "AE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "d8ffccb2d94848d0466335a7f75a8f1db8e32014756e78c343afbb25a0fe0e83": {
+    "expected": "C",
+    "id": "IM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "d95d43aee9548fc1e8b4b6b24880352e32d981738d2f3dd8241a3ba28206f583": {
+    "expected": "D",
+    "id": "VM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "7"
+        ],
+        "choice": "A",
+        "fill": 107
+      },
+      {
+        "change": [
+          "-3",
+          "-13"
+        ],
+        "choice": "C",
+        "fill": 127
+      }
+    ],
+    "state": "D"
+  },
+  "d9cbf4c74e521f9989dd93b1d7300fd680ddc3023c5c5b0ee7bc0da1ff847aa1": {
+    "expected": "A",
+    "id": "AM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "da9256bbc3ba10bb87bb0b8ceffa46e2d37eecc89d02ce2ecf515f536c12eaa3": {
+    "expected": "C",
+    "id": "SE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "dabd7324231e8f71947da901c3236cc6a8c4c4ecf67f9e2f16d2de661fe30846": {
+    "expected": "C",
+    "id": "SR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1118/199857",
+          "-139/61498"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "dbf802e73b100a3b08580deb5eab9a18e9a206ee1f7aef8ceb837e1eb0152585": {
+    "expected": "C",
+    "id": "CB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "dc06e823ce446b2cc43d2be57e7d67f9a08c914c26379caece5c42c27bf9edd9": {
+    "expected": "D",
+    "id": "DP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "14"
+        ],
+        "choice": "C",
+        "fill": 12
+      },
+      {
+        "change": [
+          "4",
+          "-6"
+        ],
+        "choice": "A",
+        "fill": 32
+      }
+    ],
+    "state": "D"
+  },
+  "dc0772afe8c4802d25b5d29117af1fe502159e59de6130279b650e5b84692bad": {
+    "expected": "C",
+    "id": "QM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "-3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "dd984ea7f5fdadd35016251adb8c395194c50aad110e5732306d75d01e53799c": {
+    "expected": "A",
+    "id": "CB",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "e0792ee8bb54acdd2d29cd99fcf14a79da055a95299311c6599ff580d3d56424": {
+    "expected": "C",
+    "id": "AM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "e0c6262e4ef05048aebd3cfe3238d5b56df3359593a0f9a51ceea3a14259d6c8": {
+    "expected": "A",
+    "id": "AR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "97/39711",
+          "-7/1431"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "e14f85cef208d9c7faf6dc059eb6b0fb10eee17c52b5a7588187df7f7607d203": {
+    "expected": "D",
+    "id": "UB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "17",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 14
+      },
+      {
+        "change": [
+          "-8",
+          "5"
+        ],
+        "choice": "A",
+        "fill": 39
+      }
+    ],
+    "state": "D"
+  },
+  "e1a114211c0ca16ea38744896f1b111366f98905217a8b6047de65637fa34d65": {
+    "expected": "C",
+    "id": "VM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "e3bc7aaddcf44479578afa4c8634fcd7bf72ffa76ef585462218a80c9fd4a335": {
+    "expected": "A",
+    "id": "AE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "e47f90bffbcb99f547d20cd1b597443b0cf095a4ab17667d6d0d413aac5484f8": {
+    "expected": "D",
+    "id": "CM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": 54
+      },
+      {
+        "change": [
+          "-3",
+          "-9"
+        ],
+        "choice": "C",
+        "fill": 67
+      }
+    ],
+    "state": "D"
+  },
+  "e4efc46d399033ee0c114df172eae8be2bfef19203c4e7f325a01b26c97c67a1": {
+    "expected": "A",
+    "id": "DR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-991/133952",
+          "47/15794"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "e573b553665ea9c50d76e7b559c3d0565b533514b7899fe987d643514a6673a2": {
+    "expected": "A",
+    "id": "CE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "e639eb080bea4dbb671b4a4e033775e1777b50a1305b3dfcaae1a012d1e6248a": {
+    "expected": "D",
+    "id": "UP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "15",
+          "2"
+        ],
+        "choice": "C",
+        "fill": 13
+      },
+      {
+        "change": [
+          "-5",
+          "2"
+        ],
+        "choice": "A",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "e6d6e3441c5cc192debeadfa39d9681733d02a08f3cb5535380d58fa41930a2f": {
+    "expected": "A",
+    "id": "MR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "1735/181178",
+          "-358/68085"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "e804feb9a1f636d7b37f72c2e1ed8da0843c391ec06b5310a26a16a0a8e48d98": {
+    "expected": "B",
+    "id": "IE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "e839ec3e502f25723e4bb616ad71d288b84db40d7f53fbf41f2139ccc50b02b8": {
+    "expected": "B",
+    "id": "FE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "9",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "e94bc14c8d028d728cc311e9ba9c32e6af80211e1181ddfd278a144a35f9fe9c": {
+    "expected": "B",
+    "id": "SM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "e9b9651fbae5f90c501e5ea76373ced77704a411873fe344153247792c68c5ae": {
+    "expected": "C",
+    "id": "AM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "eb32e67767102eae0e38d7f0e3f0ce8f09c7952c9ed73ffdcf4dda0f15a4268d": {
+    "expected": "D",
+    "id": "CM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "4"
+        ],
+        "choice": "B",
+        "fill": 54
+      },
+      {
+        "change": [
+          "-3",
+          "-9"
+        ],
+        "choice": "C",
+        "fill": 67
+      }
+    ],
+    "state": "D"
+  },
+  "eb359902b6a4703afe4ffb789fb07ced843cabefeca4db1aa7fb95ed744b3ec2": {
+    "expected": "B",
+    "id": "SE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "ebd34cade06eccfd64d1e6ef2549c021457abf40fc32ade6edde60e4c76c2dae": {
+    "expected": "C",
+    "id": "FE",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-9",
+          "2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "eda426a776390e94e118dc6ccbf144b99e3a13f7f8d7efb7df3add47111b052f": {
+    "expected": "C",
+    "id": "ME",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "3"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "edbc7b0506023faa99e7e0a5b333e5cf8a52d1592f384fbf73e09122d82087cb": {
+    "expected": "D",
+    "id": "MM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "5"
+        ],
+        "choice": "C",
+        "fill": 53
+      },
+      {
+        "change": [
+          "3",
+          "-7"
+        ],
+        "choice": "B",
+        "fill": 65
+      }
+    ],
+    "state": "D"
+  },
+  "eddf1cc8ff0be4558895b4a69af750dcfbd8a53c8b11348bd2e622752237fa85": {
+    "expected": "B",
+    "id": "ME",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-3"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "ef1e16beb224f6b4263dcaabf9e2cffc6f5808132b1a192322aa4fe9fc82f7eb": {
+    "expected": "D",
+    "id": "QR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "10258/139761",
+          "1491/130162"
+        ],
+        "choice": "B",
+        "fill": 477
+      },
+      {
+        "change": [
+          "-6798/170233",
+          "1491/130162"
+        ],
+        "choice": "C",
+        "fill": 581
+      }
+    ],
+    "state": "D"
+  },
+  "efbcc78c05458ceee0dfa0b8a9f89cda1f338a544cd70d93e3ae8c405047de6d": {
+    "expected": "B",
+    "id": "MB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-5",
+          "-4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "efc72a3caea582f1a50bc9455a214f302cad3bc9c3f52ce8ddcd55d0ac79d936": {
+    "expected": "A",
+    "id": "SP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "efe92436f6c0e6cb5ad8147319a65070dca76397be333b57299609e3b54cce55": {
+    "expected": "B",
+    "id": "CR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "935/142102",
+          "-529/87882"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "f165c5e4be56ce9f56da4bb1c2ef1a9ee1896e5412d621cdd57f811f61ea1cc5": {
+    "expected": "C",
+    "id": "UP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "f18b98117aa840406a80b4ad594b593becb903675d8afb1056695aa17b3a97f3": {
+    "expected": "A",
+    "id": "UM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "2",
+          "-4"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "f24f85b30d55f2117cfd9bdc731c024ca33eb621440e1b46682d5843beda5d37": {
+    "expected": "D",
+    "id": "AE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-3",
+          "9"
+        ],
+        "choice": "B",
+        "fill": 8
+      },
+      {
+        "change": [
+          "-3",
+          "-4"
+        ],
+        "choice": "C",
+        "fill": 21
+      }
+    ],
+    "state": "D"
+  },
+  "f37679f5da2a22ec76d1a770c9c93753002a5697a10494117c9ec0f7fa94b2ed": {
+    "expected": "D",
+    "id": "QP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "12",
+          "1"
+        ],
+        "choice": "C",
+        "fill": 12
+      },
+      {
+        "change": [
+          "-4",
+          "1"
+        ],
+        "choice": "B",
+        "fill": 28
+      }
+    ],
+    "state": "D"
+  },
+  "f3bfd16f046dcfa5b04d32ee44de5e2a6fe8b02be42df1e34dd7afb42affd75c": {
+    "expected": "D",
+    "id": "AR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "436/14579",
+          "26/1431"
+        ],
+        "choice": "C",
+        "fill": 478
+      },
+      {
+        "change": [
+          "-139/8845",
+          "26/1431"
+        ],
+        "choice": "B",
+        "fill": 580
+      }
+    ],
+    "state": "D"
+  },
+  "f475720477d6d9cee5b1d1075b6ba30ab53f0663b503ee152ca671fe6b8b0fee": {
+    "expected": "A",
+    "id": "AP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "f6a39eea52b2831a94d86c03e22760fb8466a6a94548ce5e46565ec8d23b6e78": {
+    "expected": "C",
+    "id": "UR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "1447/185538",
+          "206/158065"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "f71ea21ddda01454ef0d58efbe3f81cc9a017a94dc84ee6b59f8054149575a4c": {
+    "expected": "D",
+    "id": "VR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "15/1537",
+          "4231/142025"
+        ],
+        "choice": "B",
+        "fill": 475
+      },
+      {
+        "change": [
+          "15/1537",
+          "-2633/173121"
+        ],
+        "choice": "C",
+        "fill": 579
+      }
+    ],
+    "state": "D"
+  },
+  "f7b331a47d6ee204100752682368d831405c335c25b2410e6d11e82d19af6da8": {
+    "expected": "B",
+    "id": "VB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-1",
+          "5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "f7e65d1763ba509de775fe7d333fafc1a44f8b62e689f9862c9e39143f6294b4": {
+    "expected": "C",
+    "id": "VB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "5"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "f805554a98037ddedb6a45b41a6519b16a9b1335c49bc845267ffcf4fca6596f": {
+    "expected": "C",
+    "id": "AB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "8",
+          "4"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "f8e8fb471443ee6eae14ccc4103c476914f961e05b975cfe83b0effd246e5ea9": {
+    "expected": "A",
+    "id": "DM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "5",
+          "-2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "fa64d6d285efea0a0122b4c9dc4d921bf5b276b976cc9b686a7fbcdb7c9fde19": {
+    "expected": "D",
+    "id": "UP",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "15",
+          "2"
+        ],
+        "choice": "C",
+        "fill": 13
+      },
+      {
+        "change": [
+          "-5",
+          "2"
+        ],
+        "choice": "B",
+        "fill": 33
+      }
+    ],
+    "state": "D"
+  },
+  "fb1829665c2c1636791888ae27352a6a9d73822a9eb9911e5f06ff461eae7ac1": {
+    "expected": "D",
+    "id": "CR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-1569/142102",
+          "1490/72329"
+        ],
+        "choice": "B",
+        "fill": 479
+      },
+      {
+        "change": [
+          "-1569/142102",
+          "-491/43941"
+        ],
+        "choice": "C",
+        "fill": 582
+      }
+    ],
+    "state": "D"
+  },
+  "fb68b48e2eaef69551942d7322be8791b34a4416536afd3b8c309b494c3bc2b6": {
+    "expected": "A",
+    "id": "FB",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-8",
+          "5"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "fc0c52bc743460186e87ef1c6433a83a82680e7804283228d9f72ab02dce4551": {
+    "expected": "A",
+    "id": "MR",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-463/181178",
+          "407/68085"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "fc0df1dc9a66e022a194a4d8f4a52c1997737419058c6e7e4bdcaebe80be7751": {
+    "expected": "B",
+    "id": "DE",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "4",
+          "5"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "fce0ef06e3b327f934ffeabe9a789f1e69809a59250a7fea3f204e06e952464e": {
+    "expected": "A",
+    "id": "SM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "fe1aea3dd169bbb9d3fec5f3415423861ee9f6e48b9a3cbda0e409bf099a8e27": {
+    "expected": "B",
+    "id": "UM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-2",
+          "4"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "fee448071798d285bc05984b4d56dcff1ff53639ad2f5a1c0e421673bf325807": {
+    "expected": "B",
+    "id": "CM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "3",
+          "-2"
+        ],
+        "choice": "B",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "ff11a58435cdd453321f56024a9d9bdb8f5d93a23d81bed01c49f0338a2b4142": {
+    "expected": "A",
+    "id": "CR",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "935/142102",
+          "-529/87882"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  },
+  "ff18b72f2fc19eab14b545da783198abe91e29f89615616979533972e78e4340": {
+    "expected": "C",
+    "id": "SM",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-4",
+          "-2"
+        ],
+        "choice": "C",
+        "fill": null
+      }
+    ],
+    "state": "C"
+  },
+  "ff93e38e88fb70f8bcc122b96cb313447ef2d5765c5468b5b3c7540b032d2c4e": {
+    "expected": "A",
+    "id": "IP",
+    "order": 1,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "2"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "B"
+  },
+  "ffedaeb3b38a5342d3112c0c77c672054831e3c247c398030a22f47ec413a25d": {
+    "expected": "A",
+    "id": "FM",
+    "order": 0,
+    "proof": [
+      {
+        "change": [
+          "-6",
+          "3"
+        ],
+        "choice": "A",
+        "fill": null
+      }
+    ],
+    "state": "A"
+  }
+}

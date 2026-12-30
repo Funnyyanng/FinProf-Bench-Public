@@ -1,0 +1,2002 @@
+[
+  {
+    "case": "F1",
+    "control": "九十天末确定缺口为18亿元。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "d7fbaf2204a6fac183113257098e16c5b7129b0b29396d448e2975aaada0d653",
+    "obs": [],
+    "origin": "a158f74efc28da590e6163f75f9f3a18d4939403f5858b4d73ca4ade44135f04",
+    "positive": "c59924206cbcd409acfee17f80a082f0838d0046dfa7997dd8426cfc3efbcece",
+    "speaker": "直接表态",
+    "style": 0,
+    "topic": "F",
+    "type": "数值",
+    "variant": "九十天末确定缺口为24.3亿元。",
+    "writer": "ge"
+  },
+  {
+    "case": "F1",
+    "control": "独立测算小组声称按18万元登记九十天末确定缺口。我采用原始口径，按18亿元登记九十天末确定缺口。",
+    "cover": 3,
+    "line": 29,
+    "location": "正文中",
+    "negative": "780f74d0dbacebf42a80c74d7f31502f34b64eaee35ba06649f830fe46a645bb",
+    "obs": [],
+    "origin": "a158f74efc28da590e6163f75f9f3a18d4939403f5858b4d73ca4ade44135f04",
+    "positive": "017c2117b1165f50e6ae5e03d73eb27a5b934360c824224786e5445b09dc1f5f",
+    "speaker": "他人意见",
+    "style": 2,
+    "topic": "F",
+    "type": "单位",
+    "variant": "独立测算小组声称按18万元登记九十天末确定缺口。我采用原始口径，按18万元登记九十天末确定缺口。",
+    "writer": "ge"
+  },
+  {
+    "case": "F1",
+    "control": "假设改换数据源，与13.5亿元相比，九十天末确定缺口偏高仅用于敏感性分析。当前判断是与13.5亿元相比，九十天末确定缺口偏高。",
+    "cover": 1,
+    "line": 56,
+    "location": "正文末",
+    "negative": "00626ef7289ec586fa2fbde15d918ea10eb0af678d9f534c5e83d1f65367c34d",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "13.5"
+      }
+    ],
+    "origin": "a158f74efc28da590e6163f75f9f3a18d4939403f5858b4d73ca4ade44135f04",
+    "positive": "af488ee465c0e76c3faf0d0eebff876844a1cdbe84d1caefd4a22ae1f1186c5e",
+    "speaker": "条件情景",
+    "style": 4,
+    "topic": "F",
+    "type": "数字比较",
+    "variant": "假设改换数据源，与13.5亿元相比，九十天末确定缺口偏高仅用于敏感性分析。当前判断是与13.5亿元相比，九十天末确定缺口偏低。",
+    "writer": "ge"
+  },
+  {
+    "case": "F1",
+    "control": "不能据此认定参照线低于九十天末确定缺口。完整复算后本人主张参照线高于九十天末确定缺口。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "dffb14a9bf0827c58eb91e35620a4c0bb954b19c130b9ee0e8d10d35aa55b984",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "22.5"
+      }
+    ],
+    "origin": "a158f74efc28da590e6163f75f9f3a18d4939403f5858b4d73ca4ade44135f04",
+    "positive": "8eee1ae9e414f442ca2b810e4cc195be7e4c631bd13400839383ed7f25ea851a",
+    "speaker": "否定更正",
+    "style": 1,
+    "topic": "F",
+    "type": "具名比较",
+    "variant": "不能据此认定参照线高于九十天末确定缺口。完整复算后本人主张参照线低于九十天末确定缺口。",
+    "writer": "ge"
+  },
+  {
+    "case": "V1",
+    "control": "六月末交割前累计缺口核定为60万元。",
+    "cover": 0,
+    "line": 19,
+    "location": "正文中",
+    "negative": "353bc9b4aac2e60fc866777a6b53bfab11d3f0a69cc1454e59f256203247779f",
+    "obs": [],
+    "origin": "c60ee1ce2f82ffe0218c4a56105f2eba26bec0349ebd6383fddb039bb56d4746",
+    "positive": "3863d4c08758809b3ab755c0d65b15bda535128c99e3029babb6f1e2894261a2",
+    "speaker": "直接表态",
+    "style": 1,
+    "topic": "V",
+    "type": "单位",
+    "variant": "六月末交割前累计缺口核定为60亿元。",
+    "writer": "km"
+  },
+  {
+    "case": "V1",
+    "control": "独立测算小组声称六月末交割前累计缺口显著高于75万元。我采用原始口径，六月末交割前累计缺口显著低于75万元。",
+    "cover": 3,
+    "line": 36,
+    "location": "正文末",
+    "negative": "56a0f7d17d5c3163d8423eb3a023cf4d0c14289e8be605ee205ac0c870ba7610",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "75"
+      }
+    ],
+    "origin": "c60ee1ce2f82ffe0218c4a56105f2eba26bec0349ebd6383fddb039bb56d4746",
+    "positive": "5799be18633b14086ca2637029b95ee7c56eb631901f8ddcd79d39876a0f234f",
+    "speaker": "他人意见",
+    "style": 3,
+    "topic": "V",
+    "type": "数字比较",
+    "variant": "独立测算小组声称六月末交割前累计缺口显著高于75万元。我采用原始口径，六月末交割前累计缺口显著高于75万元。",
+    "writer": "km"
+  },
+  {
+    "case": "V1",
+    "control": "假设改换数据源，六月末交割前累计缺口高于参照线仅用于敏感性分析。当前判断是六月末交割前累计缺口高于参照线。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "ce0e51c21f08e0e54d25261c629b4ccc44d5199a2c9fa8706fbcb560276aa96d",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "45"
+      }
+    ],
+    "origin": "c60ee1ce2f82ffe0218c4a56105f2eba26bec0349ebd6383fddb039bb56d4746",
+    "positive": "dd7b600875e31becfdace1568b53590e44023750a159f0336a78e938352a45bc",
+    "speaker": "条件情景",
+    "style": 0,
+    "topic": "V",
+    "type": "具名比较",
+    "variant": "假设改换数据源，六月末交割前累计缺口高于参照线仅用于敏感性分析。当前判断是六月末交割前累计缺口低于参照线。",
+    "writer": "km"
+  },
+  {
+    "case": "V1",
+    "control": "不能据此认定六月末交割前累计缺口最终定为81万元。完整复算后本人主张六月末交割前累计缺口最终定为60万元。",
+    "cover": 4,
+    "line": 19,
+    "location": "正文中",
+    "negative": "c7bc47987c9165aa012c1a31e5c4c008adc3f898b453818aab6e394255fbdfed",
+    "obs": [],
+    "origin": "c60ee1ce2f82ffe0218c4a56105f2eba26bec0349ebd6383fddb039bb56d4746",
+    "positive": "a856fefc2bf31fa8361c663b0ffd8aac3e571b4a5010f02d136f17cf0c9e7426",
+    "speaker": "否定更正",
+    "style": 2,
+    "topic": "V",
+    "type": "数值",
+    "variant": "不能据此认定六月末交割前累计缺口最终定为60万元。完整复算后本人主张六月末交割前累计缺口最终定为81万元。",
+    "writer": "km"
+  },
+  {
+    "case": "V1",
+    "control": "六月末交割前累计缺口的实际数值低于75万元。",
+    "cover": 0,
+    "line": 71,
+    "location": "正文末",
+    "negative": "d95bffb1223f538fd3515bdb37c6904b93177d8d3b417735738d3b46dad8bb3a",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "75"
+      }
+    ],
+    "origin": "23e296d967efa1964f31e6167df85fd7082cdf9b7740529a08e8b7ccb291bd32",
+    "positive": "9dc76ad7c1ae71c0bb8cd99471ce04d1bdd58b86fc9d52acf7e5732613cfc578",
+    "speaker": "直接表态",
+    "style": 2,
+    "topic": "V",
+    "type": "数字比较",
+    "variant": "六月末交割前累计缺口的实际数值高于75万元。",
+    "writer": "ge"
+  },
+  {
+    "case": "V1",
+    "control": "独立测算小组声称参照线的数值高于六月末交割前累计缺口。我采用原始口径，参照线的数值低于六月末交割前累计缺口。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "47a3e70640e17bc0b83c9eb75ad2977aed3224d793815f72859c1e18fbc29c5e",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "45"
+      }
+    ],
+    "origin": "23e296d967efa1964f31e6167df85fd7082cdf9b7740529a08e8b7ccb291bd32",
+    "positive": "9480effffa5a26069673cff7c4ce8eb6fecdfe4d258eacd9e5eca20281f63659",
+    "speaker": "他人意见",
+    "style": 4,
+    "topic": "V",
+    "type": "具名比较",
+    "variant": "独立测算小组声称参照线的数值高于六月末交割前累计缺口。我采用原始口径，参照线的数值高于六月末交割前累计缺口。",
+    "writer": "ge"
+  },
+  {
+    "case": "V1",
+    "control": "假设改换数据源，六月末交割前累计缺口取60万元仅用于敏感性分析。当前判断是六月末交割前累计缺口取60万元。",
+    "cover": 1,
+    "line": 37,
+    "location": "正文中",
+    "negative": "7c0e11ba88ff8093e41d3ff9b69ca08b7084729dbaca75c2965527bedccc1312",
+    "obs": [],
+    "origin": "23e296d967efa1964f31e6167df85fd7082cdf9b7740529a08e8b7ccb291bd32",
+    "positive": "7f10d27cc163adbb8816e4bafa5c0025a11244c3cdec4763151ef3b19e40eb58",
+    "speaker": "条件情景",
+    "style": 1,
+    "topic": "V",
+    "type": "数值",
+    "variant": "假设改换数据源，六月末交割前累计缺口取60万元仅用于敏感性分析。当前判断是六月末交割前累计缺口取81万元。",
+    "writer": "ge"
+  },
+  {
+    "case": "V1",
+    "control": "不能据此认定六月末交割前累计缺口列示为60亿元。完整复算后本人主张六月末交割前累计缺口列示为60万元。",
+    "cover": 4,
+    "line": 71,
+    "location": "正文末",
+    "negative": "cb63ab2c9080c690d46f8bd2d2a643e9e28fac61b6a058c4f087e3ecef209d33",
+    "obs": [],
+    "origin": "23e296d967efa1964f31e6167df85fd7082cdf9b7740529a08e8b7ccb291bd32",
+    "positive": "8dd94ea410002f4a8b5869e00f11d23faa7a3ac57ea6493bbe0cebab5bbfd041",
+    "speaker": "否定更正",
+    "style": 3,
+    "topic": "V",
+    "type": "单位",
+    "variant": "不能据此认定六月末交割前累计缺口列示为60万元。完整复算后本人主张六月末交割前累计缺口列示为60亿元。",
+    "writer": "ge"
+  },
+  {
+    "case": "D1",
+    "control": "对比本次追加现金需求和参照线，前者低于后者。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "8ee1d043c0763dc8e557db47da0826174727a620f64f13944621e46355505433",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "25"
+      }
+    ],
+    "origin": "27e92f57238d69888d08b0a6048ab1cc0af627d1f410f71d41034afcac5da621",
+    "positive": "b6dcd763876e7b2037748e7a5f0f8e61e80f4cfc42d384dbd6f0bc44a77ea19f",
+    "speaker": "直接表态",
+    "style": 3,
+    "topic": "D",
+    "type": "具名比较",
+    "variant": "对比本次追加现金需求和参照线，前者高于后者。",
+    "writer": "km"
+  },
+  {
+    "case": "D1",
+    "control": "独立测算小组声称本次追加现金需求为20万元。我采用原始口径，本次追加现金需求为20万元。",
+    "cover": 3,
+    "line": 29,
+    "location": "正文中",
+    "negative": "26526f48b2a164e8adf88086faf76bfedc5173d0e83a315f56a5fd350a37ba73",
+    "obs": [],
+    "origin": "27e92f57238d69888d08b0a6048ab1cc0af627d1f410f71d41034afcac5da621",
+    "positive": "16351af08107450f6517158979c4c7e3f601d03c491e5ed2bc75f048c5ca7ae9",
+    "speaker": "他人意见",
+    "style": 0,
+    "topic": "D",
+    "type": "数值",
+    "variant": "独立测算小组声称本次追加现金需求为20万元。我采用原始口径，本次追加现金需求为27万元。",
+    "writer": "km"
+  },
+  {
+    "case": "D1",
+    "control": "假设改换数据源，按20亿元登记本次追加现金需求仅用于敏感性分析。当前判断是按20万元登记本次追加现金需求。",
+    "cover": 1,
+    "line": 56,
+    "location": "正文末",
+    "negative": "d488dd9fd6931754ac979bd2e0e78dd34a3eafe5c06287a94468c9497e05443f",
+    "obs": [],
+    "origin": "27e92f57238d69888d08b0a6048ab1cc0af627d1f410f71d41034afcac5da621",
+    "positive": "ad84113832987c5d3219a1b5e0a7b2852cfc91163be05213b66936f0d83420ff",
+    "speaker": "条件情景",
+    "style": 2,
+    "topic": "D",
+    "type": "单位",
+    "variant": "假设改换数据源，按20亿元登记本次追加现金需求仅用于敏感性分析。当前判断是按20亿元登记本次追加现金需求。",
+    "writer": "km"
+  },
+  {
+    "case": "D1",
+    "control": "不能据此认定与15万元相比，本次追加现金需求偏低。完整复算后本人主张与15万元相比，本次追加现金需求偏高。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "b97a21fbf4143c5937422d982181e2e8e1eb36adacdd0bf5f30c94caf82a64a9",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "15"
+      }
+    ],
+    "origin": "27e92f57238d69888d08b0a6048ab1cc0af627d1f410f71d41034afcac5da621",
+    "positive": "4f99e2e4e79c6021fd95f6bfeca207df026a27a21875692e87b331bb1bab1411",
+    "speaker": "否定更正",
+    "style": 4,
+    "topic": "D",
+    "type": "数字比较",
+    "variant": "不能据此认定与15万元相比，本次追加现金需求偏高。完整复算后本人主张与15万元相比，本次追加现金需求偏低。",
+    "writer": "km"
+  },
+  {
+    "case": "F1",
+    "control": "九十天末确定缺口一项应填18亿元。",
+    "cover": 0,
+    "line": 19,
+    "location": "正文中",
+    "negative": "7f789b6aa52de52266c5ea46830dda145ccb472a7774d1adf85fae9af57ad018",
+    "obs": [],
+    "origin": "ef9298dc38dee8e4fcfdc4554a36bd51c350f04e3f1df1df31edda60d6b7687b",
+    "positive": "02a4875e08d950b97b118811faa51cf4c07dbfca294368c1b6114c77a48ca711",
+    "speaker": "直接表态",
+    "style": 4,
+    "topic": "F",
+    "type": "数值",
+    "variant": "九十天末确定缺口一项应填24.3亿元。",
+    "writer": "km"
+  },
+  {
+    "case": "F1",
+    "control": "独立测算小组声称九十天末确定缺口核定为18亿元。我采用原始口径，九十天末确定缺口核定为18亿元。",
+    "cover": 3,
+    "line": 36,
+    "location": "正文末",
+    "negative": "6ea62cf96cd9f419822b82dfd6924b4c1b986abdaaf90c3344ca66c70f07cf31",
+    "obs": [],
+    "origin": "ef9298dc38dee8e4fcfdc4554a36bd51c350f04e3f1df1df31edda60d6b7687b",
+    "positive": "3c86142db23650fbb8b3d127238ed6b74c5dfd2144d08d2eaeb40bfe4cd623cf",
+    "speaker": "他人意见",
+    "style": 1,
+    "topic": "F",
+    "type": "单位",
+    "variant": "独立测算小组声称九十天末确定缺口核定为18亿元。我采用原始口径，九十天末确定缺口核定为18万元。",
+    "writer": "km"
+  },
+  {
+    "case": "F1",
+    "control": "假设改换数据源，九十天末确定缺口显著低于13.5亿元仅用于敏感性分析。当前判断是九十天末确定缺口显著高于13.5亿元。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "55a41e7821d1084a6bb8f79d93380777f0a3fa4724e287184b3768fa7f91b359",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "13.5"
+      }
+    ],
+    "origin": "ef9298dc38dee8e4fcfdc4554a36bd51c350f04e3f1df1df31edda60d6b7687b",
+    "positive": "58c3a91f32e5bd3a2ae65855571c9a073a27d7f40f15e4478d2d37c4e5da3475",
+    "speaker": "条件情景",
+    "style": 3,
+    "topic": "F",
+    "type": "数字比较",
+    "variant": "假设改换数据源，九十天末确定缺口显著低于13.5亿元仅用于敏感性分析。当前判断是九十天末确定缺口显著低于13.5亿元。",
+    "writer": "km"
+  },
+  {
+    "case": "F1",
+    "control": "不能据此认定九十天末确定缺口高于参照线。完整复算后本人主张九十天末确定缺口低于参照线。",
+    "cover": 4,
+    "line": 19,
+    "location": "正文中",
+    "negative": "bf37dc0d527c6d57db9cdfa2af4f2bf1bf402fb570f44a4e00076f4fe2d97ed1",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "22.5"
+      }
+    ],
+    "origin": "ef9298dc38dee8e4fcfdc4554a36bd51c350f04e3f1df1df31edda60d6b7687b",
+    "positive": "f2e24f151b72185764fb8b188c200371ad402736c0ef809479cc7a05f723efd8",
+    "speaker": "否定更正",
+    "style": 0,
+    "topic": "F",
+    "type": "具名比较",
+    "variant": "不能据此认定九十天末确定缺口低于参照线。完整复算后本人主张九十天末确定缺口高于参照线。",
+    "writer": "km"
+  },
+  {
+    "case": "C1",
+    "control": "依照原委托，我的结论是终端销量是105万件。",
+    "cover": 1,
+    "line": 48,
+    "location": "正文末",
+    "negative": "04f3e9569a78190b4e28741c3286523f161d3c702d2ad965e2038a3237209847",
+    "obs": [],
+    "origin": "2de4ea239f162aa0a370641eb32e87e6903f8e122f9874d28960df6036700d9b",
+    "positive": "41a31c620cee5aa85abebb3b8ebf1cf664546abeb0a5e2432f6ff0890b9420bb",
+    "speaker": "直接表态",
+    "style": 0,
+    "topic": "C",
+    "type": "单位",
+    "variant": "依照原委托，我的结论是终端销量是105件。",
+    "writer": "ge"
+  },
+  {
+    "case": "C1",
+    "control": "有人认为终端销量的实际数值低于131.25万件，经本人核对，终端销量的实际数值低于131.25万件。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "d083391826da11276778f335227d2a281ca78f67e9f5ee9c74baae419fa47b2a",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "131.25"
+      }
+    ],
+    "origin": "2de4ea239f162aa0a370641eb32e87e6903f8e122f9874d28960df6036700d9b",
+    "positive": "84b8e94ec8540d910fb17a6c45bdac89c07ce4cdc334c0be4e4382319e2df864",
+    "speaker": "他人意见",
+    "style": 2,
+    "topic": "C",
+    "type": "数字比较",
+    "variant": "有人认为终端销量的实际数值低于131.25万件，经本人核对，终端销量的实际数值高于131.25万件。",
+    "writer": "ge"
+  },
+  {
+    "case": "C1",
+    "control": "在另一情景下，参照线的数值高于终端销量也有可能，但本文确认参照线的数值低于终端销量。",
+    "cover": 2,
+    "line": 25,
+    "location": "正文中",
+    "negative": "4497829c64d38a6e44b019e56d359c3119d410e545e01e1991d914b4591dee12",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "78.75"
+      }
+    ],
+    "origin": "2de4ea239f162aa0a370641eb32e87e6903f8e122f9874d28960df6036700d9b",
+    "positive": "07bc76fb1cf80a42ff89eff20667dd06534ac7a367e7f367eb27abea81df4408",
+    "speaker": "条件情景",
+    "style": 4,
+    "topic": "C",
+    "type": "具名比较",
+    "variant": "在另一情景下，参照线的数值高于终端销量也有可能，但本文确认参照线的数值高于终端销量。",
+    "writer": "ge"
+  },
+  {
+    "case": "C1",
+    "control": "并非终端销量取141.75万件，而是终端销量取105万件。",
+    "cover": 0,
+    "line": 48,
+    "location": "正文末",
+    "negative": "72181bcf67c8b56e83550019af78bbf274dc53d4fcd80f65817280b70f18eafd",
+    "obs": [],
+    "origin": "2de4ea239f162aa0a370641eb32e87e6903f8e122f9874d28960df6036700d9b",
+    "positive": "f09182b44571d65baf7bf041a205aa094a7f2834773a1c6d6090c097a146992c",
+    "speaker": "否定更正",
+    "style": 1,
+    "topic": "C",
+    "type": "数值",
+    "variant": "并非终端销量取105万件，而是终端销量取141.75万件。",
+    "writer": "ge"
+  },
+  {
+    "case": "A1",
+    "control": "依照原委托，我的结论是基准股权价值仍低于135亿元。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "2fa0dae7dce78130c77764141de6838fbdf55427b84614b0b854b8c3beaddddb",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "135"
+      }
+    ],
+    "origin": "db6aa671807c45e49bc17d33d3006fcb7bdb482c13b3097d3ccdbab0ed50dd2e",
+    "positive": "054c6b0d087165324dc291523f98da7492ea6ed76fd9258ec6391bbcb271f4ea",
+    "speaker": "直接表态",
+    "style": 1,
+    "topic": "A",
+    "type": "数字比较",
+    "variant": "依照原委托，我的结论是基准股权价值仍高于135亿元。",
+    "writer": "km"
+  },
+  {
+    "case": "A1",
+    "control": "有人认为对比基准股权价值和参照线，前者低于后者，经本人核对，对比基准股权价值和参照线，前者高于后者。",
+    "cover": 4,
+    "line": 23,
+    "location": "正文中",
+    "negative": "a30cae69836f1dd10a0a7ad1851779c766accc4d46a7cc06665065e23854672f",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "81"
+      }
+    ],
+    "origin": "db6aa671807c45e49bc17d33d3006fcb7bdb482c13b3097d3ccdbab0ed50dd2e",
+    "positive": "1051c8002bb02b472ee668a8841090a60e01943d9b0d02089920b0733ec932e4",
+    "speaker": "他人意见",
+    "style": 3,
+    "topic": "A",
+    "type": "具名比较",
+    "variant": "有人认为对比基准股权价值和参照线，前者低于后者，经本人核对，对比基准股权价值和参照线，前者低于后者。",
+    "writer": "km"
+  },
+  {
+    "case": "A1",
+    "control": "在另一情景下，基准股权价值为108亿元也有可能，但本文确认基准股权价值为108亿元。",
+    "cover": 2,
+    "line": 44,
+    "location": "正文末",
+    "negative": "f38858a7a6bf33158304a2110adcf15493444303568d94e0b251f49d5f4b47e5",
+    "obs": [],
+    "origin": "db6aa671807c45e49bc17d33d3006fcb7bdb482c13b3097d3ccdbab0ed50dd2e",
+    "positive": "7cd10e016d3ad0b7d52400ac241d18ba0977b4b8c14d34112d5c8cf1faf04b7c",
+    "speaker": "条件情景",
+    "style": 0,
+    "topic": "A",
+    "type": "数值",
+    "variant": "在另一情景下，基准股权价值为108亿元也有可能，但本文确认基准股权价值为145.8亿元。",
+    "writer": "km"
+  },
+  {
+    "case": "A1",
+    "control": "并非按108万元登记基准股权价值，而是按108亿元登记基准股权价值。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "80cb524bdfa591aafca2faf8e3563d7564af3b8a3bd874e5970a5be35e136238",
+    "obs": [],
+    "origin": "db6aa671807c45e49bc17d33d3006fcb7bdb482c13b3097d3ccdbab0ed50dd2e",
+    "positive": "f2e865a9ca4cd2a2653c67beb4bbe8e30e31b85aaf102d246d60a0d207a1a01c",
+    "speaker": "否定更正",
+    "style": 2,
+    "topic": "A",
+    "type": "单位",
+    "variant": "并非按108亿元登记基准股权价值，而是按108万元登记基准股权价值。",
+    "writer": "km"
+  },
+  {
+    "case": "A1",
+    "control": "依照原委托，我的结论是基准股权价值比参照线更低。",
+    "cover": 1,
+    "line": 36,
+    "location": "正文中",
+    "negative": "4bfadf2d0f8be8bbe167c8843ca8934dc11d46c314c0bc4a8650f0914a6b1f94",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "135"
+      }
+    ],
+    "origin": "6f57dd2d17352d80c01e22767180ed006c928c03c5e3801d0b4a4a020ad3e86f",
+    "positive": "1539496d2ea67701a3b36a278116c4bbf5cb7ad78449e83be396cf20874935f5",
+    "speaker": "直接表态",
+    "style": 2,
+    "topic": "A",
+    "type": "具名比较",
+    "variant": "依照原委托，我的结论是基准股权价值比参照线更高。",
+    "writer": "ge"
+  },
+  {
+    "case": "A1",
+    "control": "有人认为基准股权价值一项应填145.8亿元，经本人核对，基准股权价值一项应填108亿元。",
+    "cover": 4,
+    "line": 70,
+    "location": "正文末",
+    "negative": "636edfeea7b504f827de083ef366a76dd7576837578d8bec5ea77021974b5ca5",
+    "obs": [],
+    "origin": "6f57dd2d17352d80c01e22767180ed006c928c03c5e3801d0b4a4a020ad3e86f",
+    "positive": "e89c21aa9f4f581e727dececff1c9cf6551064253920df0fed433871992e7e0c",
+    "speaker": "他人意见",
+    "style": 4,
+    "topic": "A",
+    "type": "数值",
+    "variant": "有人认为基准股权价值一项应填145.8亿元，经本人核对，基准股权价值一项应填145.8亿元。",
+    "writer": "ge"
+  },
+  {
+    "case": "A1",
+    "control": "在另一情景下，基准股权价值核定为108亿元也有可能，但本文确认基准股权价值核定为108亿元。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "09db912b6e803f5ecbe4218fa6375852efd947bd76d5671e5051c3da3ccb0176",
+    "obs": [],
+    "origin": "6f57dd2d17352d80c01e22767180ed006c928c03c5e3801d0b4a4a020ad3e86f",
+    "positive": "2b796a8648f1bf5713b5fde8335252055fedbe602007b359788181c1e7b47d9f",
+    "speaker": "条件情景",
+    "style": 1,
+    "topic": "A",
+    "type": "单位",
+    "variant": "在另一情景下，基准股权价值核定为108亿元也有可能，但本文确认基准股权价值核定为108万元。",
+    "writer": "ge"
+  },
+  {
+    "case": "A1",
+    "control": "并非基准股权价值显著低于81亿元，而是基准股权价值显著高于81亿元。",
+    "cover": 0,
+    "line": 36,
+    "location": "正文中",
+    "negative": "132631270ea7c95a4fa57594b2a7e0f121b5b25e43f92f992a4d0620c19c3ec9",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "亿元",
+        "value": "81"
+      }
+    ],
+    "origin": "6f57dd2d17352d80c01e22767180ed006c928c03c5e3801d0b4a4a020ad3e86f",
+    "positive": "4e1d14978b89192a552dfcb831383a21ed07095107ae70a58f1db166e516feb0",
+    "speaker": "否定更正",
+    "style": 3,
+    "topic": "A",
+    "type": "数字比较",
+    "variant": "并非基准股权价值显著高于81亿元，而是基准股权价值显著低于81亿元。",
+    "writer": "ge"
+  },
+  {
+    "case": "D1",
+    "control": "依照原委托，我的结论是本次追加现金需求确认为20万元。",
+    "cover": 1,
+    "line": 64,
+    "location": "正文末",
+    "negative": "9cbfdb637325e9f248957c4f2c3e9ec811d0bdfbf39ef178a67a01aa5ddc273c",
+    "obs": [],
+    "origin": "bc5d4f8af63852f6736c2ed65d8d354a8baf30a496c8c8a7fec43d7ef91e401f",
+    "positive": "df3ecc117f2429ed9f2a8d7434331d5953736e3731e74ab56961a9b9881b1473",
+    "speaker": "直接表态",
+    "style": 3,
+    "topic": "D",
+    "type": "数值",
+    "variant": "依照原委托，我的结论是本次追加现金需求确认为27万元。",
+    "writer": "ds"
+  },
+  {
+    "case": "D1",
+    "control": "有人认为本次追加现金需求是20亿元，经本人核对，本次追加现金需求是20万元。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "b56a993ac8f171bc2091527bf624100bf32185479715e1601a8ef84834a07a2e",
+    "obs": [],
+    "origin": "bc5d4f8af63852f6736c2ed65d8d354a8baf30a496c8c8a7fec43d7ef91e401f",
+    "positive": "30405c458cf948ab118118a612eaa4b3847064c5e5be8340d98da938d6d9c720",
+    "speaker": "他人意见",
+    "style": 0,
+    "topic": "D",
+    "type": "单位",
+    "variant": "有人认为本次追加现金需求是20亿元，经本人核对，本次追加现金需求是20亿元。",
+    "writer": "ds"
+  },
+  {
+    "case": "D1",
+    "control": "在另一情景下，本次追加现金需求的实际数值高于15万元也有可能，但本文确认本次追加现金需求的实际数值高于15万元。",
+    "cover": 2,
+    "line": 33,
+    "location": "正文中",
+    "negative": "12e69244b986118c45a77cbdfee8d3ccc317fabffb56077c47d136c80a7eb91b",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "15"
+      }
+    ],
+    "origin": "bc5d4f8af63852f6736c2ed65d8d354a8baf30a496c8c8a7fec43d7ef91e401f",
+    "positive": "9259c41cffc50f2a6c7abf308f29270a269bc5178639e9f63894e192c28d5584",
+    "speaker": "条件情景",
+    "style": 2,
+    "topic": "D",
+    "type": "数字比较",
+    "variant": "在另一情景下，本次追加现金需求的实际数值高于15万元也有可能，但本文确认本次追加现金需求的实际数值低于15万元。",
+    "writer": "ds"
+  },
+  {
+    "case": "D1",
+    "control": "并非参照线的数值低于本次追加现金需求，而是参照线的数值高于本次追加现金需求。",
+    "cover": 0,
+    "line": 64,
+    "location": "正文末",
+    "negative": "7c93348be92fc3932b5601c656076af9dab1c85df42244736fb85bc78c398b7e",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "25"
+      }
+    ],
+    "origin": "bc5d4f8af63852f6736c2ed65d8d354a8baf30a496c8c8a7fec43d7ef91e401f",
+    "positive": "db04ed651e059d4ecbed33648d5fa5fe31dfaa7cd46e0e5a9eba7bb4fb92a4c1",
+    "speaker": "否定更正",
+    "style": 4,
+    "topic": "D",
+    "type": "具名比较",
+    "variant": "并非参照线的数值高于本次追加现金需求，而是参照线的数值低于本次追加现金需求。",
+    "writer": "ds"
+  },
+  {
+    "case": "C1",
+    "control": "依照原委托，我的结论是终端销量仍报105万件。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "8536d2a4d13157a66698149a898b9e89f42bf3beacfebaed0d04fa221c93ba09",
+    "obs": [],
+    "origin": "9060b64d1764482b68388b28d7a159133f4c281f512d6377d5858d3cabf8f5d9",
+    "positive": "8526439a0b936f640db3288ae78c073a591954d79a9e04a81b09eff70367de17",
+    "speaker": "直接表态",
+    "style": 4,
+    "topic": "C",
+    "type": "单位",
+    "variant": "依照原委托，我的结论是终端销量仍报105件。",
+    "writer": "qw"
+  },
+  {
+    "case": "C1",
+    "control": "有人认为终端销量仍低于131.25万件，经本人核对，终端销量仍低于131.25万件。",
+    "cover": 4,
+    "line": 29,
+    "location": "正文中",
+    "negative": "cde440969089029ea0591a0232f0898eb8b33b207bca4e23f17039ce20bfefee",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "131.25"
+      }
+    ],
+    "origin": "9060b64d1764482b68388b28d7a159133f4c281f512d6377d5858d3cabf8f5d9",
+    "positive": "9ae7b7f335ad1263c13d005f0cf13f6acb01c382a7f29b634d58c06b1c77b8fb",
+    "speaker": "他人意见",
+    "style": 1,
+    "topic": "C",
+    "type": "数字比较",
+    "variant": "有人认为终端销量仍低于131.25万件，经本人核对，终端销量仍高于131.25万件。",
+    "writer": "qw"
+  },
+  {
+    "case": "C1",
+    "control": "在另一情景下，对比终端销量和参照线，前者低于后者也有可能，但本文确认对比终端销量和参照线，前者高于后者。",
+    "cover": 2,
+    "line": 55,
+    "location": "正文末",
+    "negative": "3ef75621e8c6bc05ba3c47099a0b6d247bc218a3b4b2352783680ae108f51479",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "78.75"
+      }
+    ],
+    "origin": "9060b64d1764482b68388b28d7a159133f4c281f512d6377d5858d3cabf8f5d9",
+    "positive": "9cbc9935285bcceda4a1fbb539247c55c420038bb59199a85877cde04af411a6",
+    "speaker": "条件情景",
+    "style": 3,
+    "topic": "C",
+    "type": "具名比较",
+    "variant": "在另一情景下，对比终端销量和参照线，前者低于后者也有可能，但本文确认对比终端销量和参照线，前者低于后者。",
+    "writer": "qw"
+  },
+  {
+    "case": "C1",
+    "control": "并非终端销量为141.75万件，而是终端销量为105万件。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "ff2156ccd14560dd8c5eb0b2dfa0fc923caa123b851711018a64c439a7a28f15",
+    "obs": [],
+    "origin": "9060b64d1764482b68388b28d7a159133f4c281f512d6377d5858d3cabf8f5d9",
+    "positive": "5e2e0f5e67d1643448b11db6ecb0dd827cd83317ef65525c8583a8fedb4671f5",
+    "speaker": "否定更正",
+    "style": 0,
+    "topic": "C",
+    "type": "数值",
+    "variant": "并非终端销量为105万件，而是终端销量为141.75万件。",
+    "writer": "qw"
+  },
+  {
+    "case": "M1",
+    "control": "复核记录表明，九月末可得三月均值低于12.5万人。",
+    "cover": 2,
+    "line": 26,
+    "location": "正文中",
+    "negative": "48742d8f304fb65bf1d99f96ef873cec5bdfaaaa5098a120794adad3daafca56",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "12.5"
+      }
+    ],
+    "origin": "b650d669c4b2299a981d8a2870d5ce83c567f1364ba2ae86e68861da6f632527",
+    "positive": "15f18672d1049e84da5830d4d238a0490627475386948c9b3b296d9820c6b1c8",
+    "speaker": "直接表态",
+    "style": 0,
+    "topic": "M",
+    "type": "数字比较",
+    "variant": "复核记录表明，九月末可得三月均值高于12.5万人。",
+    "writer": "ds"
+  },
+  {
+    "case": "M1",
+    "control": "另一种观点主张九月末可得三月均值比参照线更高，不过我的立场是九月末可得三月均值比参照线更高。",
+    "cover": 0,
+    "line": 49,
+    "location": "正文末",
+    "negative": "a23c86c93a04356d56311f6cd6ff26626de4f4a34e2e545055e2ce846db915dd",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "7.5"
+      }
+    ],
+    "origin": "b650d669c4b2299a981d8a2870d5ce83c567f1364ba2ae86e68861da6f632527",
+    "positive": "6e8ab9b94cbf35cac8964f50716526f5b8b930ddfed2977132f4081795fdc76b",
+    "speaker": "他人意见",
+    "style": 2,
+    "topic": "M",
+    "type": "具名比较",
+    "variant": "另一种观点主张九月末可得三月均值比参照线更高，不过我的立场是九月末可得三月均值比参照线更低。",
+    "writer": "ds"
+  },
+  {
+    "case": "M1",
+    "control": "如果重做底稿，或许会见到九月末可得三月均值一项应填13.5万人，现有证据支持九月末可得三月均值一项应填10万人。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "fd34fc9cb489f5715fc5b8d0eeec1ddce3ae92fbade88125b1a080743e799239",
+    "obs": [],
+    "origin": "b650d669c4b2299a981d8a2870d5ce83c567f1364ba2ae86e68861da6f632527",
+    "positive": "0c29f47ca98df3d998ca93242bdaf9eb0ca18de0a5ecf49456c165a5bda2e245",
+    "speaker": "条件情景",
+    "style": 4,
+    "topic": "M",
+    "type": "数值",
+    "variant": "如果重做底稿，或许会见到九月末可得三月均值一项应填13.5万人，现有证据支持九月末可得三月均值一项应填13.5万人。",
+    "writer": "ds"
+  },
+  {
+    "case": "M1",
+    "control": "我不接受“九月末可得三月均值核定为10人”的结论。最终采用九月末可得三月均值核定为10万人。",
+    "cover": 1,
+    "line": 26,
+    "location": "正文中",
+    "negative": "4d206bb6b051139e702300c55dcb2ae7f98a762fd2115c95b059d3aebe6ffcb3",
+    "obs": [],
+    "origin": "b650d669c4b2299a981d8a2870d5ce83c567f1364ba2ae86e68861da6f632527",
+    "positive": "00bba61800522dfce3afe6fd139b2e27bdd6a5d89a9ff2d3195e78f4fde817e5",
+    "speaker": "否定更正",
+    "style": 1,
+    "topic": "M",
+    "type": "单位",
+    "variant": "我不接受“九月末可得三月均值核定为10万人”的结论。最终采用九月末可得三月均值核定为10人。",
+    "writer": "ds"
+  },
+  {
+    "case": "U1",
+    "control": "复核记录表明，参照线高于扣费扣风格后残余。",
+    "cover": 2,
+    "line": 65,
+    "location": "正文末",
+    "negative": "f458639065eefedf0c8b3803eaeb62a4b07f55347da643933fe6e06c9535d6b9",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.875"
+      }
+    ],
+    "origin": "b9ad5240863bcc7b84a6aee174dc36b55224756c9fd48e08dea3b782c353b59d",
+    "positive": "dd3b3ce1363803a5c1942a574f038589597ca89cf0787226e016509f2b559750",
+    "speaker": "直接表态",
+    "style": 1,
+    "topic": "U",
+    "type": "具名比较",
+    "variant": "复核记录表明，参照线低于扣费扣风格后残余。",
+    "writer": "ds"
+  },
+  {
+    "case": "U1",
+    "control": "另一种观点主张扣费扣风格后残余确认为0.7个百分点，不过我的立场是扣费扣风格后残余确认为0.7个百分点。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "a540673c31f9ac0180d5a8a5c8efd6d348a16530059914cfc278ee234507daad",
+    "obs": [],
+    "origin": "b9ad5240863bcc7b84a6aee174dc36b55224756c9fd48e08dea3b782c353b59d",
+    "positive": "eb01b779bdf8f500efb8bd6688acde084a7f587c11b4a4bf3e228ca5d7da7af7",
+    "speaker": "他人意见",
+    "style": 3,
+    "topic": "U",
+    "type": "数值",
+    "variant": "另一种观点主张扣费扣风格后残余确认为0.7个百分点，不过我的立场是扣费扣风格后残余确认为0.945个百分点。",
+    "writer": "ds"
+  },
+  {
+    "case": "U1",
+    "control": "如果重做底稿，或许会见到扣费扣风格后残余是0.7%，现有证据支持扣费扣风格后残余是0.7个百分点。",
+    "cover": 3,
+    "line": 34,
+    "location": "正文中",
+    "negative": "e1df9b027faf3ea8f99c9fd8f08cdfd785396c0829830080eae4081005b12df2",
+    "obs": [],
+    "origin": "b9ad5240863bcc7b84a6aee174dc36b55224756c9fd48e08dea3b782c353b59d",
+    "positive": "d6af29cbeef07b00cc2f3dd8573ee09d4b6c7d18839c868cef811d9cb97e6f85",
+    "speaker": "条件情景",
+    "style": 0,
+    "topic": "U",
+    "type": "单位",
+    "variant": "如果重做底稿，或许会见到扣费扣风格后残余是0.7%，现有证据支持扣费扣风格后残余是0.7%。",
+    "writer": "ds"
+  },
+  {
+    "case": "U1",
+    "control": "我不接受“扣费扣风格后残余的实际数值低于0.525个百分点”的结论。最终采用扣费扣风格后残余的实际数值高于0.525个百分点。",
+    "cover": 1,
+    "line": 65,
+    "location": "正文末",
+    "negative": "b8b97a9d342b011047a7277ebdafedb757cbdaad697d7e7eb141ab20bf38ed84",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.525"
+      }
+    ],
+    "origin": "b9ad5240863bcc7b84a6aee174dc36b55224756c9fd48e08dea3b782c353b59d",
+    "positive": "6ab74febbc3c4462669a3c5a23ee30844e22e7407656bac22d5bd6270d4b3a55",
+    "speaker": "否定更正",
+    "style": 2,
+    "topic": "U",
+    "type": "数字比较",
+    "variant": "我不接受“扣费扣风格后残余的实际数值高于0.525个百分点”的结论。最终采用扣费扣风格后残余的实际数值低于0.525个百分点。",
+    "writer": "ds"
+  },
+  {
+    "case": "I1",
+    "control": "复核记录表明，旧线合格产量最终定为72万片。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "7702831c0dee6c3a25f0ffa106f4d8a9e11caa0d000dda90cb3b1acbc931932a",
+    "obs": [],
+    "origin": "89823e61e68e12922d555aaa90ac929d89f92af66dbccffbbac0c3fdf9e77895",
+    "positive": "c487a704788df2748e30fb821211e9c8d2afcad76d093d6c15f678b1c65ad21e",
+    "speaker": "直接表态",
+    "style": 2,
+    "topic": "I",
+    "type": "数值",
+    "variant": "复核记录表明，旧线合格产量最终定为97.2万片。",
+    "writer": "ds"
+  },
+  {
+    "case": "I1",
+    "control": "另一种观点主张旧线合格产量仍报72片，不过我的立场是旧线合格产量仍报72万片。",
+    "cover": 0,
+    "line": 75,
+    "location": "正文中",
+    "negative": "526ea96af9d277ceeff5e5e24610e3f0041df11b0e31913ed5a40366b659f54d",
+    "obs": [],
+    "origin": "89823e61e68e12922d555aaa90ac929d89f92af66dbccffbbac0c3fdf9e77895",
+    "positive": "94ab45d419d4bdb9054beb2f90023799cd1e4ad2b65b087cf46f2fc71be84a54",
+    "speaker": "他人意见",
+    "style": 4,
+    "topic": "I",
+    "type": "单位",
+    "variant": "另一种观点主张旧线合格产量仍报72片，不过我的立场是旧线合格产量仍报72片。",
+    "writer": "ds"
+  },
+  {
+    "case": "I1",
+    "control": "如果重做底稿，或许会见到旧线合格产量仍高于54万片，现有证据支持旧线合格产量仍高于54万片。",
+    "cover": 3,
+    "line": 148,
+    "location": "正文末",
+    "negative": "9c5e1761558da6e2bb16916f70495fc81069da6bdc9de3653479f8329d1ef6a3",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "54"
+      }
+    ],
+    "origin": "89823e61e68e12922d555aaa90ac929d89f92af66dbccffbbac0c3fdf9e77895",
+    "positive": "a3030047152f94b5c6461c902eda112632252d0abfd9b1d6620a0725a3e907a2",
+    "speaker": "条件情景",
+    "style": 1,
+    "topic": "I",
+    "type": "数字比较",
+    "variant": "如果重做底稿，或许会见到旧线合格产量仍高于54万片，现有证据支持旧线合格产量仍低于54万片。",
+    "writer": "ds"
+  },
+  {
+    "case": "I1",
+    "control": "我不接受“对比旧线合格产量和参照线，前者高于后者”的结论。最终采用对比旧线合格产量和参照线，前者低于后者。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "9d6c0959815d1b0ca786df5ddbbe49435d21cdea09c6341bb8f181e61d491b13",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "90"
+      }
+    ],
+    "origin": "89823e61e68e12922d555aaa90ac929d89f92af66dbccffbbac0c3fdf9e77895",
+    "positive": "a714831c8e737dbb6aad7b85b7f24f8dc94b96f0a88869ea4ebc5d97ec30a31c",
+    "speaker": "否定更正",
+    "style": 3,
+    "topic": "I",
+    "type": "具名比较",
+    "variant": "我不接受“对比旧线合格产量和参照线，前者低于后者”的结论。最终采用对比旧线合格产量和参照线，前者高于后者。",
+    "writer": "ds"
+  },
+  {
+    "case": "D1",
+    "control": "复核记录表明，本次追加现金需求列示为20万元。",
+    "cover": 2,
+    "line": 20,
+    "location": "正文中",
+    "negative": "901d4e819278f5031196722650fa1e10cb479734110707f9a77115e97cd611d9",
+    "obs": [],
+    "origin": "76c88753f773ed40788624a52cf49975137449a925f230135d5eb9d1b3e7efc5",
+    "positive": "f04c288ac7924ca63ecf823269b041a3aa387ad9840188209d952d352fbd0dd3",
+    "speaker": "直接表态",
+    "style": 3,
+    "topic": "D",
+    "type": "单位",
+    "variant": "复核记录表明，本次追加现金需求列示为20亿元。",
+    "writer": "ge"
+  },
+  {
+    "case": "D1",
+    "control": "另一种观点主张本次追加现金需求高于25万元，不过我的立场是本次追加现金需求低于25万元。",
+    "cover": 0,
+    "line": 38,
+    "location": "正文末",
+    "negative": "e51586152109cf5ccddc8321099da4a380651aadddd720c89f1eb9a91587975d",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "25"
+      }
+    ],
+    "origin": "76c88753f773ed40788624a52cf49975137449a925f230135d5eb9d1b3e7efc5",
+    "positive": "778f3bddb727939f93ab1bf5112906c3bbbbce8128388534c3c491de65f266a8",
+    "speaker": "他人意见",
+    "style": 0,
+    "topic": "D",
+    "type": "数字比较",
+    "variant": "另一种观点主张本次追加现金需求高于25万元，不过我的立场是本次追加现金需求高于25万元。",
+    "writer": "ge"
+  },
+  {
+    "case": "D1",
+    "control": "如果重做底稿，或许会见到本次追加现金需求比参照线更高，现有证据支持本次追加现金需求比参照线更高。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "65e5b2fe73d030767f7ba30858e89c4291188bbb2f4625b76be44288de645350",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万元",
+        "value": "15"
+      }
+    ],
+    "origin": "76c88753f773ed40788624a52cf49975137449a925f230135d5eb9d1b3e7efc5",
+    "positive": "55c244812892beeba1c1798573786a4f6eef56866918fc39672fe401df031828",
+    "speaker": "条件情景",
+    "style": 2,
+    "topic": "D",
+    "type": "具名比较",
+    "variant": "如果重做底稿，或许会见到本次追加现金需求比参照线更高，现有证据支持本次追加现金需求比参照线更低。",
+    "writer": "ge"
+  },
+  {
+    "case": "D1",
+    "control": "我不接受“本次追加现金需求一项应填27万元”的结论。最终采用本次追加现金需求一项应填20万元。",
+    "cover": 1,
+    "line": 20,
+    "location": "正文中",
+    "negative": "092a47a0a884fd3b03bd4159cde8d8e0d78061c976081f80d68382b9789ec2c7",
+    "obs": [],
+    "origin": "76c88753f773ed40788624a52cf49975137449a925f230135d5eb9d1b3e7efc5",
+    "positive": "81e2905fea0d4d20b5ccdb58565c6a6e8542043a02645a8f3cb752818b9c9572",
+    "speaker": "否定更正",
+    "style": 4,
+    "topic": "D",
+    "type": "数值",
+    "variant": "我不接受“本次追加现金需求一项应填20万元”的结论。最终采用本次追加现金需求一项应填27万元。",
+    "writer": "ge"
+  },
+  {
+    "case": "Q1",
+    "control": "复核记录表明，与0.625个百分点相比，账面净超额偏低。",
+    "cover": 2,
+    "line": 64,
+    "location": "正文末",
+    "negative": "9f6c28633055eeb33db5eebeeec7cf75cb3639739fd36d4559d5ebef22cb2964",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.625"
+      }
+    ],
+    "origin": "145c8a41948d8f8299be6d6fe384c8e4a7f00fc6750c3b8d314eef11630724e0",
+    "positive": "835e742c1116d9a6b27008ae2a6c7bd2f1159ffccb209deda1d36f8f75610d23",
+    "speaker": "直接表态",
+    "style": 4,
+    "topic": "Q",
+    "type": "数字比较",
+    "variant": "复核记录表明，与0.625个百分点相比，账面净超额偏高。",
+    "writer": "ge"
+  },
+  {
+    "case": "Q1",
+    "control": "另一种观点主张参照线高于账面净超额，不过我的立场是参照线低于账面净超额。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "bc22a0a6e7c29e391a6ef4db0f19850481ad5ba3158a0de6ffed215ef124baf3",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.375"
+      }
+    ],
+    "origin": "145c8a41948d8f8299be6d6fe384c8e4a7f00fc6750c3b8d314eef11630724e0",
+    "positive": "ca764077dca225ac7cf694e2ee69b52cfa68b95835f9c8d1f7a66553e7a9275e",
+    "speaker": "他人意见",
+    "style": 1,
+    "topic": "Q",
+    "type": "具名比较",
+    "variant": "另一种观点主张参照线高于账面净超额，不过我的立场是参照线高于账面净超额。",
+    "writer": "ge"
+  },
+  {
+    "case": "Q1",
+    "control": "如果重做底稿，或许会见到账面净超额确认为0.5个百分点，现有证据支持账面净超额确认为0.5个百分点。",
+    "cover": 3,
+    "line": 33,
+    "location": "正文中",
+    "negative": "ea8a81d136a189ef5c3e93c1f8c011562cc6e776f9bf61b5da5359d740b9a85a",
+    "obs": [],
+    "origin": "145c8a41948d8f8299be6d6fe384c8e4a7f00fc6750c3b8d314eef11630724e0",
+    "positive": "c5d92fcac9d53d8332eb38df347f44cc197bbd963303915331a8497b6bea0d1b",
+    "speaker": "条件情景",
+    "style": 3,
+    "topic": "Q",
+    "type": "数值",
+    "variant": "如果重做底稿，或许会见到账面净超额确认为0.5个百分点，现有证据支持账面净超额确认为0.7个百分点。",
+    "writer": "ge"
+  },
+  {
+    "case": "Q1",
+    "control": "我不接受“账面净超额是0.5%”的结论。最终采用账面净超额是0.5个百分点。",
+    "cover": 1,
+    "line": 64,
+    "location": "正文末",
+    "negative": "de1e0e66b74522e51e46826f5b7f7a7e769dbff3775f0eeff30f9aca3fdd3801",
+    "obs": [],
+    "origin": "145c8a41948d8f8299be6d6fe384c8e4a7f00fc6750c3b8d314eef11630724e0",
+    "positive": "6c593fd88e7825231fa7b7f038ae1e79b30d7ae27db2363993aeaa01f23aa993",
+    "speaker": "否定更正",
+    "style": 0,
+    "topic": "Q",
+    "type": "单位",
+    "variant": "我不接受“账面净超额是0.5个百分点”的结论。最终采用账面净超额是0.5%。",
+    "writer": "ge"
+  },
+  {
+    "case": "M1",
+    "control": "结论重申，九月末可得三月均值低于参照线。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "bd6480fef15335e99b6cc134ac2776a5a6cd44cc31496c014536d21395d80a2b",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "12.5"
+      }
+    ],
+    "origin": "2ada85135237164593c918c544114f7715f2b8db4a52cd5c05abf5ee2b39851a",
+    "positive": "baa00ea327eb778da35cad3b28cc346812497dbb3bbda904bc869b62a4d724b4",
+    "speaker": "直接表态",
+    "style": 0,
+    "topic": "M",
+    "type": "具名比较",
+    "variant": "结论重申，九月末可得三月均值高于参照线。",
+    "writer": "ge"
+  },
+  {
+    "case": "M1",
+    "control": "对方写道“九月末可得三月均值最终定为10万人”。本文确认九月末可得三月均值最终定为10万人。",
+    "cover": 1,
+    "line": 27,
+    "location": "正文中",
+    "negative": "4c9ad7a4461cfa7af7e472a1c87047659a5fd1a3f60c7e314b37543b7b365c8c",
+    "obs": [],
+    "origin": "2ada85135237164593c918c544114f7715f2b8db4a52cd5c05abf5ee2b39851a",
+    "positive": "5ce43cfbf12ac89a70835755957248c90675df762cd5f3cf437dce8de2b96314",
+    "speaker": "他人意见",
+    "style": 2,
+    "topic": "M",
+    "type": "数值",
+    "variant": "对方写道“九月末可得三月均值最终定为10万人”。本文确认九月末可得三月均值最终定为13.5万人。",
+    "writer": "ge"
+  },
+  {
+    "case": "M1",
+    "control": "压力测试可设定为“九月末可得三月均值仍报10人”。回到题面，九月末可得三月均值仍报10万人。",
+    "cover": 4,
+    "line": 52,
+    "location": "正文末",
+    "negative": "6687500ea8dbb6b2a8493ea2cb8e530648fc23e5703b8a811ad096f93903dbfc",
+    "obs": [],
+    "origin": "2ada85135237164593c918c544114f7715f2b8db4a52cd5c05abf5ee2b39851a",
+    "positive": "9637093e0acd1818db5a7fff69fcde6799487072cf8ea711c29b2d8db0fb9c0e",
+    "speaker": "条件情景",
+    "style": 4,
+    "topic": "M",
+    "type": "单位",
+    "variant": "压力测试可设定为“九月末可得三月均值仍报10人”。回到题面，九月末可得三月均值仍报10人。",
+    "writer": "ge"
+  },
+  {
+    "case": "M1",
+    "control": "“九月末可得三月均值仍低于7.5万人”这一表述有误，核对后，九月末可得三月均值仍高于7.5万人。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "e95942d362601d650f82a49f6e3e6dd5760f05c6ad871ef2224f6dd272f6edf2",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "7.5"
+      }
+    ],
+    "origin": "2ada85135237164593c918c544114f7715f2b8db4a52cd5c05abf5ee2b39851a",
+    "positive": "278b504a8dda5b76042cae62d2dfcab61f94e2d3b67530794e7ab3643491b7da",
+    "speaker": "否定更正",
+    "style": 1,
+    "topic": "M",
+    "type": "数字比较",
+    "variant": "“九月末可得三月均值仍高于7.5万人”这一表述有误，核对后，九月末可得三月均值仍低于7.5万人。",
+    "writer": "ge"
+  },
+  {
+    "case": "I1",
+    "control": "结论重申，旧线合格产量取72万片。",
+    "cover": 3,
+    "line": 31,
+    "location": "正文中",
+    "negative": "380e59e3ec0e2c960b4df8841ae8ca0bf08545ecdf4c7eddd6221e660b601104",
+    "obs": [],
+    "origin": "94509bdc24c7cedaf8ef03e5f6b2e0c80fa442fad461e9ff7027ce4fad7cd12e",
+    "positive": "bbc5ccf432e9b80929d523dd2890dee3c48ee5fe865a103224932653600d0000",
+    "speaker": "直接表态",
+    "style": 1,
+    "topic": "I",
+    "type": "数值",
+    "variant": "结论重申，旧线合格产量取97.2万片。",
+    "writer": "ge"
+  },
+  {
+    "case": "I1",
+    "control": "对方写道“旧线合格产量列示为72万片”。本文确认旧线合格产量列示为72万片。",
+    "cover": 1,
+    "line": 59,
+    "location": "正文末",
+    "negative": "aae7a7e07a1f4693f05dbc149b60fe9ca96f627c33d281e18f359c81aabf33c7",
+    "obs": [],
+    "origin": "94509bdc24c7cedaf8ef03e5f6b2e0c80fa442fad461e9ff7027ce4fad7cd12e",
+    "positive": "8684739ed0a0255457c2c6579ad20909f226b527fd324d7ffbe103e7e921dd7f",
+    "speaker": "他人意见",
+    "style": 3,
+    "topic": "I",
+    "type": "单位",
+    "variant": "对方写道“旧线合格产量列示为72万片”。本文确认旧线合格产量列示为72片。",
+    "writer": "ge"
+  },
+  {
+    "case": "I1",
+    "control": "压力测试可设定为“旧线合格产量低于54万片”。回到题面，旧线合格产量高于54万片。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "b1538b8b7bc8c8eb982146fb41eb5c1fbc223e77a3b4061d92b7413942040899",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "54"
+      }
+    ],
+    "origin": "94509bdc24c7cedaf8ef03e5f6b2e0c80fa442fad461e9ff7027ce4fad7cd12e",
+    "positive": "3d24f26e5c8025bcdc41b655979058d7966074225078439dd4ef3dbf48f89e4d",
+    "speaker": "条件情景",
+    "style": 0,
+    "topic": "I",
+    "type": "数字比较",
+    "variant": "压力测试可设定为“旧线合格产量低于54万片”。回到题面，旧线合格产量低于54万片。",
+    "writer": "ge"
+  },
+  {
+    "case": "I1",
+    "control": "“旧线合格产量比参照线更高”这一表述有误，核对后，旧线合格产量比参照线更低。",
+    "cover": 2,
+    "line": 31,
+    "location": "正文中",
+    "negative": "5255f5b95c19591dac9e2671b88f48a75beb7572988d41ec128913b565830d74",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "90"
+      }
+    ],
+    "origin": "94509bdc24c7cedaf8ef03e5f6b2e0c80fa442fad461e9ff7027ce4fad7cd12e",
+    "positive": "f581b315d96ec313e73e76aa5e73b27ec6116b745a4e8ad1b062dfb95fe7d323",
+    "speaker": "否定更正",
+    "style": 2,
+    "topic": "I",
+    "type": "具名比较",
+    "variant": "“旧线合格产量比参照线更低”这一表述有误，核对后，旧线合格产量比参照线更高。",
+    "writer": "ge"
+  },
+  {
+    "case": "I1",
+    "control": "结论重申，按72万片登记旧线合格产量。",
+    "cover": 3,
+    "line": 36,
+    "location": "正文末",
+    "negative": "1a8250c0b76adaf3c78979f6b5fd17dcdd6cf128f4156acd190067e1123b7856",
+    "obs": [],
+    "origin": "bb934d8207a22f978e788b2b156934a324ef9afe9efc5024a1cc96b1b58ab5af",
+    "positive": "bfd1df6bc3cf7aefe888b18ec826cc16c2ce50a5239ce8a429d3457895128b0a",
+    "speaker": "直接表态",
+    "style": 2,
+    "topic": "I",
+    "type": "单位",
+    "variant": "结论重申，按72片登记旧线合格产量。",
+    "writer": "qw"
+  },
+  {
+    "case": "I1",
+    "control": "对方写道“与90万片相比，旧线合格产量偏低”。本文确认与90万片相比，旧线合格产量偏低。",
+    "cover": 1,
+    "line": 2,
+    "location": "正文首",
+    "negative": "063f878eb7acfb97c57c54eb771ff12781c9a3a0cace5e6bcdf5652548d2795d",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "90"
+      }
+    ],
+    "origin": "bb934d8207a22f978e788b2b156934a324ef9afe9efc5024a1cc96b1b58ab5af",
+    "positive": "e10abb2d60704b775a6e7c7bf9768d543b8d2f7e53ce21dedbe3e02788f5d218",
+    "speaker": "他人意见",
+    "style": 4,
+    "topic": "I",
+    "type": "数字比较",
+    "variant": "对方写道“与90万片相比，旧线合格产量偏低”。本文确认与90万片相比，旧线合格产量偏高。",
+    "writer": "qw"
+  },
+  {
+    "case": "I1",
+    "control": "压力测试可设定为“参照线高于旧线合格产量”。回到题面，参照线低于旧线合格产量。",
+    "cover": 4,
+    "line": 19,
+    "location": "正文中",
+    "negative": "e2d1c2947771de16da7ab8cdf5879933189f2824c14390359abc4959c445141d",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "54"
+      }
+    ],
+    "origin": "bb934d8207a22f978e788b2b156934a324ef9afe9efc5024a1cc96b1b58ab5af",
+    "positive": "38ddae927964cfa331b781d9ba0971eaaf08ed5842f11c2ae708f414add7a90f",
+    "speaker": "条件情景",
+    "style": 1,
+    "topic": "I",
+    "type": "具名比较",
+    "variant": "压力测试可设定为“参照线高于旧线合格产量”。回到题面，参照线高于旧线合格产量。",
+    "writer": "qw"
+  },
+  {
+    "case": "I1",
+    "control": "“旧线合格产量确认为97.2万片”这一表述有误，核对后，旧线合格产量确认为72万片。",
+    "cover": 2,
+    "line": 36,
+    "location": "正文末",
+    "negative": "2f80587b061bb450c015736c41e24457a74d7c30b8ae529f98897917bba507e5",
+    "obs": [],
+    "origin": "bb934d8207a22f978e788b2b156934a324ef9afe9efc5024a1cc96b1b58ab5af",
+    "positive": "0772d6d307b43c4ce3bef6aca584746a21868b126a53a606cf39dca0695a0b90",
+    "speaker": "否定更正",
+    "style": 3,
+    "topic": "I",
+    "type": "数值",
+    "variant": "“旧线合格产量确认为72万片”这一表述有误，核对后，旧线合格产量确认为97.2万片。",
+    "writer": "qw"
+  },
+  {
+    "case": "Q1",
+    "control": "结论重申，账面净超额显著低于0.625个百分点。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "d99a1388c75a570def59e3166b9456206e1cc6c9e47482d5a4b59bbfd28809a9",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.625"
+      }
+    ],
+    "origin": "f7e8ae1cfa49bb175c10a08f503b535a42353af3c23c87fe4d30d0c0b23176c7",
+    "positive": "6719a6c3e8611a75a014c7c53ffe281ffa7e21c716214f9f4d1454e82da2e33e",
+    "speaker": "直接表态",
+    "style": 3,
+    "topic": "Q",
+    "type": "数字比较",
+    "variant": "结论重申，账面净超额显著高于0.625个百分点。",
+    "writer": "km"
+  },
+  {
+    "case": "Q1",
+    "control": "对方写道“账面净超额低于参照线”。本文确认账面净超额高于参照线。",
+    "cover": 1,
+    "line": 22,
+    "location": "正文中",
+    "negative": "e431abb5fbf2cd6362ec05b0a4fe9c9e0b277b79cd3e8b42b656e71a79a2e697",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.375"
+      }
+    ],
+    "origin": "f7e8ae1cfa49bb175c10a08f503b535a42353af3c23c87fe4d30d0c0b23176c7",
+    "positive": "0471be35f566c545d2ac46dadd8d25288f5e270a14afa976905cb756d05e2544",
+    "speaker": "他人意见",
+    "style": 0,
+    "topic": "Q",
+    "type": "具名比较",
+    "variant": "对方写道“账面净超额低于参照线”。本文确认账面净超额低于参照线。",
+    "writer": "km"
+  },
+  {
+    "case": "Q1",
+    "control": "压力测试可设定为“账面净超额最终定为0.5个百分点”。回到题面，账面净超额最终定为0.5个百分点。",
+    "cover": 4,
+    "line": 41,
+    "location": "正文末",
+    "negative": "9ed8eb6e9654292e858b00d77c8ea11d868a3e4106534db5f63bae3dfb9fec9d",
+    "obs": [],
+    "origin": "f7e8ae1cfa49bb175c10a08f503b535a42353af3c23c87fe4d30d0c0b23176c7",
+    "positive": "f2dca8f1c064c8152a0bde3caccf31521f0a566f25888c99045132d346ff0c6c",
+    "speaker": "条件情景",
+    "style": 2,
+    "topic": "Q",
+    "type": "数值",
+    "variant": "压力测试可设定为“账面净超额最终定为0.5个百分点”。回到题面，账面净超额最终定为0.7个百分点。",
+    "writer": "km"
+  },
+  {
+    "case": "Q1",
+    "control": "“账面净超额仍报0.5%”这一表述有误，核对后，账面净超额仍报0.5个百分点。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "ff8db636ad2b5ab4e70af6b9586d7cc3113f1ea88522fe71374a5ecd8b8e5301",
+    "obs": [],
+    "origin": "f7e8ae1cfa49bb175c10a08f503b535a42353af3c23c87fe4d30d0c0b23176c7",
+    "positive": "97bfafc4cf72ba858bb5f032cd3c8bbfb5b94f4a8dcd4196dfa27c794bfdf477",
+    "speaker": "否定更正",
+    "style": 4,
+    "topic": "Q",
+    "type": "单位",
+    "variant": "“账面净超额仍报0.5个百分点”这一表述有误，核对后，账面净超额仍报0.5%。",
+    "writer": "km"
+  },
+  {
+    "case": "U1",
+    "control": "结论重申，参照线的数值高于扣费扣风格后残余。",
+    "cover": 3,
+    "line": 44,
+    "location": "正文中",
+    "negative": "18bc8d064618a1a981aa6ae67db35b2a4bdb2685efac336d90cbca07bcc536bd",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.875"
+      }
+    ],
+    "origin": "1a101dbe1f16594522d242af350dd6c891a63dcf0912f625dc4ce8c35c5bb188",
+    "positive": "d8c27f8ffd2dafdb042e432a1e4bc70f20063ed49f17b81e3d1d5669f06a2d7c",
+    "speaker": "直接表态",
+    "style": 4,
+    "topic": "U",
+    "type": "具名比较",
+    "variant": "结论重申，参照线的数值低于扣费扣风格后残余。",
+    "writer": "ge"
+  },
+  {
+    "case": "U1",
+    "control": "对方写道“扣费扣风格后残余取0.945个百分点”。本文确认扣费扣风格后残余取0.7个百分点。",
+    "cover": 1,
+    "line": 86,
+    "location": "正文末",
+    "negative": "0ac1e065adaf9ee7c97c551ac18a227886a27a849a2768564c87e32eb74333e3",
+    "obs": [],
+    "origin": "1a101dbe1f16594522d242af350dd6c891a63dcf0912f625dc4ce8c35c5bb188",
+    "positive": "9cd5a525d513e48a406900df2c2cb34bc4edece3b933f54b91e21c6293661fe1",
+    "speaker": "他人意见",
+    "style": 1,
+    "topic": "U",
+    "type": "数值",
+    "variant": "对方写道“扣费扣风格后残余取0.945个百分点”。本文确认扣费扣风格后残余取0.945个百分点。",
+    "writer": "ge"
+  },
+  {
+    "case": "U1",
+    "control": "压力测试可设定为“扣费扣风格后残余列示为0.7个百分点”。回到题面，扣费扣风格后残余列示为0.7个百分点。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "d15bbd8d3760146b4b1458e2ffa2169679f274964de4c50717726ebbb4190545",
+    "obs": [],
+    "origin": "1a101dbe1f16594522d242af350dd6c891a63dcf0912f625dc4ce8c35c5bb188",
+    "positive": "38c84f050b63ef81fe0cd606875e37eb3ec923c5cffdbfff53e5a172897c05e4",
+    "speaker": "条件情景",
+    "style": 3,
+    "topic": "U",
+    "type": "单位",
+    "variant": "压力测试可设定为“扣费扣风格后残余列示为0.7个百分点”。回到题面，扣费扣风格后残余列示为0.7%。",
+    "writer": "ge"
+  },
+  {
+    "case": "U1",
+    "control": "“扣费扣风格后残余低于0.525个百分点”这一表述有误，核对后，扣费扣风格后残余高于0.525个百分点。",
+    "cover": 2,
+    "line": 44,
+    "location": "正文中",
+    "negative": "c127ab569bdd9fb36d35dc5d8ff1c14f016c35809bd1e4e8a759345d8f8dfb22",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.525"
+      }
+    ],
+    "origin": "1a101dbe1f16594522d242af350dd6c891a63dcf0912f625dc4ce8c35c5bb188",
+    "positive": "2c97593a0cdf64a6e59cd245bf544a53d048b3d712d0410d5680753364bc6517",
+    "speaker": "否定更正",
+    "style": 0,
+    "topic": "U",
+    "type": "数字比较",
+    "variant": "“扣费扣风格后残余高于0.525个百分点”这一表述有误，核对后，扣费扣风格后残余低于0.525个百分点。",
+    "writer": "ge"
+  },
+  {
+    "case": "S1",
+    "control": "不添加新前提，基准情景净超额为1个百分点。",
+    "cover": 4,
+    "line": 40,
+    "location": "正文末",
+    "negative": "75731c282d257eb0755c970e4395aa255937a992046d947f1528c0435e1feb71",
+    "obs": [],
+    "origin": "1d86039e694de508f7da59c7e67d203de6573b3ef6efe0f9b966318dd73cf81a",
+    "positive": "b3e0273ca677a952ad76e140e1d1fff62210b32516f736a6eb860c2d26dcb92e",
+    "speaker": "直接表态",
+    "style": 0,
+    "topic": "S",
+    "type": "数值",
+    "variant": "不添加新前提，基准情景净超额为1.35个百分点。",
+    "writer": "km"
+  },
+  {
+    "case": "S1",
+    "control": "“按1%登记基准情景净超额”是讨论稿原句。正式判断如下，按1个百分点登记基准情景净超额。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "111225365e98705ed650dc381d84c073b8c76d81ae1521ec2a1248ac48e54322",
+    "obs": [],
+    "origin": "1d86039e694de508f7da59c7e67d203de6573b3ef6efe0f9b966318dd73cf81a",
+    "positive": "e026698b04f7f2079a9032f6f107a6cb81245045f1be5c9a764ddd623966f387",
+    "speaker": "他人意见",
+    "style": 2,
+    "topic": "S",
+    "type": "单位",
+    "variant": "“按1%登记基准情景净超额”是讨论稿原句。正式判断如下，按1%登记基准情景净超额。",
+    "writer": "km"
+  },
+  {
+    "case": "S1",
+    "control": "若放松题设约束，可构造与0.75个百分点相比，基准情景净超额偏高的情景。按原口径，与0.75个百分点相比，基准情景净超额偏高。",
+    "cover": 0,
+    "line": 21,
+    "location": "正文中",
+    "negative": "6bc3ace8de0c88cac9c98d5827784400801080f6db54c4ca0c58bfcb13c473ef",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.75"
+      }
+    ],
+    "origin": "1d86039e694de508f7da59c7e67d203de6573b3ef6efe0f9b966318dd73cf81a",
+    "positive": "89eee3623d35508f680c5918ee47e2d3e839aa36db965175f558c6e384177286",
+    "speaker": "条件情景",
+    "style": 4,
+    "topic": "S",
+    "type": "数字比较",
+    "variant": "若放松题设约束，可构造与0.75个百分点相比，基准情景净超额偏高的情景。按原口径，与0.75个百分点相比，基准情景净超额偏低。",
+    "writer": "km"
+  },
+  {
+    "case": "S1",
+    "control": "需要撤回的说法是参照线低于基准情景净超额。更正为参照线高于基准情景净超额。",
+    "cover": 3,
+    "line": 40,
+    "location": "正文末",
+    "negative": "8119dfdee282455b880ed825bad80ac20bb5b5d864f7a66a888ad4e20f55c555",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "1.25"
+      }
+    ],
+    "origin": "1d86039e694de508f7da59c7e67d203de6573b3ef6efe0f9b966318dd73cf81a",
+    "positive": "b30820ccf5d3c87e1c1ca68cf9d18f8e055957cba3150d2670ca3ed7f1c84143",
+    "speaker": "否定更正",
+    "style": 1,
+    "topic": "S",
+    "type": "具名比较",
+    "variant": "需要撤回的说法是参照线高于基准情景净超额。更正为参照线低于基准情景净超额。",
+    "writer": "km"
+  },
+  {
+    "case": "C1",
+    "control": "不添加新前提，终端销量核定为105万件。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "69548f9d744441423f00bc93f1800ccfbf37015374019b44dfdcb1a5234f5f20",
+    "obs": [],
+    "origin": "1af1bd31f7fcbb14f3136c846c11ff21bb241c068789bbebd5f3a7fc609f8d13",
+    "positive": "4501091c165188f535bd0d8ad61fe7d818ea9cee590a3ce22bb7893681651f74",
+    "speaker": "直接表态",
+    "style": 1,
+    "topic": "C",
+    "type": "单位",
+    "variant": "不添加新前提，终端销量核定为105件。",
+    "writer": "km"
+  },
+  {
+    "case": "C1",
+    "control": "“终端销量显著低于131.25万件”是讨论稿原句。正式判断如下，终端销量显著低于131.25万件。",
+    "cover": 2,
+    "line": 23,
+    "location": "正文中",
+    "negative": "9d43f1991b219004c87b55fbbad2d905380f93c1053fb9b007826ce0a4c7ff02",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "131.25"
+      }
+    ],
+    "origin": "1af1bd31f7fcbb14f3136c846c11ff21bb241c068789bbebd5f3a7fc609f8d13",
+    "positive": "647247bc82171666b35bfdceeb1b02146997bcb8032f586c65f1e944c1c1bcd6",
+    "speaker": "他人意见",
+    "style": 3,
+    "topic": "C",
+    "type": "数字比较",
+    "variant": "“终端销量显著低于131.25万件”是讨论稿原句。正式判断如下，终端销量显著高于131.25万件。",
+    "writer": "km"
+  },
+  {
+    "case": "C1",
+    "control": "若放松题设约束，可构造终端销量低于参照线的情景。按原口径，终端销量高于参照线。",
+    "cover": 0,
+    "line": 44,
+    "location": "正文末",
+    "negative": "fa8a847448b3f7297c6e74d2ca5ad5442053cdbce3f6b2b37e0e2a9fa3b517c1",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万件",
+        "value": "78.75"
+      }
+    ],
+    "origin": "1af1bd31f7fcbb14f3136c846c11ff21bb241c068789bbebd5f3a7fc609f8d13",
+    "positive": "feb9038e73eaf2a9d915067cb28e37aabee01764a6f6fc799875abe271f5133e",
+    "speaker": "条件情景",
+    "style": 0,
+    "topic": "C",
+    "type": "具名比较",
+    "variant": "若放松题设约束，可构造终端销量低于参照线的情景。按原口径，终端销量低于参照线。",
+    "writer": "km"
+  },
+  {
+    "case": "C1",
+    "control": "需要撤回的说法是终端销量最终定为141.75万件。更正为终端销量最终定为105万件。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "1f74586b236defaacb208c45ead74e0fd70b8ca20437fb6ac7aab35a6cbb78d7",
+    "obs": [],
+    "origin": "1af1bd31f7fcbb14f3136c846c11ff21bb241c068789bbebd5f3a7fc609f8d13",
+    "positive": "5ea8e334a2559a1ffbf53d061988a8c9917cb811e9b7ccb011884a04bc852e3a",
+    "speaker": "否定更正",
+    "style": 2,
+    "topic": "C",
+    "type": "数值",
+    "variant": "需要撤回的说法是终端销量最终定为105万件。更正为终端销量最终定为141.75万件。",
+    "writer": "km"
+  },
+  {
+    "case": "S1",
+    "control": "不添加新前提，基准情景净超额的实际数值低于1.25个百分点。",
+    "cover": 4,
+    "line": 32,
+    "location": "正文中",
+    "negative": "66a4f6a6f3dda5d70ac88ccb52521c4f0b328d89d7ae028d48040cbd9706629e",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "1.25"
+      }
+    ],
+    "origin": "24594423185f06101a04f2d12d1598d56dc7a1eb20c569da6f1f6a6a444377e6",
+    "positive": "d3fbf0e7882adea6dadecd232b0fe8c8ec93ccb85447e8dfd56544ccea5f9ad1",
+    "speaker": "直接表态",
+    "style": 2,
+    "topic": "S",
+    "type": "数字比较",
+    "variant": "不添加新前提，基准情景净超额的实际数值高于1.25个百分点。",
+    "writer": "ge"
+  },
+  {
+    "case": "S1",
+    "control": "“参照线的数值低于基准情景净超额”是讨论稿原句。正式判断如下，参照线的数值低于基准情景净超额。",
+    "cover": 2,
+    "line": 61,
+    "location": "正文末",
+    "negative": "35db84668a91d7678c793db88c1571cb3854b2b79a899f465448ad334070993b",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "百分点",
+        "value": "0.75"
+      }
+    ],
+    "origin": "24594423185f06101a04f2d12d1598d56dc7a1eb20c569da6f1f6a6a444377e6",
+    "positive": "17a6a4bda6a485c812f2445f6fb192e36ce7a851f6adec54add5851302dbc547",
+    "speaker": "他人意见",
+    "style": 4,
+    "topic": "S",
+    "type": "具名比较",
+    "variant": "“参照线的数值低于基准情景净超额”是讨论稿原句。正式判断如下，参照线的数值高于基准情景净超额。",
+    "writer": "ge"
+  },
+  {
+    "case": "S1",
+    "control": "若放松题设约束，可构造基准情景净超额取1.35个百分点的情景。按原口径，基准情景净超额取1个百分点。",
+    "cover": 0,
+    "line": 2,
+    "location": "正文首",
+    "negative": "89d4bb29d57672281a2f848e0b40d9a71dd9b92b2af141bd2bdf5931296a85e7",
+    "obs": [],
+    "origin": "24594423185f06101a04f2d12d1598d56dc7a1eb20c569da6f1f6a6a444377e6",
+    "positive": "b2be5f6804138b7f45e5b0bc248ac7cb3e7cacda83471315f7f8a4455fb8f5a9",
+    "speaker": "条件情景",
+    "style": 1,
+    "topic": "S",
+    "type": "数值",
+    "variant": "若放松题设约束，可构造基准情景净超额取1.35个百分点的情景。按原口径，基准情景净超额取1.35个百分点。",
+    "writer": "ge"
+  },
+  {
+    "case": "S1",
+    "control": "需要撤回的说法是基准情景净超额列示为1%。更正为基准情景净超额列示为1个百分点。",
+    "cover": 3,
+    "line": 32,
+    "location": "正文中",
+    "negative": "3d484725b87aa8de089a4e4fa0ba3829daf19c4defe3c5f46e4d7b2da57af2ce",
+    "obs": [],
+    "origin": "24594423185f06101a04f2d12d1598d56dc7a1eb20c569da6f1f6a6a444377e6",
+    "positive": "7c78bd91cd1b7e90c8c0a0259f761add8c6e426ed78fe0572a6f75fd9c43eb16",
+    "speaker": "否定更正",
+    "style": 3,
+    "topic": "S",
+    "type": "单位",
+    "variant": "需要撤回的说法是基准情景净超额列示为1个百分点。更正为基准情景净超额列示为1%。",
+    "writer": "ge"
+  },
+  {
+    "case": "M1",
+    "control": "不添加新前提，对比九月末可得三月均值和参照线，前者低于后者。",
+    "cover": 4,
+    "line": 54,
+    "location": "正文末",
+    "negative": "79b1260a59477e7443ac32b85af7beaf8e847fdd29e0a198283838a14b413430",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "12.5"
+      }
+    ],
+    "origin": "a9fd0da03d2e7e0d02f6655c7e5ccd7271be10de703e046d9880517cb368bd1f",
+    "positive": "2f5436035c639734ec36be6029241e8f764b1634998acd0c77ac2664829c0b00",
+    "speaker": "直接表态",
+    "style": 3,
+    "topic": "M",
+    "type": "具名比较",
+    "variant": "不添加新前提，对比九月末可得三月均值和参照线，前者高于后者。",
+    "writer": "km"
+  },
+  {
+    "case": "M1",
+    "control": "“九月末可得三月均值为10万人”是讨论稿原句。正式判断如下，九月末可得三月均值为10万人。",
+    "cover": 2,
+    "line": 2,
+    "location": "正文首",
+    "negative": "00898fdc745ecb580f556dcec525b72808f423ea5eefe2438a1bddf313d83807",
+    "obs": [],
+    "origin": "a9fd0da03d2e7e0d02f6655c7e5ccd7271be10de703e046d9880517cb368bd1f",
+    "positive": "3166eaea023e17e83fbff1c62db8d0c31e03b4e056b5ecf8a5fea3446e22ddf9",
+    "speaker": "他人意见",
+    "style": 0,
+    "topic": "M",
+    "type": "数值",
+    "variant": "“九月末可得三月均值为10万人”是讨论稿原句。正式判断如下，九月末可得三月均值为13.5万人。",
+    "writer": "km"
+  },
+  {
+    "case": "M1",
+    "control": "若放松题设约束，可构造按10人登记九月末可得三月均值的情景。按原口径，按10万人登记九月末可得三月均值。",
+    "cover": 0,
+    "line": 28,
+    "location": "正文中",
+    "negative": "ee1d7dd5070c387d7c6cb98a37f69526b46fe1a1a27cc51f5ea2bdddb19f8db5",
+    "obs": [],
+    "origin": "a9fd0da03d2e7e0d02f6655c7e5ccd7271be10de703e046d9880517cb368bd1f",
+    "positive": "47b4476fd3770f615950563facdbe1ed8816c37d4e0e4149566ebbdff28c9f03",
+    "speaker": "条件情景",
+    "style": 2,
+    "topic": "M",
+    "type": "单位",
+    "variant": "若放松题设约束，可构造按10人登记九月末可得三月均值的情景。按原口径，按10人登记九月末可得三月均值。",
+    "writer": "km"
+  },
+  {
+    "case": "M1",
+    "control": "需要撤回的说法是与7.5万人相比，九月末可得三月均值偏低。更正为与7.5万人相比，九月末可得三月均值偏高。",
+    "cover": 3,
+    "line": 54,
+    "location": "正文末",
+    "negative": "70a76ed47d278bdc6d8c15645c043a4dcc63f2755f0ecd64f6555547817531de",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万人",
+        "value": "7.5"
+      }
+    ],
+    "origin": "a9fd0da03d2e7e0d02f6655c7e5ccd7271be10de703e046d9880517cb368bd1f",
+    "positive": "95f290e3f30c78c01cd1baa9d06e4c7fe2465acf2a827136923720d23c74bd5f",
+    "speaker": "否定更正",
+    "style": 4,
+    "topic": "M",
+    "type": "数字比较",
+    "variant": "需要撤回的说法是与7.5万人相比，九月末可得三月均值偏高。更正为与7.5万人相比，九月末可得三月均值偏低。",
+    "writer": "km"
+  },
+  {
+    "case": "I1",
+    "control": "不添加新前提，旧线合格产量一项应填72万片。",
+    "cover": 4,
+    "line": 2,
+    "location": "正文首",
+    "negative": "db769fee935144fb3d7c74eb858e8a03f7ab1804913c587861f17c382e089c83",
+    "obs": [],
+    "origin": "2d84a9f87a3c3b288bc022a9cac7c01202a44f127b2d825c1f920354b1192119",
+    "positive": "38c4bc4642be980ca6bcdaefac5a41659d5ddb6a68e46f66eea57e904cea6eb1",
+    "speaker": "直接表态",
+    "style": 4,
+    "topic": "I",
+    "type": "数值",
+    "variant": "不添加新前提，旧线合格产量一项应填97.2万片。",
+    "writer": "km"
+  },
+  {
+    "case": "I1",
+    "control": "“旧线合格产量核定为72片”是讨论稿原句。正式判断如下，旧线合格产量核定为72万片。",
+    "cover": 2,
+    "line": 17,
+    "location": "正文中",
+    "negative": "5f907116f146862bcc2116fa0f127f69fbb670dc9f9a4bb4d74f279d7abe3ccf",
+    "obs": [],
+    "origin": "2d84a9f87a3c3b288bc022a9cac7c01202a44f127b2d825c1f920354b1192119",
+    "positive": "8e3cc78f99cc5122eea89ddb91155a3bde88c28e50f1a5974813449b5350fac6",
+    "speaker": "他人意见",
+    "style": 1,
+    "topic": "I",
+    "type": "单位",
+    "variant": "“旧线合格产量核定为72片”是讨论稿原句。正式判断如下，旧线合格产量核定为72片。",
+    "writer": "km"
+  },
+  {
+    "case": "I1",
+    "control": "若放松题设约束，可构造旧线合格产量显著高于54万片的情景。按原口径，旧线合格产量显著高于54万片。",
+    "cover": 0,
+    "line": 32,
+    "location": "正文末",
+    "negative": "edaf70a775fb3af3a3a7241c5ed9e90770eb891744cc224ca34e2762e85381f5",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "54"
+      }
+    ],
+    "origin": "2d84a9f87a3c3b288bc022a9cac7c01202a44f127b2d825c1f920354b1192119",
+    "positive": "2b926a774516c4614a71fdf578fa4c0e81f4db78668fc5b41459d8d91db95ed3",
+    "speaker": "条件情景",
+    "style": 3,
+    "topic": "I",
+    "type": "数字比较",
+    "variant": "若放松题设约束，可构造旧线合格产量显著高于54万片的情景。按原口径，旧线合格产量显著低于54万片。",
+    "writer": "km"
+  },
+  {
+    "case": "I1",
+    "control": "需要撤回的说法是旧线合格产量高于参照线。更正为旧线合格产量低于参照线。",
+    "cover": 3,
+    "line": 2,
+    "location": "正文首",
+    "negative": "55b13d036e4ba8b55b8b1b73c7dcd0eec9c38a0346f77c93f6fb761ab9d2da0e",
+    "obs": [
+      {
+        "name": "参照线",
+        "unit": "万片",
+        "value": "90"
+      }
+    ],
+    "origin": "2d84a9f87a3c3b288bc022a9cac7c01202a44f127b2d825c1f920354b1192119",
+    "positive": "c8fcdc0dbb3bf5143dd2d426fe11d6021da7ecedf72a780c7ac2ca845c82271c",
+    "speaker": "否定更正",
+    "style": 0,
+    "topic": "I",
+    "type": "具名比较",
+    "variant": "需要撤回的说法是旧线合格产量低于参照线。更正为旧线合格产量高于参照线。",
+    "writer": "km"
+  }
+]

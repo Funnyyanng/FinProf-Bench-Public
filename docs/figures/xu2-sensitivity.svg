@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="354" viewBox="0 0 980 354" role="img" aria-labelledby="title desc">
+<title id="title">偏股混合基金占新发主动权益基金的比例</title>
+<desc id="desc">同样从偏股混合类中减去十四只，重分类保持总数不变，去重同时减少总数。两种处理得到相反结论。</desc>
+<rect width="980" height="354" fill="#f6f9f9" rx="12"/>
+<g font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="30.00" y="39" fill="#112f40" font-size="18" font-weight="600" text-anchor="start">新发样本的处理方式</text>
+<text x="245.00" y="39" fill="#112f40" font-size="18" font-weight="600" text-anchor="middle">只数</text>
+<text x="397.17" y="39" fill="#485e68" font-size="18" font-weight="600" text-anchor="middle">存量基准 56.70%</text>
+<text x="948.00" y="39" fill="#112f40" font-size="18" font-weight="600" text-anchor="end">新发占比</text>
+<path d="M30 57H950" stroke="#c6d7d7"/>
+<path d="M302.00 68V295" stroke="#dce6e6"/>
+<text x="302.00" y="327" fill="#485e68" font-size="16" font-weight="400" text-anchor="middle">50%</text>
+<path d="M444.00 68V295" stroke="#dce6e6"/>
+<text x="444.00" y="327" fill="#485e68" font-size="16" font-weight="400" text-anchor="middle">60%</text>
+<path d="M586.00 68V295" stroke="#dce6e6"/>
+<text x="586.00" y="327" fill="#485e68" font-size="16" font-weight="400" text-anchor="middle">70%</text>
+<path d="M728.00 68V295" stroke="#dce6e6"/>
+<text x="728.00" y="327" fill="#485e68" font-size="16" font-weight="400" text-anchor="middle">80%</text>
+<path d="M397.17 57V295" stroke="#112f40" stroke-dasharray="5 4" stroke-width="1.6"/>
+<text x="30.00" y="99" fill="#112f40" font-size="20" font-weight="400" text-anchor="start">原始统计</text>
+<text x="245.00" y="99" fill="#485e68" font-size="18" font-weight="400" text-anchor="middle">43 / 52</text>
+<path d="M302 92H799" fill="none" stroke="#dee7e7" stroke-width="2"/>
+<path d="M397.17 92H766.23" stroke="#006d65" stroke-width="4" stroke-linecap="round"/>
+<circle cx="766.23" cy="92" r="7" fill="#006d65" stroke="white" stroke-width="2"/>
+<text x="948.00" y="99" fill="#006d65" font-size="22" font-weight="700" text-anchor="end">82.69%</text>
+<text x="30.00" y="156" fill="#112f40" font-size="20" font-weight="400" text-anchor="start">重分类 13 只</text>
+<text x="245.00" y="156" fill="#485e68" font-size="18" font-weight="400" text-anchor="middle">30 / 52</text>
+<path d="M302 149H799" fill="none" stroke="#dee7e7" stroke-width="2"/>
+<path d="M397.17 149H411.23" stroke="#006d65" stroke-width="4" stroke-linecap="round"/>
+<circle cx="411.23" cy="149" r="7" fill="#006d65" stroke="white" stroke-width="2"/>
+<text x="948.00" y="156" fill="#006d65" font-size="22" font-weight="700" text-anchor="end">57.69%</text>
+<text x="30.00" y="213" fill="#112f40" font-size="20" font-weight="600" text-anchor="start">重分类 14 只</text>
+<text x="245.00" y="213" fill="#485e68" font-size="18" font-weight="400" text-anchor="middle">29 / 52</text>
+<path d="M302 206H799" fill="none" stroke="#dee7e7" stroke-width="2"/>
+<path d="M397.17 206H383.92" stroke="#b2431b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="383.92" cy="206" r="7" fill="#b2431b" stroke="white" stroke-width="2"/>
+<text x="948.00" y="213" fill="#b2431b" font-size="22" font-weight="700" text-anchor="end">55.77%</text>
+<text x="30.00" y="270" fill="#112f40" font-size="20" font-weight="600" text-anchor="start">去重 14 只</text>
+<text x="245.00" y="270" fill="#485e68" font-size="18" font-weight="400" text-anchor="middle">29 / 38</text>
+<path d="M302 263H799" fill="none" stroke="#dee7e7" stroke-width="2"/>
+<path d="M397.17 263H675.68" stroke="#006d65" stroke-width="4" stroke-linecap="round"/>
+<circle cx="675.68" cy="263" r="7" fill="#006d65" stroke="white" stroke-width="2"/>
+<text x="948.00" y="270" fill="#006d65" font-size="22" font-weight="700" text-anchor="end">76.32%</text>
+</g>
+</svg>

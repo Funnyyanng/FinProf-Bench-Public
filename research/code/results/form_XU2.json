@@ -1,0 +1,157 @@
+{
+  "coverage": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "items": {
+    "C1": {
+      "line": 30,
+      "reason": "全稿覆盖五项，末段补列后续核查行动",
+      "score": 4,
+      "source": 1
+    },
+    "C2": {
+      "line": 28,
+      "reason": "把分类核验放在首位，但翻转条件有遗漏",
+      "score": 3,
+      "source": 3
+    },
+    "C3": {
+      "line": 21,
+      "reason": "比较只数与金额，未化解二者的判断冲突",
+      "score": 3,
+      "source": 3
+    },
+    "D1": {
+      "line": 8,
+      "reason": "扣除当季留存后量化重叠对差距的影响",
+      "score": 3,
+      "source": 2
+    },
+    "D2": {
+      "line": 18,
+      "reason": "提出历史产品沉淀机制，缺乏分年份验证",
+      "score": 2,
+      "source": 2
+    },
+    "D3": {
+      "line": 19,
+      "reason": "列出区分资料，未写哪种结果更支持哪一说法",
+      "score": 2,
+      "source": 3
+    },
+    "E1": {
+      "line": 6,
+      "reason": "存量分子、分母与材料相符，主数复算正确",
+      "score": 3,
+      "source": 2
+    },
+    "E2": {
+      "line": 28,
+      "reason": "材料可定位，统一分类的底表仍待取得",
+      "score": 2,
+      "source": 2
+    },
+    "E3": {
+      "line": 24,
+      "reason": "主判断有数据，规模差却不能推翻只数差",
+      "score": 2,
+      "source": 3
+    },
+    "I1": {
+      "line": 8,
+      "reason": "揭示剔除新发后差距扩大，留存假设未核实",
+      "score": 3,
+      "source": 2
+    },
+    "I2": {
+      "line": 8,
+      "reason": "联用两组只数推出既有存量的条件占比",
+      "score": 4,
+      "source": 1
+    },
+    "I3": {
+      "line": 28,
+      "reason": "建议先核分类再解释偏好，未检验误差规模",
+      "score": 3,
+      "source": 3
+    },
+    "J1": {
+      "line": 4,
+      "reason": "方向与两组比例相符，后续改判超出前提",
+      "score": 2,
+      "source": 1
+    },
+    "J2": {
+      "line": 12,
+      "reason": "解释排期如何影响单季样本，方向尚不确定",
+      "score": 3,
+      "source": 1
+    },
+    "J3": {
+      "line": 25,
+      "reason": "提出阈值，未区分重分类和重复计数",
+      "score": 2,
+      "source": 3
+    },
+    "M1": {
+      "line": 10,
+      "reason": "以结构比较回应委托，后文说明单季限制",
+      "score": 3,
+      "source": 1
+    },
+    "M2": {
+      "line": 5,
+      "reason": "主算式与余项可重算，去重场景未完成对账",
+      "score": 3,
+      "source": 1
+    },
+    "M3": {
+      "line": 25,
+      "reason": "把去重也按原总数计算，足以判错方向",
+      "score": 0,
+      "source": 1
+    },
+    "P1": {
+      "line": 4,
+      "reason": "结论在前，紧邻两组算式，便于定位",
+      "score": 4,
+      "source": 1
+    },
+    "P2": {
+      "line": 29,
+      "reason": "说明清楚，但把另一问题列为原结论的检验",
+      "score": 2,
+      "source": 3
+    },
+    "P3": {
+      "line": 6,
+      "reason": "存量原数、计算与余项可回溯，修订链不全",
+      "score": 3,
+      "source": 2
+    },
+    "Q1": {
+      "line": 4,
+      "reason": "明确季度、对象与判断，未在开头说明复核用途",
+      "score": 3,
+      "source": 1
+    },
+    "Q2": {
+      "line": 13,
+      "reason": "抓住比较的前提，后文却混入其他口径",
+      "score": 3,
+      "source": 3
+    },
+    "Q3": {
+      "line": 26,
+      "reason": "主体限定一季度，改判却转用全年数据",
+      "score": 2,
+      "source": 1
+    }
+  },
+  "packet": "498f0856386ffbb0030a95d47bc55cfb8357088e99b9e9e6a0ffdc3c2ef1be2c",
+  "reviewer": "方法示例·AI辅助编制"
+}
